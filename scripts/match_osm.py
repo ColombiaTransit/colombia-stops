@@ -7,8 +7,10 @@ krijgt coord_source 'osm' en verified 0. Elke toewijzing komt ook in dist/osm_re
 Volgorde:
   1. steden: plaats in OSM met dezelfde naam in hetzelfde departement
      (bij meerdere: hoogste rang city > town > village ...; twijfel = overslaan)
-  2. terminals: OSM-busstation bij de stad (binnen 15 km) met passende naam, of het enige
-     busstation binnen 3 km als de stad maar één terminal heeft
+  2. terminals: OSM-busstation binnen 15 km van de stad met een eigen, passende naam
+     (in een ander departement alleen binnen 3 km); een busstation met een algemene naam
+     ('Terminal de Transporte') of het enige busstation alleen binnen 3 km én als het
+     dichter bij deze stad ligt dan bij een andere
   3. haltes ('stop'): OSM-plaats met dezelfde naam (eerst in het departement, anders
      alleen als de naam in heel Colombia uniek is), binnen 150 km van de stad
 
@@ -22,7 +24,7 @@ import os
 import re
 from collections import defaultdict
 
-from stopslib import ROOT, distance_km, norm, read, terminal_key, write
+from stopslib import GENERIC, ROOT, distance_km, norm, read, terminal_key, write
 
 RANK = {"city": 6, "town": 5, "village": 4, "suburb": 3, "hamlet": 3, "locality": 2, "isolated_dwelling": 1}
 PLACE_KINDS = set(RANK)
@@ -113,6 +115,11 @@ def main() -> None:
     for s in stops:
         if s["kind"] == "terminal":
             terms_per_city[s["parent_id"]].append(s)
+    city_points = [c for c in stops if c["kind"] == "city" and c["lat"]]
+
+    def closest_city(o):
+        return min(city_points, key=lambda c: distance_km(o["lat"], o["lon"], c["lat"], c["lon"]))
+
     for s in stops:
         if s["kind"] != "terminal" or s["lat"]:
             continue
@@ -123,12 +130,29 @@ def main() -> None:
         near = [(distance_km(city["lat"], city["lon"], o["lat"], o["lon"]), o) for o in stations]
         near = sorted([x for x in near if x[0] <= 15], key=lambda x: x[0])
         key = terminal_key(s["name"], city["name"])
-        named = [o for d, o in near if any(terminal_key(n, city["name"]) == key or key <= set(norm(n).split())
-                                            for n in o["names"])]
-        if named:
-            assign(s, named[0], "bus_station_name", city)
-        elif len(terms_per_city[s["parent_id"]]) == 1 and len([1 for d, o in near if d <= 3]) == 1:
-            assign(s, near[0][1], "bus_station_only", city)
+        city_words = terminal_key("", city["name"])
+        chosen = None
+        for d, o in near:
+            own = [frozenset(norm(n).split()) - GENERIC for n in o["names"]]
+            exact = any(w and w == key for w in own)
+            # deels passend ('Paradero Fusagasugá-Chinauta' voor Chinauta): alleen dichtbij
+            partial = d <= 5 and any(w and (key <= w or w <= city_words) for w in own)
+            specific = exact or partial
+            generic = not any(own)              # 'Terminal de Transporte', 'Terminal'
+            same_dept = not o["dk"] or not city["department"] or o["dk"] == dept_key(city["department"])
+            if specific and (same_dept or d <= 3):
+                chosen = (o, "bus_station_name")
+                break
+            # Algemene naam: alleen dichtbij én het dichtst bij deze stad (niet bij een buurstad)
+            if generic and d <= 3 and closest_city(o)["stop_id"] == city["stop_id"]:
+                chosen = (o, "bus_station_generic")
+                break
+        if not chosen and len(terms_per_city[s["parent_id"]]) == 1:
+            close = [o for d, o in near if d <= 3]
+            if len(close) == 1 and closest_city(close[0])["stop_id"] == city["stop_id"]:
+                chosen = (close[0], "bus_station_only")
+        if chosen:
+            assign(s, chosen[0], chosen[1], city)
         else:
             stats["terminal_not_found"] += 1
 
