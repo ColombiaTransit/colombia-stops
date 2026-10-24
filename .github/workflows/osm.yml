@@ -1,8 +1,8 @@
 name: OSM-kandidaten
 
-# Haalt plaatsen en busstations uit OpenStreetMap, vult ontbrekende coördinaten aan en zet
-# het resultaat op de branch 'osm-matches' (niet direct op main), om eerst na te kijken.
-# De ruwe OSM-data en het rapport komen in de release 'osm'.
+# Leest plaatsen en busstations uit het Colombia-extract van Geofabrik, vult ontbrekende
+# coördinaten aan en zet het resultaat op de branch 'osm-matches' (niet direct op main),
+# om eerst na te kijken. De OSM-uitsnede en het rapport komen in de release 'osm'.
 on:
   workflow_dispatch:
 
@@ -11,22 +11,41 @@ permissions:
 
 jobs:
   osm:
-    runs-on: ubuntu-latest
+    runs-on: ${{ fromJSON(vars.STOPS_RUNNER || '"ubuntu-latest"') }}
     timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: OSM ophalen (Overpass)
-        run: python scripts/fetch_osm.py
+      - name: Gereedschap
+        run: |
+          SUDO=$(command -v sudo >/dev/null && echo sudo || true)
+          command -v osmium >/dev/null || { $SUDO apt-get update -q && $SUDO apt-get install -y -q osmium-tool; }
+          pip install -q osmium shapely
+          command -v gh >/dev/null || { $SUDO apt-get install -y -q gh; }
+      - name: Colombia-extract downloaden (Geofabrik)
+        run: |
+          curl -fsSL -o colombia.osm.pbf https://download.geofabrik.de/south-america/colombia-latest.osm.pbf
+          ls -lh colombia.osm.pbf
+          osmium fileinfo colombia.osm.pbf | grep -E "osmosis_replication_timestamp|timestamp" || true
+      - name: Filteren
+        run: |
+          osmium tags-filter colombia.osm.pbf n/place r/admin_level=4 \
+            nwr/amenity=bus_station nwr/public_transport=station -o osm-filtered.osm.pbf --overwrite
+          ls -lh osm-filtered.osm.pbf
+      - name: Plaatsen en busstations met departement
+        run: python scripts/fetch_osm.py osm-filtered.osm.pbf
       - name: Koppelen
-        id: match
         run: |
           stats=$(python scripts/match_osm.py)
           echo "$stats"
           {
             echo "### OSM-koppeling"
+            echo "OSM-data: \`$(cat dist/osm_meta.json)\`"
             echo '```'
             echo "$stats"
             echo '```'
@@ -35,17 +54,17 @@ jobs:
         run: |
           python scripts/validate.py
           python scripts/build.py
-      - name: Ruwe data en rapport in release 'osm'
+      - name: Uitsnede en rapport in release 'osm'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view osm >/dev/null 2>&1 || gh release create osm --title "OSM-kandidaten" --notes "Ruwe OSM-data en koppelrapport" --latest=false
-          gh release upload osm dist/osm.json dist/osm_report.csv dist/map.html --clobber
+          gh release view osm >/dev/null 2>&1 || gh release create osm --title "OSM-kandidaten" --notes "OSM-uitsnede en koppelrapport" --latest=false
+          gh release upload osm dist/osm.json dist/osm_meta.json dist/osm_report.csv dist/map.html --clobber
       - name: Branch osm-matches bijwerken
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B osm-matches
           git add data/
-          git commit -m "OSM-coördinaten (automatisch, nog na te kijken)" || echo "geen wijzigingen"
+          git commit -m "OSM-coördinaten uit Geofabrik $(python -c "import json;print(json.load(open('dist/osm_meta.json'))['osm_date'][:10])") (automatisch, nog na te kijken)" || echo "geen wijzigingen"
           git push -f origin osm-matches

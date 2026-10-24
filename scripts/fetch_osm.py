@@ -1,81 +1,101 @@
-"""Haalt uit OpenStreetMap (Overpass API) per departement:
-  - plaatsen (place=city/town/village/hamlet/suburb/locality)
-  - busstations (amenity=bus_station, public_transport=station met bus=yes)
-en schrijft ze naar dist/osm.json (lijst met id, kind, name, namen, lat, lon, department).
+"""Haalt plaatsen en busstations uit een OpenStreetMap-extract (Geofabrik) en bepaalt per
+punt het departement. Schrijft dist/osm.json (lijst met id, kind, name, names, lat, lon,
+department) en dist/osm_meta.json (datum van de OSM-data).
 
-Draait in de workflow 'OSM-kandidaten' (vanuit een sandbox is Overpass vaak niet bereikbaar).
-
-    python scripts/fetch_osm.py
+Verwacht een voorgefilterd bestand (zie de workflow 'OSM-kandidaten'):
+    osmium tags-filter colombia-latest.osm.pbf n/place r/admin_level=4 \\
+        nwr/amenity=bus_station nwr/public_transport=station -o osm-filtered.osm.pbf
+    python scripts/fetch_osm.py osm-filtered.osm.pbf
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
-import sys
-import time
-import urllib.parse
-import urllib.request
+from datetime import datetime, timezone
+
+import osmium
+from shapely import wkb
+from shapely.geometry import Point
+from shapely.strtree import STRtree
 
 from stopslib import ROOT
 
-ENDPOINTS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
-QUERY = """
-[out:json][timeout:900];
-area["ISO3166-1"="CO"][admin_level=2]->.co;
-rel(area.co)[boundary=administrative][admin_level=4];
-map_to_area->.deps;
-foreach.deps->.d(
-  .d out tags;
-  (
-    node(area.d)[place~"^(city|town|village|hamlet|suburb|locality|isolated_dwelling)$"][name];
-    nwr(area.d)[amenity=bus_station];
-    nwr(area.d)[public_transport=station][bus=yes];
-  );
-  out center tags qt;
-);
-"""
+PLACES = {"city", "town", "village", "hamlet", "suburb", "locality", "isolated_dwelling"}
 NAME_KEYS = ("name", "official_name", "alt_name", "old_name", "short_name", "name:es", "loc_name")
 
 
-def fetch() -> dict:
-    data = urllib.parse.urlencode({"data": QUERY}).encode()
-    last = None
-    for attempt in range(4):
-        for url in ENDPOINTS:
-            try:
-                req = urllib.request.Request(url, data=data, headers={"User-Agent": "colombia-stops (studie)"})
-                with urllib.request.urlopen(req, timeout=1000) as r:
-                    return json.load(r)
-            except Exception as e:   # noqa: BLE001 - volgende server/poging
-                last = e
-                print(f"{url}: {e}", file=sys.stderr)
-        time.sleep(60 * (attempt + 1))
-    raise SystemExit(f"Overpass niet bereikbaar: {last}")
+def names_of(tags) -> list[str]:
+    out = []
+    for k in NAME_KEYS:
+        for v in (tags.get(k) or "").split(";"):
+            v = v.strip()
+            if v and v not in out:
+                out.append(v)
+    return out
+
+
+def kind_of(tags) -> str | None:
+    if tags.get("place") in PLACES and tags.get("name"):
+        return tags["place"]
+    if tags.get("amenity") == "bus_station":
+        return "bus_station"
+    if tags.get("public_transport") == "station" and tags.get("bus") == "yes":
+        return "bus_station"
+    return None
+
+
+class Collector(osmium.SimpleHandler):
+    def __init__(self):
+        super().__init__()
+        self.wkb = osmium.geom.WKBFactory()
+        self.points = []           # (id, kind, tags-dict, lat, lon)
+        self.depts = []            # (naam, shapely-geometrie)
+
+    def node(self, n):
+        k = kind_of(n.tags)
+        if k and n.location.valid():
+            self.points.append((f"node/{n.id}", k, dict(n.tags), n.location.lat, n.location.lon))
+
+    def area(self, a):
+        tags = a.tags
+        try:
+            if tags.get("boundary") == "administrative" and tags.get("admin_level") == "4" and not a.from_way():
+                self.depts.append((tags.get("name", ""), wkb.loads(self.wkb.create_multipolygon(a), hex=True)))
+                return
+            k = kind_of(tags)
+            if k == "bus_station":
+                c = wkb.loads(self.wkb.create_multipolygon(a), hex=True).representative_point()
+                oid = f"way/{a.orig_id()}" if a.from_way() else f"relation/{a.orig_id()}"
+                self.points.append((oid, k, dict(tags), c.y, c.x))
+        except Exception:          # noqa: BLE001 - kapotte geometrie overslaan
+            pass
 
 
 def main() -> None:
-    raw = fetch()
-    out, dept, seen = [], "", set()
-    for el in raw.get("elements", []):
-        tags = el.get("tags", {})
-        if el["type"] == "area":
-            dept = tags.get("name", "")
-            continue
-        oid = f"{el['type']}/{el['id']}"
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("pbf")
+    args = p.parse_args()
+
+    header = osmium.io.Reader(args.pbf, osmium.osm.osm_entity_bits.NOTHING).header()
+    osm_date = header.get("osmosis_replication_timestamp") or \
+        datetime.fromtimestamp(os.path.getmtime(args.pbf), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    h = Collector()
+    h.apply_file(args.pbf, locations=True)
+    if not h.depts:
+        raise SystemExit("Geen departementsgrenzen (admin_level=4) gevonden in het bestand")
+    tree = STRtree([g for _, g in h.depts])
+
+    out, seen = [], set()
+    for oid, kind, tags, lat, lon in h.points:
         if oid in seen:
             continue
         seen.add(oid)
-        lat = el.get("lat", el.get("center", {}).get("lat"))
-        lon = el.get("lon", el.get("center", {}).get("lon"))
-        if lat is None:
-            continue
-        names = []
-        for k in NAME_KEYS:
-            for v in (tags.get(k) or "").split(";"):
-                if v.strip() and v.strip() not in names:
-                    names.append(v.strip())
-        out.append({"id": oid, "kind": tags.get("place") or "bus_station", "name": tags.get("name", ""),
-                    "names": names, "lat": round(lat, 7), "lon": round(lon, 7), "department": dept,
+        pt = Point(lon, lat)
+        dept = next((h.depts[i][0] for i in tree.query(pt) if h.depts[i][1].covers(pt)), "")
+        out.append({"id": oid, "kind": kind, "name": tags.get("name", ""), "names": names_of(tags),
+                    "lat": round(lat, 7), "lon": round(lon, 7), "department": dept,
                     "population": tags.get("population", "")})
     os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
     with open(os.path.join(ROOT, "dist", "osm.json"), "w", encoding="utf-8") as f:
@@ -83,7 +103,11 @@ def main() -> None:
     kinds = {}
     for o in out:
         kinds[o["kind"]] = kinds.get(o["kind"], 0) + 1
-    print(f"{len(out)} OSM-objecten in {len({o['department'] for o in out})} departementen: {kinds}")
+    meta = {"osm_date": osm_date, "objects": len(out), "departments": len(h.depts),
+            "without_department": sum(1 for o in out if not o["department"]), "by_kind": kinds}
+    with open(os.path.join(ROOT, "dist", "osm_meta.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False)
+    print(json.dumps(meta, ensure_ascii=False))
 
 
 if __name__ == "__main__":

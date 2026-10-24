@@ -1,5 +1,6 @@
 """Vult ontbrekende coördinaten aan met OpenStreetMap-kandidaten uit dist/osm.json
-(gemaakt door fetch_osm.py). Bestaande coördinaten worden nooit overschreven; alles
+(gemaakt door fetch_osm.py uit een Geofabrik-extract; de datum van die data
+komt in stop_sources.first_seen/last_seen van de osm-koppelingen). Bestaande coördinaten worden nooit overschreven; alles
 krijgt coord_source 'osm' en verified 0. Elke toewijzing komt ook in dist/osm_report.csv
 (met afstand tot de stad) om na te kijken.
 
@@ -45,6 +46,11 @@ def clean_stop_name(name: str) -> str:
 def main() -> None:
     with open(os.path.join(ROOT, "dist", "osm.json"), encoding="utf-8") as f:
         osm = json.load(f)
+    meta_path = os.path.join(ROOT, "dist", "osm_meta.json")
+    osm_date = ""
+    if os.path.exists(meta_path):
+        with open(meta_path, encoding="utf-8") as f:
+            osm_date = (json.load(f).get("osm_date") or "")[:10]
     stops, sources = read("stops"), read("stop_sources")
     by_id = {s["stop_id"]: s for s in stops}
     used_osm = {r["source_stop_id"] for r in sources if r["source"] == "osm"}
@@ -67,7 +73,7 @@ def main() -> None:
         if (("osm", o["id"]) not in src_keys) and o["id"] not in used_osm:
             sources.append({"source": "osm", "source_stop_id": o["id"], "source_name": o["name"],
                             "stop_id": stop["stop_id"], "method": "fuzzy", "confidence": "",
-                            "first_seen": "", "last_seen": ""})
+                            "first_seen": osm_date, "last_seen": osm_date})
             src_keys.add(("osm", o["id"]))
             used_osm.add(o["id"])
         dist = (round(distance_km(o["lat"], o["lon"], parent["lat"], parent["lon"]), 1)

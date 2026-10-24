@@ -38,9 +38,11 @@ Transporte Duitama'); die worden bij het importeren één stop.
 
 ## Coördinaten uit OpenStreetMap
 
-De workflow *OSM-kandidaten* (handmatig starten) haalt via Overpass alle plaatsen en
-busstations per departement op (`fetch_osm.py`) en vult ontbrekende coördinaten aan
-(`match_osm.py`):
+De workflow *OSM-kandidaten* (handmatig starten) downloadt het Colombia-extract van
+Geofabrik, filtert met `osmium` plaatsen, busstations en departementsgrenzen, bepaalt per
+punt het departement (`fetch_osm.py`) en vult ontbrekende coördinaten aan (`match_osm.py`).
+Geen publieke Overpass-server nodig; de datum van de OSM-data staat bij elke osm-koppeling.
+Met de variabele `STOPS_RUNNER` kan hij op een eigen runner draaien.
 1. steden: OSM-plaats met dezelfde naam in hetzelfde departement;
 2. terminals: OSM-busstation binnen 15 km van de stad met passende naam (of het enige
    binnen 3 km als de stad één terminal heeft);
