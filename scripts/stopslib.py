@@ -11,15 +11,15 @@ DATA = os.path.join(ROOT, "data")
 
 FILES = {
     "stops": ("stops.csv", ["stop_id", "name", "kind", "parent_id", "department", "municipality",
-                            "lat", "lon", "coord_source", "verified", "notes"], ["stop_id"]),
+                            "lat", "lon", "coord_source", "verified", "url", "notes"], ["stop_id"]),
     "stop_sources": ("stop_sources.csv", ["source", "source_stop_id", "source_name", "stop_id",
                                           "method", "confidence", "first_seen", "last_seen"],
                      ["source", "source_stop_id"]),
     "aliases": ("aliases.csv", ["stop_id", "alias"], ["stop_id", "alias"]),
 }
 
-KINDS = {"city", "terminal", "stop", "office"}   # city = plaats (groepering), geen echte halte
-METHODS = {"exact", "fuzzy", "manual", "import", "new"}
+KINDS = {"city", "terminal", "stop", "office", "airport"}   # city = plaats (groepering), geen echte halte
+METHODS = {"exact", "fuzzy", "manual", "import", "new", "legacy"}
 COORD_SOURCES = {"", "manual", "osm", "redbus", "legacy"}
 # ruime grenzen van Colombia (incl. San Andrés)
 BBOX = (-82.0, -4.3, -66.8, 13.6)   # lon_min, lat_min, lon_max, lat_max
@@ -33,8 +33,11 @@ def read(name: str) -> list[dict]:
     p = path(name)
     if not os.path.exists(p):
         return []
+    cols = FILES[name][1]
     with open(p, newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        # ontbrekende (nieuwe) kolommen als leeg aanvullen
+        return [{c: (r.get(c) or "") for c in cols} | {k: v for k, v in r.items() if k not in cols}
+                for r in csv.DictReader(f)]
 
 
 def write(name: str, rows: list[dict]) -> None:
@@ -65,3 +68,22 @@ def next_id(stops: list[dict]) -> callable:
         n += 1
         return f"CO{n:06d}"
     return nxt
+
+
+GENERIC = {"terminal", "terminales", "de", "del", "la", "el", "los", "las", "y", "transporte", "transportes",
+           "transport", "central", "pasajeros"}
+
+
+def terminal_key(name: str, city: str = "") -> frozenset:
+    """Kern van een terminalnaam: 'Terminal de Transporte Duitama' en 'Terminal de Duitama'
+    geven allebei {'duitama'}. Zonder eigen woorden ('Terminal de Transporte') telt de stad."""
+    words = frozenset(norm(name).split()) - GENERIC
+    return words or frozenset(norm(city).split()) - GENERIC
+
+
+def distance_km(lat1, lon1, lat2, lon2) -> float:
+    import math
+    p1, p2 = math.radians(float(lat1)), math.radians(float(lat2))
+    dl = math.radians(float(lon2) - float(lon1))
+    x = math.sin(p1) * math.sin(p2) + math.cos(p1) * math.cos(p2) * math.cos(dl)
+    return 6371 * math.acos(max(-1.0, min(1.0, x)))

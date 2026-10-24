@@ -1,5 +1,735 @@
 source,source_stop_id,source_name,stop_id,method,confidence,first_seen,last_seen
-redbus,15612,Terminal De Transporte Buenavista,CO002489,new,,2026-10-23,2026-10-23
+legacy,AIR-CLO,Cali (Aeropuerto Cali),CO002620,new,,,
+legacy,AIR-MDE,Rionegro (Aeropuerto Internacional José María Córdova),CO002641,new,,,
+legacy,AIR-RAV,Cravo Norte (Aeropuerto),CO002621,new,,,
+legacy,Abriaqui,Abriaqui (Antioquia),CO001294,exact,,,
+legacy,Acacias,Acacias (Meta),CO001293,exact,,,
+legacy,AguaDeDios,Agua De Dios,CO002585,exact,,,
+legacy,AguasClaras,Aguas Claras,CO001520,exact,,,
+legacy,Aguazul,Aguazul (Terminal de Transporte),CO001390,exact,,,
+legacy,AgustinCodazzi,Agustin Codazzi (Cesar),CO002622,new,,,
+legacy,Aipe,Aipe (Huíla),CO001387,exact,,,
+legacy,Alban,Alban (Cundinamarca),CO001379,exact,,,
+legacy,AlbaniaCerajon,Albania Cerajon (La Guajira),CO001456,exact,,,
+legacy,Algeciras,Algeciras (Huíla),CO001382,exact,,,
+legacy,Altamira,Altamira (Huíla),CO001384,exact,,,
+legacy,Anapoima,Anapoima,CO001292,exact,,,
+legacy,Andes,Andes (Antioquia),CO001302,exact,,,
+legacy,Angostura,Angostura,CO001301,exact,,,
+legacy,Animas,Las Ánimas (Chocó),CO002623,new,,,
+legacy,Anza,Anza (Antioquia),CO001303,exact,,,
+legacy,Apartado,Apartado (Antioquia),CO001443,exact,,,
+legacy,Apiay,Apiay (Meta),CO000286,exact,,,
+legacy,Apulo,Apulo (Cundinamarca),CO001744,exact,,,
+legacy,Aracataca,Aracataca (Magdalena),CO001519,exact,,,
+legacy,Aratoca,Aratoca (Santander),CO001516,exact,,,
+legacy,Arboletes,Arboletes (Antioquia),CO001441,exact,,,
+legacy,Arcabuco,Arcabuco (Boyacá),CO001852,exact,,,
+legacy,Arenal,Terminal de Arenal,CO001882,exact,,,
+legacy,Arjona,Arjona (Bolívar),CO001854,exact,,,
+legacy,BARBACOAS,Barbacoas (Nariño),CO001599,exact,,,
+legacy,BARICHARA,Barichara (Santander),CO000352,exact,,,
+legacy,Barbosa,Barbosa,CO001573,exact,,,
+legacy,Barrancabermeja,Barrancabermeja,CO001582,exact,,,
+legacy,Barrancas,Barrancas (La Guajira),CO001770,exact,,,
+legacy,Becerril,Becerril (Cesar),CO002043,exact,,,
+legacy,Belalcazar,Belalcazar (Caldas),CO002554,exact,,,
+legacy,Belen,Belen (Boyacá),CO002058,exact,,,
+legacy,BelenDeBajira,Belen De Bajira (Antioquia),CO001524,exact,,,
+legacy,Betulia,Betulia (Antioquia),CO001407,exact,,,
+legacy,BetuliaS,Betulia (Santander),CO001751,exact,,,
+legacy,Boavita,Boavita (Boyacá),CO002249,exact,,,
+legacy,Bosconia,Bosconia (Cesar),CO002093,exact,,,
+legacy,Briceno,Briceño,CO002283,exact,,,
+legacy,Buenavista,Buenavista (Córdoba),CO002305,exact,,,
+legacy,Bugalagrande,Bugalagrande (Valle del Cauca),CO001807,exact,,,
+legacy,Buritaca,Buritaca (Magdalena),CO001771,exact,,,
+legacy,Buritica,Buritica (Antioquia),CO001447,exact,,,
+legacy,Cabuyaro,Cabuyaro (Meta),CO001782,exact,,,
+legacy,Cachipay,Cachipay,CO001786,exact,,,
+legacy,Cajamarca,Cajamarca (Tolima),CO001761,exact,,,
+legacy,Calamar,Calamar (Bolívar),CO001772,exact,,,
+legacy,Calarca,Calarca (Quindío),CO001847,exact,,,
+legacy,Camarones,Camarones (La Guajira),CO001848,exact,,,
+legacy,Campoalegre,Campoalegre (Huíla),CO001849,exact,,,
+legacy,Campohermoso,Campohermoso (Boyacá),CO002624,new,,,
+legacy,Canasgordas,Cañasgordas,CO001448,exact,,,
+legacy,Cantagallo,Cantagallo,CO001752,exact,,,
+legacy,Capitanejo,Capitanejo,CO002564,exact,,,
+legacy,Carreto,Carreto (Bolivar),CO001850,exact,,,
+legacy,Cartago,Cartago (Valle del Cauca),CO001592,exact,,,
+legacy,Castilla,Castilla (Tolima),CO001734,exact,,,
+legacy,Caucasia,Caucasia (Terminal de Transporte),CO001421,exact,,,
+legacy,Cerinza,Cerinza,CO002061,exact,,,
+legacy,Cerrito,Cerrito,CO001713,exact,,,
+legacy,Cestillal,Cestillal (Antioquia),CO001422,exact,,,
+legacy,Chaguani,Chaguani,CO002170,exact,,,
+legacy,Cheva,Cheva,CO000415,exact,,,
+legacy,Chigorodo,Chigorodo (Antioquia),CO001423,exact,,,
+legacy,Chimichagua,Chimichagua (Cesar),CO002105,exact,,,
+legacy,Chinchina,Chinchina (Caldas),CO001843,exact,,,
+legacy,Chinu,Chinu (Cordoba),CO002166,exact,,,
+legacy,Chiriguana,Chiriguana,CO002102,exact,,,
+legacy,Chiscas,Chiscas,CO002162,exact,,,
+legacy,Chita,Chita,CO002155,exact,,,
+legacy,Choconta,Chocontá (Cundinamarca),CO002167,exact,,,
+legacy,Cienaga,Cienaga (Magdalena),CO001844,exact,,,
+legacy,CienagaDeOro,Cienaga De Oro (Cordoba),CO002143,exact,,,
+legacy,Cimitarra,Cimitarra,CO001845,exact,,,
+legacy,Cisneros,Cisneros (Antioquia),CO001397,exact,,,
+legacy,Cocorna,Cocorná (Antioquia),CO001398,exact,,,
+legacy,Concordia,Concordia (Antioquia),CO001399,exact,,,
+legacy,Condoto,Condoto (Chocó),CO002168,exact,,,
+legacy,Corozal,Corozal (Sucre),CO002319,exact,,,
+legacy,Covenas,Covenas (Terminal de Transporte),CO002314,exact,,,
+legacy,CruceDeChiriguana,Cruce De Chiriguana (Cesar),CO002580,exact,,,
+legacy,CruceRestrepo,Cruce Restrepo (Meta),CO002625,new,,,
+legacy,CuatroVias,Cuatro Vias (Magdalena),CO002626,new,,,
+legacy,CuatroVientos,Cuatro Vientos (Cesar),CO002135,exact,,,
+legacy,Cumaral,Cumaral (Meta),CO002092,exact,,,
+legacy,Currulao,Currulao (Antioquia),CO001425,exact,,,
+legacy,Curumani,Curumani (Cesar),CO002089,exact,,,
+legacy,Dabeiba,Dabeiba (Antioquia),CO001426,exact,,,
+legacy,Dagota,Dagota (Santander),CO001590,exact,,,
+legacy,DonMatias,Don Matias (Antioquia),CO001495,exact,,,
+legacy,Doncello,Doncello (Caquetá),CO001842,exact,,,
+legacy,Doradal,Doradal (Antioquia),CO001400,exact,,,
+legacy,ELCARMENDECHUCURI,El Carmen de Chucurí (Santander),CO001684,exact,,,
+legacy,ElBurro,El Burro (Cesar),CO002136,exact,,,
+legacy,ElCarmenDeBolivar,El Carmen De Bolivar (Bolívar),CO002039,exact,,,
+legacy,ElCastillo,El Castillo (Meta),CO002573,exact,,,
+legacy,ElCocuy,El Cocuy (Boyacá),CO002197,exact,,,
+legacy,ElCopey,El Copey (Cesar),CO002137,exact,,,
+legacy,ElDificil,El Dificil (Magdalena),CO002006,exact,,,
+legacy,ElEspino,El Espino (Boyacá),CO002200,exact,,,
+legacy,ElJunco,El Junco (Antioquia),CO002494,exact,,,
+legacy,ElPenol,El Peñol (Antioquia),CO001470,exact,,,
+legacy,ElRetiro,El Retiro (Antioquia),CO001472,exact,,,
+legacy,ElSantuario,El Santuario (Antioquia),CO001492,exact,,,
+legacy,ElViajano,El Viajano (Córdoba),CO002206,exact,,,
+legacy,ElViso,El Viso (Bolívar),CO002196,exact,,,
+legacy,Facatativa,Facatativa (Cundinamarca),CO001838,exact,,,
+legacy,Fonseca,Fonseca,CO002309,exact,,,
+legacy,Fontibon,Fontibon,CO001022,exact,,,
+legacy,Fortul,Fortul (Terminal de Fortul),CO001562,exact,,,
+legacy,Frontino,Frontino (Antioquia),CO001427,exact,,,
+legacy,Fundacion,Fundacion (Magdalena),CO001828,exact,,,
+legacy,GAMBITA,Gámbita (Santander),CO001576,exact,,,
+legacy,Gachantiva,Gachantivá (Boyacá),CO001724,exact,,,
+legacy,Gallego,Gallego (Huíla),CO001830,exact,,,
+legacy,Gamarra,Gamarra (Cesar),CO001831,exact,,,
+legacy,Garagoa,Garagoa (Boyacá),CO001764,exact,,,
+legacy,Gigante,Gigante (Huíla),CO002183,exact,,,
+legacy,Giron,Giron (Santander),CO001016,exact,,,
+legacy,Granada,Granada,CO002090,exact,,,
+legacy,GranadaA,Granada (Antioquia),CO001359,exact,,,
+legacy,Guacamayas,Guacamayas (Boyacá),CO002275,exact,,,
+legacy,Guadalupe,Guadalupe (Huíla),CO002352,exact,,,
+legacy,GuadalupeS,Guadalupe (Santander),CO001707,exact,,,
+legacy,Guaduas,Guaduas (Cundinamarca),CO002355,exact,,,
+legacy,Guamal,Guamal (Magdalena),CO001795,exact,,,
+legacy,Guamo,Guamo,CO002388,exact,,,
+legacy,Guatape,Guatape (Antioquia),CO001342,exact,,,
+legacy,HatoNuevo,Hato Nuevo (La Guajira),CO001984,exact,,,
+legacy,Hispania,Hispania (Antioquia),CO001401,exact,,,
+legacy,Hobo,Hobo (Huíla),CO002311,exact,,,
+legacy,Horizontes,Horizontes (Antioquia),CO002627,new,,,
+legacy,Istmina,Istmina (Chocó),CO002164,exact,,,
+legacy,Jardin,Jardin (Antioquia),CO001429,exact,,,
+legacy,Jerico,Jerico (Boyacá),CO002057,exact,,,
+legacy,JericoA,Jericó (Antioquia),CO001336,exact,,,
+legacy,JuntasDeUramita,Juntas De Uramita (Antioquia),CO002025,exact,,,
+legacy,Kilometro23,Kilometro 23 (Santander),CO002628,new,,,
+legacy,LACRUZ,La Cruz (Nariño),CO002605,exact,,,
+legacy,LANDAZURI,Landázuri (Santander),CO001574,exact,,,
+legacy,LAUNION,La Unión (Nariño),CO001961,exact,,,
+legacy,LaApartada,La Apartada (Cordoba),CO001304,exact,,,
+legacy,LaArgentina,La Argentina (Huíla),CO002629,new,,,
+legacy,LaCabuya,La Cabuya (Arauca),CO002630,new,,,
+legacy,LaCeja,La Ceja (Central de Transporte),CO001490,exact,,,
+legacy,LaDorada,La Dorada (Caldas),CO001638,exact,,,
+legacy,LaEsperanza,La Esperanza (Norte de Santander),CO001639,exact,,,
+legacy,LaGomez,La Gomez (Santander),CO001640,exact,,,
+legacy,LaHormiga,La Hormiga (Putumayo),CO001986,exact,,,
+legacy,LaJaguaDeIbirico,La Jagua De Ibirico (Cesar),CO001685,exact,,,
+legacy,LaLoma,La Loma (Cesar),CO002520,exact,,,
+legacy,LaMata,La Mata (Cesar),CO001642,exact,,,
+legacy,LaMesa,La Mesa,CO001968,exact,,,
+legacy,LaTebaida,La Tebaida,CO002631,new,,,
+legacy,LaUvita,La Uvita (Boyacá),CO001919,exact,,,
+legacy,LaYe,La Ye (Córdoba),CO001991,exact,,,
+legacy,Lacristalina,La cristalina (Meta),CO001960,exact,,,
+legacy,LasJuntas,Las Juntas (Cundinamarca),CO001942,exact,,,
+legacy,LasMercedes,Las Mercedes (Boyacá),CO001994,exact,,,
+legacy,Lejanias,Lejanias (Meta),CO002041,exact,,,
+legacy,Liborina,Liborina (Antioquia),CO001371,exact,,,
+legacy,LomaDePotrerillo,Loma De Potrerillo (Cesar),CO002632,new,,,
+legacy,LomaDelBalsamo,Loma Del Balsamo (Magdalena),CO002633,new,,,
+legacy,Lorica,Lorica (Terminal de Transporte),CO002238,exact,,,
+legacy,LosPatios,Los Patios (Norte de Santander),CO001668,exact,,,
+legacy,LosPinos,Los Pinos (Boyacá),CO002243,exact,,,
+legacy,Luruaco,Luruaco (Atlántico),CO001835,exact,,,
+legacy,Macheta,Macheta (Cundinamarca),CO001738,exact,,,
+legacy,Magangue,Magangué (Bolívar),CO001836,exact,,,
+legacy,Maicao,Maicao,CO001837,exact,,,
+legacy,Malaga,Malaga,CO001575,exact,,,
+legacy,Mambita,Mambita (Cundinamarca),CO000882,exact,,,
+legacy,Manzanares,Manzanares,CO001588,exact,,,
+legacy,Mapiripan,Mapiripan (Meta),CO001740,exact,,,
+legacy,Marinilla,Marinilla (Antioquia),CO001388,exact,,,
+legacy,Marquetalia,Marquetalia,CO001561,exact,,,
+legacy,Medina,Medina (Cundinamarca),CO002085,exact,,,
+legacy,Mendihuaca,Mendihuaca (Magdalena),CO001905,exact,,,
+legacy,Mesetas,Mesetas (Meta),CO002053,exact,,,
+legacy,Mingueo,Mingueo (Guavuare),CO002181,exact,,,
+legacy,Miraflores,Miraflores (Boyacá),CO002177,exact,,,
+legacy,Mocoa,Mocoa (Putumayo),CO002307,exact,,,
+legacy,Mogotes,Mogotes (Santander),CO001817,exact,,,
+legacy,Mompox,Mompox (Bolívar),CO002234,exact,,,
+legacy,Montanita,La Montañita (Huila),CO000334,exact,,,
+legacy,Monterrey,Monterrey (Casanare),CO001765,exact,,,
+legacy,Morrison,Morrison (Cesar),CO002074,exact,,,
+legacy,Mutata,Mutata (Antioquia),CO001438,exact,,,
+legacy,Natagaima,Natagaima (Tolima),CO001792,exact,,,
+legacy,Nutibara,Nutibara (Antioquia),CO001440,exact,,,
+legacy,ORITO,Orito (Putumayo),CO002617,exact,,,
+legacy,Oiba,Oiba (Santander),CO001819,exact,,,
+legacy,Olival,Olival (Santander),CO001904,exact,,,
+legacy,Onzaga,Onzaga (Santander),CO000939,exact,,,
+legacy,Ovejas,Ovejas (Sucre),CO002395,exact,,,
+legacy,PUEBLORRICO,Pueblorrico (Antioquia),CO001321,exact,,,
+legacy,PUERTOPARRA,Puerto Parra (Santander),CO001634,exact,,,
+legacy,Paez,Paez (Boyacá),CO001728,exact,,,
+legacy,Paicol,Paicol (Huila),CO001820,exact,,,
+legacy,Pailitas,Pailitas (Cesar),CO001821,exact,,,
+legacy,Paipa,Paipa (Boyacá),CO001787,exact,,,
+legacy,Palmeras,Palmeras,CO002634,new,,,
+legacy,Palomino,Palomino (La Guajira),CO001823,exact,,,
+legacy,Panqueba,Panqueba (Boyacá),CO001730,exact,,,
+legacy,Paujil,Paujil (Caquetá),CO001776,exact,,,
+legacy,PazDelRio,Paz Del Rio (Boyacá),CO002635,new,,,
+legacy,Pelaya,Pelaya (Cesar),CO002044,exact,,,
+legacy,Pensilvania,Pensilvania,CO001825,exact,,,
+legacy,Peque,Peque (Antioquia),CO001411,exact,,,
+legacy,Piedecuesta,Piedecuesta,CO001789,exact,,,
+legacy,PlanetaRica,Planeta Rica,CO002334,exact,,,
+legacy,Plato,Plato (Magdalena),CO001797,exact,,,
+legacy,Ponedera,Ponedera (Atlántico),CO001798,exact,,,
+legacy,Prado,Prado,CO002407,exact,,,
+legacy,PuertaDeHierro,Puerta De Hierro (Sucre),CO002141,exact,,,
+legacy,PuertoAraujo,Puerto Araujo (Santander),CO001536,exact,,,
+legacy,PuertoAsis,Puerto Asis (Putumayo),CO002002,exact,,,
+legacy,PuertoBerrio,Puerto Berrio (Antioquia),CO001505,exact,,,
+legacy,PuertoBoyaca,Puerto Boyaca,CO002254,exact,,,
+legacy,PuertoCaicedo,Puerto Caicedo (Putumayo),CO002003,exact,,,
+legacy,PuertoGaitan,Puerto Gaitan,CO001975,exact,,,
+legacy,PuertoRico,Puerto Rico (Caquetá),CO001963,exact,,,
+legacy,PuertoUmbria,Puerto Umbria (Putumayo),CO002405,exact,,,
+legacy,PuertoValdivia,Puerto Valdivia (Antioquia),CO001497,exact,,,
+legacy,PuertoWilches,Puerto Wilches,CO001969,exact,,,
+legacy,Puli,Puli,CO002410,exact,,,
+legacy,Purificacion,Purificacion,CO002406,exact,,,
+legacy,Quilichao,Quilichao (Cauca),CO001666,exact,,,
+legacy,Ramiriqui,Ramiriqui (Boyacá),CO002544,exact,,,
+legacy,Raquira,Ráquira (Boyacá),CO001757,exact,,,
+legacy,Roldanillo,Roldanillo,CO002636,new,,,
+legacy,Rubicon,Rubicon (Antioquia),CO001377,exact,,,
+legacy,SABANADETORRES,Sabana de Torres (Santander),CO001697,exact,,,
+legacy,SANJOSEDELGUAVIARE,San José Del Guaviare (Guavuare),CO002148,exact,,,
+legacy,SabanaLarga-ATL,Sabana Larga (Atlántico),CO002637,new,,,
+legacy,Sabanalarga,Sabanalarga (Antioquia),CO001361,exact,,,
+legacy,Sacama,Sacama,CO001700,exact,,,
+legacy,Sahagun,Sahagun (Córdoba),CO001800,exact,,,
+legacy,Saldana,Saldaña,CO001777,exact,,,
+legacy,Salento,Salento (Quindío),CO001801,exact,,,
+legacy,Sampues,Sampues (Sucre),CO001808,exact,,,
+legacy,SanAgustin,San Agustin (Huíla),CO001457,exact,,,
+legacy,SanAlberto,San Alberto (Cesar),CO001504,exact,,,
+legacy,SanAntero,San Antero (Cordoba),CO001496,exact,,,
+legacy,SanEduardo,San Eduardo (Boyacá),CO001917,exact,,,
+legacy,SanFransiscoA,San Fransisco (Antioquia),CO002638,new,,,
+legacy,SanJacinto,San Jacinto (Bolívar),CO001635,exact,,,
+legacy,SanJeronimo,San Jerónimo (Antioquia),CO001506,exact,,,
+legacy,SanJoaquin,San Joaquin (Santander),CO001689,exact,,,
+legacy,SanJoseDeIsnos,San Jose De Isnos (Huíla),CO002147,exact,,,
+legacy,SanJuan,San Juan (Cesar),CO001966,exact,,,
+legacy,SanJuanDelCesar,San Juan del Cesar (La Guajira),CO002052,exact,,,
+legacy,SanJuanNepomuceno,San Juan Nepomuceno (Bolívar),CO002142,exact,,,
+legacy,SanLuis,San Luís (Antioquia),CO001494,exact,,,
+legacy,SanMarcos,San Marcos (Sucre),CO001627,exact,,,
+legacy,SanMartinCesar,San Martín (Cesar),CO001630,exact,,,
+legacy,SanMateo,San Mateo (Boyacá),CO001613,exact,,,
+legacy,SanMiguel,San Miguel (Putumayo),CO001964,exact,,,
+legacy,SanOnofre,San Onofre (Sucre),CO001982,exact,,,
+legacy,SanPablo,San Pablo,CO001632,exact,,,
+legacy,SanPascual,San Pascual (Antioquia),CO001507,exact,,,
+legacy,SanPedro,San Pedro (Sucre),CO001962,exact,,,
+legacy,SanPedroDeUraba,San Pedro De Uraba (Antioquia),CO001528,exact,,,
+legacy,SanPedroPUT,San Pedro (Putumayo),CO002015,exact,,,
+legacy,SanRafael,San Rafael (San Rafael),CO001471,exact,,,
+legacy,SanRoque,San Roque (Cesar),CO001967,exact,,,
+legacy,SanVicente,San Vicente de Chucurí (Santander),CO001698,exact,,,
+legacy,SanVicenteCAGUAN,San Vicente Del Caguán (Caquetá),CO001607,exact,,,
+legacy,SantaAna,Santa Ana (Magdalena),CO002639,new,,,
+legacy,SantaFeDeAntioquia,Santa Fe De Antioquia,CO001308,exact,,,
+legacy,SantaRosa,Santa Rosa,CO002642,new,,,
+legacy,SantaRosaDeOsos,Santa Rosa De Osos (Antioquia),CO001531,exact,,,
+legacy,SantaRosaDeViterbo,Santa Rosa De Viterbo (Boyacá),CO002144,exact,,,
+legacy,SantaSofía,Santa Sofía (Boyacá),CO002009,exact,,,
+legacy,Santana,Santana (Putumayo),CO002589,exact,,,
+legacy,SantanaBOY,Santana (Boyacá),CO001809,exact,,,
+legacy,Silvania,Silvania (Cundinamarca),CO002384,exact,,,
+legacy,Simiti,Simiti,CO002286,exact,,,
+legacy,SimonBolivar,Barranquilla (Terminal de Simon Bolivar Barranquilla),CO001567,exact,,,
+legacy,Sincelejo,Sincelejo (Terminal de Transportes),CO002399,exact,,,
+legacy,Soacha,Soacha,CO002306,exact,,,
+legacy,Soata,Soata (Boyacá),CO002587,exact,,,
+legacy,Socha,Socha (Boyacá),CO000416,exact,,,
+legacy,Socorro,Socorro (Santander),CO001811,exact,,,
+legacy,Socota,Socota (Boyacá),CO000417,exact,,,
+legacy,Sopetran,Sopetran (Antioquia),CO001413,exact,,,
+legacy,Suan,Suan (Atlántico),CO001812,exact,,,
+legacy,Suaza,Suaza (Huila),CO002385,exact,,,
+legacy,TARSO,Tarso (Antioquia),CO001327,exact,,,
+legacy,TDT-ACE,Acevedo (Terminal de Transporte),CO001385,exact,,,
+legacy,TDT-AGU,Aguachica (Terminal de Transporte),CO001406,exact,,,
+legacy,TDT-ANO,Anolaima (Terminal de Transporte),CO001370,exact,,,
+legacy,TDT-ARA,Arauca (Terminal de Transporte),CO001552,exact,,,
+legacy,TDT-ARM,Armenia (Terminal de Transporte),CO001855,exact,,,
+legacy,TDT-ARU,Arauquita (Terminal de Transporte),CO002506,exact,,,
+legacy,TDT-BAQ,Barranquila (Terminal de Transporte),CO001578,exact,,,
+legacy,TDT-BOG-NTH,Bogota (Terminal del Norte),CO002034,exact,,,
+legacy,TDT-BOG-SAL,Bogota (Terminal de Salitre),CO002035,exact,,,
+legacy,TDT-BOG-SUR,Bogota (Terminal del Sur),CO002033,exact,,,
+legacy,TDT-BUC,Bucaramanga (Terminal de Transporte),CO001806,exact,,,
+legacy,TDT-BUE,Buenaventura (Terminal de Transporte),CO001766,exact,,,
+legacy,TDT-BUG,Buga (Terminal de Transporte),CO001794,exact,,,
+legacy,TDT-CER,Cerete (Terminal de Transporte),CO002104,exact,,,
+legacy,TDT-CHI,Chiquinquirá (Terminal de Transporte),CO002159,exact,,,
+legacy,TDT-CLO,Cali (Terminal de Transporte),CO001591,exact,,,
+legacy,TDT-CTG,Cartagena (Terminal de Transporte),CO001796,exact,,,
+legacy,TDT-CUC,Cucuta (Central de Transportes),CO001976,exact,,,
+legacy,TDT-Carepa,Carepa (Terminal de Transporte),CO001420,exact,,,
+legacy,TDT-DUI,Duitama (Terminal de Transporte),CO002304,exact,,,
+legacy,TDT-ELB,El Banco (Terminal de Transporte),CO001646,exact,,,
+legacy,TDT-ESP,Espinal (Terminal de Transporte),CO002348,exact,,,
+legacy,TDT-FLO,Florencia (Terminal de Transporte),CO001827,exact,,,
+legacy,TDT-FUS,Fusagasuga (Terminal de Transporte),CO002354,exact,,,
+legacy,TDT-GAR,Garzon (Terminal de Transporte),CO001832,exact,,,
+legacy,TDT-GIR,Girardot (Terminal de Transporte),CO002184,exact,,,
+legacy,TDT-GUA,Guateque (Terminal de Transporte),CO002296,exact,,,
+legacy,TDT-HON,Honda (Terminal de Transporte),CO002312,exact,,,
+legacy,TDT-IBA,Ibague (Terminal de Transporte),CO002028,exact,,,
+legacy,TDT-IPA,Ipiales (Terminal de Transporte),CO001839,exact,,,
+legacy,TDT-LAP,La Plata (Terminal de Transporte),CO001990,exact,,,
+legacy,TDT-MED-NTH,Medellin (Terminal de Transport Norte),CO001433,exact,,,
+legacy,TDT-MED-SUR,Medellin (Terminal del Sur),CO001432,exact,,,
+legacy,TDT-MEL,Melgar (Terminal de Transporte),CO002095,exact,,,
+legacy,TDT-MON,Monteria (Terminal de Transporte),CO002236,exact,,,
+legacy,TDT-MZL,Manizales (Terminal de Transporte),CO001587,exact,,,
+legacy,TDT-NEI,Neiva (Terminal de Transporte),CO002097,exact,,,
+legacy,TDT-OCA,Ocaña (Terminal de Transporte),CO001983,exact,,,
+legacy,TDT-ORO,Orocué (Terminal de Transporte),CO001739,exact,,,
+legacy,TDT-PAL,Palmira (Terminal de Transporte),CO001585,exact,,,
+legacy,TDT-PAM,Pamplona (Terminal de Transporte),CO001637,exact,,,
+legacy,TDT-PAS,Pasto (Terminal de Transporte),CO001571,exact,,,
+legacy,TDT-PEI,Pereira (Terminal de Transporte),CO002098,exact,,,
+legacy,TDT-PIT,Pitalito (Terminal de Transporte),CO002387,exact,,,
+legacy,TDT-POP,Popayan (Terminal de Transporte),CO001840,exact,,,
+legacy,TDT-QUI,Quibdó (Terminal de Transporte),CO002165,exact,,,
+legacy,TDT-RIO,Riohacha (Terminal de Transporte),CO002383,exact,,,
+legacy,TDT-Rionegro,Rionegro (Terminal de Transporte),CO001362,exact,,,
+legacy,TDT-SAR,Saravena (Terminal de Transporte),CO001517,exact,,,
+legacy,TDT-SGL,San Gil (Santander),CO001693,exact,,,
+legacy,TDT-SMR,Santa Marta (Terminal de Transporte),CO001554,exact,,,
+legacy,TDT-SOG,Sogamoso (Terminal de Transporte),CO002237,exact,,,
+legacy,TDT-TUL,Tulua (Central de Transportes),CO001841,exact,,,
+legacy,TDT-TUN,Tunja (Terminal de Transporte),CO002297,exact,,,
+legacy,TDT-VAL,Valledupar (Terminal de Transporte),CO001793,exact,,,
+legacy,TDT-VDL,Villa De Leyva (Terminal de Transporte),CO002049,exact,,,
+legacy,TDT-VIL,Terminal de Villavicencio (Terminal de Transporte),CO002091,exact,,,
+legacy,TDT-YPL,Yopal (Terminal de Transporte),CO001788,exact,,,
+legacy,TUMACO,Tumaco (Nariño),CO001767,exact,,,
+legacy,Tabacal,Tabacal (Antioquia),CO001414,exact,,,
+legacy,Talaigua,Talaigua (Bolívar),CO001814,exact,,,
+legacy,Tame,Tame (Cootranstame),CO001518,exact,,,
+legacy,Tamesis,Tamesis (Transportes Tamesis),CO001326,exact,,,
+legacy,Taraza,Taraza (Antioquia),CO001392,exact,,,
+legacy,Tesalia,Tesalia (Huila),CO002068,exact,,,
+legacy,TiendaNueva,Tienda Nueva (Boyacá),CO002640,new,,,
+legacy,Timana,Timana (Huíla),CO002370,exact,,,
+legacy,Tocaima,Tocaima (Cundinamarca),CO002368,exact,,,
+legacy,Tolu,Tolu (Terminal de Transporte),CO002409,exact,,,
+legacy,ToluViejo,Tolu Viejo (Sucre),CO002402,exact,,,
+legacy,Turbo,Turbo (Terminal de Transporte),CO001415,exact,,,
+legacy,Uramita,Uramita (Antioquia),CO001416,exact,,,
+legacy,Uribe,Uriba (Meta),CO001929,exact,,,
+legacy,Urrao,Urrao (Antioquia),CO001417,exact,,,
+legacy,Urumita,Urumita (La Guajira),CO002081,exact,,,
+legacy,VadoReal,Vado Real (Santander),CO001629,exact,,,
+legacy,Velez,Velez (Santander),CO001790,exact,,,
+legacy,Vergara,Vergara (Flota Aguila - Vergara),CO002364,exact,,,
+legacy,VillaFlor,Villa Flor (Putumayo),CO001940,exact,,,
+legacy,Villagarzon,Villagarzón (Putumayo),CO002400,exact,,,
+legacy,Villalobos,Villalobos (Cauca),CO002398,exact,,,
+legacy,Villanueva,Villanueva (La Guajira),CO002373,exact,,,
+legacy,Villeta,Villeta (Cundinamarca),CO002382,exact,,,
+legacy,YARIMAS,Yarima (Santander),CO001791,exact,,,
+legacy,Yarumal,Yarumal (Antioquia),CO001394,exact,,,
+legacy,Yolombo,Yolombó (Antioquia),CO001317,exact,,,
+legacy,Zapatoca,Zapatoca (Santander),CO001784,exact,,,
+legacy,Zetaquira,Zetaquira (Boyacá),CO002266,exact,,,
+legacy,Zipacon,Zipacon (Cundinamarca),CO002374,exact,,,
+legacy,Zipaquira,Zipaquira (Cundinamarca),CO002379,exact,,,
+legacy,Zuluaga,Zuluaga (Huila),CO002375,exact,,,
+pinbus,ABRIAQUI,Terminal de Abriaqui,CO001294,legacy,,,
+pinbus,ACACIAS,Terminal de Acacias,CO001293,legacy,,,
+pinbus,ACEVEDO,Terminal de Acevedo,CO001385,legacy,,,
+pinbus,AEROPUERTO CALI,Terminal de Aeropuerto Cali,CO002620,legacy,,,
+pinbus,AGUA DE DIOS,Terminal de Agua De Dios,CO002585,legacy,,,
+pinbus,AGUACHICA,Terminal de Aguachica,CO001406,legacy,,,
+pinbus,AGUAZUL,Terminal de Aguazul,CO001390,legacy,,,
+pinbus,AGUSTIN CODAZZI,Terminal de Agustin Codazzi,CO002622,legacy,,,
+pinbus,AIPE,Terminal de Aipe,CO001387,legacy,,,
+pinbus,ALBAN,Terminal de Alban,CO001379,legacy,,,
+pinbus,ALBANIA CERAJON,Terminal de Albania Cerajon,CO001456,legacy,,,
+pinbus,ALBANIA CERREJÓN,Terminal de Albania Cerajon,CO001456,legacy,,,
+pinbus,ALGECIRAS,Terminal de Algeciras,CO001382,legacy,,,
+pinbus,ALTAMIRA,Terminal de Altamira,CO001384,legacy,,,
+pinbus,ANAPOIMA,Terminal de Anapoima,CO001292,legacy,,,
+pinbus,ANDES,Terminal de Andes,CO001302,legacy,,,
+pinbus,ANGOSTURA,Terminal de Angostura,CO001301,legacy,,,
+pinbus,ANIMAS,Terminal de Animas,CO002623,legacy,,,
+pinbus,ANOLAIMA,Terminal de Anolaima,CO001370,legacy,,,
+pinbus,ANZA,Terminal de Anza,CO001303,legacy,,,
+pinbus,APARTADO,Terminal de Apartado,CO001443,legacy,,,
+pinbus,APIAY,Terminal de Apiay,CO000286,legacy,,,
+pinbus,APULO,Terminal de Apulo,CO001744,legacy,,,
+pinbus,ARACATACA,Terminal de Aracataca,CO001519,legacy,,,
+pinbus,ARAUCA,Terminal de Arauca,CO001552,legacy,,,
+pinbus,ARAUQUITA,Terminal de Arauquita,CO002506,legacy,,,
+pinbus,ARBOLETES,Terminal de Arboletes,CO001441,legacy,,,
+pinbus,ARCABUCO,Terminal de Arcabuco,CO001852,legacy,,,
+pinbus,ARENAL,Terminal de Arenal,CO001882,legacy,,,
+pinbus,ARJONA,Terminal de Arjona,CO001854,legacy,,,
+pinbus,ARMENIA,Terminal de Armenia,CO001855,legacy,,,
+pinbus,BARBOSA,Terminal de Barbosa,CO001573,legacy,,,
+pinbus,BARRANCABERMEJA,Terminal de Barrancabermeja,CO001582,legacy,,,
+pinbus,BARRANCAS,Terminal de Barrancas,CO001770,legacy,,,
+pinbus,BARRANQUILLA,Terminal de Barranquilla,CO001578,legacy,,,
+pinbus,BECERRIL,Terminal de Becerril,CO002043,legacy,,,
+pinbus,BELALCAZAR,Terminal de Belalcazar,CO002554,legacy,,,
+pinbus,BELEN,Terminal de Belen,CO002058,legacy,,,
+pinbus,BELEN DE BAJIRA,Terminal de Belen De Bajira,CO001524,legacy,,,
+pinbus,BELEN.,Terminal de Belen.,CO002058,legacy,,,
+pinbus,BETULIA,Terminal de Betulia,CO001407,legacy,,,
+pinbus,BOAVITA,Terminal de Boavita,CO002249,legacy,,,
+pinbus,BOGOTA,Terminal de Salitre,CO002035,legacy,,,
+pinbus,BOSCONIA,Terminal de Bosconia,CO002093,legacy,,,
+pinbus,BRICEÑO,Terminal de Briceño,CO002283,legacy,,,
+pinbus,BUCARAMANGA,Terminal de Bucaramanga,CO001806,legacy,,,
+pinbus,BUENAVISTA,Terminal de Buenavista,CO002305,legacy,,,
+pinbus,BUGA,Terminal de Buga,CO001794,legacy,,,
+pinbus,BUGALAGRANDE,Terminal de Bugalagrande,CO001807,legacy,,,
+pinbus,BURITACA,Terminal de Buritaca,CO001771,legacy,,,
+pinbus,BURITICA,Terminal de Buritica,CO001447,legacy,,,
+pinbus,CABUYARO,Terminal de Cabuyaro,CO001782,legacy,,,
+pinbus,CACHIPAY,Terminal de Cachipay,CO001786,legacy,,,
+pinbus,CAJAMARCA,Terminal de Cajamarca,CO001761,legacy,,,
+pinbus,CALAMAR,Terminal de Calamar,CO001772,legacy,,,
+pinbus,CALARCA,Terminal de Calarca,CO001847,legacy,,,
+pinbus,CALI,Terminal de Cali,CO001591,legacy,,,
+pinbus,CAMARONES,Terminal de Camarones,CO001848,legacy,,,
+pinbus,CAMPOALEGRE,Terminal de Campoalegre,CO001849,legacy,,,
+pinbus,CAMPOHERMOSO,Terminal de Campohermoso,CO002624,legacy,,,
+pinbus,CANTAGALLO,Terminal de Cantagallo,CO001752,legacy,,,
+pinbus,CAPITANEJO,Terminal de Capitanejo,CO002564,legacy,,,
+pinbus,CAREPA,Terminal de Carepa,CO001420,legacy,,,
+pinbus,CARRETO,Terminal de Carreto,CO001850,legacy,,,
+pinbus,CARTAGENA,Terminal de Cartagena,CO001796,legacy,,,
+pinbus,CARTAGO,Terminal de Cartago,CO001592,legacy,,,
+pinbus,CASTILLA.,Terminal de Castilla.,CO001734,legacy,,,
+pinbus,CAUCASIA,Terminal de Caucasia,CO001421,legacy,,,
+pinbus,CAÑASGORDAS,Terminal de Cañasgordas,CO001448,legacy,,,
+pinbus,CERETE,Terminal de Cerete,CO002104,legacy,,,
+pinbus,CERINZA,Terminal de Cerinza,CO002061,legacy,,,
+pinbus,CERRITO,Terminal de Cerrito,CO001713,legacy,,,
+pinbus,CESTILLAL,Terminal de Cestillal,CO001422,legacy,,,
+pinbus,CHAGUANI,Terminal de Chaguani,CO002170,legacy,,,
+pinbus,CHEVA,Terminal de Cheva,CO000415,legacy,,,
+pinbus,CHIGORODO,Terminal de Chigorodo,CO001423,legacy,,,
+pinbus,CHIMICHAGUA,Terminal de Chimichagua,CO002105,legacy,,,
+pinbus,CHINCHINA,Terminal de Chinchina,CO001843,legacy,,,
+pinbus,CHINU,Terminal de Chinu,CO002166,legacy,,,
+pinbus,CHIQUINQUIRA,Terminal de Chiquinquira,CO002159,legacy,,,
+pinbus,CHIRIGUANA,Terminal de Chiriguana,CO002580,legacy,,,
+pinbus,CHISCAS,Terminal de Chiscas,CO002162,legacy,,,
+pinbus,CHITA,Terminal de Chita,CO002155,legacy,,,
+pinbus,CHOCONTA,Terminal de Choconta,CO002167,legacy,,,
+pinbus,CIENAGA,Terminal de Cienaga,CO001844,legacy,,,
+pinbus,CIENAGA DE ORO,Terminal de Cienaga De Oro,CO002143,legacy,,,
+pinbus,CIMITARRA,Terminal de Cimitarra,CO001845,legacy,,,
+pinbus,CISNEROS,Terminal de Cisneros,CO001397,legacy,,,
+pinbus,COCORNA,Terminal de Cocorna,CO001398,legacy,,,
+pinbus,CONCORDIA,Terminal de Concordia,CO001399,legacy,,,
+pinbus,CONDOTO,Terminal de Condoto,CO002168,legacy,,,
+pinbus,COROZAL,Terminal de Corozal,CO002319,legacy,,,
+pinbus,COVENAS,Terminal de Covenas,CO002314,legacy,,,
+pinbus,CRAVO NORTE,Terminal de Cravo Norte,CO002621,legacy,,,
+pinbus,CRUCE AIPE,Terminal de Cruce Aipe,CO001387,legacy,,,
+pinbus,CRUCE DE CHIRIGUANA,Terminal de Cruce De Chiriguana,CO002580,legacy,,,
+pinbus,CRUCE RESTREPO,Terminal de Cruce Restrepo,CO002625,legacy,,,
+pinbus,CUATRO VIAS,Terminal de Cuatro Vias,CO002626,legacy,,,
+pinbus,CUATRO VIENTOS,Terminal de Cuatro Vientos,CO002135,legacy,,,
+pinbus,CUCUTA,Terminal de Cucuta,CO001976,legacy,,,
+pinbus,CUMARAL,Terminal de Cumaral,CO002092,legacy,,,
+pinbus,CURRULAO,Terminal de Currulao,CO001425,legacy,,,
+pinbus,CURUMANI,Terminal de Curumani,CO002089,legacy,,,
+pinbus,DABEIBA,Terminal de Dabeiba,CO001426,legacy,,,
+pinbus,DAGOTA,Terminal de Dagota,CO001590,legacy,,,
+pinbus,DON MATIAS,Terminal de Don Matias,CO001495,legacy,,,
+pinbus,DONCELLO,Terminal de Doncello,CO001842,legacy,,,
+pinbus,DORADAL,Terminal de Doradal,CO001400,legacy,,,
+pinbus,DUITAMA,Terminal de Duitama,CO002304,legacy,,,
+pinbus,EL BANCO,Terminal de El Banco,CO001646,legacy,,,
+pinbus,EL BURRO,Terminal de El Burro,CO002136,legacy,,,
+pinbus,EL CARMEN DE BOLIVAR,Terminal de El Carmen De Bolivar,CO002039,legacy,,,
+pinbus,EL CASTILLO,Terminal de El Castillo,CO002573,legacy,,,
+pinbus,EL COCUY,Terminal de El Cocuy,CO002197,legacy,,,
+pinbus,EL COPEY,Terminal de El Copey,CO002137,legacy,,,
+pinbus,EL DIFICIL,Terminal de El Dificil,CO002006,legacy,,,
+pinbus,EL DORADAL,Terminal de El Doradal,CO001400,legacy,,,
+pinbus,EL ESPINO,Terminal de El Espino,CO002200,legacy,,,
+pinbus,EL JUNCO,Terminal de El Junco,CO002494,legacy,,,
+pinbus,EL PAUJIL,Terminal de El Paujil,CO001776,legacy,,,
+pinbus,EL RETIRO,Terminal de El Retiro,CO001472,legacy,,,
+pinbus,EL SANTUARIO,Terminal de El Santuario,CO001492,legacy,,,
+pinbus,EL SOCORRO,Terminal de El Socorro,CO001811,legacy,,,
+pinbus,EL VIAJANO,Terminal de El Viajano,CO002206,legacy,,,
+pinbus,EL VISO,Terminal de El Viso,CO002196,legacy,,,
+pinbus,ESPINAL,Terminal de Espinal,CO002348,legacy,,,
+pinbus,FACATATIVA,Terminal de Facatativa,CO001838,legacy,,,
+pinbus,FLORENCIA,Terminal de Florencia,CO001827,legacy,,,
+pinbus,FONSECA,Terminal de Fonseca,CO002309,legacy,,,
+pinbus,FONTIBON,Terminal de Fontibon,CO001022,legacy,,,
+pinbus,FORTUL,Terminal de Fortul,CO001562,legacy,,,
+pinbus,FRONTINO,Terminal de Frontino,CO001427,legacy,,,
+pinbus,FUNDACION,Terminal de Fundacion,CO001828,legacy,,,
+pinbus,FUSAGASUGA,Terminal de Fusagasuga,CO002354,legacy,,,
+pinbus,GALLEGO,Terminal de Gallego,CO001830,legacy,,,
+pinbus,GAMARRA,Terminal de Gamarra,CO001831,legacy,,,
+pinbus,GARAGOA.,Terminal de Garagoa.,CO001764,legacy,,,
+pinbus,GARZON,Terminal de Garzon,CO001832,legacy,,,
+pinbus,GIGANTE,Terminal de Gigante,CO002183,legacy,,,
+pinbus,GIRARDOT,Terminal de Girardot,CO002184,legacy,,,
+pinbus,GIRON,Terminal de Giron,CO001016,legacy,,,
+pinbus,GRANADA,Terminal de Granada,CO002090,legacy,,,
+pinbus,GUACAMAYAS,Terminal de Guacamayas,CO002275,legacy,,,
+pinbus,GUADALUPE,Terminal de Guadalupe,CO002352,legacy,,,
+pinbus,GUADUAS,Terminal de Guaduas,CO002355,legacy,,,
+pinbus,GUAMAL,Terminal de Guamal,CO001795,legacy,,,
+pinbus,GUAMAL.,Terminal de Guamal.,CO001795,legacy,,,
+pinbus,GUAMO,Terminal de Guamo,CO002388,legacy,,,
+pinbus,GUATAPE,Terminal de Guatape,CO001342,legacy,,,
+pinbus,GUATEQUE,Terminal de Guateque,CO002296,legacy,,,
+pinbus,HATO NUEVO,Terminal de Hato Nuevo,CO001984,legacy,,,
+pinbus,HISPANIA,Terminal de Hispania,CO001401,legacy,,,
+pinbus,HOBO,Terminal de Hobo,CO002311,legacy,,,
+pinbus,HONDA,Terminal de Honda,CO002312,legacy,,,
+pinbus,HORIZONTES,Terminal de Horizontes,CO002627,legacy,,,
+pinbus,IBAGUE,Terminal de Ibague,CO002028,legacy,,,
+pinbus,IPIALES,Terminal de Ipiales,CO001839,legacy,,,
+pinbus,ISTMINA,Terminal de Istmina,CO002164,legacy,,,
+pinbus,JARDIN,Terminal de Jardin,CO001429,legacy,,,
+pinbus,JERICO,Terminal de Jerico,CO002057,legacy,,,
+pinbus,JUNTAS DE URAMITA,Terminal de Juntas De Uramita,CO002025,legacy,,,
+pinbus,KILOMETRO 23,Terminal de Kilometro 23,CO002628,legacy,,,
+pinbus,LA APARTADA,Terminal de La Apartada,CO001304,legacy,,,
+pinbus,LA ARGENTINA,Terminal de La Argentina,CO002629,legacy,,,
+pinbus,LA CABUYA,Terminal de La Cabuya,CO002630,legacy,,,
+pinbus,LA CEJA,Terminal de La Ceja,CO001490,legacy,,,
+pinbus,LA CRISTALINA,Terminal de La Cristalina,CO001960,legacy,,,
+pinbus,LA DORADA,Terminal de La Dorada,CO001638,legacy,,,
+pinbus,LA DORADA-SAN MIGUEL,Terminal de La Dorada-San Miguel (Putumayo),CO001964,legacy,,,
+pinbus,LA DORADA.,Terminal de La Dorada (Putumayo),CO001964,legacy,,,
+pinbus,LA ESPERANZA,Terminal de La Esperanza,CO001639,legacy,,,
+pinbus,LA GOMEZ,Terminal de La Gomez,CO001640,legacy,,,
+pinbus,LA HORMIGA,Terminal de La Hormiga,CO001986,legacy,,,
+pinbus,LA JAGUA DE IBIRICO,Terminal de La Jagua De Ibirico,CO001685,legacy,,,
+pinbus,LA LOMA,Terminal de La Loma,CO002520,legacy,,,
+pinbus,LA MATA,Terminal de La Mata,CO001642,legacy,,,
+pinbus,LA MESA,Terminal de La Mesa,CO001968,legacy,,,
+pinbus,LA PLATA,Terminal de La Plata,CO001990,legacy,,,
+pinbus,LA UVITA,Terminal de La Uvita,CO001919,legacy,,,
+pinbus,LA YE,Terminal de La Ye,CO001991,legacy,,,
+pinbus,LAS JUNTAS,Terminal de Las Juntas,CO001942,legacy,,,
+pinbus,LAS MERCEDES,Terminal de Las Mercedes,CO001994,legacy,,,
+pinbus,LEJANIAS,Terminal de Lejanias,CO002041,legacy,,,
+pinbus,LIBORINA,Terminal de Liborina,CO001371,legacy,,,
+pinbus,LOMA DE POTRERILLO,Terminal de Loma De Potrerillo,CO002632,legacy,,,
+pinbus,LOMA DEL BALSAMO,Terminal de Loma Del Balsamo,CO002633,legacy,,,
+pinbus,LORICA,Terminal de Lorica,CO002238,legacy,,,
+pinbus,LOS PATIOS,Terminal de Los Patios,CO001668,legacy,,,
+pinbus,LOS PINOS,Terminal de Los Pinos,CO002243,legacy,,,
+pinbus,LURUACO,Terminal de Luruaco,CO001835,legacy,,,
+pinbus,MACHETA,Terminal de Macheta,CO001738,legacy,,,
+pinbus,MAGANGUE,Terminal de Magangue,CO001836,legacy,,,
+pinbus,MAICAO,Terminal de Maicao,CO001837,legacy,,,
+pinbus,MALAGA,Terminal de Malaga,CO001575,legacy,,,
+pinbus,MAMBITA,Terminal de Mambita,CO000882,legacy,,,
+pinbus,MANIZALES,Terminal de Manizales,CO001587,legacy,,,
+pinbus,MANZANARES,Terminal de Manzanares,CO001588,legacy,,,
+pinbus,MAPIRIPAN,Terminal de Mapiripan,CO001740,legacy,,,
+pinbus,MARINILLA,Terminal de Marinilla,CO001388,legacy,,,
+pinbus,MARQUETALIA,Terminal de Marquetalia,CO001561,legacy,,,
+pinbus,MEDELLIN,Terminal del Norte,CO001433,legacy,,,
+pinbus,MEDINA,Terminal de Medina,CO002085,legacy,,,
+pinbus,MELGAR,Terminal de Melgar,CO002095,legacy,,,
+pinbus,MENDIHUACA,Terminal de Mendihuaca,CO001905,legacy,,,
+pinbus,MESETAS,Terminal de Mesetas,CO002053,legacy,,,
+pinbus,MIRAFLORES,Terminal de Miraflores,CO002177,legacy,,,
+pinbus,MOCOA,Terminal de Mocoa,CO002307,legacy,,,
+pinbus,MOGOTES,Terminal de Mogotes,CO001817,legacy,,,
+pinbus,MOMPOX,Terminal de Mompox,CO002234,legacy,,,
+pinbus,MONTAÑITA,Terminal de Montañita,CO000334,legacy,,,
+pinbus,MONTERIA,Terminal de Monteria,CO002236,legacy,,,
+pinbus,MONTERREY,Terminal de Monterrey,CO001765,legacy,,,
+pinbus,MUTATA,Terminal de Mutata,CO001438,legacy,,,
+pinbus,NATAGAIMA,Terminal de Natagaima,CO001792,legacy,,,
+pinbus,NEIVA,Terminal de Neiva,CO002097,legacy,,,
+pinbus,NUTIBARA,Terminal de Nutibara,CO001440,legacy,,,
+pinbus,OCAÑA,Terminal de Ocana,CO001983,legacy,,,
+pinbus,OIBA,Terminal de Oiba,CO001819,legacy,,,
+pinbus,ONZAGA,Terminal de Onzaga,CO000939,legacy,,,
+pinbus,OROCUE,Terminal de Orocue,CO001739,legacy,,,
+pinbus,OVEJAS,Terminal de Ovejas,CO002395,legacy,,,
+pinbus,PAEZ,Terminal de Paez,CO001728,legacy,,,
+pinbus,PAICOL,Terminal de Paicol,CO001820,legacy,,,
+pinbus,PAILITAS,Terminal de Pailitas,CO001821,legacy,,,
+pinbus,PAIPA,Terminal de Paipa,CO001787,legacy,,,
+pinbus,PALMERAS,Terminal de Palmeras,CO002634,legacy,,,
+pinbus,PALMIRA,Terminal de Palmira,CO001585,legacy,,,
+pinbus,PALOMINO,Terminal de Palomino,CO001823,legacy,,,
+pinbus,PAMPLONA,Terminal de Pamplona,CO001637,legacy,,,
+pinbus,PANQUEBA,Terminal de Panqueba,CO001730,legacy,,,
+pinbus,PASTO,Terminal de Pasto,CO001571,legacy,,,
+pinbus,PAZ DEL RIO,Terminal de Paz Del Rio,CO002635,legacy,,,
+pinbus,PENSILVANIA,Terminal de Pensilvania,CO001825,legacy,,,
+pinbus,PEQUE,Terminal de Peque,CO001411,legacy,,,
+pinbus,PEREIRA,Terminal de Pereira,CO002098,legacy,,,
+pinbus,PIEDECUESTA,Terminal de Piedecuesta,CO001789,legacy,,,
+pinbus,PITALITO,Terminal de Pitalito,CO002387,legacy,,,
+pinbus,PLANETA RICA,Terminal de Planeta Rica,CO002334,legacy,,,
+pinbus,PLATO,Terminal de Plato,CO001797,legacy,,,
+pinbus,PONEDERA,Terminal de Ponedera,CO001798,legacy,,,
+pinbus,POPAYAN,Terminal de Popayan,CO001840,legacy,,,
+pinbus,PRADO,Terminal de Prado,CO002407,legacy,,,
+pinbus,PUERTA DE HIERRO,Terminal de Puerta De Hierro,CO002141,legacy,,,
+pinbus,PUERTO ARAUJO,Terminal de Puerto Araujo,CO001536,legacy,,,
+pinbus,PUERTO ASIS,Terminal de Puerto Asis,CO002002,legacy,,,
+pinbus,PUERTO BERRIO,Terminal de Puerto Berrio,CO001505,legacy,,,
+pinbus,PUERTO BOYACA,Terminal de Puerto Boyaca,CO002254,legacy,,,
+pinbus,PUERTO CAICEDO,Terminal de Puerto Caicedo,CO002003,legacy,,,
+pinbus,PUERTO GAITAN,Terminal de Puerto Gaitan,CO001975,legacy,,,
+pinbus,PUERTO RICO,Terminal de Puerto Rico,CO001963,legacy,,,
+pinbus,PUERTO RICO.,Terminal de Puerto Rico.,CO001963,legacy,,,
+pinbus,PUERTO UMBRIA,Terminal de Puerto Umbria,CO002405,legacy,,,
+pinbus,PUERTO VALDIVIA,Terminal de Puerto Valdivia,CO001497,legacy,,,
+pinbus,PUERTO WILCHES,Terminal de Puerto Wilches,CO001969,legacy,,,
+pinbus,PULI,Terminal de Puli,CO002410,legacy,,,
+pinbus,PURIFICACION,Terminal de Purificacion,CO002406,legacy,,,
+pinbus,QUIBDÓ,Terminal de Quibdó,CO002165,legacy,,,
+pinbus,RAMIRIQUI,Terminal de Ramiriqui,CO002544,legacy,,,
+pinbus,RAQUIRA,Terminal de Raquira,CO001757,legacy,,,
+pinbus,RIOHACHA,Terminal de Riohacha,CO002383,legacy,,,
+pinbus,RIONEGRO,Terminal de Rionegro,CO001362,legacy,,,
+pinbus,RIONEGRO.,Terminal de Rionegro,CO001362,legacy,,,
+pinbus,RUBICON,Terminal de Rubicon,CO001377,legacy,,,
+pinbus,SABANALARGA,Terminal de Sabanalarga,CO002637,legacy,,,
+pinbus,SABANALARGA.,Terminal de Sabana Larga,CO002637,legacy,,,
+pinbus,SACAMA,Terminal de Sacama,CO001700,legacy,,,
+pinbus,SAHAGUN,Terminal de Sahagun,CO001800,legacy,,,
+pinbus,SALDAÑA,Terminal de Saldaña,CO001777,legacy,,,
+pinbus,SALENTO,Terminal de Salento,CO001801,legacy,,,
+pinbus,SAMPUES,Terminal de Sampues,CO001808,legacy,,,
+pinbus,SAN AGUSTIN,Terminal de San Agustin,CO001457,legacy,,,
+pinbus,SAN ALBERTO,Terminal de San Alberto,CO001504,legacy,,,
+pinbus,SAN ANTERO,Terminal de San Antero,CO001496,legacy,,,
+pinbus,SAN EDUARDO,Terminal de San Eduardo,CO001917,legacy,,,
+pinbus,SAN GIL,Terminal de San Gil,CO001693,legacy,,,
+pinbus,SAN JACINTO,Terminal de San Jacinto,CO001635,legacy,,,
+pinbus,SAN JERONIMO,Terminal de San Jeronimo,CO001506,legacy,,,
+pinbus,SAN JOAQUIN,Terminal de San Joaquin,CO001689,legacy,,,
+pinbus,SAN JOSE DE ISNOS.,Terminal de San Jose De Isnos.,CO002147,legacy,,,
+pinbus,SAN JOSE DEL GUAVIARE,Terminal de San Jose Del Guaviare,CO002148,legacy,,,
+pinbus,SAN JUAN DEL CESAR,Terminal de San Juan,CO001966,legacy,,,
+pinbus,SAN JUAN NEPOMU,Terminal de San Juan Nepomu,CO002142,legacy,,,
+pinbus,SAN JUAN NEPOMUCENO,Terminal de San Juan Nepomuceno,CO002142,legacy,,,
+pinbus,SAN LUIS,Terminal de San Luis,CO001494,legacy,,,
+pinbus,SAN MARCOS,Terminal de San Marcos,CO001627,legacy,,,
+pinbus,SAN MATEO,Terminal de San Mateo,CO001613,legacy,,,
+pinbus,SAN ONOFRE,Terminal de San Onofre,CO001982,legacy,,,
+pinbus,SAN PABLO,Terminal de San Pablo,CO001632,legacy,,,
+pinbus,SAN PASCUAL,Terminal de San Pascual,CO001507,legacy,,,
+pinbus,SAN PEDRO,Terminal de San Pedro,CO001962,legacy,,,
+pinbus,SAN PEDRO.,Terminal de San Pedro.,CO002015,legacy,,,
+pinbus,SAN ROQUE,Terminal de San Roque,CO001967,legacy,,,
+pinbus,SAN VICENTE DE CHUCURI,Terminal de San Vicente De Chucuri,CO001698,legacy,,,
+pinbus,SAN VICENTE DEL CAGUAN,Terminal de San Vicente,CO001607,legacy,,,
+pinbus,SANTA ANA,Terminal de Santa Ana,CO002639,legacy,,,
+pinbus,SANTA FE DE ANTIOQUIA,Terminal de Santa Fe De Antioquia,CO001308,legacy,,,
+pinbus,SANTA MARTA,Terminal de Santa Marta,CO001554,legacy,,,
+pinbus,SANTA ROSA,Terminal de Santa Rosa,CO002642,legacy,,,
+pinbus,SANTA ROSA DE OSOS,Terminal de Santa Rosa De Osos,CO001531,legacy,,,
+pinbus,SANTA ROSA DE VITERBO,Terminal de Santa Rosa De Viterbo,CO002144,legacy,,,
+pinbus,SANTANA.,Terminal de Santana,CO002589,legacy,,,
+pinbus,SARAVENA,Terminal de Saravena,CO001517,legacy,,,
+pinbus,SILVANIA,Terminal de Silvania,CO002384,legacy,,,
+pinbus,SIMITI,Terminal de Simiti,CO002286,legacy,,,
+pinbus,SIMON BOLIVAR BARRANQUILLA,Terminal de Simon Bolivar Barranquilla,CO001567,legacy,,,
+pinbus,SINCELEJO,Terminal de Sincelejo,CO002399,legacy,,,
+pinbus,SOACHA,Terminal de Soacha,CO002306,legacy,,,
+pinbus,SOATA,Terminal de Soata,CO002587,legacy,,,
+pinbus,SOCHA,Terminal de Socha,CO000416,legacy,,,
+pinbus,SOCORRO,Terminal de Socorro,CO001811,legacy,,,
+pinbus,SOCOTA,Terminal de Socota,CO000417,legacy,,,
+pinbus,SOGAMOSO,Terminal de Sogamoso,CO002237,legacy,,,
+pinbus,SOPETRAN,Terminal de Sopetran,CO001413,legacy,,,
+pinbus,SUAN,Terminal de Suan,CO001812,legacy,,,
+pinbus,SUAZA,Terminal de Suaza,CO002385,legacy,,,
+pinbus,TABACAL,Terminal de Tabacal,CO001414,legacy,,,
+pinbus,TALAIGUA,Terminal de Talaigua,CO001814,legacy,,,
+pinbus,TAME,Terminal de Tame,CO001518,legacy,,,
+pinbus,TAMESIS,Terminal de Tamesis,CO001326,legacy,,,
+pinbus,TARAZA,Terminal de Taraza,CO001392,legacy,,,
+pinbus,TESALIA,Terminal de Tesalia,CO002068,legacy,,,
+pinbus,TIENDA NUEVA.,Terminal de Tienda Nueva.,CO002640,legacy,,,
+pinbus,TIMANA,Terminal de Timana,CO002370,legacy,,,
+pinbus,TOCAIMA,Terminal de Tocaima,CO002368,legacy,,,
+pinbus,TOLU,Terminal de Tolu,CO002409,legacy,,,
+pinbus,TOLU VIEJO,Terminal de Tolu Viejo,CO002402,legacy,,,
+pinbus,TULUA,Terminal de Tulua,CO001841,legacy,,,
+pinbus,TUNJA,Terminal de Tunja,CO002297,legacy,,,
+pinbus,TURBO,Terminal de Turbo,CO001415,legacy,,,
+pinbus,URAMITA,Terminal de Uramita,CO001416,legacy,,,
+pinbus,URRAO,Terminal de Urrao,CO001417,legacy,,,
+pinbus,URUMITA,Terminal de Urumita,CO002081,legacy,,,
+pinbus,VALLEDUPAR,Terminal de Valledupar,CO001793,legacy,,,
+pinbus,VELEZ,Terminal de Velez,CO001790,legacy,,,
+pinbus,VERGARA,Terminal de Vergara,CO002364,legacy,,,
+pinbus,VILLA DE LEYVA,Terminal de Villa De Leyva,CO002049,legacy,,,
+pinbus,VILLA FLOR,Terminal de Villa Flor,CO001940,legacy,,,
+pinbus,VILLAGARZON,Terminal de Villagarzon,CO002400,legacy,,,
+pinbus,VILLALOBOS,Terminal de Villalobos,CO002398,legacy,,,
+pinbus,VILLANUEVA,Terminal de Villanueva,CO002373,legacy,,,
+pinbus,VILLANUEVA.,Terminal de Villanueva.,CO002373,legacy,,,
+pinbus,VILLAVICENCIO,Terminal de Villavicencio,CO002091,legacy,,,
+pinbus,VILLETA,Terminal de Villeta,CO002382,legacy,,,
+pinbus,YARUMAL,Terminal de Yarumal,CO001394,legacy,,,
+pinbus,YOPAL,Terminal de Yopal,CO001788,legacy,,,
+pinbus,ZAPATOCA,Terminal de Zapatoca,CO001784,legacy,,,
+pinbus,ZETAQUIRA,Terminal de Zetaquira,CO002266,legacy,,,
+redbus,15612,Terminal De Transporte Buenavista,CO002305,exact,1.0,2026-10-23,2026-10-23
 redbus,194904,Puerto Lleras,CO000936,new,,2026-10-23,2026-10-23
 redbus,194905,Puerto Lopez,CO001205,new,,2026-10-23,2026-10-23
 redbus,194911,Cubarral,CO000845,new,,2026-10-23,2026-10-23
@@ -722,7 +1452,7 @@ redbus,196404,Terminal de Villeta,CO002382,new,,2026-10-23,2026-10-23
 redbus,196405,Terminal de Yarumal,CO001394,new,,2026-10-23,2026-10-23
 redbus,196407,Terminal de El Carmen de Bolivar,CO002039,new,,2026-10-23,2026-10-23
 redbus,196432,Terminal de Alban,CO001379,new,,2026-10-23,2026-10-23
-redbus,196692,Terminal Terrestre,CO002416,new,,2026-10-23,2026-10-23
+redbus,196692,Terminal Terrestre,CO002415,new,,2026-10-23,2026-10-23
 redbus,196767,Padua,CO001189,new,,2026-10-23,2026-10-23
 redbus,196783,San Pablo,CO000573,new,,2026-10-23,2026-10-23
 redbus,196784,La Quiebra,CO000205,new,,2026-10-23,2026-10-23
@@ -868,7 +1598,7 @@ redbus,197206,Terminal de El Peñol,CO001470,new,,2026-10-23,2026-10-23
 redbus,197207,Guatape,CO000060,new,,2026-10-23,2026-10-23
 redbus,197211,Terminal de Sabana de Torres,CO001697,new,,2026-10-23,2026-10-23
 redbus,197212,San Rafael,CO000181,new,,2026-10-23,2026-10-23
-redbus,197360,San Marcos,CO002455,new,,2026-10-23,2026-10-23
+redbus,197360,San Marcos,CO002446,new,,2026-10-23,2026-10-23
 redbus,197454,Terminal de Concordia,CO001399,new,,2026-10-23,2026-10-23
 redbus,197457,Terminal de Guatape,CO001342,new,,2026-10-23,2026-10-23
 redbus,197482,El Retiro,CO000182,new,,2026-10-23,2026-10-23
@@ -2260,7 +2990,7 @@ redbus,313855,El Retorno,CO000679,new,,2026-10-23,2026-10-23
 redbus,314128,La Paz,CO000344,new,,2026-10-23,2026-10-23
 redbus,314129,La Paz,CO001659,new,,2026-10-23,2026-10-23
 redbus,314264,Melgar,CO001190,exact,1.0,2026-10-23,2026-10-23
-redbus,314586,San Jerónimo,CO002463,new,,2026-10-23,2026-10-23
+redbus,314586,San Jerónimo,CO002454,new,,2026-10-23,2026-10-23
 redbus,314627,Los Andes,CO000233,new,,2026-10-23,2026-10-23
 redbus,314629,Parque principal de Los Andes,CO001512,new,,2026-10-23,2026-10-23
 redbus,314630,El Brechón,CO000234,new,,2026-10-23,2026-10-23
@@ -2289,95 +3019,95 @@ redbus,316107,Terminal de Santa Rosalía,CO001661,new,,2026-10-23,2026-10-23
 redbus,316108,Río Frío,CO000942,new,,2026-10-23,2026-10-23
 redbus,316109,Terminal Río Frío,CO002014,new,,2026-10-23,2026-10-23
 redbus,316276,Terminal La Pintada,CO001510,new,,2026-10-23,2026-10-23
-redbus,316277,Barranquilla,CO002417,new,,2026-10-23,2026-10-23
-redbus,316280,SINCERIN,CO002563,new,,2026-10-23,2026-10-23
-redbus,316281,Arjona,CO002547,new,,2026-10-23,2026-10-23
-redbus,316282,PUENTE TURBACO,CO002552,new,,2026-10-23,2026-10-23
-redbus,316284,CARRETO,CO002557,new,,2026-10-23,2026-10-23
-redbus,316285,MALAGANA,CO002559,new,,2026-10-23,2026-10-23
-redbus,316286,SAN CAYETANO,CO002562,new,,2026-10-23,2026-10-23
-redbus,316287,SAN JUAN,CO002561,new,,2026-10-23,2026-10-23
-redbus,316288,Terminal San Antero,CO002530,new,,2026-10-23,2026-10-23
-redbus,316289,EL VISO,CO002551,new,,2026-10-23,2026-10-23
-redbus,316290,GAMBOTE,CO002556,new,,2026-10-23,2026-10-23
-redbus,316296,Terminal Corozal,CO002531,new,,2026-10-23,2026-10-23
-redbus,316301,Terminal Armenia,CO002412,new,,2026-10-23,2026-10-23
-redbus,316304,Terminal Barbosa,CO002586,new,,2026-10-23,2026-10-23
-redbus,316305,La Dorada - Putumayo,CO002508,new,,2026-10-23,2026-10-23
-redbus,316308,Terminal Aracataca,CO002560,new,,2026-10-23,2026-10-23
-redbus,316310,Mompox,CO002496,new,,2026-10-23,2026-10-23
-redbus,316311,Terminal de Sabanalrga,CO002558,new,,2026-10-23,2026-10-23
-redbus,316315,Terminal Cienaga,CO002636,new,,2026-10-23,2026-10-23
-redbus,316316,BARBACOAS,CO002643,new,,2026-10-23,2026-10-23
-redbus,316318,Punto Puente de Murillo,CO002414,new,,2026-10-23,2026-10-23
-redbus,316323,Puerto Caicedo,CO002497,new,,2026-10-23,2026-10-23
-redbus,316325,Maicao,CO002628,new,,2026-10-23,2026-10-23
-redbus,316326,ISNOS,CO002578,new,,2026-10-23,2026-10-23
-redbus,316327,Terminal la Cruz,CO002642,new,,2026-10-23,2026-10-23
-redbus,316328,Terminal Puerto Asis,CO002585,new,,2026-10-23,2026-10-23
-redbus,316359,Terminal Ipiales,CO002656,new,,2026-10-23,2026-10-23
-redbus,316360,Terminal de Transporte Girardot,CO002627,new,,2026-10-23,2026-10-23
-redbus,316361,ORITO,CO002654,new,,2026-10-23,2026-10-23
-redbus,316395,CALI VIA POPAYAN,CO002419,new,,2026-10-23,2026-10-23
-redbus,316407,Terminal Aguazul,CO002518,new,,2026-10-23,2026-10-23
-redbus,316417,Terminal de Transportes de Garzon,CO002630,new,,2026-10-23,2026-10-23
-redbus,316427,Terminal La Dorada,CO002523,new,,2026-10-23,2026-10-23
-redbus,316434,Raquira,CO002610,new,,2026-10-23,2026-10-23
-redbus,316435,Terminal Tunja,CO002566,new,,2026-10-23,2026-10-23
-redbus,316455,Var. BUGA,CO002588,new,,2026-10-23,2026-10-23
-redbus,316461,Terminal Riosucio,CO002617,new,,2026-10-23,2026-10-23
-redbus,316462,Terminal Bogota Sur,CO002421,new,,2026-10-23,2026-10-23
-redbus,316463,Terminal Arauca,CO002516,new,,2026-10-23,2026-10-23
-redbus,316495,Taquilla Fuentedeoro,CO002640,new,,2026-10-23,2026-10-23
-redbus,316498,Taquilla de Granada,CO002428,new,,2026-10-23,2026-10-23
-redbus,316499,Taquilla Puerto LLeras,CO002427,new,,2026-10-23,2026-10-23
-redbus,316517,Agencia Bogotá,CO002623,new,,2026-10-23,2026-10-23
-redbus,316525,Agencia Pasto,CO002644,new,,2026-10-23,2026-10-23
-redbus,316566,Terminal de Bogota Salitre,CO002570,new,,2026-10-23,2026-10-23
-redbus,316567,GUICAN,CO002608,new,,2026-10-23,2026-10-23
-redbus,316575,Agencia Granada,CO002438,new,,2026-10-23,2026-10-23
-redbus,316576,Agencia Acacias,CO002436,new,,2026-10-23,2026-10-23
-redbus,316579,Agencia Villavicencio,CO002437,new,,2026-10-23,2026-10-23
-redbus,316580,Agencia Fuente de Oro,CO002442,new,,2026-10-23,2026-10-23
-redbus,316590,CURRULAO,CO002447,new,,2026-10-23,2026-10-23
+redbus,316277,Barranquilla,CO002416,new,,2026-10-23,2026-10-23
+redbus,316280,SINCERIN,CO002541,new,,2026-10-23,2026-10-23
+redbus,316281,Arjona,CO002528,new,,2026-10-23,2026-10-23
+redbus,316282,PUENTE TURBACO,CO002533,new,,2026-10-23,2026-10-23
+redbus,316284,CARRETO,CO002536,new,,2026-10-23,2026-10-23
+redbus,316285,MALAGANA,CO002538,new,,2026-10-23,2026-10-23
+redbus,316286,SAN CAYETANO,CO002540,new,,2026-10-23,2026-10-23
+redbus,316287,SAN JUAN,CO002539,new,,2026-10-23,2026-10-23
+redbus,316288,Terminal San Antero,CO001496,exact,1.0,2026-10-23,2026-10-23
+redbus,316289,EL VISO,CO002532,new,,2026-10-23,2026-10-23
+redbus,316290,GAMBOTE,CO002535,new,,2026-10-23,2026-10-23
+redbus,316296,Terminal Corozal,CO002319,exact,1.0,2026-10-23,2026-10-23
+redbus,316301,Terminal Armenia,CO001855,exact,1.0,2026-10-23,2026-10-23
+redbus,316304,Terminal Barbosa,CO001573,exact,1.0,2026-10-23,2026-10-23
+redbus,316305,La Dorada - Putumayo,CO002498,new,,2026-10-23,2026-10-23
+redbus,316308,Terminal Aracataca,CO001519,exact,1.0,2026-10-23,2026-10-23
+redbus,316310,Mompox,CO002486,new,,2026-10-23,2026-10-23
+redbus,316311,Terminal de Sabanalrga,CO002537,new,,2026-10-23,2026-10-23
+redbus,316315,Terminal Cienaga,CO001844,exact,1.0,2026-10-23,2026-10-23
+redbus,316316,BARBACOAS,CO002606,new,,2026-10-23,2026-10-23
+redbus,316318,Punto Puente de Murillo,CO002413,new,,2026-10-23,2026-10-23
+redbus,316323,Puerto Caicedo,CO002487,new,,2026-10-23,2026-10-23
+redbus,316325,Maicao,CO002595,new,,2026-10-23,2026-10-23
+redbus,316326,ISNOS,CO002553,new,,2026-10-23,2026-10-23
+redbus,316327,Terminal la Cruz,CO002605,new,,2026-10-23,2026-10-23
+redbus,316328,Terminal Puerto Asis,CO002002,exact,1.0,2026-10-23,2026-10-23
+redbus,316359,Terminal Ipiales,CO001839,exact,1.0,2026-10-23,2026-10-23
+redbus,316360,Terminal de Transporte Girardot,CO002184,exact,1.0,2026-10-23,2026-10-23
+redbus,316361,ORITO,CO002617,new,,2026-10-23,2026-10-23
+redbus,316395,CALI VIA POPAYAN,CO002417,new,,2026-10-23,2026-10-23
+redbus,316407,Terminal Aguazul,CO001390,exact,1.0,2026-10-23,2026-10-23
+redbus,316417,Terminal de Transportes de Garzon,CO001832,exact,1.0,2026-10-23,2026-10-23
+redbus,316427,Terminal La Dorada,CO001638,exact,1.0,2026-10-23,2026-10-23
+redbus,316434,Raquira,CO002579,new,,2026-10-23,2026-10-23
+redbus,316435,Terminal Tunja,CO002297,exact,1.0,2026-10-23,2026-10-23
+redbus,316455,Var. BUGA,CO002561,new,,2026-10-23,2026-10-23
+redbus,316461,Terminal Riosucio,CO002586,new,,2026-10-23,2026-10-23
+redbus,316462,Terminal Bogota Sur,CO002419,new,,2026-10-23,2026-10-23
+redbus,316463,Terminal Arauca,CO001552,exact,1.0,2026-10-23,2026-10-23
+redbus,316495,Taquilla Fuentedeoro,CO002603,new,,2026-10-23,2026-10-23
+redbus,316498,Taquilla de Granada,CO002424,new,,2026-10-23,2026-10-23
+redbus,316499,Taquilla Puerto LLeras,CO002423,new,,2026-10-23,2026-10-23
+redbus,316517,Agencia Bogotá,CO002592,new,,2026-10-23,2026-10-23
+redbus,316525,Agencia Pasto,CO002607,new,,2026-10-23,2026-10-23
+redbus,316566,Terminal de Bogota Salitre,CO002546,new,,2026-10-23,2026-10-23
+redbus,316567,GUICAN,CO002577,new,,2026-10-23,2026-10-23
+redbus,316575,Agencia Granada,CO002432,new,,2026-10-23,2026-10-23
+redbus,316576,Agencia Acacias,CO002430,new,,2026-10-23,2026-10-23
+redbus,316579,Agencia Villavicencio,CO002431,new,,2026-10-23,2026-10-23
+redbus,316580,Agencia Fuente de Oro,CO002433,new,,2026-10-23,2026-10-23
+redbus,316590,CURRULAO,CO002438,new,,2026-10-23,2026-10-23
 redbus,316591,Varela,CO001257,new,,2026-10-23,2026-10-23
-redbus,316593,PACORA,CO002574,new,,2026-10-23,2026-10-23
-redbus,316594,BUENAVENTURA,CO002582,new,,2026-10-23,2026-10-23
-redbus,316597,Yarumal,CO002445,new,,2026-10-23,2026-10-23
-redbus,316598,La Apartada,CO002453,new,,2026-10-23,2026-10-23
-redbus,316599,Planeta Rica,CO002446,new,,2026-10-23,2026-10-23
-redbus,316600,Taraza,CO002444,new,,2026-10-23,2026-10-23
-redbus,316601,Ciudad Bolívar,CO002457,new,,2026-10-23,2026-10-23
-redbus,316602,El Siete,CO002492,new,,2026-10-23,2026-10-23
-redbus,316603,Primavera,CO002462,new,,2026-10-23,2026-10-23
-redbus,316604,Carmen de Bolívar,CO002456,new,,2026-10-23,2026-10-23
-redbus,316605,Istmina,CO002459,new,,2026-10-23,2026-10-23
-redbus,316606,Doradal,CO002480,new,,2026-10-23,2026-10-23
-redbus,316607,El Paso,CO002464,new,,2026-10-23,2026-10-23
-redbus,316608,Bolombolo,CO002461,new,,2026-10-23,2026-10-23
-redbus,316609,Quibdo,CO002458,new,,2026-10-23,2026-10-23
-redbus,316610,Concordia,CO002515,new,,2026-10-23,2026-10-23
-redbus,316611,Chinu,CO002451,new,,2026-10-23,2026-10-23
-redbus,316612,Rionegro - Marinilla,CO002612,new,,2026-10-23,2026-10-23
-redbus,316613,Lorica,CO002443,new,,2026-10-23,2026-10-23
-redbus,316614,Betulia,CO002478,new,,2026-10-23,2026-10-23
-redbus,316616,Guaduas,CO002491,new,,2026-10-23,2026-10-23
-redbus,316617,Magangue,CO002450,new,,2026-10-23,2026-10-23
-redbus,316618,Pueblo Nuevo,CO002490,new,,2026-10-23,2026-10-23
-redbus,316619,Tutunendo,CO002486,new,,2026-10-23,2026-10-23
-redbus,316620,Condoto,CO002460,new,,2026-10-23,2026-10-23
-redbus,316680,PEQUE,CO002468,new,,2026-10-23,2026-10-23
-redbus,316683,Paipa,CO002600,new,,2026-10-23,2026-10-23
-redbus,316745,LA HORMIGA,CO002602,new,,2026-10-23,2026-10-23
-redbus,316753,Chiscas,CO002609,new,,2026-10-23,2026-10-23
-redbus,316758,Santa Rosa de Osos,CO002535,new,,2026-10-23,2026-10-23
-redbus,316782,Terminal Curce de Chiriguana,CO002611,new,,2026-10-23,2026-10-23
-redbus,316805,Terminal Cali,CO002418,new,,2026-10-23,2026-10-23
-redbus,316848,Villanueva,CO002637,new,,2026-10-23,2026-10-23
-redbus,316865,Corozal,CO002454,new,,2026-10-23,2026-10-23
-redbus,316883,Popayan,CO002655,new,,2026-10-23,2026-10-23
-redbus,316887,Terminal de Transporte Altamira,CO002632,new,,2026-10-23,2026-10-23
-redbus,316895,Terminal de Transporte Duitama,CO002565,new,,2026-10-23,2026-10-23
+redbus,316593,PACORA,CO002550,new,,2026-10-23,2026-10-23
+redbus,316594,BUENAVENTURA,CO002557,new,,2026-10-23,2026-10-23
+redbus,316597,Yarumal,CO002436,new,,2026-10-23,2026-10-23
+redbus,316598,La Apartada,CO002444,new,,2026-10-23,2026-10-23
+redbus,316599,Planeta Rica,CO002437,new,,2026-10-23,2026-10-23
+redbus,316600,Taraza,CO002435,new,,2026-10-23,2026-10-23
+redbus,316601,Ciudad Bolívar,CO002448,new,,2026-10-23,2026-10-23
+redbus,316602,El Siete,CO002482,new,,2026-10-23,2026-10-23
+redbus,316603,Primavera,CO002453,new,,2026-10-23,2026-10-23
+redbus,316604,Carmen de Bolívar,CO002447,new,,2026-10-23,2026-10-23
+redbus,316605,Istmina,CO002450,new,,2026-10-23,2026-10-23
+redbus,316606,Doradal,CO002471,new,,2026-10-23,2026-10-23
+redbus,316607,El Paso,CO002455,new,,2026-10-23,2026-10-23
+redbus,316608,Bolombolo,CO002452,new,,2026-10-23,2026-10-23
+redbus,316609,Quibdo,CO002449,new,,2026-10-23,2026-10-23
+redbus,316610,Concordia,CO002505,new,,2026-10-23,2026-10-23
+redbus,316611,Chinu,CO002442,new,,2026-10-23,2026-10-23
+redbus,316612,Rionegro - Marinilla,CO002581,new,,2026-10-23,2026-10-23
+redbus,316613,Lorica,CO002434,new,,2026-10-23,2026-10-23
+redbus,316614,Betulia,CO002469,new,,2026-10-23,2026-10-23
+redbus,316616,Guaduas,CO002481,new,,2026-10-23,2026-10-23
+redbus,316617,Magangue,CO002441,new,,2026-10-23,2026-10-23
+redbus,316618,Pueblo Nuevo,CO002480,new,,2026-10-23,2026-10-23
+redbus,316619,Tutunendo,CO002477,new,,2026-10-23,2026-10-23
+redbus,316620,Condoto,CO002451,new,,2026-10-23,2026-10-23
+redbus,316680,PEQUE,CO002459,new,,2026-10-23,2026-10-23
+redbus,316683,Paipa,CO002569,new,,2026-10-23,2026-10-23
+redbus,316745,LA HORMIGA,CO002571,new,,2026-10-23,2026-10-23
+redbus,316753,Chiscas,CO002578,new,,2026-10-23,2026-10-23
+redbus,316758,Santa Rosa de Osos,CO002516,new,,2026-10-23,2026-10-23
+redbus,316782,Terminal Curce de Chiriguana,CO002580,new,,2026-10-23,2026-10-23
+redbus,316805,Terminal Cali,CO001591,exact,1.0,2026-10-23,2026-10-23
+redbus,316848,Villanueva,CO002600,new,,2026-10-23,2026-10-23
+redbus,316865,Corozal,CO002445,new,,2026-10-23,2026-10-23
+redbus,316883,Popayan,CO002618,new,,2026-10-23,2026-10-23
+redbus,316887,Terminal de Transporte Altamira,CO001384,exact,1.0,2026-10-23,2026-10-23
+redbus,316895,Terminal de Transporte Duitama,CO002304,exact,1.0,2026-10-23,2026-10-23
 redbus,316908,Arma,CO000302,new,,2026-10-23,2026-10-23
 redbus,316909,Cambia,CO000717,new,,2026-10-23,2026-10-23
 redbus,316910,Certegui,CO000623,new,,2026-10-23,2026-10-23
@@ -2421,101 +3151,101 @@ redbus,316947,Playa de Oro,CO000629,new,,2026-10-23,2026-10-23
 redbus,316948,Puerto Caldas,CO000806,new,,2026-10-23,2026-10-23
 redbus,316949,Santa Rosa de Cabal,CO000814,new,,2026-10-23,2026-10-23
 redbus,316950,Aranzazu,CO000303,new,,2026-10-23,2026-10-23
-redbus,317010,LIBORINA(2),CO002500,new,,2026-10-23,2026-10-23
-redbus,317014,Agencia Calera,CO002624,new,,2026-10-23,2026-10-23
-redbus,317034,Terminal Saravena,CO002517,new,,2026-10-23,2026-10-23
-redbus,317079,Terminal Guasca,CO002625,new,,2026-10-23,2026-10-23
+redbus,317010,LIBORINA(2),CO002490,new,,2026-10-23,2026-10-23
+redbus,317014,Agencia Calera,CO002593,new,,2026-10-23,2026-10-23
+redbus,317034,Terminal Saravena,CO001517,exact,1.0,2026-10-23,2026-10-23
+redbus,317079,Terminal Guasca,CO002594,new,,2026-10-23,2026-10-23
 redbus,317097,Riohacha Conexión Barranquilla,CO002411,new,,2026-10-23,2026-10-23
-redbus,317103,Coveñas conexion Medellin,CO002587,new,,2026-10-23,2026-10-23
-redbus,317104,Tabacal,CO002448,new,,2026-10-23,2026-10-23
-redbus,317106,Nutibara,CO002512,new,,2026-10-23,2026-10-23
-redbus,317107,San Pascual,CO002449,new,,2026-10-23,2026-10-23
-redbus,317119,MEDELLIN,CO002469,new,,2026-10-23,2026-10-23
-redbus,317128,PAZ DE ARIPORO,CO002571,new,,2026-10-23,2026-10-23
-redbus,317130,Terminal Paz de Ariporo,CO002522,new,,2026-10-23,2026-10-23
-redbus,317146,Oiba,CO002538,new,,2026-10-23,2026-10-23
-redbus,317166,CALAMAR-BOLIVAR,CO002548,new,,2026-10-23,2026-10-23
-redbus,317191,CAMARONES-GUAJIRA,CO002533,new,,2026-10-23,2026-10-23
-redbus,317212,Terminal Guamal,CO002439,new,,2026-10-23,2026-10-23
-redbus,317225,Cruce Cubarral,CO002639,new,,2026-10-23,2026-10-23
-redbus,317253,T009,CO002569,new,,2026-10-23,2026-10-23
-redbus,317270,Cuatro Vientos,CO002544,new,,2026-10-23,2026-10-23
-redbus,317298,Terminal de Vadoreal,CO002541,new,,2026-10-23,2026-10-23
-redbus,317343,Terminal San Jose de Isnos,CO002601,new,,2026-10-23,2026-10-23
-redbus,317360,Ovejas,CO002506,new,,2026-10-23,2026-10-23
-redbus,317385,San Juan de Nepomuceno,CO002495,new,,2026-10-23,2026-10-23
-redbus,317407,Pinguro,CO002487,new,,2026-10-23,2026-10-23
-redbus,317421,Terminal Villanueva,CO002607,new,,2026-10-23,2026-10-23
-redbus,317482,Andes,CO002465,new,,2026-10-23,2026-10-23
-redbus,317494,Agencia Rosario,CO002650,new,,2026-10-23,2026-10-23
-redbus,317503,San José del Nus,CO002488,new,,2026-10-23,2026-10-23
-redbus,317530,Terminal Timana,CO002633,new,,2026-10-23,2026-10-23
-redbus,317547,Terminal Cumaral,CO002520,new,,2026-10-23,2026-10-23
-redbus,317549,Terminal San Martin,CO002440,new,,2026-10-23,2026-10-23
-redbus,317593,San Diego,CO002507,new,,2026-10-23,2026-10-23
-redbus,317596,La Gomez,CO002543,new,,2026-10-23,2026-10-23
-redbus,317605,Terminal Capitanejo,CO002594,new,,2026-10-23,2026-10-23
-redbus,317615,Terminal de Capitanejo,CO002595,new,,2026-10-23,2026-10-23
-redbus,317644,Llanadas,CO002505,new,,2026-10-23,2026-10-23
-redbus,317684,SANTANA,CO002620,new,,2026-10-23,2026-10-23
-redbus,317685,BELALCAZAR,CO002579,new,,2026-10-23,2026-10-23
-redbus,317734,Terminal de Arauquita,CO002519,new,,2026-10-23,2026-10-23
-redbus,317754,Terminal de El Venado,CO002638,new,,2026-10-23,2026-10-23
-redbus,317798,La Honda,CO002501,new,,2026-10-23,2026-10-23
-redbus,317813,Cisneros,CO002513,new,,2026-10-23,2026-10-23
-redbus,317827,Hispania,CO002467,new,,2026-10-23,2026-10-23
-redbus,317834,Ciénaga de Oro,CO002629,new,,2026-10-23,2026-10-23
-redbus,317835,El Barroso,CO002466,new,,2026-10-23,2026-10-23
-redbus,317844,Terminal de Soata,CO002618,new,,2026-10-23,2026-10-23
-redbus,317858,SAN ROQUE-CESAR,CO002536,new,,2026-10-23,2026-10-23
-redbus,317862,Terminal Humadea,CO002441,new,,2026-10-23,2026-10-23
-redbus,317877,El Brasil,CO002498,new,,2026-10-23,2026-10-23
-redbus,317884,San Jacinto,CO002482,new,,2026-10-23,2026-10-23
-redbus,317887,Aracataca,CO002657,new,,2026-10-23,2026-10-23
-redbus,317911,ARCABUCO,CO002532,new,,2026-10-23,2026-10-23
-redbus,317931,Sampues,CO002493,new,,2026-10-23,2026-10-23
-redbus,317939,Manglar,CO002484,new,,2026-10-23,2026-10-23
-redbus,317988,Terminal Monterrey,CO002521,new,,2026-10-23,2026-10-23
-redbus,318004,Puerto Valdivia,CO002528,new,,2026-10-23,2026-10-23
-redbus,318009,Agencia Remolino BP,CO002648,new,,2026-10-23,2026-10-23
-redbus,318020,LA YE-CORDOBA,CO002494,new,,2026-10-23,2026-10-23
-redbus,318024,SANTA BARBARA,CO002503,new,,2026-10-23,2026-10-23
-redbus,318025,El Plan,CO002481,new,,2026-10-23,2026-10-23
-redbus,318035,Terminal Luruaco,CO002593,new,,2026-10-23,2026-10-23
-redbus,318061,Agencia Santa Rosa,CO002649,new,,2026-10-23,2026-10-23
-redbus,318119,CARTAGO CENTRO,CO002572,new,,2026-10-23,2026-10-23
-redbus,318126,Agencia CUMBITARA,CO002645,new,,2026-10-23,2026-10-23
-redbus,318159,Agencia Esmeraldas,CO002651,new,,2026-10-23,2026-10-23
-redbus,318163,El Junco,CO002504,new,,2026-10-23,2026-10-23
-redbus,318169,Providencia,CO002499,new,,2026-10-23,2026-10-23
-redbus,318197,Agencia Policarpa,CO002647,new,,2026-10-23,2026-10-23
-redbus,318212,Terminal San Jose,CO002646,new,,2026-10-23,2026-10-23
-redbus,318236,EL PLAYON-SANTANDER,CO002534,new,,2026-10-23,2026-10-23
-redbus,318250,La floresta,CO002485,new,,2026-10-23,2026-10-23
-redbus,318262,El Bongo,CO002477,new,,2026-10-23,2026-10-23
-redbus,318322,Terminal El Tambo,CO002432,new,,2026-10-23,2026-10-23
-redbus,318389,ARMENIA,CO002422,new,,2026-10-23,2026-10-23
-redbus,318409,Valdivia,CO002529,new,,2026-10-23,2026-10-23
-redbus,318412,Pereira - Quibdó,CO002472,new,,2026-10-23,2026-10-23
-redbus,318416,EL PORVENIR RUBIALES,CO002614,new,,2026-10-23,2026-10-23
-redbus,318423,Pereira - Condoto,CO002475,new,,2026-10-23,2026-10-23
-redbus,318434,Terminal Cartago,CO002590,new,,2026-10-23,2026-10-23
-redbus,318435,Agencia Pisanda,CO002652,new,,2026-10-23,2026-10-23
-redbus,318934,Camiloce,CO002479,new,,2026-10-23,2026-10-23
-redbus,318972,Chinchiná,CO002471,new,,2026-10-23,2026-10-23
-redbus,318983,Pereira - Tado,CO002474,new,,2026-10-23,2026-10-23
-redbus,318985,Anserma,CO002509,new,,2026-10-23,2026-10-23
-redbus,318986,Tado,CO002581,new,,2026-10-23,2026-10-23
-redbus,318996,Pereira - Istmina,CO002473,new,,2026-10-23,2026-10-23
-redbus,319000,Pereira - Animas,CO002510,new,,2026-10-23,2026-10-23
-redbus,319020,El Quince,CO002483,new,,2026-10-23,2026-10-23
-redbus,319043,MAMATOCO - MAGDALENA,CO002546,new,,2026-10-23,2026-10-23
-redbus,319141,El dieciocho,CO002580,new,,2026-10-23,2026-10-23
-redbus,319270,BOGOTA D.C.,CO002621,new,,2026-10-23,2026-10-23
-redbus,319316,PASTO,CO002641,new,,2026-10-23,2026-10-23
-redbus,319368,Agencia Rincon,CO002653,new,,2026-10-23,2026-10-23
-redbus,319572,SAN AGUSTIN,CO002634,new,,2026-10-23,2026-10-23
-redbus,319696,Terminal Pereira,CO002476,new,,2026-10-23,2026-10-23
+redbus,317103,Coveñas conexion Medellin,CO002560,new,,2026-10-23,2026-10-23
+redbus,317104,Tabacal,CO002439,new,,2026-10-23,2026-10-23
+redbus,317106,Nutibara,CO002502,new,,2026-10-23,2026-10-23
+redbus,317107,San Pascual,CO002440,new,,2026-10-23,2026-10-23
+redbus,317119,MEDELLIN,CO002460,new,,2026-10-23,2026-10-23
+redbus,317128,PAZ DE ARIPORO,CO002547,new,,2026-10-23,2026-10-23
+redbus,317130,Terminal Paz de Ariporo,CO001543,exact,1.0,2026-10-23,2026-10-23
+redbus,317146,Oiba,CO002519,new,,2026-10-23,2026-10-23
+redbus,317166,CALAMAR-BOLIVAR,CO002529,new,,2026-10-23,2026-10-23
+redbus,317191,CAMARONES-GUAJIRA,CO002514,new,,2026-10-23,2026-10-23
+redbus,317212,Terminal Guamal,CO002084,exact,1.0,2026-10-23,2026-10-23
+redbus,317225,Cruce Cubarral,CO002602,new,,2026-10-23,2026-10-23
+redbus,317253,T009,CO002545,new,,2026-10-23,2026-10-23
+redbus,317270,Cuatro Vientos,CO002525,new,,2026-10-23,2026-10-23
+redbus,317298,Terminal de Vadoreal,CO002522,new,,2026-10-23,2026-10-23
+redbus,317343,Terminal San Jose de Isnos,CO002570,new,,2026-10-23,2026-10-23
+redbus,317360,Ovejas,CO002496,new,,2026-10-23,2026-10-23
+redbus,317385,San Juan de Nepomuceno,CO002485,new,,2026-10-23,2026-10-23
+redbus,317407,Pinguro,CO002478,new,,2026-10-23,2026-10-23
+redbus,317421,Terminal Villanueva,CO002576,new,,2026-10-23,2026-10-23
+redbus,317482,Andes,CO002456,new,,2026-10-23,2026-10-23
+redbus,317494,Agencia Rosario,CO002613,new,,2026-10-23,2026-10-23
+redbus,317503,San José del Nus,CO002479,new,,2026-10-23,2026-10-23
+redbus,317530,Terminal Timana,CO002370,exact,1.0,2026-10-23,2026-10-23
+redbus,317547,Terminal Cumaral,CO002092,exact,1.0,2026-10-23,2026-10-23
+redbus,317549,Terminal San Martin,CO001631,exact,1.0,2026-10-23,2026-10-23
+redbus,317593,San Diego,CO002497,new,,2026-10-23,2026-10-23
+redbus,317596,La Gomez,CO002524,new,,2026-10-23,2026-10-23
+redbus,317605,Terminal Capitanejo,CO002564,new,,2026-10-23,2026-10-23
+redbus,317615,Terminal de Capitanejo,CO002564,exact,1.0,2026-10-23,2026-10-23
+redbus,317644,Llanadas,CO002495,new,,2026-10-23,2026-10-23
+redbus,317684,SANTANA,CO002589,new,,2026-10-23,2026-10-23
+redbus,317685,BELALCAZAR,CO002554,new,,2026-10-23,2026-10-23
+redbus,317734,Terminal de Arauquita,CO002506,new,,2026-10-23,2026-10-23
+redbus,317754,Terminal de El Venado,CO002601,new,,2026-10-23,2026-10-23
+redbus,317798,La Honda,CO002491,new,,2026-10-23,2026-10-23
+redbus,317813,Cisneros,CO002503,new,,2026-10-23,2026-10-23
+redbus,317827,Hispania,CO002458,new,,2026-10-23,2026-10-23
+redbus,317834,Ciénaga de Oro,CO002596,new,,2026-10-23,2026-10-23
+redbus,317835,El Barroso,CO002457,new,,2026-10-23,2026-10-23
+redbus,317844,Terminal de Soata,CO002587,new,,2026-10-23,2026-10-23
+redbus,317858,SAN ROQUE-CESAR,CO002517,new,,2026-10-23,2026-10-23
+redbus,317862,Terminal Humadea,CO002071,exact,1.0,2026-10-23,2026-10-23
+redbus,317877,El Brasil,CO002488,new,,2026-10-23,2026-10-23
+redbus,317884,San Jacinto,CO002473,new,,2026-10-23,2026-10-23
+redbus,317887,Aracataca,CO002619,new,,2026-10-23,2026-10-23
+redbus,317911,ARCABUCO,CO002513,new,,2026-10-23,2026-10-23
+redbus,317931,Sampues,CO002483,new,,2026-10-23,2026-10-23
+redbus,317939,Manglar,CO002475,new,,2026-10-23,2026-10-23
+redbus,317988,Terminal Monterrey,CO001765,exact,1.0,2026-10-23,2026-10-23
+redbus,318004,Puerto Valdivia,CO002511,new,,2026-10-23,2026-10-23
+redbus,318009,Agencia Remolino BP,CO002611,new,,2026-10-23,2026-10-23
+redbus,318020,LA YE-CORDOBA,CO002484,new,,2026-10-23,2026-10-23
+redbus,318024,SANTA BARBARA,CO002493,new,,2026-10-23,2026-10-23
+redbus,318025,El Plan,CO002472,new,,2026-10-23,2026-10-23
+redbus,318035,Terminal Luruaco,CO001835,exact,1.0,2026-10-23,2026-10-23
+redbus,318061,Agencia Santa Rosa,CO002612,new,,2026-10-23,2026-10-23
+redbus,318119,CARTAGO CENTRO,CO002548,new,,2026-10-23,2026-10-23
+redbus,318126,Agencia CUMBITARA,CO002608,new,,2026-10-23,2026-10-23
+redbus,318159,Agencia Esmeraldas,CO002614,new,,2026-10-23,2026-10-23
+redbus,318163,El Junco,CO002494,new,,2026-10-23,2026-10-23
+redbus,318169,Providencia,CO002489,new,,2026-10-23,2026-10-23
+redbus,318197,Agencia Policarpa,CO002610,new,,2026-10-23,2026-10-23
+redbus,318212,Terminal San Jose,CO002609,new,,2026-10-23,2026-10-23
+redbus,318236,EL PLAYON-SANTANDER,CO002515,new,,2026-10-23,2026-10-23
+redbus,318250,La floresta,CO002476,new,,2026-10-23,2026-10-23
+redbus,318262,El Bongo,CO002468,new,,2026-10-23,2026-10-23
+redbus,318322,Terminal El Tambo,CO001657,exact,1.0,2026-10-23,2026-10-23
+redbus,318389,ARMENIA,CO002420,new,,2026-10-23,2026-10-23
+redbus,318409,Valdivia,CO002512,new,,2026-10-23,2026-10-23
+redbus,318412,Pereira - Quibdó,CO002463,new,,2026-10-23,2026-10-23
+redbus,318416,EL PORVENIR RUBIALES,CO002583,new,,2026-10-23,2026-10-23
+redbus,318423,Pereira - Condoto,CO002466,new,,2026-10-23,2026-10-23
+redbus,318434,Terminal Cartago,CO001592,exact,1.0,2026-10-23,2026-10-23
+redbus,318435,Agencia Pisanda,CO002615,new,,2026-10-23,2026-10-23
+redbus,318934,Camiloce,CO002470,new,,2026-10-23,2026-10-23
+redbus,318972,Chinchiná,CO002462,new,,2026-10-23,2026-10-23
+redbus,318983,Pereira - Tado,CO002465,new,,2026-10-23,2026-10-23
+redbus,318985,Anserma,CO002499,new,,2026-10-23,2026-10-23
+redbus,318986,Tado,CO002556,new,,2026-10-23,2026-10-23
+redbus,318996,Pereira - Istmina,CO002464,new,,2026-10-23,2026-10-23
+redbus,319000,Pereira - Animas,CO002500,new,,2026-10-23,2026-10-23
+redbus,319020,El Quince,CO002474,new,,2026-10-23,2026-10-23
+redbus,319043,MAMATOCO - MAGDALENA,CO002527,new,,2026-10-23,2026-10-23
+redbus,319141,El dieciocho,CO002555,new,,2026-10-23,2026-10-23
+redbus,319270,BOGOTA D.C.,CO002590,new,,2026-10-23,2026-10-23
+redbus,319316,PASTO,CO002604,new,,2026-10-23,2026-10-23
+redbus,319368,Agencia Rincon,CO002616,new,,2026-10-23,2026-10-23
+redbus,319572,SAN AGUSTIN,CO002598,new,,2026-10-23,2026-10-23
+redbus,319696,Terminal Pereira,CO002467,new,,2026-10-23,2026-10-23
 redbus,319877,Ubate,CO001122,new,,2026-10-23,2026-10-23
 redbus,319878,Terminal Ubate,CO002027,new,,2026-10-23,2026-10-23
 redbus,319958,Brucelas,CO000524,new,,2026-10-23,2026-10-23
@@ -2541,9 +3271,9 @@ redbus,319987,Terminal Sibundoy,CO002401,new,,2026-10-23,2026-10-23
 redbus,320023,Las Ahuyamas,CO000235,new,,2026-10-23,2026-10-23
 redbus,320024,Terminal Las Ahuyamas,CO001513,new,,2026-10-23,2026-10-23
 redbus,320107,Oficina Pamplona,CO001662,new,,2026-10-23,2026-10-23
-redbus,320135,RICAURTE - CUNDINAMARCA,CO002615,new,,2026-10-23,2026-10-23
+redbus,320135,RICAURTE - CUNDINAMARCA,CO002584,new,,2026-10-23,2026-10-23
 redbus,320146,Puente Internacional de San Miguel,CO002016,new,,2026-10-23,2026-10-23
-redbus,320150,AGUA DE DIOS - CUNDINAMARCA,CO002616,new,,2026-10-23,2026-10-23
+redbus,320150,AGUA DE DIOS - CUNDINAMARCA,CO002585,new,,2026-10-23,2026-10-23
 redbus,320232,Oficina Aguachica,CO001405,new,,2026-10-23,2026-10-23
 redbus,320233,Cerro de Burgos,CO000386,new,,2026-10-23,2026-10-23
 redbus,320234,Oficina Cerro de Burgos,CO002050,new,,2026-10-23,2026-10-23
@@ -2605,11 +3335,11 @@ redbus,321510,Mendihuaca,CO001258,new,,2026-10-23,2026-10-23
 redbus,321511,Terminal Mendihuaca,CO001905,new,,2026-10-23,2026-10-23
 redbus,321529,Agencia Barrancabermeja,CO001453,new,,2026-10-23,2026-10-23
 redbus,321530,Agencia Bucaramanga,CO001454,new,,2026-10-23,2026-10-23
-redbus,321809,ANAPOIMA,CO002597,new,,2026-10-23,2026-10-23
-redbus,321811,TOCAIMA,CO002605,new,,2026-10-23,2026-10-23
-redbus,321812,APULO,CO002613,new,,2026-10-23,2026-10-23
-redbus,321826,LA GRAN VIA,CO002619,new,,2026-10-23,2026-10-23
-redbus,321873,TOCAIMA VIA MESITAS,CO002606,new,,2026-10-23,2026-10-23
+redbus,321809,ANAPOIMA,CO002566,new,,2026-10-23,2026-10-23
+redbus,321811,TOCAIMA,CO002574,new,,2026-10-23,2026-10-23
+redbus,321812,APULO,CO002582,new,,2026-10-23,2026-10-23
+redbus,321826,LA GRAN VIA,CO002588,new,,2026-10-23,2026-10-23
+redbus,321873,TOCAIMA VIA MESITAS,CO002575,new,,2026-10-23,2026-10-23
 redbus,322860,Terminal Sur Via Pereira,CO001434,new,,2026-10-23,2026-10-23
 redbus,323045,Totumo,CO001170,new,,2026-10-23,2026-10-23
 redbus,323046,Alto de Mulatos,CO000236,new,,2026-10-23,2026-10-23
@@ -2627,57 +3357,132 @@ redbus,323897,Parque Tayrona,CO001273,new,,2026-10-23,2026-10-23
 redbus,323903,Oficina ASOTAYRONA,CO001606,new,,2026-10-23,2026-10-23
 redbus,324012,Siachoque,CO000526,new,,2026-10-23,2026-10-23
 redbus,324013,Terminal de Siachoque,CO002328,new,,2026-10-23,2026-10-23
-redbus,337522,VALLEDUPAR,CO002426,new,,2026-10-23,2026-10-23
-redbus,349770,Barranquilla - Simon Bolivar,CO002415,new,,2026-10-23,2026-10-23
-redbus,352342,OCANA,CO002525,new,,2026-10-23,2026-10-23
-redbus,359971,GARZON,CO002631,new,,2026-10-23,2026-10-23
-redbus,365932,EL BANCO,CO002635,new,,2026-10-23,2026-10-23
-redbus,366030,GIGANTE,CO002599,new,,2026-10-23,2026-10-23
-redbus,366034,FLORENCIA,CO002576,new,,2026-10-23,2026-10-23
-redbus,366065,PUERTO UMBRIA,CO002603,new,,2026-10-23,2026-10-23
-redbus,366072,VILLAGARZON,CO002434,new,,2026-10-23,2026-10-23
-redbus,366678,ALTAMIRA,CO002577,new,,2026-10-23,2026-10-23
-redbus,366828,SAN MIGUEL,CO002433,new,,2026-10-23,2026-10-23
-redbus,370059,Terminal de Garzan,CO002573,new,,2026-10-23,2026-10-23
-redbus,370394,"ARMENIA, QUI",CO002420,new,,2026-10-23,2026-10-23
-redbus,370555,"PUERTO BOYACA, BOY",CO002564,new,,2026-10-23,2026-10-23
-redbus,370606,"LA DORADA, CAL",CO002470,new,,2026-10-23,2026-10-23
-redbus,371377,EL REPOSO,CO002511,new,,2026-10-23,2026-10-23
-redbus,371919,"CUBARRAL, MET",CO002435,new,,2026-10-23,2026-10-23
-redbus,371962,"PUERTO LOPEZ, MET",CO002429,new,,2026-10-23,2026-10-23
-redbus,372216,Terminal el Castillo,CO002604,new,,2026-10-23,2026-10-23
-redbus,372969,Terminal Sampues,CO002554,new,,2026-10-23,2026-10-23
-redbus,372972,Variante San Onofre,CO002583,new,,2026-10-23,2026-10-23
-redbus,372985,Cerete,CO002553,new,,2026-10-23,2026-10-23
-redbus,372997,Terminal La Ye,CO002555,new,,2026-10-23,2026-10-23
-redbus,373419,MARIQUITA - TOLIMA,CO002526,new,,2026-10-23,2026-10-23
-redbus,374038,Terminal Girardot,CO002626,new,,2026-10-23,2026-10-23
-redbus,375134,TERMINAL NEIVA,CO002423,new,,2026-10-23,2026-10-23
-redbus,375135,TERMINAL BUCARAMANGA,CO002424,new,,2026-10-23,2026-10-23
-redbus,376614,Terminal de Transportes Pitalito,CO002575,new,,2026-10-23,2026-10-23
-redbus,376753,Caucasia,CO002584,new,,2026-10-23,2026-10-23
-redbus,377132,PIEDECUESTA,CO002567,new,,2026-10-23,2026-10-23
-redbus,377139,Terminal de La Loma,CO002539,new,,2026-10-23,2026-10-23
-redbus,377160,Terminal Cuatrovientos,CO002598,new,,2026-10-23,2026-10-23
-redbus,377490,BUGA PASAJES,CO002589,new,,2026-10-23,2026-10-23
-redbus,377598,OLIVAL,CO002596,new,,2026-10-23,2026-10-23
-redbus,377938,PIEDECUESTA-SANTANDER,CO002542,new,,2026-10-23,2026-10-23
-redbus,377942,SAN JUAN DEL CESAR - GUAJIRA,CO002545,new,,2026-10-23,2026-10-23
-redbus,377944,RIONEGRO-SANTANDER,CO002537,new,,2026-10-23,2026-10-23
-redbus,377948,EL PASO-CESAR,CO002527,new,,2026-10-23,2026-10-23
-redbus,378010,GUAMAL - MAGDALENA,CO002524,new,,2026-10-23,2026-10-23
-redbus,378022,CICUCO-BOLIVAR,CO002549,new,,2026-10-23,2026-10-23
-redbus,378318,LOMA-CRUCE,CO002550,new,,2026-10-23,2026-10-23
-redbus,378354,ESPINAL TERMINAL,CO002591,new,,2026-10-23,2026-10-23
-redbus,378667,Variante Romelia,CO002413,new,,2026-10-23,2026-10-23
-redbus,379249,LOMA DEL BALSAMO-CESAR,CO002540,new,,2026-10-23,2026-10-23
-redbus,382304,BELEN DE BAJIRA,CO002502,new,,2026-10-23,2026-10-23
-redbus,391317,URRAO,CO002514,new,,2026-10-23,2026-10-23
-redbus,405879,SOTAQUIRA,CO002622,new,,2026-10-23,2026-10-23
-redbus,421172,GUAMO,CO002592,new,,2026-10-23,2026-10-23
-redbus,440205,Term. VALLEDUPAR,CO002425,new,,2026-10-23,2026-10-23
-redbus,447883,EL VIAJANO - CORDOBA,CO002452,new,,2026-10-23,2026-10-23
-redbus,450486,Terminal de Cienega,CO002430,new,,2026-10-23,2026-10-23
-redbus,450489,Terminal Tierra Negra,CO002431,new,,2026-10-23,2026-10-23
-redbus,450493,Terminal de Ramiriqui,CO002568,new,,2026-10-23,2026-10-23
+redbus,337522,VALLEDUPAR,CO002422,new,,2026-10-23,2026-10-23
+redbus,349770,Barranquilla - Simon Bolivar,CO002414,new,,2026-10-23,2026-10-23
+redbus,352342,OCANA,CO002508,new,,2026-10-23,2026-10-23
+redbus,359971,GARZON,CO002597,new,,2026-10-23,2026-10-23
+redbus,365932,EL BANCO,CO002599,new,,2026-10-23,2026-10-23
+redbus,366030,GIGANTE,CO002568,new,,2026-10-23,2026-10-23
+redbus,366034,FLORENCIA,CO002551,new,,2026-10-23,2026-10-23
+redbus,366065,PUERTO UMBRIA,CO002572,new,,2026-10-23,2026-10-23
+redbus,366072,VILLAGARZON,CO002428,new,,2026-10-23,2026-10-23
+redbus,366678,ALTAMIRA,CO002552,new,,2026-10-23,2026-10-23
+redbus,366828,SAN MIGUEL,CO002427,new,,2026-10-23,2026-10-23
+redbus,370059,Terminal de Garzan,CO002549,new,,2026-10-23,2026-10-23
+redbus,370394,"ARMENIA, QUI",CO002418,new,,2026-10-23,2026-10-23
+redbus,370555,"PUERTO BOYACA, BOY",CO002542,new,,2026-10-23,2026-10-23
+redbus,370606,"LA DORADA, CAL",CO002461,new,,2026-10-23,2026-10-23
+redbus,371377,EL REPOSO,CO002501,new,,2026-10-23,2026-10-23
+redbus,371919,"CUBARRAL, MET",CO002429,new,,2026-10-23,2026-10-23
+redbus,371962,"PUERTO LOPEZ, MET",CO002425,new,,2026-10-23,2026-10-23
+redbus,372216,Terminal el Castillo,CO002573,new,,2026-10-23,2026-10-23
+redbus,372969,Terminal Sampues,CO001808,exact,1.0,2026-10-23,2026-10-23
+redbus,372972,Variante San Onofre,CO002558,new,,2026-10-23,2026-10-23
+redbus,372985,Cerete,CO002534,new,,2026-10-23,2026-10-23
+redbus,372997,Terminal La Ye,CO001991,exact,1.0,2026-10-23,2026-10-23
+redbus,373419,MARIQUITA - TOLIMA,CO002509,new,,2026-10-23,2026-10-23
+redbus,374038,Terminal Girardot,CO002184,exact,1.0,2026-10-23,2026-10-23
+redbus,375134,TERMINAL NEIVA,CO002097,exact,1.0,2026-10-23,2026-10-23
+redbus,375135,TERMINAL BUCARAMANGA,CO001806,exact,1.0,2026-10-23,2026-10-23
+redbus,376614,Terminal de Transportes Pitalito,CO002387,exact,1.0,2026-10-23,2026-10-23
+redbus,376753,Caucasia,CO002559,new,,2026-10-23,2026-10-23
+redbus,377132,PIEDECUESTA,CO002543,new,,2026-10-23,2026-10-23
+redbus,377139,Terminal de La Loma,CO002520,new,,2026-10-23,2026-10-23
+redbus,377160,Terminal Cuatrovientos,CO002567,new,,2026-10-23,2026-10-23
+redbus,377490,BUGA PASAJES,CO002562,new,,2026-10-23,2026-10-23
+redbus,377598,OLIVAL,CO002565,new,,2026-10-23,2026-10-23
+redbus,377938,PIEDECUESTA-SANTANDER,CO002523,new,,2026-10-23,2026-10-23
+redbus,377942,SAN JUAN DEL CESAR - GUAJIRA,CO002526,new,,2026-10-23,2026-10-23
+redbus,377944,RIONEGRO-SANTANDER,CO002518,new,,2026-10-23,2026-10-23
+redbus,377948,EL PASO-CESAR,CO002510,new,,2026-10-23,2026-10-23
+redbus,378010,GUAMAL - MAGDALENA,CO002507,new,,2026-10-23,2026-10-23
+redbus,378022,CICUCO-BOLIVAR,CO002530,new,,2026-10-23,2026-10-23
+redbus,378318,LOMA-CRUCE,CO002531,new,,2026-10-23,2026-10-23
+redbus,378354,ESPINAL TERMINAL,CO002348,exact,1.0,2026-10-23,2026-10-23
+redbus,378667,Variante Romelia,CO002412,new,,2026-10-23,2026-10-23
+redbus,379249,LOMA DEL BALSAMO-CESAR,CO002521,new,,2026-10-23,2026-10-23
+redbus,382304,BELEN DE BAJIRA,CO002492,new,,2026-10-23,2026-10-23
+redbus,391317,URRAO,CO002504,new,,2026-10-23,2026-10-23
+redbus,405879,SOTAQUIRA,CO002591,new,,2026-10-23,2026-10-23
+redbus,421172,GUAMO,CO002563,new,,2026-10-23,2026-10-23
+redbus,440205,Term. VALLEDUPAR,CO002421,new,,2026-10-23,2026-10-23
+redbus,447883,EL VIAJANO - CORDOBA,CO002443,new,,2026-10-23,2026-10-23
+redbus,450486,Terminal de Cienega,CO002426,new,,2026-10-23,2026-10-23
+redbus,450489,Terminal Tierra Negra,CO002114,exact,1.0,2026-10-23,2026-10-23
+redbus,450493,Terminal de Ramiriqui,CO002544,new,,2026-10-23,2026-10-23
 redbus,450496,Terminal de Siachoque,CO002328,exact,1.0,2026-10-23,2026-10-23
+teletiquete,AGUACHICA,AGUACHICA,CO001406,legacy,,,
+teletiquete,AGUAZUL,AGUAZUL,CO001390,legacy,,,
+teletiquete,ARATOCA,ARATOCA,CO001516,legacy,,,
+teletiquete,BARBACOAS,BARBACOAS,CO001599,legacy,,,
+teletiquete,BARBOSA,BARBOSA,CO001573,legacy,,,
+teletiquete,BARICHARA,BARICHARA,CO000352,legacy,,,
+teletiquete,BARRANCABERMEJA,BARRANCABERMEJA,CO001582,legacy,,,
+teletiquete,BARRANQUILLA,BARRANQUILLA,CO001578,legacy,,,
+teletiquete,BETULIA,BETULIA,CO001751,legacy,,,
+teletiquete,BOGOTA,BOGOTA,CO002033,legacy,,,
+teletiquete,BOGOTA (MINIMO DESPACHO - 2 SILLAS) ,BOGOTA (MINIMO DESPACHO - 2 SILLAS) ,CO002033,legacy,,,
+teletiquete,BOGOTA D.C.,BOGOTA D.C.,CO002033,legacy,,,
+teletiquete,BUCARAMANGA,BUCARAMANGA,CO001806,legacy,,,
+teletiquete,CALI,CALI,CO001591,legacy,,,
+teletiquete,CARTAGENA,CARTAGENA,CO001796,legacy,,,
+teletiquete,CIENAGA,CIENAGA,CO001844,legacy,,,
+teletiquete,CIMITARRA,CIMITARRA,CO001845,legacy,,,
+teletiquete,CUCUTA,CUCUTA,CO001976,legacy,,,
+teletiquete,DUITAMA,DUITAMA,CO002304,legacy,,,
+teletiquete,EL BANCO,EL BANCO,CO001646,legacy,,,
+teletiquete,EL CARMEN DE CHUCURI,EL CARMEN DE CHUCURI,CO001684,legacy,,,
+teletiquete,FUNDACION,FUNDACION,CO001828,legacy,,,
+teletiquete,GAMARRA,GAMARRA,CO001831,legacy,,,
+teletiquete,GAMBITA,GAMBITA,CO001576,legacy,,,
+teletiquete,GIRON,GIRON,CO001016,legacy,,,
+teletiquete,GUADALUPE,GUADALUPE,CO001707,legacy,,,
+teletiquete,IPIALES,IPIALES,CO001839,legacy,,,
+teletiquete,JERICO,JERICO,CO001336,legacy,,,
+teletiquete,LA CRUZ,LA CRUZ,CO002605,legacy,,,
+teletiquete,LA DORADA,LA DORADA,CO001638,legacy,,,
+teletiquete,LA HORMIGA,LA HORMIGA,CO001986,legacy,,,
+teletiquete,LA MATA,LA MATA,CO001642,legacy,,,
+teletiquete,LA UNION,LA UNION,CO001961,legacy,,,
+teletiquete,LANDAZURI,LANDAZURI,CO001574,legacy,,,
+teletiquete,MALAGA,MALAGA,CO001575,legacy,,,
+teletiquete,MANIZALES,MANIZALES,CO001587,legacy,,,
+teletiquete,MANIZALES (MINIMO DESPACHO - 2 SILLAS) ,MANIZALES (MINIMO DESPACHO - 2 SILLAS) ,CO001587,legacy,,,
+teletiquete,MEDELLIN,MEDELLIN,CO001432,legacy,,,
+teletiquete,MEDELLIN (MINIMO DESPACHO - 2 SILLAS) ,MEDELLIN (MINIMO DESPACHO - 2 SILLAS) ,CO001432,legacy,,,
+teletiquete,MOCOA,MOCOA,CO002307,legacy,,,
+teletiquete,MORRISON,MORRISON,CO002074,legacy,,,
+teletiquete,NEIVA,NEIVA,CO002097,legacy,,,
+teletiquete,OCAÑA,OCAÑA,CO001983,legacy,,,
+teletiquete,OIBA,OIBA,CO001819,legacy,,,
+teletiquete,OLIVAL,OLIVAL,CO001904,legacy,,,
+teletiquete,ONZAGA,ONZAGA,CO000939,legacy,,,
+teletiquete,ORITO,ORITO,CO002617,legacy,,,
+teletiquete,PAIPA,PAIPA,CO001787,legacy,,,
+teletiquete,PAMPLONA,PAMPLONA,CO001637,legacy,,,
+teletiquete,PASTO,PASTO,CO001571,legacy,,,
+teletiquete,PEREIRA,PEREIRA,CO002098,legacy,,,
+teletiquete,PITALITO,PITALITO,CO002387,legacy,,,
+teletiquete,PUEBLORRICO,PUEBLORRICO,CO001321,legacy,,,
+teletiquete,PUERTO ASIS,PUERTO ASIS,CO002002,legacy,,,
+teletiquete,PUERTO BERRIO,PUERTO BERRIO,CO001505,legacy,,,
+teletiquete,PUERTO PARRA,PUERTO PARRA,CO001634,legacy,,,
+teletiquete,PUERTO WILCHES,PUERTO WILCHES,CO001969,legacy,,,
+teletiquete,SABANA DE TORRES,SABANA DE TORRES,CO001697,legacy,,,
+teletiquete,SAN ALBERTO,SAN ALBERTO,CO001504,legacy,,,
+teletiquete,SAN GIL,SAN GIL,CO001693,legacy,,,
+teletiquete,SAN MARTIN C,SAN MARTIN C,CO001630,legacy,,,
+teletiquete,SAN MIGUEL,SAN MIGUEL,CO001964,legacy,,,
+teletiquete,SAN PABLO,SAN PABLO,CO001632,legacy,,,
+teletiquete,SAN VICENTE DE CHUCURI,SAN VICENTE DE CHUCURI,CO001698,legacy,,,
+teletiquete,SANTANA,SANTANA,CO001809,legacy,,,
+teletiquete,SOCORRO,SOCORRO,CO001811,legacy,,,
+teletiquete,SOGAMOSO,SOGAMOSO,CO002237,legacy,,,
+teletiquete,TARSO,TARSO,CO001327,legacy,,,
+teletiquete,TUMACO,TUMACO,CO001767,legacy,,,
+teletiquete,TUNJA,TUNJA,CO002297,legacy,,,
+teletiquete,VADOREAL,VADOREAL,CO001629,legacy,,,
+teletiquete,VELEZ,VELEZ,CO001790,legacy,,,
+teletiquete,YARIMA S,YARIMA S,CO001791,legacy,,,
+teletiquete,YOPAL,YOPAL,CO001788,legacy,,,
+teletiquete,ZAPATOCA,ZAPATOCA,CO001784,legacy,,,

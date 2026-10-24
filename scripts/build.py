@@ -20,7 +20,7 @@ SCHEMA = """
 CREATE TABLE stops (
     stop_id TEXT PRIMARY KEY, name TEXT NOT NULL, kind TEXT NOT NULL, parent_id TEXT,
     department TEXT, municipality TEXT, lat REAL, lon REAL, coord_source TEXT,
-    verified INTEGER, notes TEXT);
+    verified INTEGER, url TEXT, notes TEXT);
 CREATE TABLE stop_sources (
     source TEXT, source_stop_id TEXT, source_name TEXT, stop_id TEXT REFERENCES stops,
     method TEXT, confidence REAL, first_seen TEXT, last_seen TEXT,
@@ -86,7 +86,7 @@ def main() -> None:
         json.dump(gj, f, ensure_ascii=False)
 
     stats = {"stops": len(stops), "with_coord": len(features),
-             "by_kind": {k: sum(1 for s in stops if s["kind"] == k) for k in ("city", "terminal", "stop", "office")},
+             "by_kind": {k: sum(1 for s in stops if s["kind"] == k) for k in ("city", "terminal", "stop", "office", "airport")},
              "sources": sorted({r["source"] for r in sources})}
     with open(os.path.join(ROOT, "site", "map.html"), encoding="utf-8") as f:
         html = f.read()

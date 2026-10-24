@@ -9,7 +9,7 @@ krijgt zo meteen de coördinaten.
 
 | Bestand | Inhoud |
 |---|---|
-| `stops.csv` | `stop_id` (eigen, vast: `CO000001`), `name`, `kind` (`city`, `terminal`, `stop`, `office`), `parent_id` (de city), `department`, `municipality`, `lat`, `lon`, `coord_source` (`manual`, `osm`, `redbus`, `legacy`), `verified` (0/1), `notes` |
+| `stops.csv` | `stop_id` (eigen, vast: `CO000001`), `name`, `kind` (`city`, `terminal`, `stop`, `office`, `airport`), `parent_id` (de city), `department`, `municipality`, `lat`, `lon`, `coord_source` (`manual`, `osm`, `redbus`, `legacy`), `verified` (0/1), `url`, `notes` |
 | `stop_sources.csv` | koppeling per bron: `source`, `source_stop_id`, `source_name`, `stop_id`, `method` (`exact`, `fuzzy`, `manual`, `import`, `new`), `confidence`, `first_seen`, `last_seen` |
 | `aliases.csv` | andere namen voor een stop (helpt bij het koppelen van nieuwe bronnen) |
 
@@ -27,6 +27,14 @@ Regels:
     python scripts/validate.py                    # controles (ID's, parents, coördinaten in Colombia, ...)
     python scripts/build.py                       # dist/stops.sqlite, dist/stops.geojson, dist/map.html
     python scripts/import_redbus.py redbus.db     # nieuwe redbus-locaties opnemen (herhaalbaar)
+    python scripts/import_legacy.py Stops.db      # oude stopdatabase (PowerShell-project), eenmalig
+
+Bronnen in `stop_sources`: `redbus` (station-ID), `legacy` (stop_id uit de oude
+database), `pinbus` en `teletiquete` (plaatsnaam zoals die bron hem gebruikt, uit de oude
+koppeltabel).
+
+Redbus heeft voor één terminal vaak meerdere records ('Terminal de Duitama', 'Terminal de
+Transporte Duitama'); die worden bij het importeren één stop.
 
 ## Publicatie
 

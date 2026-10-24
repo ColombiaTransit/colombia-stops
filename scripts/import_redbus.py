@@ -16,7 +16,7 @@ import argparse
 import re
 import sqlite3
 
-from stopslib import next_id, norm, read, write
+from stopslib import next_id, norm, read, terminal_key, write
 
 SOURCE = "redbus"
 OFFICE_WORDS = ("agencia", "oficina", "taquilla", "punto de venta")
@@ -70,6 +70,10 @@ def main() -> None:
     # index op (genormaliseerde naam, departement) voor cities, (naam, parent) voor stops
     city_index = {(norm(s["name"]), s["department"]): s["stop_id"] for s in stops if s["kind"] == "city"}
     stop_index = {(norm(s["name"]), s["parent_id"]): s["stop_id"] for s in stops if s["kind"] != "city"}
+    # Redbus heeft vaak meerdere records voor dezelfde terminal ('Terminal de Duitama',
+    # 'Terminal de Transporte Duitama'): die worden één stop.
+    term_index = {(terminal_key(s["name"], by_id.get(s["parent_id"], {}).get("name", "")), s["parent_id"]): s["stop_id"]
+                  for s in stops if s["kind"] == "terminal" and s["parent_id"]}
 
     cities = [r for r in rows if r["location_type"] == "CITY"]
     others = [r for r in rows if r["location_type"] != "CITY"]
@@ -93,22 +97,25 @@ def main() -> None:
                 stats["cities_linked"] += 1
                 continue
             stop = {"stop_id": new_id(), "name": name, "kind": "city", "parent_id": "", "department": dept,
-                    "municipality": name, "lat": "", "lon": "", "coord_source": "", "verified": "0", "notes": ""}
+                    "municipality": name, "lat": "", "lon": "", "coord_source": "", "verified": "0", "url": "", "notes": ""}
             city_index[key] = stop["stop_id"]
             stats["cities_new"] += 1
         else:
             parent_map = mapping.get(rb["city_id"] or "")
             parent = parent_map["stop_id"] if parent_map else ""
             key = (norm(name), parent)
-            if key in stop_index:
-                link(rb, stop_index[key], "exact", name)
+            pstop = by_id.get(parent, {})
+            tkey = (terminal_key(name, pstop.get("name", "")), parent) if stop_kind(name) == "terminal" and parent else None
+            if key in stop_index or (tkey and tkey in term_index):
+                link(rb, stop_index.get(key) or term_index[tkey], "exact", name)
                 stats["stops_linked"] += 1
                 continue
-            pstop = by_id.get(parent, {})
             stop = {"stop_id": new_id(), "name": name, "kind": stop_kind(name), "parent_id": parent,
                     "department": dept or pstop.get("department", ""), "municipality": pstop.get("name", ""),
-                    "lat": "", "lon": "", "coord_source": "", "verified": "0", "notes": ""}
+                    "lat": "", "lon": "", "coord_source": "", "verified": "0", "url": "", "notes": ""}
             stop_index[key] = stop["stop_id"]
+            if tkey:
+                term_index[tkey] = stop["stop_id"]
             stats["stops_new"] += 1
         stops.append(stop)
         by_id[stop["stop_id"]] = stop
