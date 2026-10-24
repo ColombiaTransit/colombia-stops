@@ -1,0 +1,51 @@
+name: OSM-kandidaten
+
+# Haalt plaatsen en busstations uit OpenStreetMap, vult ontbrekende coördinaten aan en zet
+# het resultaat op de branch 'osm-matches' (niet direct op main), om eerst na te kijken.
+# De ruwe OSM-data en het rapport komen in de release 'osm'.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: OSM ophalen (Overpass)
+        run: python scripts/fetch_osm.py
+      - name: Koppelen
+        id: match
+        run: |
+          stats=$(python scripts/match_osm.py)
+          echo "$stats"
+          {
+            echo "### OSM-koppeling"
+            echo '```'
+            echo "$stats"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Controleren en bouwen
+        run: |
+          python scripts/validate.py
+          python scripts/build.py
+      - name: Ruwe data en rapport in release 'osm'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view osm >/dev/null 2>&1 || gh release create osm --title "OSM-kandidaten" --notes "Ruwe OSM-data en koppelrapport" --latest=false
+          gh release upload osm dist/osm.json dist/osm_report.csv dist/map.html --clobber
+      - name: Branch osm-matches bijwerken
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B osm-matches
+          git add data/
+          git commit -m "OSM-coördinaten (automatisch, nog na te kijken)" || echo "geen wijzigingen"
+          git push -f origin osm-matches

@@ -36,6 +36,20 @@ koppeltabel).
 Redbus heeft voor één terminal vaak meerdere records ('Terminal de Duitama', 'Terminal de
 Transporte Duitama'); die worden bij het importeren één stop.
 
+## Coördinaten uit OpenStreetMap
+
+De workflow *OSM-kandidaten* (handmatig starten) haalt via Overpass alle plaatsen en
+busstations per departement op (`fetch_osm.py`) en vult ontbrekende coördinaten aan
+(`match_osm.py`):
+1. steden: OSM-plaats met dezelfde naam in hetzelfde departement;
+2. terminals: OSM-busstation binnen 15 km van de stad met passende naam (of het enige
+   binnen 3 km als de stad één terminal heeft);
+3. haltes: OSM-plaats met dezelfde naam (in het departement, of uniek in Colombia).
+
+Bestaande coördinaten worden nooit overschreven. Het resultaat komt op de branch
+`osm-matches`; `osm_report.csv` (in de release `osm`) toont per toewijzing de afstand tot
+de stad. Na controle samenvoegen in `main`.
+
 ## Publicatie
 
 Bij elke push naar `main` bouwt de workflow *Publiceren* de bestanden en zet ze in de
