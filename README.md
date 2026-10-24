@@ -1,0 +1,56 @@
+# colombia-stops
+
+Herbruikbare database van bushaltes en terminals in Colombia, met coördinaten en een
+koppeling naar de ID's van verschillende bronnen (scrapers). Eerste bron: redbus.co
+(repo `gtfs-redbus`). Elke nieuwe scraper koppelt zijn eigen ID's aan dezelfde stops en
+krijgt zo meteen de coördinaten.
+
+## Data (`data/`, de bron van waarheid)
+
+| Bestand | Inhoud |
+|---|---|
+| `stops.csv` | `stop_id` (eigen, vast: `CO000001`), `name`, `kind` (`city`, `terminal`, `stop`, `office`), `parent_id` (de city), `department`, `municipality`, `lat`, `lon`, `coord_source` (`manual`, `osm`, `redbus`, `legacy`), `verified` (0/1), `notes` |
+| `stop_sources.csv` | koppeling per bron: `source`, `source_stop_id`, `source_name`, `stop_id`, `method` (`exact`, `fuzzy`, `manual`, `import`, `new`), `confidence`, `first_seen`, `last_seen` |
+| `aliases.csv` | andere namen voor een stop (helpt bij het koppelen van nieuwe bronnen) |
+
+Een `city` is een plaats om stops onder te groeperen, geen echte halte. Steden en stops
+zonder coördinaat mogen; ze worden later aangevuld.
+
+Regels:
+- `stop_id` verandert nooit. Twee stops samenvoegen = de koppelingen van de ene naar de
+  andere zetten en de overbodige stop verwijderen.
+- De CSV's worden gesorteerd weggeschreven, zodat een wijziging een kleine diff is.
+- Wijzigingen bij voorkeur via een pull request; de workflow *Controleren* draait dan.
+
+## Scripts
+
+    python scripts/validate.py                    # controles (ID's, parents, coördinaten in Colombia, ...)
+    python scripts/build.py                       # dist/stops.sqlite, dist/stops.geojson, dist/map.html
+    python scripts/import_redbus.py redbus.db     # nieuwe redbus-locaties opnemen (herhaalbaar)
+
+## Publicatie
+
+Bij elke push naar `main` bouwt de workflow *Publiceren* de bestanden en zet ze in de
+release `latest`:
+- `stops.sqlite`: tabellen `stops`, `stop_sources`, `aliases` en view `v_source_stops`
+  (bron + bron-ID -> stop met coördinaat, of die van de stad als de stop er geen heeft);
+- `stops.geojson`: alle stops met coördinaat;
+- `map.html`: kaart (Leaflet + OpenStreetMap). Downloaden en in de browser openen.
+
+## Gebruik vanuit een scraper
+
+    gh release download latest -R mvanlaar/colombia-stops -p stops.sqlite -D data/
+
+```sql
+SELECT stop_id, name, lat, lon, coord_source
+FROM v_source_stops WHERE source = 'redbus' AND source_stop_id = '304867';
+```
+
+Omdat de repo privé is, heeft een workflow in een andere repo een token met leesrechten
+op deze repo nodig (fine-grained PAT met *Contents: read*), als secret.
+
+## Licentie van coördinaten
+
+Coördinaten uit OpenStreetMap vallen onder de ODbL (© OpenStreetMap-bijdragers). Wordt
+deze database gedeeld, dan moet dat onder dezelfde licentie, met bronvermelding. Daarom
+houdt `coord_source` per stop de herkomst bij.

@@ -1,0 +1,2683 @@
+source,source_stop_id,source_name,stop_id,method,confidence,first_seen,last_seen
+redbus,15612,Terminal De Transporte Buenavista,CO002489,new,,2026-10-23,2026-10-23
+redbus,194904,Puerto Lleras,CO000936,new,,2026-10-23,2026-10-23
+redbus,194905,Puerto Lopez,CO001205,new,,2026-10-23,2026-10-23
+redbus,194911,Cubarral,CO000845,new,,2026-10-23,2026-10-23
+redbus,194914,Acacias,CO000007,new,,2026-10-23,2026-10-23
+redbus,194924,Lorica,CO000906,new,,2026-10-23,2026-10-23
+redbus,195102,Arboletes,CO000155,new,,2026-10-23,2026-10-23
+redbus,195115,El Boton,CO000232,new,,2026-10-23,2026-10-23
+redbus,195138,Abriaqui,CO000008,new,,2026-10-23,2026-10-23
+redbus,195139,Anza,CO000020,new,,2026-10-23,2026-10-23
+redbus,195140,Apartado,CO000156,new,,2026-10-23,2026-10-23
+redbus,195143,Barbosa,CO000157,new,,2026-10-23,2026-10-23
+redbus,195144,Bello,CO000158,new,,2026-10-23,2026-10-23
+redbus,195145,Betania,CO000159,new,,2026-10-23,2026-10-23
+redbus,195146,Buritica,CO000160,new,,2026-10-23,2026-10-23
+redbus,195147,Cañasgordas,CO000161,new,,2026-10-23,2026-10-23
+redbus,195148,Caramanta,CO000141,new,,2026-10-23,2026-10-23
+redbus,195149,Carepa,CO000142,new,,2026-10-23,2026-10-23
+redbus,195150,Caucasia,CO000143,new,,2026-10-23,2026-10-23
+redbus,195151,Cestillal,CO000144,new,,2026-10-23,2026-10-23
+redbus,195152,Chigorodo,CO000145,new,,2026-10-23,2026-10-23
+redbus,195153,Ciudad Bolivar,CO000230,new,,2026-10-23,2026-10-23
+redbus,195154,Currulao,CO000146,new,,2026-10-23,2026-10-23
+redbus,195155,Dabeiba,CO000147,new,,2026-10-23,2026-10-23
+redbus,195156,Frontino,CO000148,new,,2026-10-23,2026-10-23
+redbus,195157,Giraldo,CO000149,new,,2026-10-23,2026-10-23
+redbus,195158,Jardin,CO000150,new,,2026-10-23,2026-10-23
+redbus,195159,La Pintada,CO000231,new,,2026-10-23,2026-10-23
+redbus,195160,Medellin,CO000151,new,,2026-10-23,2026-10-23
+redbus,195161,Mutata,CO000152,new,,2026-10-23,2026-10-23
+redbus,195162,Necocli,CO000153,new,,2026-10-23,2026-10-23
+redbus,195163,Nutibara,CO000154,new,,2026-10-23,2026-10-23
+redbus,195164,Peque,CO000133,new,,2026-10-23,2026-10-23
+redbus,195165,Puerto Berrio,CO000226,new,,2026-10-23,2026-10-23
+redbus,195166,Salgar,CO000134,new,,2026-10-23,2026-10-23
+redbus,195167,San Jeronimo,CO000227,new,,2026-10-23,2026-10-23
+redbus,195168,San Pascual,CO000228,new,,2026-10-23,2026-10-23
+redbus,195169,Santa Fe de Antioquia,CO000022,new,,2026-10-23,2026-10-23
+redbus,195170,Santa Teresa,CO000229,new,,2026-10-23,2026-10-23
+redbus,195171,Sopetran,CO000135,new,,2026-10-23,2026-10-23
+redbus,195172,Tabacal,CO000136,new,,2026-10-23,2026-10-23
+redbus,195173,Turbo,CO000137,new,,2026-10-23,2026-10-23
+redbus,195174,Uramita,CO000138,new,,2026-10-23,2026-10-23
+redbus,195175,Urrao,CO000139,new,,2026-10-23,2026-10-23
+redbus,195176,Valparaiso,CO000140,new,,2026-10-23,2026-10-23
+redbus,195177,Arauca,CO000261,new,,2026-10-23,2026-10-23
+redbus,195178,Saravena,CO000299,new,,2026-10-23,2026-10-23
+redbus,195179,Barranquilla,CO000300,new,,2026-10-23,2026-10-23
+redbus,195180,Soledad,CO000301,new,,2026-10-23,2026-10-23
+redbus,195181,Cartagena,CO000518,new,,2026-10-23,2026-10-23
+redbus,195182,Magangue,CO000519,new,,2026-10-23,2026-10-23
+redbus,195183,Puerto Boyaca,CO000391,new,,2026-10-23,2026-10-23
+redbus,195184,Tunja,CO000520,new,,2026-10-23,2026-10-23
+redbus,195185,Villa De Leyva,CO000588,new,,2026-10-23,2026-10-23
+redbus,195186,Duitama,CO000521,new,,2026-10-23,2026-10-23
+redbus,195187,La Dorada,CO000798,new,,2026-10-23,2026-10-23
+redbus,195188,Manizales,CO000770,new,,2026-10-23,2026-10-23
+redbus,195189,Manzanares,CO000771,new,,2026-10-23,2026-10-23
+redbus,195190,Pensilvania,CO000772,new,,2026-10-23,2026-10-23
+redbus,195193,Chinchina,CO000617,new,,2026-10-23,2026-10-23
+redbus,195194,Florencia,CO000332,new,,2026-10-23,2026-10-23
+redbus,195195,Popayan,CO000773,new,,2026-10-23,2026-10-23
+redbus,195196,Quibdo,CO000618,new,,2026-10-23,2026-10-23
+redbus,195197,Istmina,CO000619,new,,2026-10-23,2026-10-23
+redbus,195198,Tado,CO000607,new,,2026-10-23,2026-10-23
+redbus,195199,Condoto,CO000608,new,,2026-10-23,2026-10-23
+redbus,195200,Monteria,CO000887,new,,2026-10-23,2026-10-23
+redbus,195201,Bogota,CO000574,new,,2026-10-23,2026-10-23
+redbus,195202,Girardot,CO000888,new,,2026-10-23,2026-10-23
+redbus,195203,Villeta,CO000889,new,,2026-10-23,2026-10-23
+redbus,195204,Riohacha,CO001080,new,,2026-10-23,2026-10-23
+redbus,195205,Maicao,CO001081,new,,2026-10-23,2026-10-23
+redbus,195206,San Jose del Guaviare,CO000989,new,,2026-10-23,2026-10-23
+redbus,195207,Neiva,CO001082,new,,2026-10-23,2026-10-23
+redbus,195208,Algeciras,CO000105,new,,2026-10-23,2026-10-23
+redbus,195209,Garzon,CO001083,new,,2026-10-23,2026-10-23
+redbus,195210,La Argenina,CO000308,new,,2026-10-23,2026-10-23
+redbus,195211,La Plata,CO000994,new,,2026-10-23,2026-10-23
+redbus,195212,Pitalito,CO001084,new,,2026-10-23,2026-10-23
+redbus,195213,San Agustin,CO000209,new,,2026-10-23,2026-10-23
+redbus,195214,El Banco,CO000360,new,,2026-10-23,2026-10-23
+redbus,195215,Santa Marta,CO001208,exact,1.0,2026-10-23,2026-10-23
+redbus,195216,Guamal,CO001094,new,,2026-10-23,2026-10-23
+redbus,195217,Plato,CO000993,new,,2026-10-23,2026-10-23
+redbus,195218,Villavicencio,CO001145,new,,2026-10-23,2026-10-23
+redbus,195219,Granada,CO000998,new,,2026-10-23,2026-10-23
+redbus,195220,Guamal,CO001095,new,,2026-10-23,2026-10-23
+redbus,195221,Pasto,CO001266,new,,2026-10-23,2026-10-23
+redbus,195222,Tumaco,CO001229,new,,2026-10-23,2026-10-23
+redbus,195223,Ipiales,CO000691,new,,2026-10-23,2026-10-23
+redbus,195225,Ocaña,CO000961,new,,2026-10-23,2026-10-23
+redbus,195226,Pamplona,CO000962,new,,2026-10-23,2026-10-23
+redbus,195227,Tibu,CO000963,new,,2026-10-23,2026-10-23
+redbus,195228,Mocoa,CO001192,new,,2026-10-23,2026-10-23
+redbus,195229,Puerto Asis,CO000313,new,,2026-10-23,2026-10-23
+redbus,195230,Armenia,CO000298,new,,2026-10-23,2026-10-23
+redbus,195231,Salento,CO001231,new,,2026-10-23,2026-10-23
+redbus,195232,Pereira,CO001146,new,,2026-10-23,2026-10-23
+redbus,195233,Barbosa,CO000353,new,,2026-10-23,2026-10-23
+redbus,195235,Barrancabermeja,CO000354,new,,2026-10-23,2026-10-23
+redbus,195236,Bucaramanga,CO000517,new,,2026-10-23,2026-10-23
+redbus,195237,Cimitarra,CO000828,new,,2026-10-23,2026-10-23
+redbus,195238,Floridablanca,CO000635,new,,2026-10-23,2026-10-23
+redbus,195239,La Llanada,CO000935,new,,2026-10-23,2026-10-23
+redbus,195240,Sabana de Torres,CO000987,new,,2026-10-23,2026-10-23
+redbus,195241,San Gil,CO001020,new,,2026-10-23,2026-10-23
+redbus,195242,Socorro,CO001194,new,,2026-10-23,2026-10-23
+redbus,195243,Sincelejo,CO001147,new,,2026-10-23,2026-10-23
+redbus,195244,Tolu,CO001163,exact,1.0,2026-10-23,2026-10-23
+redbus,195245,Coveñas,CO000905,new,,2026-10-23,2026-10-23
+redbus,195246,Fresno,CO000941,new,,2026-10-23,2026-10-23
+redbus,195247,Honda,CO001029,new,,2026-10-23,2026-10-23
+redbus,195248,Ibague,CO000514,new,,2026-10-23,2026-10-23
+redbus,195249,Mariquita,CO001193,new,,2026-10-23,2026-10-23
+redbus,195250,Buga,CO000515,new,,2026-10-23,2026-10-23
+redbus,195251,Cali,CO000787,new,,2026-10-23,2026-10-23
+redbus,195252,Palmira,CO001272,new,,2026-10-23,2026-10-23
+redbus,195253,Tulua,CO001230,new,,2026-10-23,2026-10-23
+redbus,195254,Buenaventura,CO000516,new,,2026-10-23,2026-10-23
+redbus,195447,El Bongo,CO000583,new,,2026-10-23,2026-10-23
+redbus,195452,Valledupar,CO000827,new,,2026-10-23,2026-10-23
+redbus,195453,Aguachica,CO000128,new,,2026-10-23,2026-10-23
+redbus,195488,Andes,CO000019,new,,2026-10-23,2026-10-23
+redbus,195489,Betulia,CO000129,new,,2026-10-23,2026-10-23
+redbus,195490,Bolombolo,CO000130,new,,2026-10-23,2026-10-23
+redbus,195491,Caicedo,CO000131,new,,2026-10-23,2026-10-23
+redbus,195492,Camiloce,CO000132,new,,2026-10-23,2026-10-23
+redbus,195493,Casanova,CO000118,new,,2026-10-23,2026-10-23
+redbus,195494,Cativo,CO000119,new,,2026-10-23,2026-10-23
+redbus,195495,Baranoa,CO000296,new,,2026-10-23,2026-10-23
+redbus,195496,Cisneros,CO000120,new,,2026-10-23,2026-10-23
+redbus,195497,Campo De La Cruz,CO000319,new,,2026-10-23,2026-10-23
+redbus,195498,Cocorna,CO000121,new,,2026-10-23,2026-10-23
+redbus,195499,Santo Tomas,CO000312,new,,2026-10-23,2026-10-23
+redbus,195500,Concordia,CO000122,new,,2026-10-23,2026-10-23
+redbus,195501,Doradal,CO000123,new,,2026-10-23,2026-10-23
+redbus,195502,Suan,CO000297,new,,2026-10-23,2026-10-23
+redbus,195504,Bayunca,CO000339,new,,2026-10-23,2026-10-23
+redbus,195505,El Barroso,CO000219,new,,2026-10-23,2026-10-23
+redbus,195509,El Plan,CO000220,new,,2026-10-23,2026-10-23
+redbus,195510,El Viso,CO000581,new,,2026-10-23,2026-10-23
+redbus,195511,San Jacinto,CO000582,new,,2026-10-23,2026-10-23
+redbus,195512,El Quince,CO000221,new,,2026-10-23,2026-10-23
+redbus,195514,Hispania,CO000124,new,,2026-10-23,2026-10-23
+redbus,195515,Turbaco,CO000512,new,,2026-10-23,2026-10-23
+redbus,195516,La Mansa,CO000222,new,,2026-10-23,2026-10-23
+redbus,195517,Manglar,CO000125,new,,2026-10-23,2026-10-23
+redbus,195518,La Floresta,CO000223,new,,2026-10-23,2026-10-23
+redbus,195520,Bosconia,CO000513,new,,2026-10-23,2026-10-23
+redbus,195521,El Mellito,CO000224,new,,2026-10-23,2026-10-23
+redbus,195523,San Alberto,CO000225,new,,2026-10-23,2026-10-23
+redbus,195524,Pelaya,CO000825,new,,2026-10-23,2026-10-23
+redbus,195525,Mulatos,CO001221,new,,2026-10-23,2026-10-23
+redbus,195526,El Paso,CO000677,new,,2026-10-23,2026-10-23
+redbus,195528,Pailitas,CO000826,new,,2026-10-23,2026-10-23
+redbus,195529,Chiriguana,CO000615,new,,2026-10-23,2026-10-23
+redbus,195530,Peñalisa,CO000126,new,,2026-10-23,2026-10-23
+redbus,195531,Tutunendo,CO000616,new,,2026-10-23,2026-10-23
+redbus,195532,Pinguro,CO000127,new,,2026-10-23,2026-10-23
+redbus,195534,Puerto Valdivia,CO000218,new,,2026-10-23,2026-10-23
+redbus,195535,Ayapel,CO000320,new,,2026-10-23,2026-10-23
+redbus,195536,San José Del Nus,CO000255,new,,2026-10-23,2026-10-23
+redbus,195537,Buenavista,CO000511,new,,2026-10-23,2026-10-23
+redbus,195538,San Juan De Uraba,CO000256,new,,2026-10-23,2026-10-23
+redbus,195539,Cerete,CO000824,new,,2026-10-23,2026-10-23
+redbus,195540,Taraza,CO000115,new,,2026-10-23,2026-10-23
+redbus,195541,Chinu,CO000614,new,,2026-10-23,2026-10-23
+redbus,195542,Cienaga de oro,CO000842,new,,2026-10-23,2026-10-23
+redbus,195543,Valdivia,CO000116,new,,2026-10-23,2026-10-23
+redbus,195544,El Dieciocho,CO000675,new,,2026-10-23,2026-10-23
+redbus,195545,Yarumal,CO000117,new,,2026-10-23,2026-10-23
+redbus,195546,El Viajano,CO000676,new,,2026-10-23,2026-10-23
+redbus,195547,La Apartada,CO000311,new,,2026-10-23,2026-10-23
+redbus,195548,Planeta Rica,CO000925,new,,2026-10-23,2026-10-23
+redbus,195549,Pueblo Nuevo,CO000926,new,,2026-10-23,2026-10-23
+redbus,195550,Sahagun,CO000902,new,,2026-10-23,2026-10-23
+redbus,195551,Albania Cerajon,CO000216,new,,2026-10-23,2026-10-23
+redbus,195552,San Antero,CO000217,new,,2026-10-23,2026-10-23
+redbus,195553,Cienaga,CO000823,new,,2026-10-23,2026-10-23
+redbus,195554,Facatativa,CO000325,new,,2026-10-23,2026-10-23
+redbus,195555,San Bernardo,CO000381,new,,2026-10-23,2026-10-23
+redbus,195556,El Dificil,CO000672,new,,2026-10-23,2026-10-23
+redbus,195557,Guaduas,CO000903,new,,2026-10-23,2026-10-23
+redbus,195558,El once,CO000673,new,,2026-10-23,2026-10-23
+redbus,195559,El Siete,CO000674,new,,2026-10-23,2026-10-23
+redbus,195560,Palomino,CO001093,new,,2026-10-23,2026-10-23
+redbus,195562,Puerto Nuevo,CO001216,new,,2026-10-23,2026-10-23
+redbus,195563,Corozal,CO000904,new,,2026-10-23,2026-10-23
+redbus,195564,Sampues,CO001228,new,,2026-10-23,2026-10-23
+redbus,195565,San Marcos,CO001240,new,,2026-10-23,2026-10-23
+redbus,195566,San Onofre,CO000940,new,,2026-10-23,2026-10-23
+redbus,195567,Santuario,CO001144,new,,2026-10-23,2026-10-23
+redbus,195569,La Ye,CO000924,new,,2026-10-23,2026-10-23
+redbus,195596,La Jagua,CO001111,new,,2026-10-23,2026-10-23
+redbus,195597,Astrea,CO000293,new,,2026-10-23,2026-10-23
+redbus,195782,Arcabuco,CO000294,new,,2026-10-23,2026-10-23
+redbus,195783,Arjona,CO000295,new,,2026-10-23,2026-10-23
+redbus,195785,Berlin,CO000376,new,,2026-10-23,2026-10-23
+redbus,195786,Buritaca,CO000509,new,,2026-10-23,2026-10-23
+redbus,195787,Calarca,CO000767,new,,2026-10-23,2026-10-23
+redbus,195788,Camarones,CO000768,new,,2026-10-23,2026-10-23
+redbus,195789,Carreto,CO000510,new,,2026-10-23,2026-10-23
+redbus,195790,Cartago,CO000769,new,,2026-10-23,2026-10-23
+redbus,195791,Chachagui Aeropuerto Antonio Nariño,CO000014,new,,2026-10-23,2026-10-23
+redbus,195792,Chimichagua,CO000612,new,,2026-10-23,2026-10-23
+redbus,195793,Choconta,CO000613,new,,2026-10-23,2026-10-23
+redbus,195794,Codazzi,CO000822,new,,2026-10-23,2026-10-23
+redbus,195795,Curumani,CO000821,new,,2026-10-23,2026-10-23
+redbus,195796,Dagota,CO000975,new,,2026-10-23,2026-10-23
+redbus,195797,Don Matias,CO000215,new,,2026-10-23,2026-10-23
+redbus,195798,El Bordo,CO000579,new,,2026-10-23,2026-10-23
+redbus,195799,El Burro,CO000580,new,,2026-10-23,2026-10-23
+redbus,195800,El Carmen De Bolivar,CO000393,new,,2026-10-23,2026-10-23
+redbus,195801,El Copey,CO000670,new,,2026-10-23,2026-10-23
+redbus,195802,El Playon,CO000671,new,,2026-10-23,2026-10-23
+redbus,195803,Espinal,CO000710,new,,2026-10-23,2026-10-23
+redbus,195804,Fonseca,CO001028,new,,2026-10-23,2026-10-23
+redbus,195805,Fundacion,CO001091,new,,2026-10-23,2026-10-23
+redbus,195806,Fusagasuga,CO000901,new,,2026-10-23,2026-10-23
+redbus,195807,Guamo,CO001092,new,,2026-10-23,2026-10-23
+redbus,195808,Hato Nuevo,CO001110,new,,2026-10-23,2026-10-23
+redbus,195809,Juan Arias,CO000310,new,,2026-10-23,2026-10-23
+redbus,195810,La Donjuana,CO000983,new,,2026-10-23,2026-10-23
+redbus,195811,Tolu Viejo,CO001152,new,,2026-10-23,2026-10-23
+redbus,195812,Tamalameque,CO001254,new,,2026-10-23,2026-10-23
+redbus,195813,Talaigua,CO000508,new,,2026-10-23,2026-10-23
+redbus,195814,Soacha,CO000900,new,,2026-10-23,2026-10-23
+redbus,195816,Santa Rosa De Osos,CO000254,new,,2026-10-23,2026-10-23
+redbus,195817,San Roque,CO000838,new,,2026-10-23,2026-10-23
+redbus,195818,San Pedro,CO001238,new,,2026-10-23,2026-10-23
+redbus,195819,San Martin,CO000839,new,,2026-10-23,2026-10-23
+redbus,195820,San Martin,CO001259,new,,2026-10-23,2026-10-23
+redbus,195821,San Luis,CO000214,new,,2026-10-23,2026-10-23
+redbus,195822,San Juan Nepomuceno,CO000587,new,,2026-10-23,2026-10-23
+redbus,195823,Sabanalarga,CO000290,new,,2026-10-23,2026-10-23
+redbus,195824,Rionegro,CO001142,new,,2026-10-23,2026-10-23
+redbus,195826,Puerto Araujo,CO000309,new,,2026-10-23,2026-10-23
+redbus,195827,Puerta de Hierro,CO000986,new,,2026-10-23,2026-10-23
+redbus,195828,Ponedera,CO000291,new,,2026-10-23,2026-10-23
+redbus,195829,Paraguachon,CO001087,new,,2026-10-23,2026-10-23
+redbus,195830,Oiba,CO001141,new,,2026-10-23,2026-10-23
+redbus,195832,Montelibano,CO000897,new,,2026-10-23,2026-10-23
+redbus,195833,Mompox,CO000504,new,,2026-10-23,2026-10-23
+redbus,195834,Mingueo,CO001088,new,,2026-10-23,2026-10-23
+redbus,195835,Melgar,CO001190,new,,2026-10-23,2026-10-23
+redbus,195836,Marinilla,CO000111,new,,2026-10-23,2026-10-23
+redbus,195837,Maria la Baja,CO000366,new,,2026-10-23,2026-10-23
+redbus,195838,Mahates,CO000505,new,,2026-10-23,2026-10-23
+redbus,195839,Luruaco,CO000288,new,,2026-10-23,2026-10-23
+redbus,195840,Los Patios,CO000970,new,,2026-10-23,2026-10-23
+redbus,195841,Los Palmitos,CO001204,new,,2026-10-23,2026-10-23
+redbus,195842,La Loma,CO000836,new,,2026-10-23,2026-10-23
+redbus,195843,La Jagua De Ibirico,CO000596,new,,2026-10-23,2026-10-23
+redbus,195844,El Santuario,CO000212,new,,2026-10-23,2026-10-23
+redbus,195845,Vado Real,CO001278,new,,2026-10-23,2026-10-23
+redbus,195846,Capitanejo,CO000766,new,,2026-10-23,2026-10-23
+redbus,195848,Giron,CO001016,new,,2026-10-23,2026-10-23
+redbus,195849,Lebrija,CO001246,new,,2026-10-23,2026-10-23
+redbus,195850,Malaga,CO001255,new,,2026-10-23,2026-10-23
+redbus,195851,Piedecuesta,CO001143,new,,2026-10-23,2026-10-23
+redbus,195852,Puerto Parra,CO001239,new,,2026-10-23,2026-10-23
+redbus,195855,Zapatoca,CO001276,new,,2026-10-23,2026-10-23
+redbus,195856,Guaca,CO001090,new,,2026-10-23,2026-10-23
+redbus,195857,Olival,CO000990,new,,2026-10-23,2026-10-23
+redbus,195859,Charala,CO000611,new,,2026-10-23,2026-10-23
+redbus,195860,Barichara,CO000352,new,,2026-10-23,2026-10-23
+redbus,195861,Payoa,CO001270,new,,2026-10-23,2026-10-23
+redbus,195862,Pangote,CO001271,new,,2026-10-23,2026-10-23
+redbus,195864,La Llana,CO000937,new,,2026-10-23,2026-10-23
+redbus,195866,La Gomez,CO001034,new,,2026-10-23,2026-10-23
+redbus,195867,Marengo,CO001256,new,,2026-10-23,2026-10-23
+redbus,195868,Tierra Buena,CO000578,new,,2026-10-23,2026-10-23
+redbus,195869,La Esperanza,CO000714,new,,2026-10-23,2026-10-23
+redbus,195870,Puerto Wilches,CO001153,new,,2026-10-23,2026-10-23
+redbus,195871,Molagavita,CO001191,new,,2026-10-23,2026-10-23
+redbus,195872,Onzaga,CO000939,new,,2026-10-23,2026-10-23
+redbus,195873,Campo Capote,CO000718,new,,2026-10-23,2026-10-23
+redbus,195882,Aguazul,CO000113,new,,2026-10-23,2026-10-23
+redbus,195883,Albania,CO000114,new,,2026-10-23,2026-10-23
+redbus,195884,Apure,CO000292,new,,2026-10-23,2026-10-23
+redbus,195885,Arauquita,CO000260,new,,2026-10-23,2026-10-23
+redbus,195886,Baru,CO000351,new,,2026-10-23,2026-10-23
+redbus,195887,Becerril,CO000375,new,,2026-10-23,2026-10-23
+redbus,195888,Briceño,CO000382,exact,1.0,2026-10-23,2026-10-23
+redbus,195889,Anapoima,CO000003,exact,1.0,2026-10-23,2026-10-23
+redbus,195891,Cachira,CO000797,new,,2026-10-23,2026-10-23
+redbus,195892,Caicedonia,CO000765,new,,2026-10-23,2026-10-23
+redbus,195893,Campo Dos,CO000774,exact,1.0,2026-10-23,2026-10-23
+redbus,195894,Cantagallo,CO000501,new,,2026-10-23,2026-10-23
+redbus,195895,Chia,CO000609,new,,2026-10-23,2026-10-23
+redbus,195896,Chibolo,CO000610,new,,2026-10-23,2026-10-23
+redbus,195897,Chiquinquira,CO000502,new,,2026-10-23,2026-10-23
+redbus,195898,Colorados,CO000923,new,,2026-10-23,2026-10-23
+redbus,195899,Cuatro Vientos,CO000835,new,,2026-10-23,2026-10-23
+redbus,195900,Cubara,CO000503,new,,2026-10-23,2026-10-23
+redbus,195901,Cuestecita,CO000895,new,,2026-10-23,2026-10-23
+redbus,195902,Distraccion,CO000976,new,,2026-10-23,2026-10-23
+redbus,195903,El Tablazo,CO000669,new,,2026-10-23,2026-10-23
+redbus,195904,Falan,CO000324,new,,2026-10-23,2026-10-23
+redbus,195905,Funza,CO000896,new,,2026-10-23,2026-10-23
+redbus,195906,Gamarra,CO000820,new,,2026-10-23,2026-10-23
+redbus,195907,Gigante,CO001015,new,,2026-10-23,2026-10-23
+redbus,195909,Yopal,CO000763,new,,2026-10-23,2026-10-23
+redbus,195910,Yondo,CO000112,new,,2026-10-23,2026-10-23
+redbus,195911,Villanueva,CO001089,new,,2026-10-23,2026-10-23
+redbus,195912,Tolemaida,CO000898,new,,2026-10-23,2026-10-23
+redbus,195913,Toledo,CO000959,new,,2026-10-23,2026-10-23
+redbus,195914,Tame,CO000289,new,,2026-10-23,2026-10-23
+redbus,195916,Sogamoso,CO000506,new,,2026-10-23,2026-10-23
+redbus,195917,Sibate,CO000899,new,,2026-10-23,2026-10-23
+redbus,195918,Santana,CO000507,new,,2026-10-23,2026-10-23
+redbus,195921,San Vicente del Caguan,CO000338,new,,2026-10-23,2026-10-23
+redbus,195922,San Juan Del Cesar,CO000843,new,,2026-10-23,2026-10-23
+redbus,195923,San Diego,CO000837,new,,2026-10-23,2026-10-23
+redbus,195924,Samore,CO000960,new,,2026-10-23,2026-10-23
+redbus,195925,Salamina,CO000764,new,,2026-10-23,2026-10-23
+redbus,195928,Puerto Triunfo,CO000213,new,,2026-10-23,2026-10-23
+redbus,195929,Puerto Serviez,CO000577,new,,2026-10-23,2026-10-23
+redbus,195930,Puerto Santander,CO000971,new,,2026-10-23,2026-10-23
+redbus,195931,Puerto Salgar,CO000922,new,,2026-10-23,2026-10-23
+redbus,195932,Puerto Rico,CO001151,new,,2026-10-23,2026-10-23
+redbus,195933,Puerto Olaya,CO000995,new,,2026-10-23,2026-10-23
+redbus,195934,Puerto Gaitan,CO001121,new,,2026-10-23,2026-10-23
+redbus,195936,Palestina,CO000762,new,,2026-10-23,2026-10-23
+redbus,195937,Paipa,CO000499,new,,2026-10-23,2026-10-23
+redbus,195938,Nueva Granada,CO001004,new,,2026-10-23,2026-10-23
+redbus,195940,Mosquera,CO000894,new,,2026-10-23,2026-10-23
+redbus,195941,Morrison,CO000819,new,,2026-10-23,2026-10-23
+redbus,195942,Moniquirá,CO000500,new,,2026-10-23,2026-10-23
+redbus,195943,Rio Claro,CO000211,new,,2026-10-23,2026-10-23
+redbus,195944,Desquite,CO000932,new,,2026-10-23,2026-10-23
+redbus,195945,Puerto Negro,CO000576,new,,2026-10-23,2026-10-23
+redbus,195946,Mayapo,CO001086,new,,2026-10-23,2026-10-23
+redbus,195947,Doncello,CO000331,new,,2026-10-23,2026-10-23
+redbus,195948,El Venadito,CO000668,new,,2026-10-23,2026-10-23
+redbus,195949,Malvinas,CO000287,new,,2026-10-23,2026-10-23
+redbus,195950,Manaure,CO001085,new,,2026-10-23,2026-10-23
+redbus,195951,Puerto Tolima,CO000336,new,,2026-10-23,2026-10-23
+redbus,195952,Villa Flor,CO000667,new,,2026-10-23,2026-10-23
+redbus,195953,Cocal,CO000891,new,,2026-10-23,2026-10-23
+redbus,195954,Paletara,CO000759,new,,2026-10-23,2026-10-23
+redbus,195957,Purace,CO000760,new,,2026-10-23,2026-10-23
+redbus,195958,Santander de Quilichao,CO000811,new,,2026-10-23,2026-10-23
+redbus,195959,Coconuco,CO000761,new,,2026-10-23,2026-10-23
+redbus,195960,La Vega,CO001109,new,,2026-10-23,2026-10-23
+redbus,195962,Mesitas,CO000892,new,,2026-10-23,2026-10-23
+redbus,195963,La Mata,CO000834,new,,2026-10-23,2026-10-23
+redbus,195964,Silvania,CO000893,new,,2026-10-23,2026-10-23
+redbus,195965,Acevedo,CO000108,new,,2026-10-23,2026-10-23
+redbus,195966,Agrado,CO000109,new,,2026-10-23,2026-10-23
+redbus,195968,Aipe,CO000110,new,,2026-10-23,2026-10-23
+redbus,195969,Aipecito,CO000106,new,,2026-10-23,2026-10-23
+redbus,195970,Altamira,CO000107,new,,2026-10-23,2026-10-23
+redbus,195971,La Esmeralda,CO000713,new,,2026-10-23,2026-10-23
+redbus,195972,La Ceja,CO000210,new,,2026-10-23,2026-10-23
+redbus,195973,Alto San Pedro,CO000247,new,,2026-10-23,2026-10-23
+redbus,195974,Baraya,CO000350,new,,2026-10-23,2026-10-23
+redbus,195976,Bolivia,CO000497,new,,2026-10-23,2026-10-23
+redbus,195977,Brisas,CO000498,new,,2026-10-23,2026-10-23
+redbus,195978,Buena vista,CO000575,new,,2026-10-23,2026-10-23
+redbus,195979,Campoalegre,CO000758,new,,2026-10-23,2026-10-23
+redbus,195980,Colombia,CO000890,new,,2026-10-23,2026-10-23
+redbus,195981,Costa Rica,CO000921,new,,2026-10-23,2026-10-23
+redbus,195982,Delicias,CO000931,new,,2026-10-23,2026-10-23
+redbus,195985,El Cedral,CO000664,new,,2026-10-23,2026-10-23
+redbus,195986,El Espejo,CO000665,new,,2026-10-23,2026-10-23
+redbus,195987,El Jordan,CO000666,new,,2026-10-23,2026-10-23
+redbus,195988,El Limon,CO000661,new,,2026-10-23,2026-10-23
+redbus,195990,El Roble,CO000662,new,,2026-10-23,2026-10-23
+redbus,195991,El Triunfo,CO000663,new,,2026-10-23,2026-10-23
+redbus,195992,Elias,CO000634,new,,2026-10-23,2026-10-23
+redbus,195993,Fortalecillas,CO001025,new,,2026-10-23,2026-10-23
+redbus,195994,Hobo,CO001026,new,,2026-10-23,2026-10-23
+redbus,195995,Iquira,CO000330,new,,2026-10-23,2026-10-23
+redbus,195996,Jordan,CO001027,new,,2026-10-23,2026-10-23
+redbus,195997,Juntas,CO001038,new,,2026-10-23,2026-10-23
+redbus,195998,La Cañada,CO000796,new,,2026-10-23,2026-10-23
+redbus,195999,La Granja,CO001003,new,,2026-10-23,2026-10-23
+redbus,196000,La Julia,CO001039,new,,2026-10-23,2026-10-23
+redbus,196001,La Libertad,CO001018,new,,2026-10-23,2026-10-23
+redbus,196002,La Linea,CO001019,new,,2026-10-23,2026-10-23
+redbus,196003,La Reforma,CO001010,new,,2026-10-23,2026-10-23
+redbus,196004,Las Mercedes,CO001108,new,,2026-10-23,2026-10-23
+redbus,196005,Las Palmas,CO001106,new,,2026-10-23,2026-10-23
+redbus,196006,Las Perlas,CO001107,new,,2026-10-23,2026-10-23
+redbus,196007,Laureles,CO001070,new,,2026-10-23,2026-10-23
+redbus,196008,Lindosa,CO001014,new,,2026-10-23,2026-10-23
+redbus,196009,Llanitos,CO000934,new,,2026-10-23,2026-10-23
+redbus,196010,Mirador,CO001071,new,,2026-10-23,2026-10-23
+redbus,196011,Montañita,CO001072,new,,2026-10-23,2026-10-23
+redbus,196012,Nagata,CO001073,new,,2026-10-23,2026-10-23
+redbus,196013,Oporapa,CO000997,new,,2026-10-23,2026-10-23
+redbus,196014,Paicol,CO001074,new,,2026-10-23,2026-10-23
+redbus,196015,Palermo,CO001075,new,,2026-10-23,2026-10-23
+redbus,196017,Peralta,CO001076,new,,2026-10-23,2026-10-23
+redbus,196018,Pescador,CO001077,new,,2026-10-23,2026-10-23
+redbus,196019,Pinares,CO001078,new,,2026-10-23,2026-10-23
+redbus,196020,Pital,CO001079,new,,2026-10-23,2026-10-23
+redbus,196021,Potrero Grande,CO001002,new,,2026-10-23,2026-10-23
+redbus,196023,Praga,CO001066,new,,2026-10-23,2026-10-23
+redbus,196024,Puerto Seco,CO001101,new,,2026-10-23,2026-10-23
+redbus,196025,Quebradon,CO001067,new,,2026-10-23,2026-10-23
+redbus,196026,El Recreo,CO000660,new,,2026-10-23,2026-10-23
+redbus,196027,Reyes,CO001068,new,,2026-10-23,2026-10-23
+redbus,196028,Romero,CO001069,new,,2026-10-23,2026-10-23
+redbus,196029,San Ambrosio,CO000207,new,,2026-10-23,2026-10-23
+redbus,196030,San Andres,CO000208,new,,2026-10-23,2026-10-23
+redbus,196031,San Joaquin,CO001033,new,,2026-10-23,2026-10-23
+redbus,196032,San Jose De Isnos,CO000973,new,,2026-10-23,2026-10-23
+redbus,196033,San Luis,CO001102,new,,2026-10-23,2026-10-23
+redbus,196034,San Pedro,CO001103,new,,2026-10-23,2026-10-23
+redbus,196035,San Roque,CO001104,new,,2026-10-23,2026-10-23
+redbus,196036,San Vicente la plata,CO001112,new,,2026-10-23,2026-10-23
+redbus,196037,Santa Rita,CO001105,new,,2026-10-23,2026-10-23
+redbus,196038,Sierra de Gramal,CO000985,new,,2026-10-23,2026-10-23
+redbus,196039,Soto,CO001057,new,,2026-10-23,2026-10-23
+redbus,196040,Suaza,CO001058,new,,2026-10-23,2026-10-23
+redbus,196041,Tambo,CO001187,new,,2026-10-23,2026-10-23
+redbus,196042,Tarqui,CO001059,new,,2026-10-23,2026-10-23
+redbus,196043,Tello,CO001060,new,,2026-10-23,2026-10-23
+redbus,196044,Tesalia,CO001061,new,,2026-10-23,2026-10-23
+redbus,196045,Timana,CO001062,new,,2026-10-23,2026-10-23
+redbus,196046,Tres Esquinas,CO000712,new,,2026-10-23,2026-10-23
+redbus,196047,Ucrania,CO001063,new,,2026-10-23,2026-10-23
+redbus,196048,Versalles,CO001064,new,,2026-10-23,2026-10-23
+redbus,196049,Zuluaga,CO001065,new,,2026-10-23,2026-10-23
+redbus,196050,Chapinero,CO000606,new,,2026-10-23,2026-10-23
+redbus,196051,Criollos,CO000693,new,,2026-10-23,2026-10-23
+redbus,196052,Estrella,CO000708,new,,2026-10-23,2026-10-23
+redbus,196053,Fatima,CO000323,new,,2026-10-23,2026-10-23
+redbus,196054,Gallego,CO001117,new,,2026-10-23,2026-10-23
+redbus,196055,Natagaima,CO001184,new,,2026-10-23,2026-10-23
+redbus,196056,Arizona,CO000281,new,,2026-10-23,2026-10-23
+redbus,196057,La Hormiga,CO001031,new,,2026-10-23,2026-10-23
+redbus,196059,Puerto Caicedo,CO000794,new,,2026-10-23,2026-10-23
+redbus,196060,Puerto Umbria,CO001158,new,,2026-10-23,2026-10-23
+redbus,196061,Villagarzón,CO001140,new,,2026-10-23,2026-10-23
+redbus,196062,Surata,CO001227,new,,2026-10-23,2026-10-23
+redbus,196063,La Joya,CO001032,new,,2026-10-23,2026-10-23
+redbus,196064,Alpujarra,CO000096,new,,2026-10-23,2026-10-23
+redbus,196065,Ataco,CO000282,new,,2026-10-23,2026-10-23
+redbus,196066,Coyaima,CO000880,new,,2026-10-23,2026-10-23
+redbus,196067,Dolores,CO000978,new,,2026-10-23,2026-10-23
+redbus,196068,Gaitania,CO001115,new,,2026-10-23,2026-10-23
+redbus,196069,La Arada,CO000307,new,,2026-10-23,2026-10-23
+redbus,196071,Paujil,CO001185,new,,2026-10-23,2026-10-23
+redbus,196073,Planadas,CO000991,new,,2026-10-23,2026-10-23
+redbus,196074,Santiago Perez,CO001203,new,,2026-10-23,2026-10-23
+redbus,196075,Castañal,CO000757,new,,2026-10-23,2026-10-23
+redbus,196077,Bugalagrande,CO000495,new,,2026-10-23,2026-10-23
+redbus,196078,Jamundi,CO001118,new,,2026-10-23,2026-10-23
+redbus,196079,Esperanza,CO000709,new,,2026-10-23,2026-10-23
+redbus,196080,Leticia,CO001188,new,,2026-10-23,2026-10-23
+redbus,196081,Mogotes,CO001166,new,,2026-10-23,2026-10-23
+redbus,196082,Bolivar,CO000496,new,,2026-10-23,2026-10-23
+redbus,196102,Terminal de Acevedo,CO001385,new,,2026-10-23,2026-10-23
+redbus,196103,Terminal de Agrado,CO001386,new,,2026-10-23,2026-10-23
+redbus,196104,Terminal de Aguachica,CO001406,new,,2026-10-23,2026-10-23
+redbus,196105,Terminal de Aipe,CO001387,new,,2026-10-23,2026-10-23
+redbus,196106,Terminal de Aipecito,CO001383,new,,2026-10-23,2026-10-23
+redbus,196107,Terminal de Albania,CO001391,new,,2026-10-23,2026-10-23
+redbus,196108,Terminal de Algeciras,CO001382,new,,2026-10-23,2026-10-23
+redbus,196109,Terminal de Alpujarra,CO001374,new,,2026-10-23,2026-10-23
+redbus,196110,Terminal de Altamira,CO001384,new,,2026-10-23,2026-10-23
+redbus,196111,Terminal De Alto San Pedro,CO001525,new,,2026-10-23,2026-10-23
+redbus,196112,Terminal de Andes,CO001302,new,,2026-10-23,2026-10-23
+redbus,196113,Terminal de Apartado,CO001443,new,,2026-10-23,2026-10-23
+redbus,196114,Terminal de Arboletes,CO001441,new,,2026-10-23,2026-10-23
+redbus,196115,Terminal de Arcabuco,CO001852,new,,2026-10-23,2026-10-23
+redbus,196116,Terminal de Arizona,CO001853,new,,2026-10-23,2026-10-23
+redbus,196117,Terminal de Arjona,CO001854,new,,2026-10-23,2026-10-23
+redbus,196118,Terminal de Armenia,CO001855,new,,2026-10-23,2026-10-23
+redbus,196119,Terminal de Astrea,CO001856,new,,2026-10-23,2026-10-23
+redbus,196120,Terminal de Ataco,CO001593,new,,2026-10-23,2026-10-23
+redbus,196121,Terminal de Ayapel,CO001580,new,,2026-10-23,2026-10-23
+redbus,196122,Terminal de Baranoa,CO001581,new,,2026-10-23,2026-10-23
+redbus,196123,Terminal de Baraya,CO001802,new,,2026-10-23,2026-10-23
+redbus,196124,Terminal de Barrancabermeja,CO001582,new,,2026-10-23,2026-10-23
+redbus,196126,Terminal de Bayunca,CO001803,new,,2026-10-23,2026-10-23
+redbus,196128,Terminal de Berlin,CO001804,new,,2026-10-23,2026-10-23
+redbus,196132,Terminal de Bolivar,CO001805,new,,2026-10-23,2026-10-23
+redbus,196134,Terminal de Bolombolo,CO001408,new,,2026-10-23,2026-10-23
+redbus,196135,Terminal de Bosconia,CO002093,new,,2026-10-23,2026-10-23
+redbus,196136,Terminal de El Boton,CO001511,new,,2026-10-23,2026-10-23
+redbus,196137,Terminal de Brisas,CO002340,new,,2026-10-23,2026-10-23
+redbus,196138,Terminal de Bucaramanga,CO001806,new,,2026-10-23,2026-10-23
+redbus,196139,Terminal de  Buena vista,CO002359,new,,2026-10-23,2026-10-23
+redbus,196140,Terminal de  Buenavista,CO002305,new,,2026-10-23,2026-10-23
+redbus,196141,Terminal de Bugalagrande,CO001807,new,,2026-10-23,2026-10-23
+redbus,196142,Terminal de Caicedo,CO001409,new,,2026-10-23,2026-10-23
+redbus,196145,Terminal de Calarca,CO001847,new,,2026-10-23,2026-10-23
+redbus,196146,Terminal de Cali,CO001591,new,,2026-10-23,2026-10-23
+redbus,196147,Terminal de Camarones,CO001848,new,,2026-10-23,2026-10-23
+redbus,196148,Terminal de Camiloce,CO001410,new,,2026-10-23,2026-10-23
+redbus,196149,Terminal De Campo De La Cruz,CO001551,new,,2026-10-23,2026-10-23
+redbus,196150,Terminal de Campoalegre,CO001849,new,,2026-10-23,2026-10-23
+redbus,196151,Terminal de Cañasgordas,CO001448,new,,2026-10-23,2026-10-23
+redbus,196152,Terminal de Carepa,CO001420,new,,2026-10-23,2026-10-23
+redbus,196153,Terminal de Carreto,CO001850,new,,2026-10-23,2026-10-23
+redbus,196154,Terminal de Cartago,CO001592,new,,2026-10-23,2026-10-23
+redbus,196155,Terminal de Castañal,CO001851,new,,2026-10-23,2026-10-23
+redbus,196156,Terminal de Cativo,CO001396,new,,2026-10-23,2026-10-23
+redbus,196157,Terminal de Caucasia,CO001421,new,,2026-10-23,2026-10-23
+redbus,196158,Terminal de Cerete,CO002104,new,,2026-10-23,2026-10-23
+redbus,196159,Terminal de Chapinero,CO002169,new,,2026-10-23,2026-10-23
+redbus,196161,Terminal de Chimichagua,CO002105,new,,2026-10-23,2026-10-23
+redbus,196162,Terminal de Chinchina,CO001843,new,,2026-10-23,2026-10-23
+redbus,196163,Terminal de Chinu,CO002166,new,,2026-10-23,2026-10-23
+redbus,196164,Terminal de Chiriguana,CO002102,new,,2026-10-23,2026-10-23
+redbus,196165,Terminal de Choconta,CO002167,new,,2026-10-23,2026-10-23
+redbus,196166,Terminal de Cienaga,CO001844,new,,2026-10-23,2026-10-23
+redbus,196167,Terminal de Cienaga de oro,CO002143,new,,2026-10-23,2026-10-23
+redbus,196168,Terminal de Cimitarra,CO001845,new,,2026-10-23,2026-10-23
+redbus,196169,Terminal de Cisneros,CO001397,new,,2026-10-23,2026-10-23
+redbus,196170,Terminal de Ciudad Bolivar,CO001509,new,,2026-10-23,2026-10-23
+redbus,196171,Terminal de Cocal,CO002317,new,,2026-10-23,2026-10-23
+redbus,196172,Terminal de Coconuco,CO001846,new,,2026-10-23,2026-10-23
+redbus,196173,Terminal de Cocorna,CO001398,new,,2026-10-23,2026-10-23
+redbus,196174,Terminal de Codazzi,CO002103,new,,2026-10-23,2026-10-23
+redbus,196175,Terminal de Colombia,CO002318,new,,2026-10-23,2026-10-23
+redbus,196176,Terminal de Condoto,CO002168,new,,2026-10-23,2026-10-23
+redbus,196177,Terminal de Corozal,CO002319,new,,2026-10-23,2026-10-23
+redbus,196178,Terminal de Costa Rica,CO002336,new,,2026-10-23,2026-10-23
+redbus,196179,Terminal de Coveñas,CO002314,new,,2026-10-23,2026-10-23
+redbus,196180,Terminal de Coyaima,CO002315,new,,2026-10-23,2026-10-23
+redbus,196181,Terminal de Popayan,CO001840,new,,2026-10-23,2026-10-23
+redbus,196182,Terminal de Criollos,CO002342,new,,2026-10-23,2026-10-23
+redbus,196183,Terminal de Puerto Asís,CO002002,new,,2026-10-23,2026-10-23
+redbus,196184,Terminal de Puerto Boyacá,CO002254,new,,2026-10-23,2026-10-23
+redbus,196185,Terminal de Puerto Caicedo,CO002003,new,,2026-10-23,2026-10-23
+redbus,196186,Terminal de San Joaquin,CO002004,new,,2026-10-23,2026-10-23
+redbus,196187,Terminal de Cuatro Vientos,CO002135,new,,2026-10-23,2026-10-23
+redbus,196189,Termianl de Cuestecita,CO002357,new,,2026-10-23,2026-10-23
+redbus,196190,Terminal de Tulua,CO001841,new,,2026-10-23,2026-10-23
+redbus,196191,Terminal de Currulao,CO001425,new,,2026-10-23,2026-10-23
+redbus,196192,Terminal de Villagarzon,CO002400,new,,2026-10-23,2026-10-23
+redbus,196194,Terminal de Dabeiba,CO001426,new,,2026-10-23,2026-10-23
+redbus,196195,Terminal de Dagota,CO001590,new,,2026-10-23,2026-10-23
+redbus,196196,Terminal de Desquite,CO002100,new,,2026-10-23,2026-10-23
+redbus,196197,Terminal de Delicias,CO002101,new,,2026-10-23,2026-10-23
+redbus,196198,Terminal de Dolores,CO002316,new,,2026-10-23,2026-10-23
+redbus,196199,Terminal de Don Matias,CO001495,new,,2026-10-23,2026-10-23
+redbus,196200,Terminal de Doncello,CO001842,new,,2026-10-23,2026-10-23
+redbus,196201,Terminal de Doradal,CO001400,new,,2026-10-23,2026-10-23
+redbus,196203,Terminal de El Banco,CO001646,new,,2026-10-23,2026-10-23
+redbus,196204,Terminal de El Barroso,CO001498,new,,2026-10-23,2026-10-23
+redbus,196205,Terminal de El Bongo,CO002207,new,,2026-10-23,2026-10-23
+redbus,196206,Terminal de EL Bordo,CO002005,new,,2026-10-23,2026-10-23
+redbus,196207,Terminal de El Burro,CO002136,new,,2026-10-23,2026-10-23
+redbus,196211,Terminal de El Copey,CO002137,new,,2026-10-23,2026-10-23
+redbus,196212,Terminal de El Dificil,CO002006,new,,2026-10-23,2026-10-23
+redbus,196213,Terminal de El Espejo,CO002208,new,,2026-10-23,2026-10-23
+redbus,196214,Terminal de El Jordan,CO002209,new,,2026-10-23,2026-10-23
+redbus,196218,Terminal de El Limon,CO002187,new,,2026-10-23,2026-10-23
+redbus,196219,Terminal de El Once,CO002202,new,,2026-10-23,2026-10-23
+redbus,196220,Terminal de El Paso,CO001997,new,,2026-10-23,2026-10-23
+redbus,196222,Terminal de El Playon,CO001998,new,,2026-10-23,2026-10-23
+redbus,196223,Terminal de El Roble,CO002203,new,,2026-10-23,2026-10-23
+redbus,196224,Terminal de El Santuario,CO001492,new,,2026-10-23,2026-10-23
+redbus,196225,Terminal de El Siete,CO001999,new,,2026-10-23,2026-10-23
+redbus,196226,Terminal de El Tablazo,CO002000,new,,2026-10-23,2026-10-23
+redbus,196227,Terminal San Agustin,CO001457,new,,2026-10-23,2026-10-23
+redbus,196228,Terminal de El Triunfo,CO002204,new,,2026-10-23,2026-10-23
+redbus,196230,Terminal de Elias,CO002189,new,,2026-10-23,2026-10-23
+redbus,196231,Terminal de El Venadito,CO002205,new,,2026-10-23,2026-10-23
+redbus,196232,Terminal de El Viajano,CO002206,new,,2026-10-23,2026-10-23
+redbus,196233,Terminal de Esperanza,CO002347,new,,2026-10-23,2026-10-23
+redbus,196234,Terminal de Espinal,CO002348,new,,2026-10-23,2026-10-23
+redbus,196235,Terminal de Estrella,CO002349,new,,2026-10-23,2026-10-23
+redbus,196236,Terminal de Facatativa,CO001838,new,,2026-10-23,2026-10-23
+redbus,196237,Terminal de Fatima,CO001826,new,,2026-10-23,2026-10-23
+redbus,196238,Terminal de Florencia,CO001827,new,,2026-10-23,2026-10-23
+redbus,196239,Terminal de Fonseca,CO002309,new,,2026-10-23,2026-10-23
+redbus,196240,Terminal de Fortalecillas,CO002310,new,,2026-10-23,2026-10-23
+redbus,196241,Terminal de Fresno,CO002341,new,,2026-10-23,2026-10-23
+redbus,196242,Terminal de Fundacion,CO001828,new,,2026-10-23,2026-10-23
+redbus,196243,Terminal de Fusagasuga,CO002354,new,,2026-10-23,2026-10-23
+redbus,196244,Terminal de Gaitania,CO001829,new,,2026-10-23,2026-10-23
+redbus,196245,Terminal de Gallego,CO001830,new,,2026-10-23,2026-10-23
+redbus,196246,Terminal de Gamarra,CO001831,new,,2026-10-23,2026-10-23
+redbus,196247,Terminal de Garzon,CO001832,new,,2026-10-23,2026-10-23
+redbus,196248,Terminal de Gigante,CO002183,new,,2026-10-23,2026-10-23
+redbus,196249,Terminal de Girardot,CO002184,new,,2026-10-23,2026-10-23
+redbus,196251,Terminal de Guaduas,CO002355,new,,2026-10-23,2026-10-23
+redbus,196252,Terminal de Guamo,CO002388,new,,2026-10-23,2026-10-23
+redbus,196253,Terminal de Hato Nuevo,CO001984,new,,2026-10-23,2026-10-23
+redbus,196254,Terminal de Hispania,CO001401,new,,2026-10-23,2026-10-23
+redbus,196255,Terminal de Hobo,CO002311,new,,2026-10-23,2026-10-23
+redbus,196256,Terminal de Honda,CO002312,new,,2026-10-23,2026-10-23
+redbus,196257,Terminal de Ibague,CO002028,new,,2026-10-23,2026-10-23
+redbus,196258,Terminal de Ipiales,CO001839,new,,2026-10-23,2026-10-23
+redbus,196259,Terminal de Iquira,CO002338,new,,2026-10-23,2026-10-23
+redbus,196260,Terminal de Jamundi,CO001589,new,,2026-10-23,2026-10-23
+redbus,196261,Terminal de Jardin,CO001429,new,,2026-10-23,2026-10-23
+redbus,196262,Terminal de Jordan,CO002313,new,,2026-10-23,2026-10-23
+redbus,196263,Terminal de Juan Arias,CO002001,new,,2026-10-23,2026-10-23
+redbus,196264,Terminal de Juntas,CO002356,new,,2026-10-23,2026-10-23
+redbus,196265,Terminal de La Apartada,CO001304,new,,2026-10-23,2026-10-23
+redbus,196266,Terminal de La Arada,CO001305,new,,2026-10-23,2026-10-23
+redbus,196267,Terminal de La Argentina,CO001537,new,,2026-10-23,2026-10-23
+redbus,196268,Terminal de La Cañada,CO001644,new,,2026-10-23,2026-10-23
+redbus,196269,Terminal de La Donjuana,CO001645,new,,2026-10-23,2026-10-23
+redbus,196270,Terminal de La Dorada,CO001638,new,,2026-10-23,2026-10-23
+redbus,196271,Terminal de La Esperanza,CO001639,new,,2026-10-23,2026-10-23
+redbus,196272,Terminal de La Gomez,CO001640,new,,2026-10-23,2026-10-23
+redbus,196273,Terminal de La Granja,CO001985,new,,2026-10-23,2026-10-23
+redbus,196274,Terminal de la Hormiga,CO001986,new,,2026-10-23,2026-10-23
+redbus,196275,Terminal de la Jagua,CO001685,new,,2026-10-23,2026-10-23
+redbus,196277,Terminal de La Joya,CO001641,new,,2026-10-23,2026-10-23
+redbus,196278,Terminal de La Julia,CO001987,new,,2026-10-23,2026-10-23
+redbus,196279,Terminal de La Libertad,CO001988,new,,2026-10-23,2026-10-23
+redbus,196280,Terminal de La Linea,CO001989,new,,2026-10-23,2026-10-23
+redbus,196281,Terminal de La Mata,CO001642,new,,2026-10-23,2026-10-23
+redbus,196282,Terminal de La Plata,CO001990,new,,2026-10-23,2026-10-23
+redbus,196283,Terminal de La Ye,CO001991,new,,2026-10-23,2026-10-23
+redbus,196284,Terminal de La Vega,CO001992,new,,2026-10-23,2026-10-23
+redbus,196285,Terminal de La Reforma,CO001993,new,,2026-10-23,2026-10-23
+redbus,196288,Terminal de Las Mercedes,CO001994,new,,2026-10-23,2026-10-23
+redbus,196289,Terminal de las Palmas,CO001643,new,,2026-10-23,2026-10-23
+redbus,196290,Terminal de las Perlas,CO001995,new,,2026-10-23,2026-10-23
+redbus,196291,Terminal de Laureles,CO001833,new,,2026-10-23,2026-10-23
+redbus,196292,Terminal de Lebrija,CO001834,new,,2026-10-23,2026-10-23
+redbus,196293,Terminal de Leticia,CO002099,new,,2026-10-23,2026-10-23
+redbus,196294,Terminal de Lindosa,CO002185,new,,2026-10-23,2026-10-23
+redbus,196295,Terminal de Llanitos,CO002389,new,,2026-10-23,2026-10-23
+redbus,196297,Terminal de Lorica,CO002238,new,,2026-10-23,2026-10-23
+redbus,196298,Terminal de Los Palmitos,CO001996,new,,2026-10-23,2026-10-23
+redbus,196299,Terminal de Luruaco,CO001835,new,,2026-10-23,2026-10-23
+redbus,196300,Terminal de Magangue,CO001836,new,,2026-10-23,2026-10-23
+redbus,196301,Terminal de Maicao,CO001837,new,,2026-10-23,2026-10-23
+redbus,196302,Terminal de Malvinas,CO001586,new,,2026-10-23,2026-10-23
+redbus,196303,Terminal de Manglar,CO001402,new,,2026-10-23,2026-10-23
+redbus,196304,Terminal de Manizales,CO001587,new,,2026-10-23,2026-10-23
+redbus,196305,Terminal de Manzanares,CO001588,new,,2026-10-23,2026-10-23
+redbus,196306,Terminal de Maria,CO001546,new,,2026-10-23,2026-10-23
+redbus,196307,Terminal de Marinilla,CO001388,new,,2026-10-23,2026-10-23
+redbus,196308,Terminal de Mariquita,CO001816,new,,2026-10-23,2026-10-23
+redbus,196310,Terminal del Norte,CO001433,new,,2026-10-23,2026-10-23
+redbus,196311,Terminal de Melgar,CO002095,new,,2026-10-23,2026-10-23
+redbus,196312,Terminal de Mesitas,CO002096,new,,2026-10-23,2026-10-23
+redbus,196313,Terminal de Mingueo,CO002181,new,,2026-10-23,2026-10-23
+redbus,196314,Terminal de Mirador,CO002182,new,,2026-10-23,2026-10-23
+redbus,196315,Terminal de Mocoa,CO002307,new,,2026-10-23,2026-10-23
+redbus,196316,Terminal de Mogotes,CO001817,new,,2026-10-23,2026-10-23
+redbus,196317,Terminal de Montañita,CO002308,new,,2026-10-23,2026-10-23
+redbus,196319,Terminal de Mutata,CO001438,new,,2026-10-23,2026-10-23
+redbus,196320,Terminal de Nataga,CO001818,new,,2026-10-23,2026-10-23
+redbus,196321,Terminal de Neiva,CO002097,new,,2026-10-23,2026-10-23
+redbus,196322,Terminal de Ocaña,CO001983,new,,2026-10-23,2026-10-23
+redbus,196323,Terminal de Oiba,CO001819,new,,2026-10-23,2026-10-23
+redbus,196324,Terminal de Oporapa,CO002337,new,,2026-10-23,2026-10-23
+redbus,196328,Terminal de Paicol,CO001820,new,,2026-10-23,2026-10-23
+redbus,196329,Terminal de Pailitas,CO001821,new,,2026-10-23,2026-10-23
+redbus,196330,Terminal de Palermo,CO001822,new,,2026-10-23,2026-10-23
+redbus,196331,Terminal de Paletara,CO001584,new,,2026-10-23,2026-10-23
+redbus,196332,Terminal de Palmira,CO001585,new,,2026-10-23,2026-10-23
+redbus,196333,Terminal de Palomino,CO001823,new,,2026-10-23,2026-10-23
+redbus,196334,Terminal de Pamplona,CO001637,new,,2026-10-23,2026-10-23
+redbus,196335,Terminal de Paraguachon,CO001824,new,,2026-10-23,2026-10-23
+redbus,196336,Terminal de Pelaya,CO002044,new,,2026-10-23,2026-10-23
+redbus,196337,Terminal de Pensilvania,CO001825,new,,2026-10-23,2026-10-23
+redbus,196338,Terminal de Pereira,CO002098,new,,2026-10-23,2026-10-23
+redbus,196340,Terminal de Pinguro,CO001404,new,,2026-10-23,2026-10-23
+redbus,196341,Terminal de Pital,CO002386,new,,2026-10-23,2026-10-23
+redbus,196342,Terminal de Pitalito,CO002387,new,,2026-10-23,2026-10-23
+redbus,196343,Terminal de Planadas,CO002404,new,,2026-10-23,2026-10-23
+redbus,196344,Terminal de Planeta Rica,CO002334,new,,2026-10-23,2026-10-23
+redbus,196345,Terminal de Plato,CO001797,new,,2026-10-23,2026-10-23
+redbus,196346,Terminal de Ponedera,CO001798,new,,2026-10-23,2026-10-23
+redbus,196348,Terminal de Pueblo Nuevo,CO002335,new,,2026-10-23,2026-10-23
+redbus,196349,Terminal de Puerta,CO002141,new,,2026-10-23,2026-10-23
+redbus,196350,Termina de Puerto Araujo,CO001536,new,,2026-10-23,2026-10-23
+redbus,196351,Terminal de Puerto Berrio,CO001505,new,,2026-10-23,2026-10-23
+redbus,196352,Terminal de Puerto Parra,CO001634,new,,2026-10-23,2026-10-23
+redbus,196353,Terminal de Puerto Salgar,CO001979,new,,2026-10-23,2026-10-23
+redbus,196355,Terminal de Puerto Valdivia,CO001497,new,,2026-10-23,2026-10-23
+redbus,196356,Terminal de Quibdo,CO002165,new,,2026-10-23,2026-10-23
+redbus,196357,Terminal de Riohacha,CO002383,new,,2026-10-23,2026-10-23
+redbus,196358,Terminal de Rionegro,CO001799,new,,2026-10-23,2026-10-23
+redbus,196359,Terminal de Sabanalarga,CO001579,new,,2026-10-23,2026-10-23
+redbus,196360,Terminal de Sahagun,CO001800,new,,2026-10-23,2026-10-23
+redbus,196361,Terminal de Salento,CO001801,new,,2026-10-23,2026-10-23
+redbus,196362,Terminal de Sampues,CO001808,new,,2026-10-23,2026-10-23
+redbus,196363,Terminal de San Alberto,CO001504,new,,2026-10-23,2026-10-23
+redbus,196364,Terminal de San Antero,CO001496,new,,2026-10-23,2026-10-23
+redbus,196365,Terminal de San Bernardo,CO001980,new,,2026-10-23,2026-10-23
+redbus,196366,Terminal de San Diego,CO001981,new,,2026-10-23,2026-10-23
+redbus,196367,Terminal de San Gil,CO001693,new,,2026-10-23,2026-10-23
+redbus,196368,Terminal de San Jacinto,CO001635,new,,2026-10-23,2026-10-23
+redbus,196369,Terminal de San Jeronimo,CO001506,new,,2026-10-23,2026-10-23
+redbus,196370,Terminal De San José,CO001532,new,,2026-10-23,2026-10-23
+redbus,196372,Terminal de San Juan,CO002052,new,,2026-10-23,2026-10-23
+redbus,196373,Terminal de San Juan,CO002142,new,,2026-10-23,2026-10-23
+redbus,196374,Terminal de San Onofre,CO001982,new,,2026-10-23,2026-10-23
+redbus,196375,Terminal de Santa Fe,CO001308,new,,2026-10-23,2026-10-23
+redbus,196377,Terminal de Santa Rosa de Osos,CO001531,new,,2026-10-23,2026-10-23
+redbus,196378,Terminal de Santana,CO001809,new,,2026-10-23,2026-10-23
+redbus,196379,Terminal de Santo Tomas,CO001636,new,,2026-10-23,2026-10-23
+redbus,196380,Terminal de Santuario,CO001810,new,,2026-10-23,2026-10-23
+redbus,196381,Terminal de Silvania,CO002384,new,,2026-10-23,2026-10-23
+redbus,196382,Terminal de Sincelejo,CO002399,new,,2026-10-23,2026-10-23
+redbus,196383,Terminal de Soacha,CO002306,new,,2026-10-23,2026-10-23
+redbus,196384,Terminal de Socorro,CO001811,new,,2026-10-23,2026-10-23
+redbus,196385,Terminal de Suan,CO001812,new,,2026-10-23,2026-10-23
+redbus,196386,Terminal de Suaza,CO002385,new,,2026-10-23,2026-10-23
+redbus,196387,Terminal de Tado,CO001813,new,,2026-10-23,2026-10-23
+redbus,196388,Terminal de Talaigua,CO001814,new,,2026-10-23,2026-10-23
+redbus,196389,Terminal de Tamalameque,CO001583,new,,2026-10-23,2026-10-23
+redbus,196390,Terminal de Taraza,CO001392,new,,2026-10-23,2026-10-23
+redbus,196391,Terminal de Tarqui,CO001815,new,,2026-10-23,2026-10-23
+redbus,196392,Terminal de Tello,CO002094,new,,2026-10-23,2026-10-23
+redbus,196394,Terminal de Tolu,CO002409,new,,2026-10-23,2026-10-23
+redbus,196395,Terminal de Tolu Viejo,CO002402,new,,2026-10-23,2026-10-23
+redbus,196397,Terminal de Turbo,CO001415,new,,2026-10-23,2026-10-23
+redbus,196398,Terminal de Tutunendo,CO002163,new,,2026-10-23,2026-10-23
+redbus,196399,Terminal de Uramita,CO001416,new,,2026-10-23,2026-10-23
+redbus,196400,Terminal de Valdivia,CO001393,new,,2026-10-23,2026-10-23
+redbus,196401,Terminal de Valledupar,CO001793,new,,2026-10-23,2026-10-23
+redbus,196403,Terminal de Versalles,CO002381,new,,2026-10-23,2026-10-23
+redbus,196404,Terminal de Villeta,CO002382,new,,2026-10-23,2026-10-23
+redbus,196405,Terminal de Yarumal,CO001394,new,,2026-10-23,2026-10-23
+redbus,196407,Terminal de El Carmen de Bolivar,CO002039,new,,2026-10-23,2026-10-23
+redbus,196432,Terminal de Alban,CO001379,new,,2026-10-23,2026-10-23
+redbus,196692,Terminal Terrestre,CO002416,new,,2026-10-23,2026-10-23
+redbus,196767,Padua,CO001189,new,,2026-10-23,2026-10-23
+redbus,196783,San Pablo,CO000573,new,,2026-10-23,2026-10-23
+redbus,196784,La Quiebra,CO000205,new,,2026-10-23,2026-10-23
+redbus,196785,Aguas Blancas,CO000206,new,,2026-10-23,2026-10-23
+redbus,196787,Alban,CO000101,new,,2026-10-23,2026-10-23
+redbus,196790,Porroso,CO000102,new,,2026-10-23,2026-10-23
+redbus,196791,Remolinos,CO000103,new,,2026-10-23,2026-10-23
+redbus,196793,Ebejico,CO000104,new,,2026-10-23,2026-10-23
+redbus,196794,Sabanagrande,CO000283,new,,2026-10-23,2026-10-23
+redbus,196796,Terminal de Buga,CO001794,new,,2026-10-23,2026-10-23
+redbus,196798,Santo Domingo,CO000199,new,,2026-10-23,2026-10-23
+redbus,196799,Porce,CO000097,new,,2026-10-23,2026-10-23
+redbus,196802,Terminal de Guamal,CO001795,new,,2026-10-23,2026-10-23
+redbus,196804,Amaga,CO000002,new,,2026-10-23,2026-10-23
+redbus,196805,Temrinal de Istmina,CO002164,new,,2026-10-23,2026-10-23
+redbus,196811,Terminal de Frontino,CO001427,new,,2026-10-23,2026-10-23
+redbus,196815,El Brasil,CO000200,new,,2026-10-23,2026-10-23
+redbus,196816,Carpintero,CO000751,new,,2026-10-23,2026-10-23
+redbus,196818,Guamera,CO001051,new,,2026-10-23,2026-10-23
+redbus,196819,Terminal de Cartagena,CO001796,new,,2026-10-23,2026-10-23
+redbus,196820,Terminal de Nutibara,CO001440,new,,2026-10-23,2026-10-23
+redbus,196821,Terminal de San Pascual,CO001507,new,,2026-10-23,2026-10-23
+redbus,196822,Terminal de Cestillal,CO001422,new,,2026-10-23,2026-10-23
+redbus,196824,Terminal de Abriaqui,CO001294,new,,2026-10-23,2026-10-23
+redbus,196828,Terminal de Santa Teresa,CO001508,new,,2026-10-23,2026-10-23
+redbus,196844,El Moral,CO000654,new,,2026-10-23,2026-10-23
+redbus,196846,Horizonte,CO001023,new,,2026-10-23,2026-10-23
+redbus,196849,Torres Carraspozo,CO000795,new,,2026-10-23,2026-10-23
+redbus,196851,Ameses,CO000098,new,,2026-10-23,2026-10-23
+redbus,196852,Terminal de Ameses,CO001376,new,,2026-10-23,2026-10-23
+redbus,196853,Cruce Aipe,CO000201,new,,2026-10-23,2026-10-23
+redbus,196854,Cruce Aipe,CO001312,new,,2026-10-23,2026-10-23
+redbus,196855,Saldaña,CO001186,new,,2026-10-23,2026-10-23
+redbus,196857,Cauchitos,CO000752,new,,2026-10-23,2026-10-23
+redbus,196859,Escaño,CO000707,new,,2026-10-23,2026-10-23
+redbus,196866,Mamatoco,CO001247,new,,2026-10-23,2026-10-23
+redbus,196867,Cucuta,CO000920,new,,2026-10-23,2026-10-23
+redbus,196870,Terminal de Giraldo,CO001428,new,,2026-10-23,2026-10-23
+redbus,196871,Terminal de Betania,CO001446,new,,2026-10-23,2026-10-23
+redbus,196872,Terminal de Urrao,CO001417,new,,2026-10-23,2026-10-23
+redbus,196877,Terminal de Natagaima,CO001792,new,,2026-10-23,2026-10-23
+redbus,196882,Alto Roblar,CO000204,new,,2026-10-23,2026-10-23
+redbus,196883,Terminal de Alto Roblar,CO001487,new,,2026-10-23,2026-10-23
+redbus,196884,Cruce De San Agustín,CO000253,new,,2026-10-23,2026-10-23
+redbus,196885,Cruce De San Agustín,CO001521,new,,2026-10-23,2026-10-23
+redbus,196886,Matanza,CO001054,new,,2026-10-23,2026-10-23
+redbus,196888,Libano,CO001013,new,,2026-10-23,2026-10-23
+redbus,196890,La Urraca,CO001099,new,,2026-10-23,2026-10-23
+redbus,196892,Salero,CO001055,new,,2026-10-23,2026-10-23
+redbus,196894,Cauchos,CO000756,new,,2026-10-23,2026-10-23
+redbus,196896,Hotel,CO001024,new,,2026-10-23,2026-10-23
+redbus,196898,La Lizama,CO001017,new,,2026-10-23,2026-10-23
+redbus,196900,Patias,CO001056,new,,2026-10-23,2026-10-23
+redbus,196901,Terminal de Patia,CO001775,exact,1.0,2026-10-23,2026-10-23
+redbus,196902,El 22,CO000659,new,,2026-10-23,2026-10-23
+redbus,196904,La Lupa,CO001100,new,,2026-10-23,2026-10-23
+redbus,196906,Dorado,CO000979,new,,2026-10-23,2026-10-23
+redbus,196908,Alto del Indio,CO000013,new,,2026-10-23,2026-10-23
+redbus,196909,Terminal de Alto del Indio,CO001297,new,,2026-10-23,2026-10-23
+redbus,196910,Chicheria,CO000605,new,,2026-10-23,2026-10-23
+redbus,196912,Alto Cocal,CO000202,new,,2026-10-23,2026-10-23
+redbus,196913,Terminal de Alto Cocal,CO001485,new,,2026-10-23,2026-10-23
+redbus,196914,Cruce Florida,CO000657,new,,2026-10-23,2026-10-23
+redbus,196915,Cruce Florida,CO002201,new,,2026-10-23,2026-10-23
+redbus,196916,Esmeralda Alta,CO000203,new,,2026-10-23,2026-10-23
+redbus,196918,Esmeralda Baja,CO000359,new,,2026-10-23,2026-10-23
+redbus,196920,Mollitas,CO001052,new,,2026-10-23,2026-10-23
+redbus,196922,Terminal de Praga,CO002380,new,,2026-10-23,2026-10-23
+redbus,196959,Terminal de Barbosa,CO001444,new,,2026-10-23,2026-10-23
+redbus,196962,Terminal Salitre,CO002035,new,,2026-10-23,2026-10-23
+redbus,196968,Terminal de Barbosa,CO001573,new,,2026-10-23,2026-10-23
+redbus,196988,Terminal de Santa Marta,CO001554,new,,2026-10-23,2026-10-23
+redbus,196995,Terminal de Albania,CO001456,new,,2026-10-23,2026-10-23
+redbus,197008,Terminal de Monteria,CO002236,new,,2026-10-23,2026-10-23
+redbus,197012,Terminal de Anza,CO001303,new,,2026-10-23,2026-10-23
+redbus,197016,Rubicon,CO000099,new,,2026-10-23,2026-10-23
+redbus,197017,Terminal de Rubicon,CO001377,new,,2026-10-23,2026-10-23
+redbus,197040,Terminal de Purace,CO001785,new,,2026-10-23,2026-10-23
+redbus,197046,Terminal de Amaga,CO001288,new,,2026-10-23,2026-10-23
+redbus,197047,Terminal de Betulia,CO001407,new,,2026-10-23,2026-10-23
+redbus,197053,Terminal de Cucuta,CO001976,new,,2026-10-23,2026-10-23
+redbus,197062,El Cerro,CO000658,new,,2026-10-23,2026-10-23
+redbus,197064,Villavieja,CO001053,new,,2026-10-23,2026-10-23
+redbus,197067,Aracataca,CO000284,new,,2026-10-23,2026-10-23
+redbus,197069,Malambo,CO000285,new,,2026-10-23,2026-10-23
+redbus,197073,Terminal de Curumani,CO002089,new,,2026-10-23,2026-10-23
+redbus,197106,Terminal de San Jose,CO002148,new,,2026-10-23,2026-10-23
+redbus,197107,Terminal de Granada,CO002090,new,,2026-10-23,2026-10-23
+redbus,197109,Terminal de Villavicencio,CO002091,new,,2026-10-23,2026-10-23
+redbus,197138,Almeida,CO000100,new,,2026-10-23,2026-10-23
+redbus,197139,Apiay,CO000286,new,,2026-10-23,2026-10-23
+redbus,197140,Cabuyaro,CO000755,new,,2026-10-23,2026-10-23
+redbus,197142,Caqueza,CO000329,new,,2026-10-23,2026-10-23
+redbus,197143,Chinavita,CO000493,new,,2026-10-23,2026-10-23
+redbus,197144,Chivor,CO000494,new,,2026-10-23,2026-10-23
+redbus,197145,Cumaral,CO000881,new,,2026-10-23,2026-10-23
+redbus,197146,El Castillo,CO000653,new,,2026-10-23,2026-10-23
+redbus,197147,Garagoa,CO000486,new,,2026-10-23,2026-10-23
+redbus,197148,Guateque,CO000487,new,,2026-10-23,2026-10-23
+redbus,197149,Guayata,CO000488,new,,2026-10-23,2026-10-23
+redbus,197150,La Capilla,CO000571,new,,2026-10-23,2026-10-23
+redbus,197151,La Cristalina,CO000699,new,,2026-10-23,2026-10-23
+redbus,197154,Macanal,CO000489,new,,2026-10-23,2026-10-23
+redbus,197155,Mambita,CO000882,new,,2026-10-23,2026-10-23
+redbus,197156,Manta,CO000883,new,,2026-10-23,2026-10-23
+redbus,197157,Medellin del Ariari,CO000317,new,,2026-10-23,2026-10-23
+redbus,197158,Medina,CO000884,new,,2026-10-23,2026-10-23
+redbus,197159,Mesetas,CO001260,new,,2026-10-23,2026-10-23
+redbus,197160,Monterrey,CO000750,new,,2026-10-23,2026-10-23
+redbus,197161,Pachavita,CO000490,new,,2026-10-23,2026-10-23
+redbus,197163,Paratebueno,CO001262,new,,2026-10-23,2026-10-23
+redbus,197164,Planas,CO000992,new,,2026-10-23,2026-10-23
+redbus,197167,Terminal de Acacias,CO001293,new,,2026-10-23,2026-10-23
+redbus,197168,Ramiriqui,CO000491,new,,2026-10-23,2026-10-23
+redbus,197170,San Juan De Arama,CO000318,new,,2026-10-23,2026-10-23
+redbus,197171,San Luis De Gaceno,CO000595,new,,2026-10-23,2026-10-23
+redbus,197173,Santa Maria,CO000572,new,,2026-10-23,2026-10-23
+redbus,197175,Tauramena,CO000753,new,,2026-10-23,2026-10-23
+redbus,197177,Tibana,CO000492,new,,2026-10-23,2026-10-23
+redbus,197178,Tibirita,CO000885,new,,2026-10-23,2026-10-23
+redbus,197179,Tocaima,CO000886,new,,2026-10-23,2026-10-23
+redbus,197182,Villanueva,CO000754,new,,2026-10-23,2026-10-23
+redbus,197184,Vista Hermosa,CO001009,new,,2026-10-23,2026-10-23
+redbus,197185,Terminal de Vista Hermosa,CO002046,new,,2026-10-23,2026-10-23
+redbus,197186,Terminal de Planas,CO002088,new,,2026-10-23,2026-10-23
+redbus,197187,Terminal de Paratebueno,CO001781,new,,2026-10-23,2026-10-23
+redbus,197188,Terminal de Cabuyaro,CO001782,new,,2026-10-23,2026-10-23
+redbus,197189,Terminal de Tibirita,CO002378,new,,2026-10-23,2026-10-23
+redbus,197190,Terminal de Manta,CO001783,new,,2026-10-23,2026-10-23
+redbus,197193,Terminal de Puerto Gaitan,CO001975,new,,2026-10-23,2026-10-23
+redbus,197194,San Vicente de Chucuri,CO000631,new,,2026-10-23,2026-10-23
+redbus,197195,La Gloria,CO000655,new,,2026-10-23,2026-10-23
+redbus,197196,El Pedral,CO000656,new,,2026-10-23,2026-10-23
+redbus,197197,Yarima,CO001275,new,,2026-10-23,2026-10-23
+redbus,197198,Gambita,CO001116,new,,2026-10-23,2026-10-23
+redbus,197199,Landazuri,CO001243,new,,2026-10-23,2026-10-23
+redbus,197200,Galan,CO001113,new,,2026-10-23,2026-10-23
+redbus,197201,Papayal,CO001269,new,,2026-10-23,2026-10-23
+redbus,197202,Terminal de Papayal,CO001572,new,,2026-10-23,2026-10-23
+redbus,197203,Terminal de Zapatoca,CO001784,new,,2026-10-23,2026-10-23
+redbus,197205,El Peñol,CO000180,new,,2026-10-23,2026-10-23
+redbus,197206,Terminal de El Peñol,CO001470,new,,2026-10-23,2026-10-23
+redbus,197207,Guatape,CO000060,new,,2026-10-23,2026-10-23
+redbus,197211,Terminal de Sabana de Torres,CO001697,new,,2026-10-23,2026-10-23
+redbus,197212,San Rafael,CO000181,new,,2026-10-23,2026-10-23
+redbus,197360,San Marcos,CO002455,new,,2026-10-23,2026-10-23
+redbus,197454,Terminal de Concordia,CO001399,new,,2026-10-23,2026-10-23
+redbus,197457,Terminal de Guatape,CO001342,new,,2026-10-23,2026-10-23
+redbus,197482,El Retiro,CO000182,new,,2026-10-23,2026-10-23
+redbus,197484,Terminal de El Retiro,CO001472,new,,2026-10-23,2026-10-23
+redbus,197485,Terminal de Chigorodo,CO001423,new,,2026-10-23,2026-10-23
+redbus,197486,Velez,CO001285,new,,2026-10-23,2026-10-23
+redbus,197487,Aratoca,CO000274,new,,2026-10-23,2026-10-23
+redbus,197490,Terminal del Sur,CO001432,new,,2026-10-23,2026-10-23
+redbus,197491,Terminal de Landazuri,CO001574,new,,2026-10-23,2026-10-23
+redbus,197493,Terminal de Velez,CO001790,new,,2026-10-23,2026-10-23
+redbus,197501,Terminal de Arauca,CO001552,new,,2026-10-23,2026-10-23
+redbus,197502,Terminal de Duitama,CO002304,new,,2026-10-23,2026-10-23
+redbus,197503,Terminal de Malaga,CO001575,new,,2026-10-23,2026-10-23
+redbus,197722,Terminal de San Vicente,CO001698,new,,2026-10-23,2026-10-23
+redbus,197723,Terminal de La Gloria,CO001977,new,,2026-10-23,2026-10-23
+redbus,197724,Terminal de El Pedral,CO001978,new,,2026-10-23,2026-10-23
+redbus,197725,Terminal de Yarima,CO001791,new,,2026-10-23,2026-10-23
+redbus,197726,Terminal de Gambita,CO001576,new,,2026-10-23,2026-10-23
+redbus,197727,Terminal de Galan,CO001577,new,,2026-10-23,2026-10-23
+redbus,197792,Arjona,CO000275,new,,2026-10-23,2026-10-23
+redbus,197798,Terminal de Barranquilla,CO001578,new,,2026-10-23,2026-10-23
+redbus,197801,Terminal de Sogamoso,CO002237,new,,2026-10-23,2026-10-23
+redbus,197841,Terminal de Tame,CO001518,new,,2026-10-23,2026-10-23
+redbus,197849,Terminal de Aracataca,CO001519,new,,2026-10-23,2026-10-23
+redbus,198023,Primavera,CO000061,new,,2026-10-23,2026-10-23
+redbus,198024,Terminal de Primavera,CO001343,new,,2026-10-23,2026-10-23
+redbus,200272,Terminal De Medellin,CO001431,new,,2026-10-23,2026-10-23
+redbus,200327,Cachipay,CO000741,new,,2026-10-23,2026-10-23
+redbus,200328,Cartagenita,CO000742,new,,2026-10-23,2026-10-23
+redbus,200329,La Mesa,CO000914,new,,2026-10-23,2026-10-23
+redbus,200330,Zipacon,CO000871,new,,2026-10-23,2026-10-23
+redbus,200368,Terminal de Anapoima,CO001292,new,,2026-10-23,2026-10-23
+redbus,200369,Terminal de Cachipay,CO001786,new,,2026-10-23,2026-10-23
+redbus,200419,Zipaquira,CO000872,new,,2026-10-23,2026-10-23
+redbus,200420,Terminal de Zipaquira,CO002379,new,,2026-10-23,2026-10-23
+redbus,201336,Guican,CO000484,new,,2026-10-23,2026-10-23
+redbus,201337,Chiscas,CO000485,new,,2026-10-23,2026-10-23
+redbus,201338,El Espino,CO000570,new,,2026-10-23,2026-10-23
+redbus,201340,Terminal de Paipa,CO001787,new,,2026-10-23,2026-10-23
+redbus,201341,Terminal de Yopal,CO001788,new,,2026-10-23,2026-10-23
+redbus,201342,Terminal de El Espino,CO002200,new,,2026-10-23,2026-10-23
+redbus,201343,Terminal de Chiscas,CO002162,new,,2026-10-23,2026-10-23
+redbus,201344,Terminal de Guican,CO002303,new,,2026-10-23,2026-10-23
+redbus,201722,El Doce,CO000197,new,,2026-10-23,2026-10-23
+redbus,201725,Providencia,CO000089,new,,2026-10-23,2026-10-23
+redbus,201869,Gutierrez,CO000879,new,,2026-10-23,2026-10-23
+redbus,201886,Anolaima,CO000090,new,,2026-10-23,2026-10-23
+redbus,201942,Terminal de Piedecuesta,CO001789,new,,2026-10-23,2026-10-23
+redbus,202011,Terminal De Saravena,CO001517,exact,1.0,2026-10-23,2026-10-23
+redbus,202112,Terminal de San Juan,CO001550,new,,2026-10-23,2026-10-23
+redbus,202113,Terminal De Cumaral,CO002092,new,,2026-10-23,2026-10-23
+redbus,202321,Isnos,CO000944,new,,2026-10-23,2026-10-23
+redbus,202342,Liborina,CO000091,new,,2026-10-23,2026-10-23
+redbus,202343,Alto Urquita,CO000011,new,,2026-10-23,2026-10-23
+redbus,202344,Palmitas,CO000092,new,,2026-10-23,2026-10-23
+redbus,202345,Pinones,CO000093,new,,2026-10-23,2026-10-23
+redbus,202346,Riogrande,CO000094,new,,2026-10-23,2026-10-23
+redbus,202347,El Carmen La Venta,CO000252,new,,2026-10-23,2026-10-23
+redbus,202348,La Honda,CO000198,new,,2026-10-23,2026-10-23
+redbus,202349,Caucheras,CO000095,new,,2026-10-23,2026-10-23
+redbus,202350,Bejuquillo,CO000084,new,,2026-10-23,2026-10-23
+redbus,202352,El Tigre,CO000189,new,,2026-10-23,2026-10-23
+redbus,202353,Belen De Bajira,CO000245,new,,2026-10-23,2026-10-23
+redbus,202355,Alta Miranda,CO000009,new,,2026-10-23,2026-10-23
+redbus,202356,Sucre,CO000085,new,,2026-10-23,2026-10-23
+redbus,202358,Santa Barbara,CO000190,new,,2026-10-23,2026-10-23
+redbus,202359,Juntas De Uramita,CO000246,new,,2026-10-23,2026-10-23
+redbus,202361,El Pomar,CO000191,new,,2026-10-23,2026-10-23
+redbus,202363,La Aldea,CO000010,new,,2026-10-23,2026-10-23
+redbus,202365,El Golfo,CO000192,new,,2026-10-23,2026-10-23
+redbus,202366,El Junco,CO000193,new,,2026-10-23,2026-10-23
+redbus,202367,Olaya,CO000087,new,,2026-10-23,2026-10-23
+redbus,202368,Llanadas,CO000088,new,,2026-10-23,2026-10-23
+redbus,202369,El Guaico,CO000194,new,,2026-10-23,2026-10-23
+redbus,202370,Parque Tamarindos,CO000195,new,,2026-10-23,2026-10-23
+redbus,202373,El Tres,CO000196,new,,2026-10-23,2026-10-23
+redbus,202452,El Cocuy,CO000569,new,,2026-10-23,2026-10-23
+redbus,202453,Raquira,CO000328,new,,2026-10-23,2026-10-23
+redbus,202469,Yomasa,CO000878,new,,2026-10-23,2026-10-23
+redbus,202591,Aleluyas,CO000082,new,,2026-10-23,2026-10-23
+redbus,202592,Terminal De Aleluyas,CO001364,new,,2026-10-23,2026-10-23
+redbus,202601,Terminal del Sur,CO002033,new,,2026-10-23,2026-10-23
+redbus,202602,Boyaca,CO000389,new,,2026-10-23,2026-10-23
+redbus,202603,Terminal de Boyaca,CO002250,new,,2026-10-23,2026-10-23
+redbus,202605,Terminal de Belen,CO001524,new,,2026-10-23,2026-10-23
+redbus,202652,Terminal de Parque Tamarindos,CO001480,new,,2026-10-23,2026-10-23
+redbus,202679,Sardinata,CO000958,new,,2026-10-23,2026-10-23
+redbus,202680,Terminal De Transportes De Sardinata,CO001692,new,,2026-10-23,2026-10-23
+redbus,202688,Alvarado,CO000083,new,,2026-10-23,2026-10-23
+redbus,202689,Terminal de Alvarado,CO001365,new,,2026-10-23,2026-10-23
+redbus,202693,Monguí,CO000482,new,,2026-10-23,2026-10-23
+redbus,202694,Terminal de Mongui,CO002235,new,,2026-10-23,2026-10-23
+redbus,202711,La Gabarra,CO000969,new,,2026-10-23,2026-10-23
+redbus,202712,Terminal de La Gabarra,CO001545,new,,2026-10-23,2026-10-23
+redbus,202713,El Carmen De Chucuri,CO000630,new,,2026-10-23,2026-10-23
+redbus,202714,Terminal de El Carmen,CO001684,new,,2026-10-23,2026-10-23
+redbus,202720,Terminal Satelite Norte,CO002034,new,,2026-10-23,2026-10-23
+redbus,202752,Terminal de Cauchos,CO001779,new,,2026-10-23,2026-10-23
+redbus,202753,Terminal de Chicheria,CO002161,new,,2026-10-23,2026-10-23
+redbus,202754,Terminal de Cauchitos,CO001780,new,,2026-10-23,2026-10-23
+redbus,202755,Terminal de Dorado,CO002302,new,,2026-10-23,2026-10-23
+redbus,202756,Terminal de El 22,CO002032,new,,2026-10-23,2026-10-23
+redbus,202757,Terminal de El Cedral,CO002134,new,,2026-10-23,2026-10-23
+redbus,202758,Terminal de El Cerro,CO001970,new,,2026-10-23,2026-10-23
+redbus,202759,Terminal de Escaño,CO002346,new,,2026-10-23,2026-10-23
+redbus,202760,Terminal de Esmeralda Alta,CO001486,new,,2026-10-23,2026-10-23
+redbus,202761,Terminal de Esmeralda Baja,CO001971,new,,2026-10-23,2026-10-23
+redbus,202762,Terminal de Horizonte,CO002298,new,,2026-10-23,2026-10-23
+redbus,202763,Terminal de Hotel,CO002299,new,,2026-10-23,2026-10-23
+redbus,202767,Terminal de La Lizama,CO001633,new,,2026-10-23,2026-10-23
+redbus,202768,Terminal de La Lupa,CO001972,new,,2026-10-23,2026-10-23
+redbus,202770,Terminal de Puerto Rico,CO002131,new,,2026-10-23,2026-10-23
+redbus,202774,Terminal de La Urraca,CO001973,new,,2026-10-23,2026-10-23
+redbus,202775,Terminal de Libano,CO002180,new,,2026-10-23,2026-10-23
+redbus,202779,Terminal de Los Patios,CO001668,new,,2026-10-23,2026-10-23
+redbus,202782,Terminal de Matanza,CO001774,new,,2026-10-23,2026-10-23
+redbus,202783,Terminal de Mollitas,CO002300,new,,2026-10-23,2026-10-23
+redbus,202784,Terminal de El Moral,CO002199,new,,2026-10-23,2026-10-23
+redbus,202785,Terminal de Patia,CO001775,new,,2026-10-23,2026-10-23
+redbus,202787,Terminal de Paujil,CO001776,new,,2026-10-23,2026-10-23
+redbus,202788,Terminal de Pinares,CO002376,new,,2026-10-23,2026-10-23
+redbus,202789,Terminal de Potrero Grande,CO002333,new,,2026-10-23,2026-10-23
+redbus,202791,Terminal de Peralta,CO002086,new,,2026-10-23,2026-10-23
+redbus,202793,Terminal de Puerto Negro,CO002132,new,,2026-10-23,2026-10-23
+redbus,202794,Terminal de Puerto Tolima,CO001974,new,,2026-10-23,2026-10-23
+redbus,202795,Terminal de Puerto Umbria,CO002405,new,,2026-10-23,2026-10-23
+redbus,202796,Terminal de Quebradon,CO002377,new,,2026-10-23,2026-10-23
+redbus,202811,Terminal de El Recreo,CO002133,new,,2026-10-23,2026-10-23
+redbus,202812,Terminal de Reyes,CO002087,new,,2026-10-23,2026-10-23
+redbus,202813,Terminal de Rio Claro,CO001491,new,,2026-10-23,2026-10-23
+redbus,202814,Terminal de Romero,CO002301,new,,2026-10-23,2026-10-23
+redbus,202815,Terminal de Saldaña,CO001777,new,,2026-10-23,2026-10-23
+redbus,202816,Terminal de Salero,CO001778,new,,2026-10-23,2026-10-23
+redbus,202817,Terminal de San Ambrosio,CO001489,new,,2026-10-23,2026-10-23
+redbus,202818,Terminal de San Jose,CO002147,new,,2026-10-23,2026-10-23
+redbus,202819,Terminal de San Luis,CO001935,new,,2026-10-23,2026-10-23
+redbus,202820,Terminal de san Pedro,CO001936,new,,2026-10-23,2026-10-23
+redbus,202821,Terminal de San Roque,CO001937,new,,2026-10-23,2026-10-23
+redbus,202822,Terminal de San Vicente,CO001607,new,,2026-10-23,2026-10-23
+redbus,202823,Terminal de Santa Rita,CO001938,new,,2026-10-23,2026-10-23
+redbus,202824,Terminal de Santander de Quilichao,CO001666,new,,2026-10-23,2026-10-23
+redbus,202825,Terminal de Sierra,CO002140,new,,2026-10-23,2026-10-23
+redbus,202826,Terminal de Soto,CO002289,new,,2026-10-23,2026-10-23
+redbus,202827,Terminal de Surata,CO001745,new,,2026-10-23,2026-10-23
+redbus,202828,Terminal de Tambo,CO001746,new,,2026-10-23,2026-10-23
+redbus,202829,Terminal de Tesalia,CO002068,new,,2026-10-23,2026-10-23
+redbus,202830,Terminal de Timana,CO002370,new,,2026-10-23,2026-10-23
+redbus,202831,Terminal de Torres Carraspozo,CO001939,new,,2026-10-23,2026-10-23
+redbus,202832,Terminal de Tres Esquinas,CO002350,new,,2026-10-23,2026-10-23
+redbus,202833,Terminal de Ucrania,CO002371,new,,2026-10-23,2026-10-23
+redbus,202834,Terminal de Villa Flor,CO001940,new,,2026-10-23,2026-10-23
+redbus,202835,Terminal de Zuluaga,CO002375,new,,2026-10-23,2026-10-23
+redbus,202836,Terminal de Caqueza,CO001768,new,,2026-10-23,2026-10-23
+redbus,202837,Terminal de Gutierrez,CO002353,new,,2026-10-23,2026-10-23
+redbus,202839,Terminal de Puerto Wilches,CO001969,new,,2026-10-23,2026-10-23
+redbus,202840,Terminal de San Pablo,CO001632,new,,2026-10-23,2026-10-23
+redbus,202841,Terminal de Tunja,CO002297,new,,2026-10-23,2026-10-23
+redbus,202842,Terminal de Saravena,CO001517,new,,2026-10-23,2026-10-23
+redbus,202843,Aguas Claras,CO000244,new,,2026-10-23,2026-10-23
+redbus,202846,Terminal de Aguas Claras,CO001520,new,,2026-10-23,2026-10-23
+redbus,202847,Terminal de Arjona,CO001769,new,,2026-10-23,2026-10-23
+redbus,202848,Barrancas,CO000349,new,,2026-10-23,2026-10-23
+redbus,202849,Terminal de Barrancas,CO001770,new,,2026-10-23,2026-10-23
+redbus,202850,Terminal de Becerril,CO002043,new,,2026-10-23,2026-10-23
+redbus,202851,Terminal de Bello,CO001445,new,,2026-10-23,2026-10-23
+redbus,202852,Terminal de Buritaca,CO001771,new,,2026-10-23,2026-10-23
+redbus,202853,Calamar,CO000483,new,,2026-10-23,2026-10-23
+redbus,202854,Calamar,CO000749,new,,2026-10-23,2026-10-23
+redbus,202855,Terminal de Calamar,CO001772,new,,2026-10-23,2026-10-23
+redbus,202856,Terminal de Calamar,CO001773,new,,2026-10-23,2026-10-23
+redbus,202858,Cartagena Del Chaira,CO000337,new,,2026-10-23,2026-10-23
+redbus,202860,Terminal de Cartagena,CO001696,new,,2026-10-23,2026-10-23
+redbus,202861,Cruce De Chiriguana,CO000628,new,,2026-10-23,2026-10-23
+redbus,202862,Cruce De Chiriguana,CO002048,new,,2026-10-23,2026-10-23
+redbus,202863,Cruce Loma,CO000697,new,,2026-10-23,2026-10-23
+redbus,202865,Terminal de Mamatoco,CO001688,new,,2026-10-23,2026-10-23
+redbus,202866,Ovejas,CO000716,new,,2026-10-23,2026-10-23
+redbus,202867,Terminal de Ovejas,CO002395,new,,2026-10-23,2026-10-23
+redbus,202868,Terminal de Padua,CO001762,new,,2026-10-23,2026-10-23
+redbus,202869,San Juan,CO000833,new,,2026-10-23,2026-10-23
+redbus,202870,Terminal de San Juan,CO001966,new,,2026-10-23,2026-10-23
+redbus,202871,Terminal de San Luis,CO001494,new,,2026-10-23,2026-10-23
+redbus,202872,Terminal de San Martin,CO001630,new,,2026-10-23,2026-10-23
+redbus,202873,Terminal de San Roque,CO001967,new,,2026-10-23,2026-10-23
+redbus,202874,Terminal de Aguazul,CO001390,new,,2026-10-23,2026-10-23
+redbus,202883,Terminal de Anolaima,CO001370,new,,2026-10-23,2026-10-23
+redbus,202884,Terminal de Cartagenita,CO001763,new,,2026-10-23,2026-10-23
+redbus,202885,Terminal de La Mesa,CO001968,new,,2026-10-23,2026-10-23
+redbus,202886,Terminal de Zipacon,CO002374,new,,2026-10-23,2026-10-23
+redbus,202887,Terminal de Mosquera,CO002295,new,,2026-10-23,2026-10-23
+redbus,202888,Terminal de Valparaiso,CO001418,new,,2026-10-23,2026-10-23
+redbus,202889,Terminal de Caramanta,CO001419,new,,2026-10-23,2026-10-23
+redbus,202890,Terminal de Garagoa,CO001764,new,,2026-10-23,2026-10-23
+redbus,202891,Terminal de Guamal,CO002084,new,,2026-10-23,2026-10-23
+redbus,202892,Terminal de Guateque,CO002296,new,,2026-10-23,2026-10-23
+redbus,202893,Terminal de Medina,CO002085,new,,2026-10-23,2026-10-23
+redbus,202894,Terminal de Monterrey,CO001765,new,,2026-10-23,2026-10-23
+redbus,202895,Terminal de Puerto Lleras,CO002129,new,,2026-10-23,2026-10-23
+redbus,202896,Terminal de Puerto Lopez,CO002130,new,,2026-10-23,2026-10-23
+redbus,202898,Terminal de San Martin,CO001631,new,,2026-10-23,2026-10-23
+redbus,202899,Terminal de Tauramena,CO001570,new,,2026-10-23,2026-10-23
+redbus,202900,Terminal de Buenaventura,CO001766,new,,2026-10-23,2026-10-23
+redbus,202901,Terminal de Pasto,CO001571,new,,2026-10-23,2026-10-23
+redbus,202902,Terminal de Peque,CO001411,new,,2026-10-23,2026-10-23
+redbus,202903,Terminal de Tabacal,CO001414,new,,2026-10-23,2026-10-23
+redbus,202909,Terminal de Villa De Leyva,CO002049,new,,2026-10-23,2026-10-23
+redbus,202910,Terminal de Salgar,CO001412,new,,2026-10-23,2026-10-23
+redbus,202912,Terminal de San Rafael,CO001471,new,,2026-10-23,2026-10-23
+redbus,202913,Terminal de La Ceja,CO001490,new,,2026-10-23,2026-10-23
+redbus,202914,Terminal de Buritica,CO001447,new,,2026-10-23,2026-10-23
+redbus,202915,Terminal de Caucheras,CO001373,new,,2026-10-23,2026-10-23
+redbus,202916,Cordoba,CO000078,new,,2026-10-23,2026-10-23
+redbus,202917,Terminal de Cordoba,CO001360,new,,2026-10-23,2026-10-23
+redbus,202918,Terminal de El Carmen,CO001530,new,,2026-10-23,2026-10-23
+redbus,202919,Terminal de El Tres,CO001481,new,,2026-10-23,2026-10-23
+redbus,202920,Terminal de Juntas De Uramita,CO002025,new,,2026-10-23,2026-10-23
+redbus,202921,Terminal de Liborina,CO001371,new,,2026-10-23,2026-10-23
+redbus,202922,Terminal de Llanadas,CO001368,new,,2026-10-23,2026-10-23
+redbus,202923,Terminal de Necocli,CO001439,new,,2026-10-23,2026-10-23
+redbus,202924,Terminal de Olaya,CO001367,new,,2026-10-23,2026-10-23
+redbus,202925,Terminal de Palmitas,CO001372,new,,2026-10-23,2026-10-23
+redbus,202926,Terminal de Santa Barbara,CO001479,new,,2026-10-23,2026-10-23
+redbus,202927,Terminal de Sucre,CO001366,new,,2026-10-23,2026-10-23
+redbus,202928,Terminal de Sopetran,CO001413,new,,2026-10-23,2026-10-23
+redbus,202929,Terminal de Tumaco,CO001767,new,,2026-10-23,2026-10-23
+redbus,202930,Terminal de Maracos,CO002079,new,,2026-10-23,2026-10-23
+redbus,202931,Terminal de Montecarlo,CO002080,new,,2026-10-23,2026-10-23
+redbus,202933,Terminal de Aratoca,CO001516,new,,2026-10-23,2026-10-23
+redbus,202934,Terminal de Moniquira,CO002232,new,,2026-10-23,2026-10-23
+redbus,202935,Terminal de Montelibano,CO002233,new,,2026-10-23,2026-10-23
+redbus,202936,Terminal de San Marcos,CO001627,new,,2026-10-23,2026-10-23
+redbus,202937,Terminal de San Pedro,CO001962,new,,2026-10-23,2026-10-23
+redbus,202938,Terminal de Bolivia,CO002294,new,,2026-10-23,2026-10-23
+redbus,202946,La Gloria,CO000652,new,,2026-10-23,2026-10-23
+redbus,202947,Terminal de La Gloria,CO001628,new,,2026-10-23,2026-10-23
+redbus,202948,Urumita,CO000818,new,,2026-10-23,2026-10-23
+redbus,202949,Terminal de Urumita,CO002081,new,,2026-10-23,2026-10-23
+redbus,202950,Terminal de Raquira,CO001757,new,,2026-10-23,2026-10-23
+redbus,202951,Terminal de La Honda,CO001482,new,,2026-10-23,2026-10-23
+redbus,202952,Terminal de Vado Real,CO001629,new,,2026-10-23,2026-10-23
+redbus,202953,Terminal de Villanueva,CO002373,new,,2026-10-23,2026-10-23
+redbus,202956,San Diego,CO000186,new,,2026-10-23,2026-10-23
+redbus,202957,Terminal de San Diego,CO001476,new,,2026-10-23,2026-10-23
+redbus,202958,San Andres,CO000187,new,,2026-10-23,2026-10-23
+redbus,202959,Terminal de San Andres,CO001477,new,,2026-10-23,2026-10-23
+redbus,202960,Sabanalarga,CO000079,new,,2026-10-23,2026-10-23
+redbus,202961,Terminal de Sabanalarga,CO001361,new,,2026-10-23,2026-10-23
+redbus,202962,Rionegro,CO000080,new,,2026-10-23,2026-10-23
+redbus,202963,Terminal de Rionegro,CO001362,new,,2026-10-23,2026-10-23
+redbus,202969,Puerto Rico,CO000335,new,,2026-10-23,2026-10-23
+redbus,202970,Terminal de Puerto Rico,CO001963,new,,2026-10-23,2026-10-23
+redbus,202981,Puerto Nuevo,CO001215,new,,2026-10-23,2026-10-23
+redbus,202983,Pradera,CO001212,new,,2026-10-23,2026-10-23
+redbus,202984,Terminal de Pradera,CO001758,new,,2026-10-23,2026-10-23
+redbus,202994,Piendamo,CO000746,new,,2026-10-23,2026-10-23
+redbus,202995,Terminal de Piendamo,CO001759,new,,2026-10-23,2026-10-23
+redbus,202997,Piamonte,CO000747,new,,2026-10-23,2026-10-23
+redbus,202998,Terminal de Piamonte,CO001760,new,,2026-10-23,2026-10-23
+redbus,202999,Pato,CO000081,new,,2026-10-23,2026-10-23
+redbus,203000,Terminal De Pato,CO001363,new,,2026-10-23,2026-10-23
+redbus,203001,Ospina,CO000943,new,,2026-10-23,2026-10-23
+redbus,203002,Terminal De Ospina,CO002345,new,,2026-10-23,2026-10-23
+redbus,203003,San Miguel,CO001150,new,,2026-10-23,2026-10-23
+redbus,203004,Terminal De San Miguel,CO001964,new,,2026-10-23,2026-10-23
+redbus,203005,Terminal De Mompox,CO002234,new,,2026-10-23,2026-10-23
+redbus,203006,Mesitas,CO001050,new,,2026-10-23,2026-10-23
+redbus,203007,Terminal De Mesitas,CO002082,new,,2026-10-23,2026-10-23
+redbus,203011,Cajamarca,CO000748,new,,2026-10-23,2026-10-23
+redbus,203012,Terminal De Cajamarca,CO001761,new,,2026-10-23,2026-10-23
+redbus,203013,Cruce Cabuyaro,CO000698,new,,2026-10-23,2026-10-23
+redbus,203014,Cruce Cabuyaro,CO001965,new,,2026-10-23,2026-10-23
+redbus,203015,Peralonso,CO001124,new,,2026-10-23,2026-10-23
+redbus,203016,Terminal De Peralonso,CO002042,new,,2026-10-23,2026-10-23
+redbus,203017,Tobasias,CO001182,new,,2026-10-23,2026-10-23
+redbus,203018,Terminal De Tobasias,CO002083,new,,2026-10-23,2026-10-23
+redbus,203019,Murujui,CO001226,new,,2026-10-23,2026-10-23
+redbus,203020,Terminal De Murujui,CO002075,new,,2026-10-23,2026-10-23
+redbus,203021,Brio Bioenergy,CO000380,new,,2026-10-23,2026-10-23
+redbus,203022,Terminal De Brio Bioenergy,CO002126,new,,2026-10-23,2026-10-23
+redbus,203023,Bonga Toro,CO000568,new,,2026-10-23,2026-10-23
+redbus,203024,Terminal De Bonga Toro,CO002127,new,,2026-10-23,2026-10-23
+redbus,203025,Leonas Pueblo Nuevo,CO001125,new,,2026-10-23,2026-10-23
+redbus,203026,Terminal De Leonas,CO002047,new,,2026-10-23,2026-10-23
+redbus,203027,Chorillano,CO000604,new,,2026-10-23,2026-10-23
+redbus,203028,Terminal De Chorillano,CO002076,new,,2026-10-23,2026-10-23
+redbus,203029,Pompeya,CO001183,new,,2026-10-23,2026-10-23
+redbus,203030,Terminal De Pompeya,CO002077,new,,2026-10-23,2026-10-23
+redbus,203031,La Fazenda,CO000322,new,,2026-10-23,2026-10-23
+redbus,203032,Terminal De La Fazenda,CO001625,new,,2026-10-23,2026-10-23
+redbus,203033,Alto Menegua,CO000188,new,,2026-10-23,2026-10-23
+redbus,203034,Terminal De Alto Menegua,CO001478,new,,2026-10-23,2026-10-23
+redbus,203035,Pachaquiaro,CO001261,new,,2026-10-23,2026-10-23
+redbus,203036,Terminal de Pachiacaro,CO001756,new,,2026-10-23,2026-10-23
+redbus,203037,La Balsa,CO000358,new,,2026-10-23,2026-10-23
+redbus,203038,Terminal De La Balsa,CO001626,new,,2026-10-23,2026-10-23
+redbus,203039,Pipiral,CO001139,new,,2026-10-23,2026-10-23
+redbus,203040,Terminal De Pipiral,CO002078,new,,2026-10-23,2026-10-23
+redbus,203041,Terminal De Yomasa,CO002372,new,,2026-10-23,2026-10-23
+redbus,203048,Albania,CO000006,new,,2026-10-23,2026-10-23
+redbus,203049,Terminal De Albania,CO001291,new,,2026-10-23,2026-10-23
+redbus,203052,Terminal De Carpintero,CO001569,new,,2026-10-23,2026-10-23
+redbus,203053,Terminal De Casanova,CO001395,new,,2026-10-23,2026-10-23
+redbus,203083,Montería Conex. Medellin,CO000915,new,,2026-10-23,2026-10-23
+redbus,203084,Conex. Monteria-Medellin,CO002128,new,,2026-10-23,2026-10-23
+redbus,203091,Cruce De Puerto Parra,CO000705,new,,2026-10-23,2026-10-23
+redbus,203097,San Alberto Conex. Pto. Berrio,CO000251,new,,2026-10-23,2026-10-23
+redbus,203098,Conex. San Alberto Pto. Berrio,CO001527,new,,2026-10-23,2026-10-23
+redbus,203101,Sincelejo Conex. Medellin,CO000916,new,,2026-10-23,2026-10-23
+redbus,203102,Conex. Sincelejo-Medellin,CO002123,new,,2026-10-23,2026-10-23
+redbus,203113,Terminal De Ebejico,CO001381,new,,2026-10-23,2026-10-23
+redbus,203114,Terminal De El Brasil,CO001484,new,,2026-10-23,2026-10-23
+redbus,203115,Terminal De El Dieciocho,CO001945,new,,2026-10-23,2026-10-23
+redbus,203116,Terminal De El Plan,CO001499,new,,2026-10-23,2026-10-23
+redbus,203117,Terminal De El Quince,CO001500,new,,2026-10-23,2026-10-23
+redbus,203118,Terminal De El Viso,CO002196,new,,2026-10-23,2026-10-23
+redbus,203119,Terminal De Guamera,CO001748,new,,2026-10-23,2026-10-23
+redbus,203120,Terminal De La Floresta,CO001502,new,,2026-10-23,2026-10-23
+redbus,203121,Terminal De La Mansa,CO001501,new,,2026-10-23,2026-10-23
+redbus,203122,Terminal De La Quiebra,CO001488,new,,2026-10-23,2026-10-23
+redbus,203123,Terminal De Remolinos,CO001380,new,,2026-10-23,2026-10-23
+redbus,203124,Terminal De Peñalisa,CO001403,new,,2026-10-23,2026-10-23
+redbus,203125,Terminal De Porce,CO001375,new,,2026-10-23,2026-10-23
+redbus,203126,Terminal De Puerto Nuevo,CO001958,new,,2026-10-23,2026-10-23
+redbus,203128,Terminal De Sabanagrande,CO001568,new,,2026-10-23,2026-10-23
+redbus,203130,Santa Sofia,CO000791,new,,2026-10-23,2026-10-23
+redbus,203131,Terminal De Santa Sofia,CO001622,new,,2026-10-23,2026-10-23
+redbus,203132,Santiago,CO000076,new,,2026-10-23,2026-10-23
+redbus,203133,Terminal De Santiago,CO001358,new,,2026-10-23,2026-10-23
+redbus,203136,Terminal De Almeida,CO001378,new,,2026-10-23,2026-10-23
+redbus,203145,Betulia,CO000373,new,,2026-10-23,2026-10-23
+redbus,203146,Terminal De Betulia,CO001751,new,,2026-10-23,2026-10-23
+redbus,203149,Terminal De Cachira,CO001623,new,,2026-10-23,2026-10-23
+redbus,203153,Terminal De Cantagallo,CO001752,new,,2026-10-23,2026-10-23
+redbus,203156,Terminal De Charala,CO001753,new,,2026-10-23,2026-10-23
+redbus,203158,Terminal De Chinavita,CO002158,new,,2026-10-23,2026-10-23
+redbus,203159,Terminal De Chiquinquira,CO002159,new,,2026-10-23,2026-10-23
+redbus,203160,Terminal De Chivor,CO002160,new,,2026-10-23,2026-10-23
+redbus,203162,Terminal De Cubarral,CO002072,new,,2026-10-23,2026-10-23
+redbus,203163,Terminal De Cubara,CO002292,new,,2026-10-23,2026-10-23
+redbus,203165,Terminal De Distraccion,CO002179,new,,2026-10-23,2026-10-23
+redbus,203166,Terminal De El Cocuy,CO002197,new,,2026-10-23,2026-10-23
+redbus,203175,San Pedro,CO001202,new,,2026-10-23,2026-10-23
+redbus,203176,Terminal De San Pedro,CO001959,new,,2026-10-23,2026-10-23
+redbus,203177,Belen,CO000374,new,,2026-10-23,2026-10-23
+redbus,203178,Terminal De Belen,CO002073,new,,2026-10-23,2026-10-23
+redbus,203180,El Carmen De Oporapa,CO000687,new,,2026-10-23,2026-10-23
+redbus,203181,Terminal De El Carmen,CO002038,new,,2026-10-23,2026-10-23
+redbus,203196,Guadalupe,CO001037,new,,2026-10-23,2026-10-23
+redbus,203197,Terminal De Guadalupe,CO002352,new,,2026-10-23,2026-10-23
+redbus,203198,Terminal De Guayata,CO002293,new,,2026-10-23,2026-10-23
+redbus,203199,Terminal De Isnos,CO002344,new,,2026-10-23,2026-10-23
+redbus,203203,Terminal De La Capilla,CO001624,new,,2026-10-23,2026-10-23
+redbus,203204,Terminal De La Cristalina,CO001960,new,,2026-10-23,2026-10-23
+redbus,203211,La Union,CO001161,new,,2026-10-23,2026-10-23
+redbus,203212,Terminal De La Union,CO001961,new,,2026-10-23,2026-10-23
+redbus,203213,Terminal De Macanal,CO001754,new,,2026-10-23,2026-10-23
+redbus,203214,Terminal De Mahates,CO001755,new,,2026-10-23,2026-10-23
+redbus,203218,Pradera,CO001179,new,,2026-10-23,2026-10-23
+redbus,203219,Terminal De Pradera,CO002408,new,,2026-10-23,2026-10-23
+redbus,203220,Rio Claro,CO000649,new,,2026-10-23,2026-10-23
+redbus,203222,Terminal De Rio Claro,CO002198,new,,2026-10-23,2026-10-23
+redbus,203226,Terminal De Mesetas,CO002053,new,,2026-10-23,2026-10-23
+redbus,203227,Terminal De Morrison,CO002074,new,,2026-10-23,2026-10-23
+redbus,203228,Terminal De Providencia,CO001369,new,,2026-10-23,2026-10-23
+redbus,203240,Terminal De Puerto Santander,CO001695,new,,2026-10-23,2026-10-23
+redbus,203243,Terminal De Puerto Triunfo,CO001493,new,,2026-10-23,2026-10-23
+redbus,203249,Terminal De San Juan,CO001533,new,,2026-10-23,2026-10-23
+redbus,203255,Terminal De Santo Domingo,CO001483,new,,2026-10-23,2026-10-23
+redbus,203256,Terminal De Sibaté,CO002367,new,,2026-10-23,2026-10-23
+redbus,203257,Terminal De Soledad,CO001737,new,,2026-10-23,2026-10-23
+redbus,203259,Terminal De Tibu,CO001926,new,,2026-10-23,2026-10-23
+redbus,203260,Terminal De Tibana,CO002287,new,,2026-10-23,2026-10-23
+redbus,203261,Terminal De Tocaima,CO002368,new,,2026-10-23,2026-10-23
+redbus,203262,Terminal De Toledo,CO001927,new,,2026-10-23,2026-10-23
+redbus,203264,Terminal De Turbaco,CO002288,new,,2026-10-23,2026-10-23
+redbus,203267,Terminal De Yondo,CO001389,new,,2026-10-23,2026-10-23
+redbus,203275,Cuestesita,CO000874,new,,2026-10-23,2026-10-23
+redbus,203276,Terminal De Cuestesita,CO002351,new,,2026-10-23,2026-10-23
+redbus,203291,Purificación,CO001175,new,,2026-10-23,2026-10-23
+redbus,203292,Terminal De Purificación,CO002406,new,,2026-10-23,2026-10-23
+redbus,203293,Prado,CO001176,new,,2026-10-23,2026-10-23
+redbus,203294,Terminal De Prado,CO002407,new,,2026-10-23,2026-10-23
+redbus,203295,Venadillo,CO001177,new,,2026-10-23,2026-10-23
+redbus,203296,Terminal De Venadillo,CO002397,new,,2026-10-23,2026-10-23
+redbus,203297,Lérida,CO001178,new,,2026-10-23,2026-10-23
+redbus,203298,Terminal De Lérida,CO002070,new,,2026-10-23,2026-10-23
+redbus,203299,Armero,CO000280,new,,2026-10-23,2026-10-23
+redbus,203300,Terminal De Armero,CO001749,new,,2026-10-23,2026-10-23
+redbus,203305,Curití,CO000848,new,,2026-10-23,2026-10-23
+redbus,203306,Terminal De Curití,CO001750,new,,2026-10-23,2026-10-23
+redbus,203307,Valle De San Jose,CO001005,new,,2026-10-23,2026-10-23
+redbus,203308,Terminal De San Jose,CO001608,new,,2026-10-23,2026-10-23
+redbus,203309,Fosca,CO000875,new,,2026-10-23,2026-10-23
+redbus,203310,Puerto Esperanza,CO000711,new,,2026-10-23,2026-10-23
+redbus,203311,Humadea,CO001049,new,,2026-10-23,2026-10-23
+redbus,203312,Pueblo Sanchez,CO001237,new,,2026-10-23,2026-10-23
+redbus,203313,El Dorado,CO000650,new,,2026-10-23,2026-10-23
+redbus,203315,Terminal De Fosca,CO002291,new,,2026-10-23,2026-10-23
+redbus,203316,Terminal De Puerto Esperanza,CO002124,new,,2026-10-23,2026-10-23
+redbus,203317,Terminal De Humadea,CO002071,new,,2026-10-23,2026-10-23
+redbus,203318,Terminal De Pueblo Sanchez,CO001954,new,,2026-10-23,2026-10-23
+redbus,203319,Terminal De El Dorado,CO002125,new,,2026-10-23,2026-10-23
+redbus,203332,San Carlos De Guaroa,CO000813,new,,2026-10-23,2026-10-23
+redbus,203337,Abrego,CO000024,exact,1.0,2026-10-23,2026-10-23
+redbus,203338,Terminal De Abrego,CO001455,new,,2026-10-23,2026-10-23
+redbus,203339,Arboledas,CO000259,new,,2026-10-23,2026-10-23
+redbus,203340,Terminal De Arboledas,CO001620,new,,2026-10-23,2026-10-23
+redbus,203341,Bochalema,CO000566,new,,2026-10-23,2026-10-23
+redbus,203342,Terminal De Bochalema,CO001955,new,,2026-10-23,2026-10-23
+redbus,203343,Bucarasica,CO000567,new,,2026-10-23,2026-10-23
+redbus,203344,Terminal De Bucarasica,CO001956,new,,2026-10-23,2026-10-23
+redbus,203345,Cacota,CO000793,new,,2026-10-23,2026-10-23
+redbus,203346,Terminal De Cacota,CO001621,new,,2026-10-23,2026-10-23
+redbus,203347,Chinacota,CO000626,new,,2026-10-23,2026-10-23
+redbus,203348,Terminal De Chinacota,CO001957,new,,2026-10-23,2026-10-23
+redbus,203349,Chitaga,CO000627,new,,2026-10-23,2026-10-23
+redbus,203350,Terminal De Chitaga,CO001946,new,,2026-10-23,2026-10-23
+redbus,203351,Convencion,CO000918,new,,2026-10-23,2026-10-23
+redbus,203352,Terminal De Convencion,CO001947,new,,2026-10-23,2026-10-23
+redbus,203353,Cucutilla,CO000919,new,,2026-10-23,2026-10-23
+redbus,203354,Terminal De Cucutilla,CO001948,new,,2026-10-23,2026-10-23
+redbus,203355,Durania,CO000945,new,,2026-10-23,2026-10-23
+redbus,203356,Terminal De Durania,CO001949,new,,2026-10-23,2026-10-23
+redbus,203357,El Zulia,CO000685,new,,2026-10-23,2026-10-23
+redbus,203358,Terminal De El Zulia,CO002214,new,,2026-10-23,2026-10-23
+redbus,203359,Gramalote,CO000946,new,,2026-10-23,2026-10-23
+redbus,203360,Terminal De Gramalote,CO001950,new,,2026-10-23,2026-10-23
+redbus,203361,Hacari,CO000947,new,,2026-10-23,2026-10-23
+redbus,203362,Terminal De Hacari,CO001616,new,,2026-10-23,2026-10-23
+redbus,203363,Herran,CO000948,new,,2026-10-23,2026-10-23
+redbus,203364,Terminal De Herran,CO001951,new,,2026-10-23,2026-10-23
+redbus,203365,La Playa,CO000968,new,,2026-10-23,2026-10-23
+redbus,203366,Terminal De La Playa,CO001667,new,,2026-10-23,2026-10-23
+redbus,203367,Labateca,CO000949,new,,2026-10-23,2026-10-23
+redbus,203368,Terminal De Labateca,CO001617,new,,2026-10-23,2026-10-23
+redbus,203369,Lourdes,CO000950,new,,2026-10-23,2026-10-23
+redbus,203370,Terminal De Lourdes,CO001952,new,,2026-10-23,2026-10-23
+redbus,203371,Mutiscua,CO000951,new,,2026-10-23,2026-10-23
+redbus,203372,Terminal De Mutiscua,CO001953,new,,2026-10-23,2026-10-23
+redbus,203373,Pamplonita,CO000952,new,,2026-10-23,2026-10-23
+redbus,203374,Terminal De Pamplonita,CO001618,new,,2026-10-23,2026-10-23
+redbus,203376,Ragonvalia,CO000953,new,,2026-10-23,2026-10-23
+redbus,203377,Terminal De Ragonvalia,CO001619,new,,2026-10-23,2026-10-23
+redbus,203378,Salazar,CO000954,new,,2026-10-23,2026-10-23
+redbus,203379,Terminal De Salazar,CO001691,new,,2026-10-23,2026-10-23
+redbus,203380,San Calixto,CO000809,new,,2026-10-23,2026-10-23
+redbus,203381,Terminal De San Calixto,CO001559,new,,2026-10-23,2026-10-23
+redbus,203382,San Cayetano,CO000341,new,,2026-10-23,2026-10-23
+redbus,203383,Terminal De San Cayetano,CO001558,new,,2026-10-23,2026-10-23
+redbus,203384,Santiago,CO000955,new,,2026-10-23,2026-10-23
+redbus,203385,Terminal De Santiago,CO001690,new,,2026-10-23,2026-10-23
+redbus,203386,Silos,CO000956,new,,2026-10-23,2026-10-23
+redbus,203387,Terminal De Silos,CO001932,new,,2026-10-23,2026-10-23
+redbus,203388,Teorama,CO000957,new,,2026-10-23,2026-10-23
+redbus,203389,Terminal De Teorama,CO001933,new,,2026-10-23,2026-10-23
+redbus,203390,Villa Caro,CO000810,new,,2026-10-23,2026-10-23
+redbus,203391,Terminal De Villa Caro,CO001664,new,,2026-10-23,2026-10-23
+redbus,203392,Villa Del Rosario,CO000972,new,,2026-10-23,2026-10-23
+redbus,203393,Terminal De V. Rosario,CO002146,new,,2026-10-23,2026-10-23
+redbus,203685,Estacion Cocorna,CO000184,new,,2026-10-23,2026-10-23
+redbus,203686,Terminal De Estacion Cocorna,CO001474,new,,2026-10-23,2026-10-23
+redbus,203687,Granada,CO000077,new,,2026-10-23,2026-10-23
+redbus,203688,Terminal De Granada,CO001359,new,,2026-10-23,2026-10-23
+redbus,203689,San Francisco,CO000185,new,,2026-10-23,2026-10-23
+redbus,203690,Terminal De San Francisco,CO001475,new,,2026-10-23,2026-10-23
+redbus,203751,Petaqueros,CO001181,new,,2026-10-23,2026-10-23
+redbus,203753,Terminal De Petaqueros,CO002067,new,,2026-10-23,2026-10-23
+redbus,203754,Bolivia,CO000481,new,,2026-10-23,2026-10-23
+redbus,203755,Terminal De Bolivia,CO001742,new,,2026-10-23,2026-10-23
+redbus,203756,La Vega,CO000911,new,,2026-10-23,2026-10-23
+redbus,203757,Terminal De La Vega,CO001934,new,,2026-10-23,2026-10-23
+redbus,203758,Cambao,CO000721,new,,2026-10-23,2026-10-23
+redbus,203759,Terminal De Cambao,CO001743,new,,2026-10-23,2026-10-23
+redbus,203760,Chinauta,CO000598,new,,2026-10-23,2026-10-23
+redbus,203761,Terminal De Chinauta,CO002157,new,,2026-10-23,2026-10-23
+redbus,203762,Carmen De Apicala,CO000314,new,,2026-10-23,2026-10-23
+redbus,203763,Terminal De Carmen De Apicala,CO001665,new,,2026-10-23,2026-10-23
+redbus,203764,Apulo,CO000263,new,,2026-10-23,2026-10-23
+redbus,203765,Terminal De Apulo,CO001744,new,,2026-10-23,2026-10-23
+redbus,203769,Oficina Simon Bolivar,CO001567,new,,2026-10-23,2026-10-23
+redbus,203794,Terminal De Medellín Del Ariarí,CO002026,new,,2026-10-23,2026-10-23
+redbus,203802,Terminal De San Carlos De Guaroa,CO001682,new,,2026-10-23,2026-10-23
+redbus,204072,Lejanias,CO001021,new,,2026-10-23,2026-10-23
+redbus,204073,Terminal De Lejanias,CO002041,new,,2026-10-23,2026-10-23
+redbus,204074,Concordia,CO000852,new,,2026-10-23,2026-10-23
+redbus,204075,Terminal De Concordia,CO002069,new,,2026-10-23,2026-10-23
+redbus,204076,Cruce Del Venado,CO000701,new,,2026-10-23,2026-10-23
+redbus,204077,Terminal De Cruce Del Venado,CO002037,new,,2026-10-23,2026-10-23
+redbus,204080,La Dorada,CO000981,new,,2026-10-23,2026-10-23
+redbus,204081,Terminal De La Dorada,CO001941,new,,2026-10-23,2026-10-23
+redbus,204082,Cruce De Medina,CO000702,new,,2026-10-23,2026-10-23
+redbus,204083,Terminal De Cruce De Medina,CO002040,new,,2026-10-23,2026-10-23
+redbus,204085,Terminal De Pachavita,CO001747,new,,2026-10-23,2026-10-23
+redbus,204086,Turmeque,CO000395,new,,2026-10-23,2026-10-23
+redbus,204087,Terminal De Turmeque,CO002290,new,,2026-10-23,2026-10-23
+redbus,204088,Sub Granada,CO000999,new,,2026-10-23,2026-10-23
+redbus,204089,Terminal De Sub Granada,CO002121,new,,2026-10-23,2026-10-23
+redbus,204090,Las Juntas,CO000527,new,,2026-10-23,2026-10-23
+redbus,204091,Terminal De Las Juntas,CO001942,new,,2026-10-23,2026-10-23
+redbus,204093,Terminal De San Carlos,CO001683,new,,2026-10-23,2026-10-23
+redbus,204095,Campo Hermoso,CO000788,new,,2026-10-23,2026-10-23
+redbus,204096,Terminal De Campo Hermoso,CO001943,new,,2026-10-23,2026-10-23
+redbus,204097,Campo Hermoso,CO000528,new,,2026-10-23,2026-10-23
+redbus,204098,Terminal De Campo Hermoso,CO001944,new,,2026-10-23,2026-10-23
+redbus,204099,Los Cedros,CO000529,new,,2026-10-23,2026-10-23
+redbus,204100,Terminal De Los Cedros,CO002122,new,,2026-10-23,2026-10-23
+redbus,204101,Tenza,CO000480,new,,2026-10-23,2026-10-23
+redbus,204102,Terminal De Tenza,CO002064,new,,2026-10-23,2026-10-23
+redbus,204103,Macheta,CO000876,new,,2026-10-23,2026-10-23
+redbus,204104,Terminal De Macheta,CO001738,new,,2026-10-23,2026-10-23
+redbus,204105,Orocue,CO000744,new,,2026-10-23,2026-10-23
+redbus,204106,Terminal De Orocue,CO001739,new,,2026-10-23,2026-10-23
+redbus,204108,Porvenir,CO001180,new,,2026-10-23,2026-10-23
+redbus,204109,Terminal De Porvenir,CO002065,new,,2026-10-23,2026-10-23
+redbus,204110,Puerto Carreño,CO000792,new,,2026-10-23,2026-10-23
+redbus,204111,Terminal De Puerto Carreño,CO001928,new,,2026-10-23,2026-10-23
+redbus,204112,La Uribe,CO001214,new,,2026-10-23,2026-10-23
+redbus,204113,Terminal De La Uribe,CO001929,new,,2026-10-23,2026-10-23
+redbus,204114,Jardin De Las Peñas,CO000988,new,,2026-10-23,2026-10-23
+redbus,204115,Terminal De Jardin,CO001680,new,,2026-10-23,2026-10-23
+redbus,204116,Mapiripan,CO001253,new,,2026-10-23,2026-10-23
+redbus,204117,Terminal De Mapiripan,CO001740,new,,2026-10-23,2026-10-23
+redbus,204118,La Cooperativa,CO000917,new,,2026-10-23,2026-10-23
+redbus,204119,Terminal De La Cooperativa,CO001930,new,,2026-10-23,2026-10-23
+redbus,204120,Veracruz,CO001123,new,,2026-10-23,2026-10-23
+redbus,204121,Terminal De Veracruz,CO002066,new,,2026-10-23,2026-10-23
+redbus,204123,Remolino,CO000745,new,,2026-10-23,2026-10-23
+redbus,204124,Terminal De Remolino,CO001741,new,,2026-10-23,2026-10-23
+redbus,204125,Puerto Guadalupe,CO001098,new,,2026-10-23,2026-10-23
+redbus,204126,Terminal De Puerto Guadalupe,CO002120,new,,2026-10-23,2026-10-23
+redbus,204127,San Pedro De Jagua,CO000928,new,,2026-10-23,2026-10-23
+redbus,204128,Terminal De San Pedro De Jagua,CO001681,new,,2026-10-23,2026-10-23
+redbus,204129,Las Gaviotas,CO001120,new,,2026-10-23,2026-10-23
+redbus,204130,Terminal De Las Gaviotas,CO001615,new,,2026-10-23,2026-10-23
+redbus,204131,Cumaribo,CO000877,new,,2026-10-23,2026-10-23
+redbus,204132,Terminal De Cumaribo,CO002369,new,,2026-10-23,2026-10-23
+redbus,204133,El Placer,CO000651,new,,2026-10-23,2026-10-23
+redbus,204134,Santa Rita,CO001127,new,,2026-10-23,2026-10-23
+redbus,204135,Terminal De Santa Rita,CO001931,new,,2026-10-23,2026-10-23
+redbus,204136,Palmarito,CO001137,new,,2026-10-23,2026-10-23
+redbus,204137,Terminal De Palmarito,CO001733,new,,2026-10-23,2026-10-23
+redbus,204138,Montecarlo,CO001174,new,,2026-10-23,2026-10-23
+redbus,204139,Terminal De Montecarlo,CO002063,new,,2026-10-23,2026-10-23
+redbus,204140,San Miguel,CO001149,new,,2026-10-23,2026-10-23
+redbus,204141,Terminal De San Miguel,CO001924,new,,2026-10-23,2026-10-23
+redbus,204148,Altamira,CO000075,new,,2026-10-23,2026-10-23
+redbus,204149,Terminal De Altamira,CO001357,new,,2026-10-23,2026-10-23
+redbus,204316,Villalobos,CO001138,new,,2026-10-23,2026-10-23
+redbus,204317,Terminal De Villalobos,CO002398,new,,2026-10-23,2026-10-23
+redbus,204318,Castilla,CO000743,new,,2026-10-23,2026-10-23
+redbus,204319,Terminal De Castilla,CO001734,new,,2026-10-23,2026-10-23
+redbus,204320,La Dorada,CO000982,new,,2026-10-23,2026-10-23
+redbus,204321,Terminal De La Dorada,CO001925,new,,2026-10-23,2026-10-23
+redbus,204322,Yarumo,CO001225,new,,2026-10-23,2026-10-23
+redbus,204323,Terminal De Yarumo,CO002396,new,,2026-10-23,2026-10-23
+redbus,204349,Gaviotas,CO001114,new,,2026-10-23,2026-10-23
+redbus,204350,Terminal De Gaviotas,CO001735,new,,2026-10-23,2026-10-23
+redbus,204425,Confines,CO000873,new,,2026-10-23,2026-10-23
+redbus,204426,Terminal De Confines,CO001736,new,,2026-10-23,2026-10-23
+redbus,204981,Abejorral,CO000004,new,,2026-10-23,2026-10-23
+redbus,204982,Terminal De Abejorral,CO001289,new,,2026-10-23,2026-10-23
+redbus,204983,Alejandria,CO000005,new,,2026-10-23,2026-10-23
+redbus,204984,Terminal De Alejandria,CO001290,new,,2026-10-23,2026-10-23
+redbus,204985,Amalfi,CO000001,new,,2026-10-23,2026-10-23
+redbus,204986,Terminal De Amalfi,CO001287,new,,2026-10-23,2026-10-23
+redbus,204987,Angelopolis,CO000017,new,,2026-10-23,2026-10-23
+redbus,204988,Terminal De Angelopolis,CO001300,new,,2026-10-23,2026-10-23
+redbus,204989,Angostura,CO000018,new,,2026-10-23,2026-10-23
+redbus,204990,Terminal De Angostura,CO001301,new,,2026-10-23,2026-10-23
+redbus,204991,Anori,CO000016,new,,2026-10-23,2026-10-23
+redbus,204992,Terminal De Anori,CO001299,new,,2026-10-23,2026-10-23
+redbus,204993,Argelia,CO000063,new,,2026-10-23,2026-10-23
+redbus,204994,Terminal De Argelia,CO001345,new,,2026-10-23,2026-10-23
+redbus,204995,Armenia Mantequilla,CO000304,new,,2026-10-23,2026-10-23
+redbus,204996,Terminal De Armenia,CO001541,new,,2026-10-23,2026-10-23
+redbus,204997,Belmira,CO000064,new,,2026-10-23,2026-10-23
+redbus,204998,Terminal De Belmira,CO001346,new,,2026-10-23,2026-10-23
+redbus,204999,Briceño,CO000065,new,,2026-10-23,2026-10-23
+redbus,205000,Terminal De Briceño,CO001347,new,,2026-10-23,2026-10-23
+redbus,205001,Caceres,CO000066,new,,2026-10-23,2026-10-23
+redbus,205002,Terminal De Caceres,CO001348,new,,2026-10-23,2026-10-23
+redbus,205003,Caldas,CO000067,new,,2026-10-23,2026-10-23
+redbus,205004,Terminal De Caldas,CO001349,new,,2026-10-23,2026-10-23
+redbus,205005,Campamento,CO000068,new,,2026-10-23,2026-10-23
+redbus,205006,Terminal De Campamento,CO001350,new,,2026-10-23,2026-10-23
+redbus,205007,Caracoli,CO000069,new,,2026-10-23,2026-10-23
+redbus,205008,Terminal De Caracoli,CO001351,new,,2026-10-23,2026-10-23
+redbus,205009,El Carmen De Viboral,CO000250,new,,2026-10-23,2026-10-23
+redbus,205010,Terminal Del Carmen Viboral,CO001529,new,,2026-10-23,2026-10-23
+redbus,205011,Carolina,CO000070,new,,2026-10-23,2026-10-23
+redbus,205012,Terminal De Carolina,CO001352,new,,2026-10-23,2026-10-23
+redbus,205013,Concepcion,CO000071,new,,2026-10-23,2026-10-23
+redbus,205014,Terminal De Concepción,CO001353,new,,2026-10-23,2026-10-23
+redbus,205015,Copacabana,CO000072,new,,2026-10-23,2026-10-23
+redbus,205016,Terminal De Copacabana,CO001354,new,,2026-10-23,2026-10-23
+redbus,205017,El Bagre,CO000183,new,,2026-10-23,2026-10-23
+redbus,205018,Terminal De El Bagre,CO001473,new,,2026-10-23,2026-10-23
+redbus,205019,Entrerrios,CO000073,new,,2026-10-23,2026-10-23
+redbus,205020,Terminal De Entrerrios,CO001355,new,,2026-10-23,2026-10-23
+redbus,205021,Envigado,CO000074,new,,2026-10-23,2026-10-23
+redbus,205022,Terminal De Envigado,CO001356,new,,2026-10-23,2026-10-23
+redbus,205023,Fredonia,CO000047,new,,2026-10-23,2026-10-23
+redbus,205024,Terminal De Fredonia,CO001329,new,,2026-10-23,2026-10-23
+redbus,205025,Girardota,CO000048,new,,2026-10-23,2026-10-23
+redbus,205026,Terminal De Girardota,CO001330,new,,2026-10-23,2026-10-23
+redbus,205027,Gomez Plata,CO000177,new,,2026-10-23,2026-10-23
+redbus,205028,Terminal De Gomez Plata,CO001467,new,,2026-10-23,2026-10-23
+redbus,205029,Guadalupe,CO000049,new,,2026-10-23,2026-10-23
+redbus,205030,Terminal De Guadalupe,CO001331,new,,2026-10-23,2026-10-23
+redbus,205031,Guarne,CO000050,new,,2026-10-23,2026-10-23
+redbus,205032,Terminal De Guarne,CO001332,new,,2026-10-23,2026-10-23
+redbus,205033,Heliconia,CO000051,new,,2026-10-23,2026-10-23
+redbus,205034,Terminal De Heliconia,CO001333,new,,2026-10-23,2026-10-23
+redbus,205035,Itagui,CO000052,new,,2026-10-23,2026-10-23
+redbus,205036,Terminal De Itagui,CO001334,new,,2026-10-23,2026-10-23
+redbus,205037,Ituango,CO000053,new,,2026-10-23,2026-10-23
+redbus,205038,Terminal De Ituango,CO001335,new,,2026-10-23,2026-10-23
+redbus,205039,Jerico,CO000054,new,,2026-10-23,2026-10-23
+redbus,205040,Terminal De Jerico,CO001336,new,,2026-10-23,2026-10-23
+redbus,205041,La Estrella,CO000178,new,,2026-10-23,2026-10-23
+redbus,205042,Terminal De La Estrella,CO001468,new,,2026-10-23,2026-10-23
+redbus,205047,La Union,CO000179,new,,2026-10-23,2026-10-23
+redbus,205048,Terminal De La Union,CO001469,new,,2026-10-23,2026-10-23
+redbus,205049,Maceo,CO000055,new,,2026-10-23,2026-10-23
+redbus,205050,Terminal De Maceo,CO001337,new,,2026-10-23,2026-10-23
+redbus,205051,Montebello,CO000056,new,,2026-10-23,2026-10-23
+redbus,205052,Terminal De Montebello,CO001338,new,,2026-10-23,2026-10-23
+redbus,205053,Murindo,CO000057,new,,2026-10-23,2026-10-23
+redbus,205054,Terminal De Murindo,CO001339,new,,2026-10-23,2026-10-23
+redbus,205055,Nariño,CO000058,new,,2026-10-23,2026-10-23
+redbus,205056,Terminal De Nariño,CO001340,new,,2026-10-23,2026-10-23
+redbus,205057,Nechi,CO000059,new,,2026-10-23,2026-10-23
+redbus,205058,Terminal De Nechi,CO001341,new,,2026-10-23,2026-10-23
+redbus,205059,Pueblorrico,CO000039,new,,2026-10-23,2026-10-23
+redbus,205060,Terminal De Pueblorrico,CO001321,new,,2026-10-23,2026-10-23
+redbus,205061,Puerto Nare,CO000172,new,,2026-10-23,2026-10-23
+redbus,205062,Terminal De Puerto Nare,CO001462,new,,2026-10-23,2026-10-23
+redbus,205063,Remedios,CO000040,new,,2026-10-23,2026-10-23
+redbus,205064,Terminal De Remedios,CO001322,new,,2026-10-23,2026-10-23
+redbus,205065,Sabaneta,CO000041,new,,2026-10-23,2026-10-23
+redbus,205066,Terminal De Sabaneta,CO001323,new,,2026-10-23,2026-10-23
+redbus,205067,San Andres De Cuerquia,CO000021,new,,2026-10-23,2026-10-23
+redbus,205068,Terminal De San Andres,CO001307,new,,2026-10-23,2026-10-23
+redbus,205069,San Carlos,CO000173,new,,2026-10-23,2026-10-23
+redbus,205070,Terminal De San Carlos,CO001463,new,,2026-10-23,2026-10-23
+redbus,205071,San Jose De La Montaña,CO000257,new,,2026-10-23,2026-10-23
+redbus,205072,Terminal De San Jose,CO001542,new,,2026-10-23,2026-10-23
+redbus,205073,San Pedro,CO000174,new,,2026-10-23,2026-10-23
+redbus,205074,Terminal De San Pedro,CO001464,new,,2026-10-23,2026-10-23
+redbus,205075,San Pedro De Uraba,CO000249,new,,2026-10-23,2026-10-23
+redbus,205076,Terminal De San Pedro,CO001528,new,,2026-10-23,2026-10-23
+redbus,205077,San Roque,CO000175,new,,2026-10-23,2026-10-23
+redbus,205078,Terminal De San Roque,CO001465,new,,2026-10-23,2026-10-23
+redbus,205079,San Vicente,CO000176,new,,2026-10-23,2026-10-23
+redbus,205080,Terminal De San Vicente,CO001466,new,,2026-10-23,2026-10-23
+redbus,205081,Segovia,CO000042,new,,2026-10-23,2026-10-23
+redbus,205082,Terminal De Segovia (ant),CO001324,new,,2026-10-23,2026-10-23
+redbus,205083,Sonson,CO000043,new,,2026-10-23,2026-10-23
+redbus,205084,Terminal De Sonson,CO001325,new,,2026-10-23,2026-10-23
+redbus,205085,Tamesis,CO000044,new,,2026-10-23,2026-10-23
+redbus,205086,Terminal De Tamesis,CO001326,new,,2026-10-23,2026-10-23
+redbus,205087,Tarso,CO000045,new,,2026-10-23,2026-10-23
+redbus,205088,Terminal De Tarso,CO001327,new,,2026-10-23,2026-10-23
+redbus,205089,Titiribi,CO000046,new,,2026-10-23,2026-10-23
+redbus,205090,Terminal De Titiribi,CO001328,new,,2026-10-23,2026-10-23
+redbus,205091,Toledo,CO000027,new,,2026-10-23,2026-10-23
+redbus,205092,Terminal De Toledo,CO001313,new,,2026-10-23,2026-10-23
+redbus,205093,Vegachi,CO000028,new,,2026-10-23,2026-10-23
+redbus,205094,Terminal De Vegachi,CO001314,new,,2026-10-23,2026-10-23
+redbus,205095,Venecia,CO000029,new,,2026-10-23,2026-10-23
+redbus,205096,Terminal De Venecia,CO001315,new,,2026-10-23,2026-10-23
+redbus,205097,Vigia Del Fuerte,CO000239,new,,2026-10-23,2026-10-23
+redbus,205098,Terminal De Vigia Del Fuerte,CO002024,new,,2026-10-23,2026-10-23
+redbus,205099,Yali,CO000030,new,,2026-10-23,2026-10-23
+redbus,205100,Terminal De Yali,CO001316,new,,2026-10-23,2026-10-23
+redbus,205101,Yolombo,CO000031,new,,2026-10-23,2026-10-23
+redbus,205102,Terminal De Yolombo,CO001317,new,,2026-10-23,2026-10-23
+redbus,205104,Zaragosa,CO000032,new,,2026-10-23,2026-10-23
+redbus,205105,Terminal De Zaragosa,CO001318,new,,2026-10-23,2026-10-23
+redbus,205141,Terminal Cra 6 Velez,CO001715,new,,2026-10-23,2026-10-23
+redbus,205145,Candelaria,CO000264,new,,2026-10-23,2026-10-23
+redbus,205146,Terminal De Candelaria,CO001563,new,,2026-10-23,2026-10-23
+redbus,205147,Galapa,CO000265,new,,2026-10-23,2026-10-23
+redbus,205148,Terminal De Galapa,CO001564,new,,2026-10-23,2026-10-23
+redbus,205149,Juan De Acosta,CO000240,new,,2026-10-23,2026-10-23
+redbus,205150,Terminal De Juan De Acosta,CO001522,new,,2026-10-23,2026-10-23
+redbus,205154,Terminal de malambo,CO001565,new,,2026-10-23,2026-10-23
+redbus,205155,Manati,CO000266,new,,2026-10-23,2026-10-23
+redbus,205156,Terminal De Manati,CO001566,new,,2026-10-23,2026-10-23
+redbus,205174,Palmar De Varela,CO000315,new,,2026-10-23,2026-10-23
+redbus,205175,Terminal De Palmar,CO001544,new,,2026-10-23,2026-10-23
+redbus,205176,Piojo,CO000267,new,,2026-10-23,2026-10-23
+redbus,205177,Terminal De Piojo,CO001716,new,,2026-10-23,2026-10-23
+redbus,205178,Polonuevo,CO000268,new,,2026-10-23,2026-10-23
+redbus,205179,Terminal De Polonuevo,CO001717,new,,2026-10-23,2026-10-23
+redbus,205180,Puerto Colombia,CO000305,new,,2026-10-23,2026-10-23
+redbus,205181,Terminal De Puerto Colombia,CO001907,new,,2026-10-23,2026-10-23
+redbus,205182,Repelon,CO000269,new,,2026-10-23,2026-10-23
+redbus,205183,Terminal De Repelon,CO001879,new,,2026-10-23,2026-10-23
+redbus,205184,Santa Lucia,CO000306,new,,2026-10-23,2026-10-23
+redbus,205185,Terminal De Santa Lucia,CO001656,new,,2026-10-23,2026-10-23
+redbus,205187,Tubara,CO000276,new,,2026-10-23,2026-10-23
+redbus,205188,Terminal De Tubara,CO001880,new,,2026-10-23,2026-10-23
+redbus,205189,Usiacuri,CO000277,new,,2026-10-23,2026-10-23
+redbus,205190,Terminal De Usiacuri,CO001881,new,,2026-10-23,2026-10-23
+redbus,205191,Achi,CO000062,new,,2026-10-23,2026-10-23
+redbus,205192,Terminal De Achi,CO001344,new,,2026-10-23,2026-10-23
+redbus,205193,Altos Del Rosario,CO000243,new,,2026-10-23,2026-10-23
+redbus,205194,Terminal De Altos Del Rosario,CO001523,new,,2026-10-23,2026-10-23
+redbus,205195,Arenal,CO000278,new,,2026-10-23,2026-10-23
+redbus,205196,Terminal De Arenal,CO001882,new,,2026-10-23,2026-10-23
+redbus,205197,Arroyohondo,CO000279,new,,2026-10-23,2026-10-23
+redbus,205198,Terminal De Arroyohondo,CO001883,new,,2026-10-23,2026-10-23
+redbus,205199,Barranco De Loba,CO000365,new,,2026-10-23,2026-10-23
+redbus,205200,Terminal De Barranco De Loba,CO002031,new,,2026-10-23,2026-10-23
+redbus,205201,Cicuco,CO000475,new,,2026-10-23,2026-10-23
+redbus,205202,Terminal De Cicuco,CO002186,new,,2026-10-23,2026-10-23
+redbus,205203,Cordoba,CO000476,new,,2026-10-23,2026-10-23
+redbus,205204,Terminal De Cordoba,CO002240,new,,2026-10-23,2026-10-23
+redbus,205205,Clemencia,CO000477,new,,2026-10-23,2026-10-23
+redbus,205206,Terminal De Clemencia,CO002190,new,,2026-10-23,2026-10-23
+redbus,205207,El Guamo,CO000564,new,,2026-10-23,2026-10-23
+redbus,205208,Terminal De El Guamo,CO002211,new,,2026-10-23,2026-10-23
+redbus,205209,El Peñon,CO000565,new,,2026-10-23,2026-10-23
+redbus,205210,Terminal De El Peñon,CO002113,new,,2026-10-23,2026-10-23
+redbus,205211,Hatillo De Loba,CO000586,new,,2026-10-23,2026-10-23
+redbus,205212,Terminal De Hatillo De Loba,CO002022,new,,2026-10-23,2026-10-23
+redbus,205213,Margarita,CO000478,new,,2026-10-23,2026-10-23
+redbus,205214,Terminal De Margarita,CO001704,new,,2026-10-23,2026-10-23
+redbus,205215,Montecristo,CO000479,new,,2026-10-23,2026-10-23
+redbus,205216,Terminal De Montecristo,CO002228,new,,2026-10-23,2026-10-23
+redbus,205217,Norosi,CO000469,new,,2026-10-23,2026-10-23
+redbus,205218,Terminal De Norosi,CO002229,new,,2026-10-23,2026-10-23
+redbus,205219,Morales,CO000470,new,,2026-10-23,2026-10-23
+redbus,205220,Terminal De Morales,CO002230,new,,2026-10-23,2026-10-23
+redbus,205221,Pinillos,CO000471,new,,2026-10-23,2026-10-23
+redbus,205222,Terminal De Pinillos,CO002285,new,,2026-10-23,2026-10-23
+redbus,205223,Regidor,CO000472,new,,2026-10-23,2026-10-23
+redbus,205224,Terminal De Regidor,CO002062,new,,2026-10-23,2026-10-23
+redbus,205225,Rio Viejo,CO000558,new,,2026-10-23,2026-10-23
+redbus,205226,Terminal De Rio Viejo,CO002332,new,,2026-10-23,2026-10-23
+redbus,205227,San Cristobal,CO000559,new,,2026-10-23,2026-10-23
+redbus,205228,Terminal De San Cristobal,CO001921,new,,2026-10-23,2026-10-23
+redbus,205229,San Estanislao,CO000560,new,,2026-10-23,2026-10-23
+redbus,205230,Terminal De San Estanislao,CO001922,new,,2026-10-23,2026-10-23
+redbus,205231,San Fernando,CO000561,new,,2026-10-23,2026-10-23
+redbus,205232,Terminal De San Fernando,CO001923,new,,2026-10-23,2026-10-23
+redbus,205233,San Jacinto Del Cauca,CO000592,new,,2026-10-23,2026-10-23
+redbus,205234,Terminal De San Jacinto Del Cauca,CO001549,new,,2026-10-23,2026-10-23
+redbus,205235,San Martin De Loba,CO000593,new,,2026-10-23,2026-10-23
+redbus,205236,Terminal De San Martin De Loba,CO001679,new,,2026-10-23,2026-10-23
+redbus,205237,Santa Catalina,CO000562,new,,2026-10-23,2026-10-23
+redbus,205238,Terminal De Santa Catalina,CO001614,new,,2026-10-23,2026-10-23
+redbus,205239,Santa Rosa Del Sur,CO000594,exact,1.0,2026-10-23,2026-10-23
+redbus,205240,Terminal De Santa Rosa,CO002150,new,,2026-10-23,2026-10-23
+redbus,205241,Santa Rosa Del Sur,CO000594,new,,2026-10-23,2026-10-23
+redbus,205242,Terminal De Santa Rosa Del Sur,CO002145,new,,2026-10-23,2026-10-23
+redbus,205243,Simiti,CO000473,new,,2026-10-23,2026-10-23
+redbus,205244,Terminal De Simiti,CO002286,new,,2026-10-23,2026-10-23
+redbus,205245,Soplaviento,CO000474,new,,2026-10-23,2026-10-23
+redbus,205246,Terminal De Soplaviento,CO002231,new,,2026-10-23,2026-10-23
+redbus,205247,Talaigua Nuevo,CO000563,new,,2026-10-23,2026-10-23
+redbus,205248,Terminal De Talaigua Nuevo,CO001920,new,,2026-10-23,2026-10-23
+redbus,205249,Tiquisio,CO000460,new,,2026-10-23,2026-10-23
+redbus,205250,Terminal De Tiquisio,CO002279,new,,2026-10-23,2026-10-23
+redbus,205251,Turbana,CO000461,new,,2026-10-23,2026-10-23
+redbus,205252,Terminal De Turbana,CO002280,new,,2026-10-23,2026-10-23
+redbus,205253,Villanueva,CO000462,new,,2026-10-23,2026-10-23
+redbus,205254,Terminal De Villanueva,CO002281,new,,2026-10-23,2026-10-23
+redbus,205255,Zambrano,CO000463,new,,2026-10-23,2026-10-23
+redbus,205256,Terminal De Zambrano,CO002282,new,,2026-10-23,2026-10-23
+redbus,205270,Aquitania,CO000273,new,,2026-10-23,2026-10-23
+redbus,205271,Belen,CO000370,new,,2026-10-23,2026-10-23
+redbus,205272,Terminal De Aquitania,CO001731,new,,2026-10-23,2026-10-23
+redbus,205273,Terminal De Belen,CO002058,new,,2026-10-23,2026-10-23
+redbus,205274,Berbeo,CO000371,new,,2026-10-23,2026-10-23
+redbus,205275,Terminal De Berbeo,CO002059,new,,2026-10-23,2026-10-23
+redbus,205276,Beteitiva,CO000372,new,,2026-10-23,2026-10-23
+redbus,205277,Terminal De Beteitiva,CO002060,new,,2026-10-23,2026-10-23
+redbus,205278,Boavita,CO000388,new,,2026-10-23,2026-10-23
+redbus,205279,Terminal De Boavita,CO002249,new,,2026-10-23,2026-10-23
+redbus,205280,Briceño,CO000383,new,,2026-10-23,2026-10-23
+redbus,205281,Terminal De Briceño,CO002283,new,,2026-10-23,2026-10-23
+redbus,205282,Busbanza,CO000384,new,,2026-10-23,2026-10-23
+redbus,205283,Terminal De Busbanza,CO002284,new,,2026-10-23,2026-10-23
+redbus,205284,Caldas,CO000464,new,,2026-10-23,2026-10-23
+redbus,205285,Terminal De Caldas,CO001732,new,,2026-10-23,2026-10-23
+redbus,205286,Cerinza,CO000465,new,,2026-10-23,2026-10-23
+redbus,205287,Terminal De Cerinza,CO002061,new,,2026-10-23,2026-10-23
+redbus,205288,Chita,CO000466,new,,2026-10-23,2026-10-23
+redbus,205289,Terminal De Chita,CO002155,new,,2026-10-23,2026-10-23
+redbus,205290,Chitaraque,CO000467,new,,2026-10-23,2026-10-23
+redbus,205291,Terminal De Chitaraque,CO002156,new,,2026-10-23,2026-10-23
+redbus,205292,Chivata,CO000468,new,,2026-10-23,2026-10-23
+redbus,205293,Terminal De Chivata,CO002153,new,,2026-10-23,2026-10-23
+redbus,205294,Cienaga,CO000445,new,,2026-10-23,2026-10-23
+redbus,205295,Terminal De Cienaga,CO002175,new,,2026-10-23,2026-10-23
+redbus,205296,Combita,CO000446,new,,2026-10-23,2026-10-23
+redbus,205297,Terminal De Combita,CO002221,new,,2026-10-23,2026-10-23
+redbus,205298,Coper,CO000447,new,,2026-10-23,2026-10-23
+redbus,205299,Terminal De Coper,CO002222,new,,2026-10-23,2026-10-23
+redbus,205300,Corrales,CO000448,new,,2026-10-23,2026-10-23
+redbus,205301,Terminal De Corrales,CO002223,new,,2026-10-23,2026-10-23
+redbus,205302,Covarachia,CO000449,new,,2026-10-23,2026-10-23
+redbus,205303,Terminal De Covarachia,CO002224,new,,2026-10-23,2026-10-23
+redbus,205304,Cucaita,CO000450,new,,2026-10-23,2026-10-23
+redbus,205305,Terminal De Cucaita,CO002273,new,,2026-10-23,2026-10-23
+redbus,205306,Cuitiva,CO000451,new,,2026-10-23,2026-10-23
+redbus,205307,Terminal De Cuitiva,CO002274,new,,2026-10-23,2026-10-23
+redbus,205308,Chiquiza,CO000452,new,,2026-10-23,2026-10-23
+redbus,205309,Terminal De Chiquiza,CO002154,new,,2026-10-23,2026-10-23
+redbus,205310,Firavitoba,CO000453,new,,2026-10-23,2026-10-23
+redbus,205311,Terminal De Firavitoba,CO002176,new,,2026-10-23,2026-10-23
+redbus,205312,Floresta,CO000454,new,,2026-10-23,2026-10-23
+redbus,205313,Terminal De Floresta,CO002188,new,,2026-10-23,2026-10-23
+redbus,205314,Gachantiva,CO000455,new,,2026-10-23,2026-10-23
+redbus,205315,Terminal De Gachantiva,CO001724,new,,2026-10-23,2026-10-23
+redbus,205316,Gameza,CO000456,new,,2026-10-23,2026-10-23
+redbus,205317,Terminal De Gameza,CO001725,new,,2026-10-23,2026-10-23
+redbus,205318,Guacamayas,CO000457,new,,2026-10-23,2026-10-23
+redbus,205320,Terminal De Guacamayas,CO002275,new,,2026-10-23,2026-10-23
+redbus,205323,Iza,CO000343,new,,2026-10-23,2026-10-23
+redbus,205324,Terminal De Iza,CO002276,new,,2026-10-23,2026-10-23
+redbus,205325,Jenesano,CO000458,new,,2026-10-23,2026-10-23
+redbus,205326,Terminal De Jenesano,CO002056,new,,2026-10-23,2026-10-23
+redbus,205327,Jerico,CO000459,new,,2026-10-23,2026-10-23
+redbus,205328,Terminal De Jerico,CO002057,new,,2026-10-23,2026-10-23
+redbus,205329,Labranzagrande,CO000397,new,,2026-10-23,2026-10-23
+redbus,205330,Terminal De Labranzagrande,CO001726,new,,2026-10-23,2026-10-23
+redbus,205331,La Victoria,CO000530,new,,2026-10-23,2026-10-23
+redbus,205332,Terminal De La Victoria,CO001918,new,,2026-10-23,2026-10-23
+redbus,205333,La Uvita,CO000531,new,,2026-10-23,2026-10-23
+redbus,205334,Terminal De La Uvita,CO001919,new,,2026-10-23,2026-10-23
+redbus,205335,Maripi,CO000398,new,,2026-10-23,2026-10-23
+redbus,205336,Terminal De Maripi,CO001727,new,,2026-10-23,2026-10-23
+redbus,205337,Miraflores,CO000399,new,,2026-10-23,2026-10-23
+redbus,205338,Terminal De Miraflores,CO002177,new,,2026-10-23,2026-10-23
+redbus,205339,Mongua,CO000400,new,,2026-10-23,2026-10-23
+redbus,205340,Terminal De Mongua,CO002225,new,,2026-10-23,2026-10-23
+redbus,205341,Motavita,CO000401,new,,2026-10-23,2026-10-23
+redbus,205342,Terminal De Motavita,CO002226,new,,2026-10-23,2026-10-23
+redbus,205343,Muzo,CO000402,new,,2026-10-23,2026-10-23
+redbus,205344,Terminal De Muzo,CO002277,new,,2026-10-23,2026-10-23
+redbus,205345,Nobsa,CO000403,new,,2026-10-23,2026-10-23
+redbus,205346,Terminal De Nobsa,CO002227,new,,2026-10-23,2026-10-23
+redbus,205347,Nuevo Colon,CO000532,new,,2026-10-23,2026-10-23
+redbus,205348,Terminal De Nuevo Colon,CO002248,new,,2026-10-23,2026-10-23
+redbus,205349,Oicata,CO000404,new,,2026-10-23,2026-10-23
+redbus,205350,Terminal De Oicata,CO002178,new,,2026-10-23,2026-10-23
+redbus,205351,Otanche,CO000405,new,,2026-10-23,2026-10-23
+redbus,205352,Terminal De Otanche,CO002278,new,,2026-10-23,2026-10-23
+redbus,205353,Paez,CO000406,new,,2026-10-23,2026-10-23
+redbus,205354,Terminal De Paez,CO001728,new,,2026-10-23,2026-10-23
+redbus,205439,Pajarito,CO000407,new,,2026-10-23,2026-10-23
+redbus,205440,Terminal De Pajarito,CO001729,new,,2026-10-23,2026-10-23
+redbus,205441,Panqueba,CO000408,new,,2026-10-23,2026-10-23
+redbus,205442,Terminal De Panqueba,CO001730,new,,2026-10-23,2026-10-23
+redbus,205443,Pauna,CO000409,new,,2026-10-23,2026-10-23
+redbus,205444,Terminal De Pauna,CO001719,new,,2026-10-23,2026-10-23
+redbus,205445,Paya,CO000437,new,,2026-10-23,2026-10-23
+redbus,205446,Terminal De Paya,CO001720,new,,2026-10-23,2026-10-23
+redbus,205447,Paz De Rio,CO000345,new,,2026-10-23,2026-10-23
+redbus,205448,Terminal De Paz De Rio,CO002139,new,,2026-10-23,2026-10-23
+redbus,205449,Pesca,CO000438,new,,2026-10-23,2026-10-23
+redbus,205450,Terminal De Pesca,CO002055,new,,2026-10-23,2026-10-23
+redbus,205451,Pisba,CO000439,new,,2026-10-23,2026-10-23
+redbus,205452,Terminal De Pisba,CO002271,new,,2026-10-23,2026-10-23
+redbus,205453,Quipama,CO000440,new,,2026-10-23,2026-10-23
+redbus,205454,Terminal De Quipama,CO002272,new,,2026-10-23,2026-10-23
+redbus,205455,Rondon,CO000441,new,,2026-10-23,2026-10-23
+redbus,205456,Terminal De Rondon,CO002220,new,,2026-10-23,2026-10-23
+redbus,205457,Saboya,CO000442,new,,2026-10-23,2026-10-23
+redbus,205458,Terminal De Saboya,CO001721,new,,2026-10-23,2026-10-23
+redbus,205459,Sachica,CO000443,new,,2026-10-23,2026-10-23
+redbus,205460,Terminal De Sachica,CO001722,new,,2026-10-23,2026-10-23
+redbus,205461,Samaca,CO000444,new,,2026-10-23,2026-10-23
+redbus,205462,Terminal De Samaca,CO001723,new,,2026-10-23,2026-10-23
+redbus,205463,San Eduardo,CO000555,new,,2026-10-23,2026-10-23
+redbus,205464,Terminal De San Eduardo,CO001917,new,,2026-10-23,2026-10-23
+redbus,205465,San Jose De Pare,CO000589,new,,2026-10-23,2026-10-23
+redbus,205466,Terminal De San Jose,CO001677,new,,2026-10-23,2026-10-23
+redbus,205469,San Mateo,CO000556,new,,2026-10-23,2026-10-23
+redbus,205470,Terminal De San Mateo,CO001613,new,,2026-10-23,2026-10-23
+redbus,205471,San Miguel De Sema,CO000590,new,,2026-10-23,2026-10-23
+redbus,205472,Terminal De San Miguel De Sema,CO002051,new,,2026-10-23,2026-10-23
+redbus,205473,San Pablo De Borbur,CO000392,new,,2026-10-23,2026-10-23
+redbus,205474,Terminal De San Pablo,CO001678,new,,2026-10-23,2026-10-23
+redbus,205475,Santa Rosa De Viterbo,CO000591,new,,2026-10-23,2026-10-23
+redbus,205476,Terminal De Santa Rosa,CO002144,new,,2026-10-23,2026-10-23
+redbus,205539,Santa Sofia,CO000557,new,,2026-10-23,2026-10-23
+redbus,205540,Terminal De Santa Sofia,CO002009,new,,2026-10-23,2026-10-23
+redbus,205781,Viota,CO000870,new,,2026-10-23,2026-10-23
+redbus,206003,Panachi,CO001268,new,,2026-10-23,2026-10-23
+redbus,219436,Chaparral,CO000603,new,,2026-10-23,2026-10-23
+redbus,219439,Taquilla Chaparral,CO002171,new,,2026-10-23,2026-10-23
+redbus,219527,San Antonio,CO000171,new,,2026-10-23,2026-10-23
+redbus,219528,Rioblanco,CO001136,new,,2026-10-23,2026-10-23
+redbus,219583,Matituy,CO001252,new,,2026-10-23,2026-10-23
+redbus,219584,Las Mesas,CO001245,new,,2026-10-23,2026-10-23
+redbus,219585,San Pablo,CO001267,new,,2026-10-23,2026-10-23
+redbus,219586,Ancuya,CO000038,new,,2026-10-23,2026-10-23
+redbus,219587,Linares,CO001012,new,,2026-10-23,2026-10-23
+redbus,219588,Tunja Grande,CO001001,new,,2026-10-23,2026-10-23
+redbus,219589,Sandona,CO001265,new,,2026-10-23,2026-10-23
+redbus,219590,La Union,CO001160,new,,2026-10-23,2026-10-23
+redbus,219591,Guaitarilla,CO001048,new,,2026-10-23,2026-10-23
+redbus,219672,San Bernardo,CO000379,new,,2026-10-23,2026-10-23
+redbus,219742,Vitonco,CO000740,new,,2026-10-23,2026-10-23
+redbus,219777,Mercaderes,CO000734,new,,2026-10-23,2026-10-23
+redbus,219778,Belalcazar,CO000368,new,,2026-10-23,2026-10-23
+redbus,219779,Talaga,CO000735,new,,2026-10-23,2026-10-23
+redbus,219780,San Andres De Pisimbala,CO000248,new,,2026-10-23,2026-10-23
+redbus,219781,Bolivar,CO000425,new,,2026-10-23,2026-10-23
+redbus,219782,Mosoco,CO000736,new,,2026-10-23,2026-10-23
+redbus,219783,La Cruz,CO000696,new,,2026-10-23,2026-10-23
+redbus,219784,Inza,CO000689,new,,2026-10-23,2026-10-23
+redbus,219785,Rosal,CO000737,new,,2026-10-23,2026-10-23
+redbus,219793,Carmen De Bolivar,CO000540,new,,2026-10-23,2026-10-23
+redbus,219794,Carmen De Nazareth,CO000346,new,,2026-10-23,2026-10-23
+redbus,219811,Ricaurte,CO000868,new,,2026-10-23,2026-10-23
+redbus,219812,Piscilago,CO001135,new,,2026-10-23,2026-10-23
+redbus,219813,Agua De Dios,CO000242,new,,2026-10-23,2026-10-23
+redbus,220210,Terminal De Olival,CO001904,new,,2026-10-23,2026-10-23
+redbus,220305,Agencia Neiva,CO000034,new,,2026-10-23,2026-10-23
+redbus,221259,California,CO000720,new,,2026-10-23,2026-10-23
+redbus,221260,Terminal De California,CO001702,new,,2026-10-23,2026-10-23
+redbus,221261,Terminal Flota Cachira,CO001870,new,,2026-10-23,2026-10-23
+redbus,221262,Matanza,CO001251,new,,2026-10-23,2026-10-23
+redbus,221263,Terminal De Matanza,CO001598,new,,2026-10-23,2026-10-23
+redbus,221264,Vetas,CO001284,new,,2026-10-23,2026-10-23
+redbus,221265,Terminal De Vetas,CO001871,new,,2026-10-23,2026-10-23
+redbus,221266,La Vega,CO000966,new,,2026-10-23,2026-10-23
+redbus,221267,Terminal De Vega,CO001673,new,,2026-10-23,2026-10-23
+redbus,221268,Guayabal,CO001047,new,,2026-10-23,2026-10-23
+redbus,221269,Terminal De Guayabal,CO001872,new,,2026-10-23,2026-10-23
+redbus,221270,Acuarela,CO000037,new,,2026-10-23,2026-10-23
+redbus,221271,Terminal De Acuarela,CO001320,new,,2026-10-23,2026-10-23
+redbus,221272,El Refugio - La Roca,CO000686,new,,2026-10-23,2026-10-23
+redbus,221273,Terminal Del Refugio,CO001686,new,,2026-10-23,2026-10-23
+redbus,221274,Los Santos,CO001201,new,,2026-10-23,2026-10-23
+redbus,221275,Terminal De Los Santos (san),CO001694,new,,2026-10-23,2026-10-23
+redbus,221276,La Laguna,CO001242,new,,2026-10-23,2026-10-23
+redbus,221277,Terminal De La Laguna,CO001557,new,,2026-10-23,2026-10-23
+redbus,221278,Cilos,CO000831,new,,2026-10-23,2026-10-23
+redbus,221279,Terminal De Cilos,CO002010,new,,2026-10-23,2026-10-23
+redbus,221280,Babegas,CO000356,new,,2026-10-23,2026-10-23
+redbus,221281,Terminal De Babegas,CO001652,new,,2026-10-23,2026-10-23
+redbus,221282,La Ceba,CO000832,new,,2026-10-23,2026-10-23
+redbus,221283,Terminal De La Ceba,CO001653,new,,2026-10-23,2026-10-23
+redbus,221284,El Tope,CO000648,new,,2026-10-23,2026-10-23
+redbus,221285,Terminal De Al Tope,CO001526,new,,2026-10-23,2026-10-23
+redbus,221288,San Andre,CO000170,new,,2026-10-23,2026-10-23
+redbus,221289,Terminal De San Andre,CO001461,new,,2026-10-23,2026-10-23
+redbus,221290,Santa Barbara,CO000357,new,,2026-10-23,2026-10-23
+redbus,221291,Terminal De Santa Barbara,CO001555,new,,2026-10-23,2026-10-23
+redbus,221292,Cachiri,CO000739,new,,2026-10-23,2026-10-23
+redbus,221293,Terminal De Cachiri,CO001595,new,,2026-10-23,2026-10-23
+redbus,221294,San Pablo,CO000967,new,,2026-10-23,2026-10-23
+redbus,221295,Terminal De San Pablo,CO001560,new,,2026-10-23,2026-10-23
+redbus,221296,La Union,CO000964,new,,2026-10-23,2026-10-23
+redbus,221297,Temrinal De La Union,CO001670,new,,2026-10-23,2026-10-23
+redbus,221298,Charta,CO000602,new,,2026-10-23,2026-10-23
+redbus,221299,Terminal De Charta,CO001863,new,,2026-10-23,2026-10-23
+redbus,221300,La Carrera,CO000808,new,,2026-10-23,2026-10-23
+redbus,221301,Terminal De La Carrera,CO001547,new,,2026-10-23,2026-10-23
+redbus,221302,La Punta,CO000965,new,,2026-10-23,2026-10-23
+redbus,221303,Terminal La Punta,CO001671,new,,2026-10-23,2026-10-23
+redbus,221381,Anserma,CO000025,new,,2026-10-23,2026-10-23
+redbus,221382,Riosucio,CO000738,new,,2026-10-23,2026-10-23
+redbus,221598,Soata,CO000435,new,,2026-10-23,2026-10-23
+redbus,221599,Susacon,CO000436,new,,2026-10-23,2026-10-23
+redbus,221600,Hospicio,CO000869,new,,2026-10-23,2026-10-23
+redbus,221604,El Triunfo,CO000647,new,,2026-10-23,2026-10-23
+redbus,221606,Sevilla,CO001283,new,,2026-10-23,2026-10-23
+redbus,221607,Animas,CO000035,new,,2026-10-23,2026-10-23
+redbus,221610,Rincones-babega,CO000364,new,,2026-10-23,2026-10-23
+redbus,221611,Laguna De Ortices,CO000984,new,,2026-10-23,2026-10-23
+redbus,221635,Turbay,CO001224,new,,2026-10-23,2026-10-23
+redbus,221692,Animas,CO000036,new,,2026-10-23,2026-10-23
+redbus,221693,Puerto Oculto,CO000830,new,,2026-10-23,2026-10-23
+redbus,221719,Alto Tibana,CO000168,new,,2026-10-23,2026-10-23
+redbus,221720,Aposentos,CO000272,new,,2026-10-23,2026-10-23
+redbus,221721,Berbero,CO000369,new,,2026-10-23,2026-10-23
+redbus,221722,Bosavita,CO000387,new,,2026-10-23,2026-10-23
+redbus,221724,Carboneras,CO000426,new,,2026-10-23,2026-10-23
+redbus,221725,Chasques,CO000427,new,,2026-10-23,2026-10-23
+redbus,221726,Cruz Colorada,CO000541,new,,2026-10-23,2026-10-23
+redbus,221727,El Barne,CO000355,new,,2026-10-23,2026-10-23
+redbus,221728,El Molino,CO000542,new,,2026-10-23,2026-10-23
+redbus,221729,El Perico,CO000543,new,,2026-10-23,2026-10-23
+redbus,221730,Juracambita,CO000428,new,,2026-10-23,2026-10-23
+redbus,221731,Jurata,CO000429,new,,2026-10-23,2026-10-23
+redbus,221732,La M,CO000385,new,,2026-10-23,2026-10-23
+redbus,221733,La Playa,CO000544,new,,2026-10-23,2026-10-23
+redbus,221734,Las Escuelas,CO000545,new,,2026-10-23,2026-10-23
+redbus,221735,Los Alpes,CO000169,new,,2026-10-23,2026-10-23
+redbus,221736,Los Pinos,CO000546,new,,2026-10-23,2026-10-23
+redbus,221737,Nueve Pilas,CO000547,new,,2026-10-23,2026-10-23
+redbus,221738,Poso Hondo,CO000548,new,,2026-10-23,2026-10-23
+redbus,221739,Puente Rusa,CO000549,new,,2026-10-23,2026-10-23
+redbus,221740,Puente Boyaca,CO000390,new,,2026-10-23,2026-10-23
+redbus,221741,Puerto Pacho,CO000550,new,,2026-10-23,2026-10-23
+redbus,221742,Puerto Raton,CO000551,new,,2026-10-23,2026-10-23
+redbus,221743,Quebrada Honda,CO000552,new,,2026-10-23,2026-10-23
+redbus,221744,R Grande,CO000553,new,,2026-10-23,2026-10-23
+redbus,221745,Rancho Grande,CO000554,new,,2026-10-23,2026-10-23
+redbus,221746,Rosales,CO000430,new,,2026-10-23,2026-10-23
+redbus,221747,Sisga,CO000431,new,,2026-10-23,2026-10-23
+redbus,221748,Siza,CO000432,new,,2026-10-23,2026-10-23
+redbus,221749,Soatama,CO000433,new,,2026-10-23,2026-10-23
+redbus,221750,Soraca,CO000434,new,,2026-10-23,2026-10-23
+redbus,221751,Sutarriba,CO000419,new,,2026-10-23,2026-10-23
+redbus,221752,Tibasosa,CO000420,new,,2026-10-23,2026-10-23
+redbus,221753,Tierra Negra,CO000534,new,,2026-10-23,2026-10-23
+redbus,221754,Tota,CO000421,new,,2026-10-23,2026-10-23
+redbus,221755,Umbita,CO000422,new,,2026-10-23,2026-10-23
+redbus,221756,Vuelta Perro,CO000535,new,,2026-10-23,2026-10-23
+redbus,221757,Zetaquira,CO000423,new,,2026-10-23,2026-10-23
+redbus,221758,Buenos Aires,CO000167,new,,2026-10-23,2026-10-23
+redbus,221759,Cruce Berbeo,CO000378,new,,2026-10-23,2026-10-23
+redbus,221760,Cruce Rondon,CO000536,new,,2026-10-23,2026-10-23
+redbus,221761,El Pino,CO000537,new,,2026-10-23,2026-10-23
+redbus,221762,El Salvio,CO000538,new,,2026-10-23,2026-10-23
+redbus,221763,Honduras,CO000424,new,,2026-10-23,2026-10-23
+redbus,221764,San Antonio Alto,CO000012,new,,2026-10-23,2026-10-23
+redbus,221765,San Ignacio,CO000539,new,,2026-10-23,2026-10-23
+redbus,221766,Gachancipa,CO000864,new,,2026-10-23,2026-10-23
+redbus,221767,La Caro,CO000790,new,,2026-10-23,2026-10-23
+redbus,221768,Sopo,CO000856,new,,2026-10-23,2026-10-23
+redbus,221769,Tocancipa,CO000857,new,,2026-10-23,2026-10-23
+redbus,221770,Villapinzon,CO000858,new,,2026-10-23,2026-10-23
+redbus,221772,Briceño,CO000382,new,,2026-10-23,2026-10-23
+redbus,221773,Terminal De Alto Tibana,CO001459,new,,2026-10-23,2026-10-23
+redbus,221774,Terminal De Aposentos,CO001864,new,,2026-10-23,2026-10-23
+redbus,221775,Terminal De Berbero,CO002106,new,,2026-10-23,2026-10-23
+redbus,221776,Terminal De Bosavita,CO002251,new,,2026-10-23,2026-10-23
+redbus,221778,Terminal De Briceño,CO002320,new,,2026-10-23,2026-10-23
+redbus,221779,Terminal De Buenos Aires,CO001458,new,,2026-10-23,2026-10-23
+redbus,221780,Terminal De Carboneras,CO001865,new,,2026-10-23,2026-10-23
+redbus,221781,Terminal De Chasques,CO002152,new,,2026-10-23,2026-10-23
+redbus,221783,Terminal De Cruce Berbeo,CO002117,new,,2026-10-23,2026-10-23
+redbus,221784,Terminal De Cruce Rondon,CO002118,new,,2026-10-23,2026-10-23
+redbus,221785,Terminal De Cruz Rondon,CO002245,new,,2026-10-23,2026-10-23
+redbus,221786,Terminal De Cruce Rondon,CO002246,new,,2026-10-23,2026-10-23
+redbus,221787,Terminal De Cruz Colorada,CO002247,new,,2026-10-23,2026-10-23
+redbus,221788,Terminal De El Barne,CO001915,new,,2026-10-23,2026-10-23
+redbus,221789,Terminal De El Molino,CO002194,new,,2026-10-23,2026-10-23
+redbus,221790,Terminal De El Perico,CO002119,new,,2026-10-23,2026-10-23
+redbus,221791,Terminal De El Pino,CO002195,new,,2026-10-23,2026-10-23
+redbus,221792,Terminal De El Salvio,CO001916,new,,2026-10-23,2026-10-23
+redbus,221793,Terminal De Gachancipa,CO001718,new,,2026-10-23,2026-10-23
+redbus,221794,Terminal De Honduras,CO002219,new,,2026-10-23,2026-10-23
+redbus,221795,Terminal De Juracambita,CO002269,new,,2026-10-23,2026-10-23
+redbus,221796,Terminal De Jurata,CO002270,new,,2026-10-23,2026-10-23
+redbus,221797,Terminal De La Caro,CO001612,new,,2026-10-23,2026-10-23
+redbus,221799,Terminal De La M,CO001908,new,,2026-10-23,2026-10-23
+redbus,221800,Terminal De La Playa,CO001909,new,,2026-10-23,2026-10-23
+redbus,221801,Terminal De Las Escuelas,CO001910,new,,2026-10-23,2026-10-23
+redbus,221802,Terminal De Los Alpes,CO001460,new,,2026-10-23,2026-10-23
+redbus,221803,Terminal De Los Pinos,CO002243,new,,2026-10-23,2026-10-23
+redbus,221804,Terminal De Nueve Pilas,CO002329,new,,2026-10-23,2026-10-23
+redbus,221805,Terminal De Poso Hondo,CO002215,new,,2026-10-23,2026-10-23
+redbus,221806,Terminal De Puente Boyaca,CO002253,new,,2026-10-23,2026-10-23
+redbus,221807,Terminal De Puente Rusa,CO002330,new,,2026-10-23,2026-10-23
+redbus,221808,Terminal De Puerto Pacho,CO001911,new,,2026-10-23,2026-10-23
+redbus,221809,Terminal De Puerto Raton,CO001912,new,,2026-10-23,2026-10-23
+redbus,221810,Terminal De Quebrada Honda,CO002244,new,,2026-10-23,2026-10-23
+redbus,221811,Terminal De Rancho Grande,CO001913,new,,2026-10-23,2026-10-23
+redbus,221812,Terminal De Rosales,CO002218,new,,2026-10-23,2026-10-23
+redbus,221813,Terminal De San Ignacio,CO001914,new,,2026-10-23,2026-10-23
+redbus,221814,Puerto Murillo,CO000533,new,,2026-10-23,2026-10-23
+redbus,221815,Terminal De Puerto Murillo,CO002331,new,,2026-10-23,2026-10-23
+redbus,221816,Terminal De Sisga,CO002259,new,,2026-10-23,2026-10-23
+redbus,221817,Terminal De Siza,CO002260,new,,2026-10-23,2026-10-23
+redbus,221818,Terminal De Sopo,CO002261,new,,2026-10-23,2026-10-23
+redbus,221819,Terminal De Soraca,CO002217,new,,2026-10-23,2026-10-23
+redbus,221820,Terminal De Sutarriba,CO002262,new,,2026-10-23,2026-10-23
+redbus,221821,Terminal De Tibasosa,CO002263,new,,2026-10-23,2026-10-23
+redbus,221822,Terminal De Tierra Negra,CO002114,new,,2026-10-23,2026-10-23
+redbus,221823,Terminal De Tocancipa,CO002363,new,,2026-10-23,2026-10-23
+redbus,221824,Terminal De Tota,CO002264,new,,2026-10-23,2026-10-23
+redbus,221825,Terminal De Villapinzon,CO002265,new,,2026-10-23,2026-10-23
+redbus,221826,Terminal De Vuelta Perro,CO002115,new,,2026-10-23,2026-10-23
+redbus,221827,Terminal De Zetaquira,CO002266,new,,2026-10-23,2026-10-23
+redbus,221920,Cheva,CO000415,new,,2026-10-23,2026-10-23
+redbus,221921,Socha,CO000416,new,,2026-10-23,2026-10-23
+redbus,221922,Socota,CO000417,new,,2026-10-23,2026-10-23
+redbus,221923,Parador Briceño,CO002339,new,,2026-10-23,2026-10-23
+redbus,221924,Terminal De San Antonio Alto,CO001296,new,,2026-10-23,2026-10-23
+redbus,242748,El Venado,CO000646,new,,2026-10-23,2026-10-23
+redbus,242763,La Gran Via,CO001000,new,,2026-10-23,2026-10-23
+redbus,242764,Terminal De La Gran Via,CO001906,new,,2026-10-23,2026-10-23
+redbus,248594,Vergara,CO000859,new,,2026-10-23,2026-10-23
+redbus,248595,Terminal De Vergara,CO002364,new,,2026-10-23,2026-10-23
+redbus,249166,Ventaquemada,CO000418,new,,2026-10-23,2026-10-23
+redbus,249167,Terminal De Ventaquemada,CO002267,new,,2026-10-23,2026-10-23
+redbus,249179,San Joaquin (san),CO001663,new,,2026-10-23,2026-10-23
+redbus,249180,San Joaquin,CO001030,new,,2026-10-23,2026-10-23
+redbus,249181,Termina De San Joaquin,CO001689,new,,2026-10-23,2026-10-23
+redbus,253483,Santana,CO001222,new,,2026-10-23,2026-10-23
+redbus,253491,Pacho,CO000860,new,,2026-10-23,2026-10-23
+redbus,253492,Terminal De Pacho,CO001710,new,,2026-10-23,2026-10-23
+redbus,253493,La Palma,CO000913,new,,2026-10-23,2026-10-23
+redbus,253494,Terminal De La Palma,CO001609,new,,2026-10-23,2026-10-23
+redbus,253495,Caparrapi,CO000719,new,,2026-10-23,2026-10-23
+redbus,253496,Terminal De Caparrapi,CO001699,new,,2026-10-23,2026-10-23
+redbus,253508,Cogua,CO000844,new,,2026-10-23,2026-10-23
+redbus,253509,San Cayetano,CO000340,new,,2026-10-23,2026-10-23
+redbus,253510,Yacopi,CO000865,new,,2026-10-23,2026-10-23
+redbus,253511,Terminal De Cogua,CO002268,new,,2026-10-23,2026-10-23
+redbus,253512,Terminal De San Cayetano,CO001610,new,,2026-10-23,2026-10-23
+redbus,253513,Terminal De Yacopi,CO002365,new,,2026-10-23,2026-10-23
+redbus,253514,Arbelaez,CO000258,new,,2026-10-23,2026-10-23
+redbus,253516,Villagomez,CO000866,new,,2026-10-23,2026-10-23
+redbus,253517,Paime,CO000867,new,,2026-10-23,2026-10-23
+redbus,253518,Terminal De Paime,CO001711,new,,2026-10-23,2026-10-23
+redbus,253519,Terminal De Villagomez,CO002366,new,,2026-10-23,2026-10-23
+redbus,253521,Terminal De Arbelaez,CO001712,new,,2026-10-23,2026-10-23
+redbus,253531,Cruce Cubarral,CO000695,new,,2026-10-23,2026-10-23
+redbus,253636,Cerrito,CO000817,new,,2026-10-23,2026-10-23
+redbus,253637,Terminal Del Cerrito,CO001713,new,,2026-10-23,2026-10-23
+redbus,254083,Centro Chia,CO000625,new,,2026-10-23,2026-10-23
+redbus,254084,Cajica,CO000733,new,,2026-10-23,2026-10-23
+redbus,254085,Terminal De Cajica,CO001714,new,,2026-10-23,2026-10-23
+redbus,254086,Terminal De Centro Chia,CO002116,new,,2026-10-23,2026-10-23
+redbus,254087,La Fortuna,CO000326,new,,2026-10-23,2026-10-23
+redbus,254088,Terminal De La Fortuna,CO001611,new,,2026-10-23,2026-10-23
+redbus,254323,Maya-,CO001250,new,,2026-10-23,2026-10-23
+redbus,254324,Terminal De Maya,CO001705,new,,2026-10-23,2026-10-23
+redbus,254325,Barranca De Upia,CO000363,new,,2026-10-23,2026-10-23
+redbus,254327,Terminal De Barranca De Upia,CO002023,new,,2026-10-23,2026-10-23
+redbus,259834,Puli,CO001218,new,,2026-10-23,2026-10-23
+redbus,259835,Terminal De Puli,CO002410,new,,2026-10-23,2026-10-23
+redbus,259836,Marquetalia,CO000732,new,,2026-10-23,2026-10-23
+redbus,259837,Terminal De Marquetalia,CO001561,new,,2026-10-23,2026-10-23
+redbus,260436,Gacheta,CO000861,new,,2026-10-23,2026-10-23
+redbus,260437,Terminal De Gacheta,CO001706,new,,2026-10-23,2026-10-23
+redbus,264421,San Antonio,CO001311,new,,2026-10-23,2026-10-23
+redbus,264423,Pueblo Bello,CO000377,new,,2026-10-23,2026-10-23
+redbus,264424,Terminal De Pueblo Bello,CO002045,new,,2026-10-23,2026-10-23
+redbus,265131,Fortul,CO000271,new,,2026-10-23,2026-10-23
+redbus,265132,Terminal De Fortul,CO001562,new,,2026-10-23,2026-10-23
+redbus,265584,Cravo Norte,CO000692,new,,2026-10-23,2026-10-23
+redbus,265585,Cravo Norte,CO002257,new,,2026-10-23,2026-10-23
+redbus,265599,Guadalupe,CO001046,new,,2026-10-23,2026-10-23
+redbus,265601,Terminal De Guadalupe,CO001707,new,,2026-10-23,2026-10-23
+redbus,265603,Chima,CO000600,new,,2026-10-23,2026-10-23
+redbus,265604,Terminal De Chima,CO001708,new,,2026-10-23,2026-10-23
+redbus,265605,Suaita,CO001223,new,,2026-10-23,2026-10-23
+redbus,265606,Terminal De Suaita,CO001709,new,,2026-10-23,2026-10-23
+redbus,265624,Anapoima,CO000003,new,,2026-10-23,2026-10-23
+redbus,266316,Paz De Ariporo,CO000316,new,,2026-10-23,2026-10-23
+redbus,266317,Terminal De Paz De Ariporo,CO001543,new,,2026-10-23,2026-10-23
+redbus,266344,Aeropuerto Internacional Alfonso Bonilla Aragon,CO000015,new,,2026-10-23,2026-10-23
+redbus,266345,Aeropuerto Internacional Alfonso Bonilla Aragon,CO001298,new,,2026-10-23,2026-10-23
+redbus,270395,Fomeque,CO000862,new,,2026-10-23,2026-10-23
+redbus,270396,Terminal De Fomeque,CO002258,new,,2026-10-23,2026-10-23
+redbus,270397,Quetame,CO000863,new,,2026-10-23,2026-10-23
+redbus,270398,Terminal De Quetame,CO002362,new,,2026-10-23,2026-10-23
+redbus,289506,Chaguani,CO000601,new,,2026-10-23,2026-10-23
+redbus,289507,Terminal De Chaguani,CO002170,new,,2026-10-23,2026-10-23
+redbus,289906,Bucaramanga Centro,CO001857,new,,2026-10-23,2026-10-23
+redbus,290148,Samaniego,CO001264,new,,2026-10-23,2026-10-23
+redbus,290149,Terminal De Samaniego,CO001594,new,,2026-10-23,2026-10-23
+redbus,290150,La Union,CO001159,new,,2026-10-23,2026-10-23
+redbus,290151,Terminal La Union,CO001647,new,,2026-10-23,2026-10-23
+redbus,290152,San Lorenzo,CO001200,new,,2026-10-23,2026-10-23
+redbus,290153,Terminal De San Lorenzo,CO001648,new,,2026-10-23,2026-10-23
+redbus,290154,Taminango,CO001280,new,,2026-10-23,2026-10-23
+redbus,290155,Terminal De Taminango,CO001701,new,,2026-10-23,2026-10-23
+redbus,290156,Sotomayor,CO001173,new,,2026-10-23,2026-10-23
+redbus,290157,Terminal De Sotomayor,CO001858,new,,2026-10-23,2026-10-23
+redbus,290158,Iles,CO000933,new,,2026-10-23,2026-10-23
+redbus,290159,Terminal De Iles,CO001859,new,,2026-10-23,2026-10-23
+redbus,290160,Ricaurte,CO001134,new,,2026-10-23,2026-10-23
+redbus,290161,Terminal De Ricaurte,CO001860,new,,2026-10-23,2026-10-23
+redbus,290244,Gualmatan,CO001045,new,,2026-10-23,2026-10-23
+redbus,290245,Terminal De Gualmatan,CO001861,new,,2026-10-23,2026-10-23
+redbus,297171,Majagual,CO001248,new,,2026-10-23,2026-10-23
+redbus,297217,Guaranda,CO001040,new,,2026-10-23,2026-10-23
+redbus,297356,La Paila,CO001244,new,,2026-10-23,2026-10-23
+redbus,297357,Terminal De La Paila,CO001538,new,,2026-10-23,2026-10-23
+redbus,297358,La Uribe,CO001213,new,,2026-10-23,2026-10-23
+redbus,297359,Terminal De La Uribe,CO001649,new,,2026-10-23,2026-10-23
+redbus,297408,Darien,CO000974,new,,2026-10-23,2026-10-23
+redbus,297488,Puerres,CO001217,exact,1.0,2026-10-23,2026-10-23
+redbus,297489,Puerres,CO001217,new,,2026-10-23,2026-10-23
+redbus,297491,Puerres (parque Principal),CO001862,new,,2026-10-23,2026-10-23
+redbus,297500,Puerres,CO001217,exact,1.0,2026-10-23,2026-10-23
+redbus,297501,Puerres,CO001217,exact,1.0,2026-10-23,2026-10-23
+redbus,297502,Puerres (parque Principal),CO001862,exact,1.0,2026-10-23,2026-10-23
+redbus,297503,Puerres,CO001217,exact,1.0,2026-10-23,2026-10-23
+redbus,297504,Puerres (parque Principal),CO001862,exact,1.0,2026-10-23,2026-10-23
+redbus,300354,Barbacoas,CO000348,new,,2026-10-23,2026-10-23
+redbus,300355,Terminal De Barbacoas,CO001599,new,,2026-10-23,2026-10-23
+redbus,300356,Cumbitara,CO000855,new,,2026-10-23,2026-10-23
+redbus,300357,Terminal De Cumbitara,CO001873,new,,2026-10-23,2026-10-23
+redbus,300461,Bolivar,CO000033,new,,2026-10-23,2026-10-23
+redbus,300462,Calle 49 Parq.principal,CO001319,new,,2026-10-23,2026-10-23
+redbus,300824,Apia,CO000270,new,,2026-10-23,2026-10-23
+redbus,300825,Terminal De Apia,CO001874,new,,2026-10-23,2026-10-23
+redbus,300826,La Virginia,CO001126,new,,2026-10-23,2026-10-23
+redbus,300827,Terminal De La Virginia,CO002011,new,,2026-10-23,2026-10-23
+redbus,300828,Cerritos,CO000816,new,,2026-10-23,2026-10-23
+redbus,300829,Terminal De Cerritos,CO002109,new,,2026-10-23,2026-10-23
+redbus,300919,Timbio,CO000726,new,,2026-10-23,2026-10-23
+redbus,300920,Terminal De Timbio,CO001875,new,,2026-10-23,2026-10-23
+redbus,301607,Puerto Rondon,CO000262,new,,2026-10-23,2026-10-23
+redbus,301615,Pueblo Nuevo (Ara),CO001553,new,,2026-10-23,2026-10-23
+redbus,304637,Tolú,CO001163,new,,2026-10-23,2026-10-23
+redbus,304641,Tierra Alta,CO000086,new,,2026-10-23,2026-10-23
+redbus,304797,Carlosama,CO000775,new,,2026-10-23,2026-10-23
+redbus,304806,Guachucal,CO001096,new,,2026-10-23,2026-10-23
+redbus,304867,Monteria,CO000887,exact,1.0,2026-10-23,2026-10-23
+redbus,304868,Cartagena,CO000518,exact,1.0,2026-10-23,2026-10-23
+redbus,304869,Santa Marta,CO001208,new,,2026-10-23,2026-10-23
+redbus,305889,Balboa,CO000347,new,,2026-10-23,2026-10-23
+redbus,305890,Parraga,CO000727,new,,2026-10-23,2026-10-23
+redbus,305893,El Estrecho,CO000645,new,,2026-10-23,2026-10-23
+redbus,305895,Rosas,CO000728,new,,2026-10-23,2026-10-23
+redbus,305897,Paispamba,CO000729,new,,2026-10-23,2026-10-23
+redbus,305898,Mojarras,CO000730,new,,2026-10-23,2026-10-23
+redbus,305899,Patia,CO000731,new,,2026-10-23,2026-10-23
+redbus,306246,Sincelejo (Suc),CO001157,new,,2026-10-23,2026-10-23
+redbus,306294,Armenia (ant),CO000241,new,,2026-10-23,2026-10-23
+redbus,306478,Tuta,CO000410,exact,1.0,2026-10-23,2026-10-23
+redbus,306479,Tuta,CO000410,new,,2026-10-23,2026-10-23
+redbus,306480,Tutaza,CO000411,new,,2026-10-23,2026-10-23
+redbus,306481,Cuche,CO000412,new,,2026-10-23,2026-10-23
+redbus,306482,Pantano de Vargas,CO000585,new,,2026-10-23,2026-10-23
+redbus,306483,Belencito,CO000367,new,,2026-10-23,2026-10-23
+redbus,306484,Sativanorte,CO000413,new,,2026-10-23,2026-10-23
+redbus,306485,Sotaquira,CO000414,new,,2026-10-23,2026-10-23
+redbus,306486,Terminal Tuta,CO002321,new,,2026-10-23,2026-10-23
+redbus,306487,Terminal Tutaza,CO002322,new,,2026-10-23,2026-10-23
+redbus,306488,Terminal Cuche,CO002323,new,,2026-10-23,2026-10-23
+redbus,306489,Terminal Pantano de Vargas,CO001672,new,,2026-10-23,2026-10-23
+redbus,306490,Terminal Belencito,CO002107,new,,2026-10-23,2026-10-23
+redbus,306491,Terminal Sativanorte,CO001866,new,,2026-10-23,2026-10-23
+redbus,306492,Terminal Sotaquira,CO002239,new,,2026-10-23,2026-10-23
+redbus,306575,La Mina del Cerrejon,CO000841,new,,2026-10-23,2026-10-23
+redbus,307061,San Jose (pasto),CO001035,new,,2026-10-23,2026-10-23
+redbus,307063,San Jose(pas),CO001036,new,,2026-10-23,2026-10-23
+redbus,307153,Fuentedeoro,CO001044,new,,2026-10-23,2026-10-23
+redbus,307489,Oficina de Santa Marta,CO001556,new,,2026-10-23,2026-10-23
+redbus,307490,Oficina de Cartagena,CO001867,new,,2026-10-23,2026-10-23
+redbus,307491,Oficina de Barranquilla,CO001596,new,,2026-10-23,2026-10-23
+redbus,307495,Oficina de Pereira,CO002108,new,,2026-10-23,2026-10-23
+redbus,307496,Oficina de Apia,CO001868,new,,2026-10-23,2026-10-23
+redbus,307497,La Virginia Parque Principal ,CO002008,new,,2026-10-23,2026-10-23
+redbus,307498,Cerritos (Parque principal),CO002110,new,,2026-10-23,2026-10-23
+redbus,307534,Piedra Sentada,CO000789,new,,2026-10-23,2026-10-23
+redbus,307536,Abrego,CO000024,new,,2026-10-23,2026-10-23
+redbus,307603,La Purnia,CO001236,new,,2026-10-23,2026-10-23
+redbus,307604,Salinas,CO001279,new,,2026-10-23,2026-10-23
+redbus,307605,Salinas,CO000815,new,,2026-10-23,2026-10-23
+redbus,307606,Pony Parque,CO001198,new,,2026-10-23,2026-10-23
+redbus,307607,Delicias,CO000929,new,,2026-10-23,2026-10-23
+redbus,307608,Mojarra Refugio La Roca,CO001011,new,,2026-10-23,2026-10-23
+redbus,307609,Balneario El Espino,CO000362,new,,2026-10-23,2026-10-23
+redbus,307610,Mi Colombia,CO000912,new,,2026-10-23,2026-10-23
+redbus,307611,El Duende,CO000643,new,,2026-10-23,2026-10-23
+redbus,308055,Providencia,CO001211,new,,2026-10-23,2026-10-23
+redbus,308056,Guachaves,CO001042,new,,2026-10-23,2026-10-23
+redbus,308057,Santa Ines,CO000690,new,,2026-10-23,2026-10-23
+redbus,308058,Santa Cecilia,CO000829,new,,2026-10-23,2026-10-23
+redbus,308059,Parque principal Providencia,CO001876,new,,2026-10-23,2026-10-23
+redbus,308060,Parque principal Guachaves,CO001877,new,,2026-10-23,2026-10-23
+redbus,308061,Parque principal Santa Cecilia,CO001654,new,,2026-10-23,2026-10-23
+redbus,308064,Agencia parque principal La Cruz,CO001535,new,,2026-10-23,2026-10-23
+redbus,308128,Parque principal Santa Ines,CO001655,new,,2026-10-23,2026-10-23
+redbus,308282,El Tambo,CO000644,new,,2026-10-23,2026-10-23
+redbus,308308,Gambote,CO000396,new,,2026-10-23,2026-10-23
+redbus,308353,Parque Caribe Aventura,CO000238,new,,2026-10-23,2026-10-23
+redbus,308684,Aeropuerto Antonio Narino,CO001295,new,,2026-10-23,2026-10-23
+redbus,308685,Terminal Parque Caribe,CO001306,new,,2026-10-23,2026-10-23
+redbus,308691,Totoro,CO001164,new,,2026-10-23,2026-10-23
+redbus,308692,Cruce Acevedo,CO000165,new,,2026-10-23,2026-10-23
+redbus,308693,SaladoBlanco,CO001043,new,,2026-10-23,2026-10-23
+redbus,308694,Cruce la Granja,CO000703,new,,2026-10-23,2026-10-23
+redbus,308695,Cruce las delicias,CO000704,new,,2026-10-23,2026-10-23
+redbus,308696,El Diviso,CO000636,new,,2026-10-23,2026-10-23
+redbus,308697,Cruce la Esmeralda,CO000700,new,,2026-10-23,2026-10-23
+redbus,308698,Cruce de algeciras,CO000166,new,,2026-10-23,2026-10-23
+redbus,308699,Teruel,CO001286,new,,2026-10-23,2026-10-23
+redbus,308700,San Juan de Villalobos,CO001007,new,,2026-10-23,2026-10-23
+redbus,308701,La Montañita,CO000334,new,,2026-10-23,2026-10-23
+redbus,308855,Nunchia,CO000723,new,,2026-10-23,2026-10-23
+redbus,308856,Tamara,CO000724,new,,2026-10-23,2026-10-23
+redbus,308857,Policarpa,CO001165,exact,1.0,2026-10-23,2026-10-23
+redbus,308859,El Ejido,CO000632,exact,1.0,2026-10-23,2026-10-23
+redbus,308861,Fontibon,CO001022,new,,2026-10-23,2026-10-23
+redbus,308862,El Veinte,CO000633,new,,2026-10-23,2026-10-23
+redbus,308868,Policarpa,CO001165,new,,2026-10-23,2026-10-23
+redbus,308869,El Ejido,CO000632,new,,2026-10-23,2026-10-23
+redbus,308880,Sasaima,CO000854,new,,2026-10-23,2026-10-23
+redbus,308881,Policarpa Parque principal,CO001878,new,,2026-10-23,2026-10-23
+redbus,308882,El Ejido Parque principal,CO002012,new,,2026-10-23,2026-10-23
+redbus,308883,Letras,CO001172,new,,2026-10-23,2026-10-23
+redbus,308884,Delgaditas,CO000930,new,,2026-10-23,2026-10-23
+redbus,308952,Calera,CO000725,new,,2026-10-23,2026-10-23
+redbus,308953,Guasca,CO000853,new,,2026-10-23,2026-10-23
+redbus,309320,Victoria,CO000722,new,,2026-10-23,2026-10-23
+redbus,309321,Aguadas,CO000023,new,,2026-10-23,2026-10-23
+redbus,310215,Chipata,CO000599,new,,2026-10-23,2026-10-23
+redbus,310223,El Triunfo,CO002210,new,,2026-10-23,2026-10-23
+redbus,310224,Viota,CO002390,new,,2026-10-23,2026-10-23
+redbus,310231,Remolino,CO001263,new,,2026-10-23,2026-10-23
+redbus,310232,Madrigal,CO001249,new,,2026-10-23,2026-10-23
+redbus,310233,Santa Cruz,CO000694,new,,2026-10-23,2026-10-23
+redbus,310234,Santa Rosa,CO001199,new,,2026-10-23,2026-10-23
+redbus,310239,Remolino,CO001263,exact,1.0,2026-10-23,2026-10-23
+redbus,310252,Remolino,CO001869,new,,2026-10-23,2026-10-23
+redbus,310253,Madrigal,CO001597,new,,2026-10-23,2026-10-23
+redbus,310254,Santa Cruz,CO001650,new,,2026-10-23,2026-10-23
+redbus,310255,Santa Rosa,CO001651,new,,2026-10-23,2026-10-23
+redbus,310284,Rosario,CO001171,new,,2026-10-23,2026-10-23
+redbus,310286,Esmeraldas,CO000706,new,,2026-10-23,2026-10-23
+redbus,310287,Pisanda,CO001132,new,,2026-10-23,2026-10-23
+redbus,310288,Rincon,CO001133,new,,2026-10-23,2026-10-23
+redbus,310363,Piscilago,CO001128,new,,2026-10-23,2026-10-23
+redbus,311263,Puerto Lleras - La Mesa,CO000938,new,,2026-10-23,2026-10-23
+redbus,311264,Exp. Puerto Lleras La Mesa,CO002149,new,,2026-10-23,2026-10-23
+redbus,311274,Petrolea,CO001274,new,,2026-10-23,2026-10-23
+redbus,311275,Campo Dos,CO002007,new,,2026-10-23,2026-10-23
+redbus,311276,Campo Dos,CO000774,new,,2026-10-23,2026-10-23
+redbus,311277,Polideportivo Petrolea,CO002054,new,,2026-10-23,2026-10-23
+redbus,311278,Terminal Campo Dos,CO001669,new,,2026-10-23,2026-10-23
+redbus,311397,Sacama,CO001281,new,,2026-10-23,2026-10-23
+redbus,311398,Terminal de Sacama,CO001700,new,,2026-10-23,2026-10-23
+redbus,311399,La Cabuya,CO001309,new,,2026-10-23,2026-10-23
+redbus,311664,Tuquerres,CO001219,new,,2026-10-23,2026-10-23
+redbus,311665,Cumbal,CO000849,new,,2026-10-23,2026-10-23
+redbus,311666,Aldana,CO000026,new,,2026-10-23,2026-10-23
+redbus,311667,Guachucal,CO001041,new,,2026-10-23,2026-10-23
+redbus,311668,Tuquerres,CO001884,new,,2026-10-23,2026-10-23
+redbus,311669,Cumbal,CO001885,new,,2026-10-23,2026-10-23
+redbus,311670,Aldana,CO001310,new,,2026-10-23,2026-10-23
+redbus,311671,Guachucal,CO001886,new,,2026-10-23,2026-10-23
+redbus,311806,Barranquilla (La 93),CO001600,new,,2026-10-23,2026-10-23
+redbus,311932,Pubenza,CO001220,new,,2026-10-23,2026-10-23
+redbus,311933,Piñal,CO001129,new,,2026-10-23,2026-10-23
+redbus,311934,Orqueta,CO001209,new,,2026-10-23,2026-10-23
+redbus,311935,Portada,CO001167,new,,2026-10-23,2026-10-23
+redbus,311936,Pubenza,CO002391,new,,2026-10-23,2026-10-23
+redbus,311937,Piñal,CO002392,new,,2026-10-23,2026-10-23
+redbus,311938,Orqueta,CO002393,new,,2026-10-23,2026-10-23
+redbus,311939,Portada,CO002324,new,,2026-10-23,2026-10-23
+redbus,312132,Cruce fusagasuga,CO002358,new,,2026-10-23,2026-10-23
+redbus,312197,Orito,CO001210,new,,2026-10-23,2026-10-23
+redbus,312317,Terminal de Patia,CO001601,new,,2026-10-23,2026-10-23
+redbus,312326,Terminal de El Tambo,CO001657,new,,2026-10-23,2026-10-23
+redbus,312348,Curillo,CO000850,new,,2026-10-23,2026-10-23
+redbus,312349,Solita,CO001168,new,,2026-10-23,2026-10-23
+redbus,312381,Consaca,CO000851,new,,2026-10-23,2026-10-23
+redbus,312382,Consaca Parque principal,CO001887,new,,2026-10-23,2026-10-23
+redbus,312383,San Pedro de Cartago,CO000812,new,,2026-10-23,2026-10-23
+redbus,312384,Terminal de San Pedro,CO001674,new,,2026-10-23,2026-10-23
+redbus,312385,Rosa Florida,CO000637,new,,2026-10-23,2026-10-23
+redbus,312386,Terminal Rosa Florida,CO002191,new,,2026-10-23,2026-10-23
+redbus,312387,El Empate,CO000638,new,,2026-10-23,2026-10-23
+redbus,312388,Terminal El Empate,CO002192,new,,2026-10-23,2026-10-23
+redbus,312389,Buesaco,CO000394,new,,2026-10-23,2026-10-23
+redbus,312390,Terminal Buesaco,CO002360,new,,2026-10-23,2026-10-23
+redbus,312824,El Tarra,CO000639,new,,2026-10-23,2026-10-23
+redbus,312902,El Chamizo,CO000620,new,,2026-10-23,2026-10-23
+redbus,312903,El Reposo,CO000640,new,,2026-10-23,2026-10-23
+redbus,312904,Inguina,CO000688,new,,2026-10-23,2026-10-23
+redbus,313074,Terminal San Pablo,CO001539,new,,2026-10-23,2026-10-23
+redbus,313083,Terminal El Rincon,CO001888,new,,2026-10-23,2026-10-23
+redbus,313084,Terminal de Esmeraldas,CO001889,new,,2026-10-23,2026-10-23
+redbus,313085,Terminal de Rosario,CO001890,new,,2026-10-23,2026-10-23
+redbus,313086,Sanchez,CO001282,new,,2026-10-23,2026-10-23
+redbus,313087,Sidon,CO001130,new,,2026-10-23,2026-10-23
+redbus,313088,Pizanda,CO001131,new,,2026-10-23,2026-10-23
+redbus,313089,El Palmar,CO000641,new,,2026-10-23,2026-10-23
+redbus,313090,Puerto Remolino,CO001232,new,,2026-10-23,2026-10-23
+redbus,313091,Remolino Bajo Patia,CO000361,new,,2026-10-23,2026-10-23
+redbus,313092,Terminal de Sanchez,CO001602,new,,2026-10-23,2026-10-23
+redbus,313093,Terminal de Sidon,CO001891,new,,2026-10-23,2026-10-23
+redbus,313094,Terminal de Pizanda,CO001892,new,,2026-10-23,2026-10-23
+redbus,313095,Terminal de El Palmar,CO001658,new,,2026-10-23,2026-10-23
+redbus,313096,Terminal de Puerto Remolino,CO002013,new,,2026-10-23,2026-10-23
+redbus,313097,Terminal de Remolino Bajo Patia,CO001548,new,,2026-10-23,2026-10-23
+redbus,313371,Terminal de Curillo,CO002361,new,,2026-10-23,2026-10-23
+redbus,313372,Terminal Solita,CO002255,new,,2026-10-23,2026-10-23
+redbus,313854,El Retiro,CO000678,new,,2026-10-23,2026-10-23
+redbus,313855,El Retorno,CO000679,new,,2026-10-23,2026-10-23
+redbus,314128,La Paz,CO000344,new,,2026-10-23,2026-10-23
+redbus,314129,La Paz,CO001659,new,,2026-10-23,2026-10-23
+redbus,314264,Melgar,CO001190,exact,1.0,2026-10-23,2026-10-23
+redbus,314586,San Jerónimo,CO002463,new,,2026-10-23,2026-10-23
+redbus,314627,Los Andes,CO000233,new,,2026-10-23,2026-10-23
+redbus,314629,Parque principal de Los Andes,CO001512,new,,2026-10-23,2026-10-23
+redbus,314630,El Brechón,CO000234,new,,2026-10-23,2026-10-23
+redbus,315569,Terminal de Victoria,CO001893,new,,2026-10-23,2026-10-23
+redbus,315635,Toca,CO000522,new,,2026-10-23,2026-10-23
+redbus,315778,Choachi,CO000621,new,,2026-10-23,2026-10-23
+redbus,315779,Chipaque,CO000622,new,,2026-10-23,2026-10-23
+redbus,315780,Ubaque,CO000907,new,,2026-10-23,2026-10-23
+redbus,315781,Terminal Ubaque,CO002029,new,,2026-10-23,2026-10-23
+redbus,315782,Terminal Chipaque,CO002172,new,,2026-10-23,2026-10-23
+redbus,315783,Terminal de Choachi,CO002173,new,,2026-10-23,2026-10-23
+redbus,315808,Fomeque,CO000862,exact,1.0,2026-10-23,2026-10-23
+redbus,315986,Terminal El Tarra,CO001675,new,,2026-10-23,2026-10-23
+redbus,316017,Agencia Transoriente,CO001449,new,,2026-10-23,2026-10-23
+redbus,316019,Terminal Transoriente,CO002036,new,,2026-10-23,2026-10-23
+redbus,316097,Tucurinca,CO001233,new,,2026-10-23,2026-10-23
+redbus,316098,Nemocón,CO000908,new,,2026-10-23,2026-10-23
+redbus,316100,Guamachito,CO001097,new,,2026-10-23,2026-10-23
+redbus,316101,Cerro Azul,CO000321,new,,2026-10-23,2026-10-23
+redbus,316102,Santa Rosalía,CO001206,new,,2026-10-23,2026-10-23
+redbus,316103,Terminal de Tucurinca,CO001894,new,,2026-10-23,2026-10-23
+redbus,316104,Terminal de Nemocón,CO002111,new,,2026-10-23,2026-10-23
+redbus,316105,Terminal de Guamachito,CO001895,new,,2026-10-23,2026-10-23
+redbus,316106,Terminal de Cerro Azul,CO001660,new,,2026-10-23,2026-10-23
+redbus,316107,Terminal de Santa Rosalía,CO001661,new,,2026-10-23,2026-10-23
+redbus,316108,Río Frío,CO000942,new,,2026-10-23,2026-10-23
+redbus,316109,Terminal Río Frío,CO002014,new,,2026-10-23,2026-10-23
+redbus,316276,Terminal La Pintada,CO001510,new,,2026-10-23,2026-10-23
+redbus,316277,Barranquilla,CO002417,new,,2026-10-23,2026-10-23
+redbus,316280,SINCERIN,CO002563,new,,2026-10-23,2026-10-23
+redbus,316281,Arjona,CO002547,new,,2026-10-23,2026-10-23
+redbus,316282,PUENTE TURBACO,CO002552,new,,2026-10-23,2026-10-23
+redbus,316284,CARRETO,CO002557,new,,2026-10-23,2026-10-23
+redbus,316285,MALAGANA,CO002559,new,,2026-10-23,2026-10-23
+redbus,316286,SAN CAYETANO,CO002562,new,,2026-10-23,2026-10-23
+redbus,316287,SAN JUAN,CO002561,new,,2026-10-23,2026-10-23
+redbus,316288,Terminal San Antero,CO002530,new,,2026-10-23,2026-10-23
+redbus,316289,EL VISO,CO002551,new,,2026-10-23,2026-10-23
+redbus,316290,GAMBOTE,CO002556,new,,2026-10-23,2026-10-23
+redbus,316296,Terminal Corozal,CO002531,new,,2026-10-23,2026-10-23
+redbus,316301,Terminal Armenia,CO002412,new,,2026-10-23,2026-10-23
+redbus,316304,Terminal Barbosa,CO002586,new,,2026-10-23,2026-10-23
+redbus,316305,La Dorada - Putumayo,CO002508,new,,2026-10-23,2026-10-23
+redbus,316308,Terminal Aracataca,CO002560,new,,2026-10-23,2026-10-23
+redbus,316310,Mompox,CO002496,new,,2026-10-23,2026-10-23
+redbus,316311,Terminal de Sabanalrga,CO002558,new,,2026-10-23,2026-10-23
+redbus,316315,Terminal Cienaga,CO002636,new,,2026-10-23,2026-10-23
+redbus,316316,BARBACOAS,CO002643,new,,2026-10-23,2026-10-23
+redbus,316318,Punto Puente de Murillo,CO002414,new,,2026-10-23,2026-10-23
+redbus,316323,Puerto Caicedo,CO002497,new,,2026-10-23,2026-10-23
+redbus,316325,Maicao,CO002628,new,,2026-10-23,2026-10-23
+redbus,316326,ISNOS,CO002578,new,,2026-10-23,2026-10-23
+redbus,316327,Terminal la Cruz,CO002642,new,,2026-10-23,2026-10-23
+redbus,316328,Terminal Puerto Asis,CO002585,new,,2026-10-23,2026-10-23
+redbus,316359,Terminal Ipiales,CO002656,new,,2026-10-23,2026-10-23
+redbus,316360,Terminal de Transporte Girardot,CO002627,new,,2026-10-23,2026-10-23
+redbus,316361,ORITO,CO002654,new,,2026-10-23,2026-10-23
+redbus,316395,CALI VIA POPAYAN,CO002419,new,,2026-10-23,2026-10-23
+redbus,316407,Terminal Aguazul,CO002518,new,,2026-10-23,2026-10-23
+redbus,316417,Terminal de Transportes de Garzon,CO002630,new,,2026-10-23,2026-10-23
+redbus,316427,Terminal La Dorada,CO002523,new,,2026-10-23,2026-10-23
+redbus,316434,Raquira,CO002610,new,,2026-10-23,2026-10-23
+redbus,316435,Terminal Tunja,CO002566,new,,2026-10-23,2026-10-23
+redbus,316455,Var. BUGA,CO002588,new,,2026-10-23,2026-10-23
+redbus,316461,Terminal Riosucio,CO002617,new,,2026-10-23,2026-10-23
+redbus,316462,Terminal Bogota Sur,CO002421,new,,2026-10-23,2026-10-23
+redbus,316463,Terminal Arauca,CO002516,new,,2026-10-23,2026-10-23
+redbus,316495,Taquilla Fuentedeoro,CO002640,new,,2026-10-23,2026-10-23
+redbus,316498,Taquilla de Granada,CO002428,new,,2026-10-23,2026-10-23
+redbus,316499,Taquilla Puerto LLeras,CO002427,new,,2026-10-23,2026-10-23
+redbus,316517,Agencia Bogotá,CO002623,new,,2026-10-23,2026-10-23
+redbus,316525,Agencia Pasto,CO002644,new,,2026-10-23,2026-10-23
+redbus,316566,Terminal de Bogota Salitre,CO002570,new,,2026-10-23,2026-10-23
+redbus,316567,GUICAN,CO002608,new,,2026-10-23,2026-10-23
+redbus,316575,Agencia Granada,CO002438,new,,2026-10-23,2026-10-23
+redbus,316576,Agencia Acacias,CO002436,new,,2026-10-23,2026-10-23
+redbus,316579,Agencia Villavicencio,CO002437,new,,2026-10-23,2026-10-23
+redbus,316580,Agencia Fuente de Oro,CO002442,new,,2026-10-23,2026-10-23
+redbus,316590,CURRULAO,CO002447,new,,2026-10-23,2026-10-23
+redbus,316591,Varela,CO001257,new,,2026-10-23,2026-10-23
+redbus,316593,PACORA,CO002574,new,,2026-10-23,2026-10-23
+redbus,316594,BUENAVENTURA,CO002582,new,,2026-10-23,2026-10-23
+redbus,316597,Yarumal,CO002445,new,,2026-10-23,2026-10-23
+redbus,316598,La Apartada,CO002453,new,,2026-10-23,2026-10-23
+redbus,316599,Planeta Rica,CO002446,new,,2026-10-23,2026-10-23
+redbus,316600,Taraza,CO002444,new,,2026-10-23,2026-10-23
+redbus,316601,Ciudad Bolívar,CO002457,new,,2026-10-23,2026-10-23
+redbus,316602,El Siete,CO002492,new,,2026-10-23,2026-10-23
+redbus,316603,Primavera,CO002462,new,,2026-10-23,2026-10-23
+redbus,316604,Carmen de Bolívar,CO002456,new,,2026-10-23,2026-10-23
+redbus,316605,Istmina,CO002459,new,,2026-10-23,2026-10-23
+redbus,316606,Doradal,CO002480,new,,2026-10-23,2026-10-23
+redbus,316607,El Paso,CO002464,new,,2026-10-23,2026-10-23
+redbus,316608,Bolombolo,CO002461,new,,2026-10-23,2026-10-23
+redbus,316609,Quibdo,CO002458,new,,2026-10-23,2026-10-23
+redbus,316610,Concordia,CO002515,new,,2026-10-23,2026-10-23
+redbus,316611,Chinu,CO002451,new,,2026-10-23,2026-10-23
+redbus,316612,Rionegro - Marinilla,CO002612,new,,2026-10-23,2026-10-23
+redbus,316613,Lorica,CO002443,new,,2026-10-23,2026-10-23
+redbus,316614,Betulia,CO002478,new,,2026-10-23,2026-10-23
+redbus,316616,Guaduas,CO002491,new,,2026-10-23,2026-10-23
+redbus,316617,Magangue,CO002450,new,,2026-10-23,2026-10-23
+redbus,316618,Pueblo Nuevo,CO002490,new,,2026-10-23,2026-10-23
+redbus,316619,Tutunendo,CO002486,new,,2026-10-23,2026-10-23
+redbus,316620,Condoto,CO002460,new,,2026-10-23,2026-10-23
+redbus,316680,PEQUE,CO002468,new,,2026-10-23,2026-10-23
+redbus,316683,Paipa,CO002600,new,,2026-10-23,2026-10-23
+redbus,316745,LA HORMIGA,CO002602,new,,2026-10-23,2026-10-23
+redbus,316753,Chiscas,CO002609,new,,2026-10-23,2026-10-23
+redbus,316758,Santa Rosa de Osos,CO002535,new,,2026-10-23,2026-10-23
+redbus,316782,Terminal Curce de Chiriguana,CO002611,new,,2026-10-23,2026-10-23
+redbus,316805,Terminal Cali,CO002418,new,,2026-10-23,2026-10-23
+redbus,316848,Villanueva,CO002637,new,,2026-10-23,2026-10-23
+redbus,316865,Corozal,CO002454,new,,2026-10-23,2026-10-23
+redbus,316883,Popayan,CO002655,new,,2026-10-23,2026-10-23
+redbus,316887,Terminal de Transporte Altamira,CO002632,new,,2026-10-23,2026-10-23
+redbus,316895,Terminal de Transporte Duitama,CO002565,new,,2026-10-23,2026-10-23
+redbus,316908,Arma,CO000302,new,,2026-10-23,2026-10-23
+redbus,316909,Cambia,CO000717,new,,2026-10-23,2026-10-23
+redbus,316910,Certegui,CO000623,new,,2026-10-23,2026-10-23
+redbus,316911,Dosquebradas,CO000980,new,,2026-10-23,2026-10-23
+redbus,316912,El Cauce,CO000680,new,,2026-10-23,2026-10-23
+redbus,316913,El Oro,CO000681,new,,2026-10-23,2026-10-23
+redbus,316914,El Palo,CO000682,new,,2026-10-23,2026-10-23
+redbus,316915,El Treinta,CO000683,new,,2026-10-23,2026-10-23
+redbus,316916,Galicia,CO001119,new,,2026-10-23,2026-10-23
+redbus,316917,Guarinocito,CO000776,new,,2026-10-23,2026-10-23
+redbus,316918,Irra,CO000777,new,,2026-10-23,2026-10-23
+redbus,316919,Jazmin ()=,CO000342,new,,2026-10-23,2026-10-23
+redbus,316920,Jazmin,CO000342,exact,1.0,2026-10-23,2026-10-23
+redbus,316921,La Estampilla,CO000715,new,,2026-10-23,2026-10-23
+redbus,316922,La Felisa,CO000327,new,,2026-10-23,2026-10-23
+redbus,316923,La Manuela,CO000799,new,,2026-10-23,2026-10-23
+redbus,316924,La Melisa,CO000800,new,,2026-10-23,2026-10-23
+redbus,316925,La Rioja,CO000801,new,,2026-10-23,2026-10-23
+redbus,316926,La Romelia,CO001154,new,,2026-10-23,2026-10-23
+redbus,316927,La Siria,CO000802,new,,2026-10-23,2026-10-23
+redbus,316928,Las Coles,CO000803,new,,2026-10-23,2026-10-23
+redbus,316929,Neira,CO000778,new,,2026-10-23,2026-10-23
+redbus,316930,Norcasia,CO000779,new,,2026-10-23,2026-10-23
+redbus,316931,Pacora,CO000780,new,,2026-10-23,2026-10-23
+redbus,316932,Planes,CO000781,new,,2026-10-23,2026-10-23
+redbus,316933,Risaralda,CO000782,new,,2026-10-23,2026-10-23
+redbus,316934,San Peregrino,CO000804,new,,2026-10-23,2026-10-23
+redbus,316935,Santagueda,CO000783,new,,2026-10-23,2026-10-23
+redbus,316936,Supia,CO000784,new,,2026-10-23,2026-10-23
+redbus,316937,Tareas,CO000785,new,,2026-10-23,2026-10-23
+redbus,316938,Tres Puertas,CO000805,new,,2026-10-23,2026-10-23
+redbus,316939,Santa Rosa,CO001155,new,,2026-10-23,2026-10-23
+redbus,316940,Santa Rosa,CO001156,new,,2026-10-23,2026-10-23
+redbus,316941,Varsovia,CO000786,new,,2026-10-23,2026-10-23
+redbus,316942,Yuto,CO000624,new,,2026-10-23,2026-10-23
+redbus,316943,Loboguerrero,CO001195,new,,2026-10-23,2026-10-23
+redbus,316944,Obando,CO000523,new,,2026-10-23,2026-10-23
+redbus,316945,Zarzal,CO001277,new,,2026-10-23,2026-10-23
+redbus,316946,Mesones,CO001196,new,,2026-10-23,2026-10-23
+redbus,316947,Playa de Oro,CO000629,new,,2026-10-23,2026-10-23
+redbus,316948,Puerto Caldas,CO000806,new,,2026-10-23,2026-10-23
+redbus,316949,Santa Rosa de Cabal,CO000814,new,,2026-10-23,2026-10-23
+redbus,316950,Aranzazu,CO000303,new,,2026-10-23,2026-10-23
+redbus,317010,LIBORINA(2),CO002500,new,,2026-10-23,2026-10-23
+redbus,317014,Agencia Calera,CO002624,new,,2026-10-23,2026-10-23
+redbus,317034,Terminal Saravena,CO002517,new,,2026-10-23,2026-10-23
+redbus,317079,Terminal Guasca,CO002625,new,,2026-10-23,2026-10-23
+redbus,317097,Riohacha Conexión Barranquilla,CO002411,new,,2026-10-23,2026-10-23
+redbus,317103,Coveñas conexion Medellin,CO002587,new,,2026-10-23,2026-10-23
+redbus,317104,Tabacal,CO002448,new,,2026-10-23,2026-10-23
+redbus,317106,Nutibara,CO002512,new,,2026-10-23,2026-10-23
+redbus,317107,San Pascual,CO002449,new,,2026-10-23,2026-10-23
+redbus,317119,MEDELLIN,CO002469,new,,2026-10-23,2026-10-23
+redbus,317128,PAZ DE ARIPORO,CO002571,new,,2026-10-23,2026-10-23
+redbus,317130,Terminal Paz de Ariporo,CO002522,new,,2026-10-23,2026-10-23
+redbus,317146,Oiba,CO002538,new,,2026-10-23,2026-10-23
+redbus,317166,CALAMAR-BOLIVAR,CO002548,new,,2026-10-23,2026-10-23
+redbus,317191,CAMARONES-GUAJIRA,CO002533,new,,2026-10-23,2026-10-23
+redbus,317212,Terminal Guamal,CO002439,new,,2026-10-23,2026-10-23
+redbus,317225,Cruce Cubarral,CO002639,new,,2026-10-23,2026-10-23
+redbus,317253,T009,CO002569,new,,2026-10-23,2026-10-23
+redbus,317270,Cuatro Vientos,CO002544,new,,2026-10-23,2026-10-23
+redbus,317298,Terminal de Vadoreal,CO002541,new,,2026-10-23,2026-10-23
+redbus,317343,Terminal San Jose de Isnos,CO002601,new,,2026-10-23,2026-10-23
+redbus,317360,Ovejas,CO002506,new,,2026-10-23,2026-10-23
+redbus,317385,San Juan de Nepomuceno,CO002495,new,,2026-10-23,2026-10-23
+redbus,317407,Pinguro,CO002487,new,,2026-10-23,2026-10-23
+redbus,317421,Terminal Villanueva,CO002607,new,,2026-10-23,2026-10-23
+redbus,317482,Andes,CO002465,new,,2026-10-23,2026-10-23
+redbus,317494,Agencia Rosario,CO002650,new,,2026-10-23,2026-10-23
+redbus,317503,San José del Nus,CO002488,new,,2026-10-23,2026-10-23
+redbus,317530,Terminal Timana,CO002633,new,,2026-10-23,2026-10-23
+redbus,317547,Terminal Cumaral,CO002520,new,,2026-10-23,2026-10-23
+redbus,317549,Terminal San Martin,CO002440,new,,2026-10-23,2026-10-23
+redbus,317593,San Diego,CO002507,new,,2026-10-23,2026-10-23
+redbus,317596,La Gomez,CO002543,new,,2026-10-23,2026-10-23
+redbus,317605,Terminal Capitanejo,CO002594,new,,2026-10-23,2026-10-23
+redbus,317615,Terminal de Capitanejo,CO002595,new,,2026-10-23,2026-10-23
+redbus,317644,Llanadas,CO002505,new,,2026-10-23,2026-10-23
+redbus,317684,SANTANA,CO002620,new,,2026-10-23,2026-10-23
+redbus,317685,BELALCAZAR,CO002579,new,,2026-10-23,2026-10-23
+redbus,317734,Terminal de Arauquita,CO002519,new,,2026-10-23,2026-10-23
+redbus,317754,Terminal de El Venado,CO002638,new,,2026-10-23,2026-10-23
+redbus,317798,La Honda,CO002501,new,,2026-10-23,2026-10-23
+redbus,317813,Cisneros,CO002513,new,,2026-10-23,2026-10-23
+redbus,317827,Hispania,CO002467,new,,2026-10-23,2026-10-23
+redbus,317834,Ciénaga de Oro,CO002629,new,,2026-10-23,2026-10-23
+redbus,317835,El Barroso,CO002466,new,,2026-10-23,2026-10-23
+redbus,317844,Terminal de Soata,CO002618,new,,2026-10-23,2026-10-23
+redbus,317858,SAN ROQUE-CESAR,CO002536,new,,2026-10-23,2026-10-23
+redbus,317862,Terminal Humadea,CO002441,new,,2026-10-23,2026-10-23
+redbus,317877,El Brasil,CO002498,new,,2026-10-23,2026-10-23
+redbus,317884,San Jacinto,CO002482,new,,2026-10-23,2026-10-23
+redbus,317887,Aracataca,CO002657,new,,2026-10-23,2026-10-23
+redbus,317911,ARCABUCO,CO002532,new,,2026-10-23,2026-10-23
+redbus,317931,Sampues,CO002493,new,,2026-10-23,2026-10-23
+redbus,317939,Manglar,CO002484,new,,2026-10-23,2026-10-23
+redbus,317988,Terminal Monterrey,CO002521,new,,2026-10-23,2026-10-23
+redbus,318004,Puerto Valdivia,CO002528,new,,2026-10-23,2026-10-23
+redbus,318009,Agencia Remolino BP,CO002648,new,,2026-10-23,2026-10-23
+redbus,318020,LA YE-CORDOBA,CO002494,new,,2026-10-23,2026-10-23
+redbus,318024,SANTA BARBARA,CO002503,new,,2026-10-23,2026-10-23
+redbus,318025,El Plan,CO002481,new,,2026-10-23,2026-10-23
+redbus,318035,Terminal Luruaco,CO002593,new,,2026-10-23,2026-10-23
+redbus,318061,Agencia Santa Rosa,CO002649,new,,2026-10-23,2026-10-23
+redbus,318119,CARTAGO CENTRO,CO002572,new,,2026-10-23,2026-10-23
+redbus,318126,Agencia CUMBITARA,CO002645,new,,2026-10-23,2026-10-23
+redbus,318159,Agencia Esmeraldas,CO002651,new,,2026-10-23,2026-10-23
+redbus,318163,El Junco,CO002504,new,,2026-10-23,2026-10-23
+redbus,318169,Providencia,CO002499,new,,2026-10-23,2026-10-23
+redbus,318197,Agencia Policarpa,CO002647,new,,2026-10-23,2026-10-23
+redbus,318212,Terminal San Jose,CO002646,new,,2026-10-23,2026-10-23
+redbus,318236,EL PLAYON-SANTANDER,CO002534,new,,2026-10-23,2026-10-23
+redbus,318250,La floresta,CO002485,new,,2026-10-23,2026-10-23
+redbus,318262,El Bongo,CO002477,new,,2026-10-23,2026-10-23
+redbus,318322,Terminal El Tambo,CO002432,new,,2026-10-23,2026-10-23
+redbus,318389,ARMENIA,CO002422,new,,2026-10-23,2026-10-23
+redbus,318409,Valdivia,CO002529,new,,2026-10-23,2026-10-23
+redbus,318412,Pereira - Quibdó,CO002472,new,,2026-10-23,2026-10-23
+redbus,318416,EL PORVENIR RUBIALES,CO002614,new,,2026-10-23,2026-10-23
+redbus,318423,Pereira - Condoto,CO002475,new,,2026-10-23,2026-10-23
+redbus,318434,Terminal Cartago,CO002590,new,,2026-10-23,2026-10-23
+redbus,318435,Agencia Pisanda,CO002652,new,,2026-10-23,2026-10-23
+redbus,318934,Camiloce,CO002479,new,,2026-10-23,2026-10-23
+redbus,318972,Chinchiná,CO002471,new,,2026-10-23,2026-10-23
+redbus,318983,Pereira - Tado,CO002474,new,,2026-10-23,2026-10-23
+redbus,318985,Anserma,CO002509,new,,2026-10-23,2026-10-23
+redbus,318986,Tado,CO002581,new,,2026-10-23,2026-10-23
+redbus,318996,Pereira - Istmina,CO002473,new,,2026-10-23,2026-10-23
+redbus,319000,Pereira - Animas,CO002510,new,,2026-10-23,2026-10-23
+redbus,319020,El Quince,CO002483,new,,2026-10-23,2026-10-23
+redbus,319043,MAMATOCO - MAGDALENA,CO002546,new,,2026-10-23,2026-10-23
+redbus,319141,El dieciocho,CO002580,new,,2026-10-23,2026-10-23
+redbus,319270,BOGOTA D.C.,CO002621,new,,2026-10-23,2026-10-23
+redbus,319316,PASTO,CO002641,new,,2026-10-23,2026-10-23
+redbus,319368,Agencia Rincon,CO002653,new,,2026-10-23,2026-10-23
+redbus,319572,SAN AGUSTIN,CO002634,new,,2026-10-23,2026-10-23
+redbus,319696,Terminal Pereira,CO002476,new,,2026-10-23,2026-10-23
+redbus,319877,Ubate,CO001122,new,,2026-10-23,2026-10-23
+redbus,319878,Terminal Ubate,CO002027,new,,2026-10-23,2026-10-23
+redbus,319958,Brucelas,CO000524,new,,2026-10-23,2026-10-23
+redbus,319959,Morelia,CO000333,new,,2026-10-23,2026-10-23
+redbus,319960,Terminal Morelia,CO001896,new,,2026-10-23,2026-10-23
+redbus,319961,Terminal Brucelas,CO002343,new,,2026-10-23,2026-10-23
+redbus,319962,El Encano,CO000642,new,,2026-10-23,2026-10-23
+redbus,319963,Terminal El Encano,CO002193,new,,2026-10-23,2026-10-23
+redbus,319964,Mondomo,CO001169,new,,2026-10-23,2026-10-23
+redbus,319965,Terminal Mondomo,CO002256,new,,2026-10-23,2026-10-23
+redbus,319966,San Miguel,CO000996,new,,2026-10-23,2026-10-23
+redbus,319967,Terminal San Miguel (La Dorada),CO001676,new,,2026-10-23,2026-10-23
+redbus,319978,El Tigre,CO000684,new,,2026-10-23,2026-10-23
+redbus,319979,Terminal El Tigre ,CO002212,new,,2026-10-23,2026-10-23
+redbus,319980,San Pedro,CO001241,new,,2026-10-23,2026-10-23
+redbus,319981,Terminal San Pedro,CO002015,new,,2026-10-23,2026-10-23
+redbus,319982,Colón,CO000909,new,,2026-10-23,2026-10-23
+redbus,319983,Terminal Colón,CO002325,new,,2026-10-23,2026-10-23
+redbus,319984,Santiago,CO001234,new,,2026-10-23,2026-10-23
+redbus,319985,Terminal Santiago,CO001897,new,,2026-10-23,2026-10-23
+redbus,319986,Sibundoy,CO001148,new,,2026-10-23,2026-10-23
+redbus,319987,Terminal Sibundoy,CO002401,new,,2026-10-23,2026-10-23
+redbus,320023,Las Ahuyamas,CO000235,new,,2026-10-23,2026-10-23
+redbus,320024,Terminal Las Ahuyamas,CO001513,new,,2026-10-23,2026-10-23
+redbus,320107,Oficina Pamplona,CO001662,new,,2026-10-23,2026-10-23
+redbus,320135,RICAURTE - CUNDINAMARCA,CO002615,new,,2026-10-23,2026-10-23
+redbus,320146,Puente Internacional de San Miguel,CO002016,new,,2026-10-23,2026-10-23
+redbus,320150,AGUA DE DIOS - CUNDINAMARCA,CO002616,new,,2026-10-23,2026-10-23
+redbus,320232,Oficina Aguachica,CO001405,new,,2026-10-23,2026-10-23
+redbus,320233,Cerro de Burgos,CO000386,new,,2026-10-23,2026-10-23
+redbus,320234,Oficina Cerro de Burgos,CO002050,new,,2026-10-23,2026-10-23
+redbus,320328,Vda. Palmeras,CO001008,new,,2026-10-23,2026-10-23
+redbus,320329,Oficina Palmeras,CO002017,new,,2026-10-23,2026-10-23
+redbus,320330,Dinamarca,CO000977,new,,2026-10-23,2026-10-23
+redbus,320331,Oficina Dinamarca,CO002112,new,,2026-10-23,2026-10-23
+redbus,320336,Surimena,CO001235,new,,2026-10-23,2026-10-23
+redbus,320337,Oficina Surimena,CO000597,new,,2026-10-23,2026-10-23
+redbus,320362,Zapata,CO000162,new,,2026-10-23,2026-10-23
+redbus,320363,Variante Zapata,CO001450,new,,2026-10-23,2026-10-23
+redbus,320364,Uveros,CO000163,new,,2026-10-23,2026-10-23
+redbus,320365,Variante Uveros,CO001451,new,,2026-10-23,2026-10-23
+redbus,320366,Variante El Viso,CO002213,new,,2026-10-23,2026-10-23
+redbus,320367,Variante Turbaco,CO002326,new,,2026-10-23,2026-10-23
+redbus,320368,Variante Mulatos,CO001898,new,,2026-10-23,2026-10-23
+redbus,320369,Variante San Juan de Urabá,CO001534,new,,2026-10-23,2026-10-23
+redbus,320370,Variante Arboletes,CO001442,new,,2026-10-23,2026-10-23
+redbus,320371,Variante El Mellito,CO001503,new,,2026-10-23,2026-10-23
+redbus,320378,El Ébano,CO000584,new,,2026-10-23,2026-10-23
+redbus,320379,Variante El Ébano,CO002030,new,,2026-10-23,2026-10-23
+redbus,320380,Los Córdobas,CO000847,new,,2026-10-23,2026-10-23
+redbus,320381,Variante Los Córdobas,CO002216,new,,2026-10-23,2026-10-23
+redbus,320382,Cotorra,CO000846,new,,2026-10-23,2026-10-23
+redbus,320383,Variante Cotorra,CO002252,new,,2026-10-23,2026-10-23
+redbus,320384,San Pelayo,CO000927,new,,2026-10-23,2026-10-23
+redbus,320385,Variante San Pelayo,CO002018,new,,2026-10-23,2026-10-23
+redbus,320386,Moñitos,CO000910,new,,2026-10-23,2026-10-23
+redbus,320387,Variante Moñitos,CO002241,new,,2026-10-23,2026-10-23
+redbus,320388,Damaquiel,CO000164,new,,2026-10-23,2026-10-23
+redbus,320389,Variante Damaquiel,CO001452,new,,2026-10-23,2026-10-23
+redbus,320462,Terminal de Piedra Sentada,CO002019,new,,2026-10-23,2026-10-23
+redbus,320463,Oficina Mercaderes,CO001899,new,,2026-10-23,2026-10-23
+redbus,320464,Parque Principal de Rosas,CO001900,new,,2026-10-23,2026-10-23
+redbus,320465,Oficina Chia,CO002174,new,,2026-10-23,2026-10-23
+redbus,320466,Parque Principal de Paispamba,CO001603,new,,2026-10-23,2026-10-23
+redbus,320467,Parque Principal de Bolívar,CO001901,new,,2026-10-23,2026-10-23
+redbus,320468,Parque Principal de Balboa,CO001703,new,,2026-10-23,2026-10-23
+redbus,320469,Oficina Sevilla,CO001902,new,,2026-10-23,2026-10-23
+redbus,320470,Santuario de la Virgen de Parraga,CO001604,new,,2026-10-23,2026-10-23
+redbus,320471,Terminal El Estrecho,CO002020,new,,2026-10-23,2026-10-23
+redbus,320472,Terminal de Mojarras,CO001903,new,,2026-10-23,2026-10-23
+redbus,320473,Oficina Varela,CO001605,new,,2026-10-23,2026-10-23
+redbus,320516,Calima Darién,CO000807,new,,2026-10-23,2026-10-23
+redbus,320517,Terminal Calima Darién,CO001540,new,,2026-10-23,2026-10-23
+redbus,320575,Somondoco,CO000525,new,,2026-10-23,2026-10-23
+redbus,320576,Somondoco,CO002242,new,,2026-10-23,2026-10-23
+redbus,321063,San Luis,CO001207,new,,2026-10-23,2026-10-23
+redbus,321064,Terminal San Luis (Tol),CO002021,new,,2026-10-23,2026-10-23
+redbus,321065,Valle de San Juan,CO001006,new,,2026-10-23,2026-10-23
+redbus,321066,Terminal Valle de San Juan (Tol),CO001687,new,,2026-10-23,2026-10-23
+redbus,321067,Rovira,CO001162,new,,2026-10-23,2026-10-23
+redbus,321068,Terminal Rovira (Tol),CO002327,new,,2026-10-23,2026-10-23
+redbus,321069,Murillo,CO001197,new,,2026-10-23,2026-10-23
+redbus,321070,Terminal Murillo (Tol),CO002394,new,,2026-10-23,2026-10-23
+redbus,321508,Loma-Potrerillo,CO000840,new,,2026-10-23,2026-10-23
+redbus,321509,Terminal Loma-Potrerillo,CO002138,new,,2026-10-23,2026-10-23
+redbus,321510,Mendihuaca,CO001258,new,,2026-10-23,2026-10-23
+redbus,321511,Terminal Mendihuaca,CO001905,new,,2026-10-23,2026-10-23
+redbus,321529,Agencia Barrancabermeja,CO001453,new,,2026-10-23,2026-10-23
+redbus,321530,Agencia Bucaramanga,CO001454,new,,2026-10-23,2026-10-23
+redbus,321809,ANAPOIMA,CO002597,new,,2026-10-23,2026-10-23
+redbus,321811,TOCAIMA,CO002605,new,,2026-10-23,2026-10-23
+redbus,321812,APULO,CO002613,new,,2026-10-23,2026-10-23
+redbus,321826,LA GRAN VIA,CO002619,new,,2026-10-23,2026-10-23
+redbus,321873,TOCAIMA VIA MESITAS,CO002606,new,,2026-10-23,2026-10-23
+redbus,322860,Terminal Sur Via Pereira,CO001434,new,,2026-10-23,2026-10-23
+redbus,323045,Totumo,CO001170,new,,2026-10-23,2026-10-23
+redbus,323046,Alto de Mulatos,CO000236,new,,2026-10-23,2026-10-23
+redbus,323047,Paradero de buses Nutibara (Medellín),CO001435,new,,2026-10-23,2026-10-23
+redbus,323048,Aeropuerto Internacional José María Córdova (Medellín),CO001430,new,,2026-10-23,2026-10-23
+redbus,323049,Paradero de buses Exposiciones (Medellín),CO001436,new,,2026-10-23,2026-10-23
+redbus,323050,Oficina de Combuses S.A. San Diego (Medellín),CO001437,new,,2026-10-23,2026-10-23
+redbus,323053,Alto de Mulatos,CO001514,new,,2026-10-23,2026-10-23
+redbus,323054,Chigorodó (Bodega),CO001424,new,,2026-10-23,2026-10-23
+redbus,323055,El Totumo,CO002403,new,,2026-10-23,2026-10-23
+redbus,323087,San Adolfo,CO000237,new,,2026-10-23,2026-10-23
+redbus,323088,Parada San Adolfo (Hui),CO001515,new,,2026-10-23,2026-10-23
+redbus,323637,Terminal de San Jose del Guaviare,CO002151,new,,2026-10-23,2026-10-23
+redbus,323897,Parque Tayrona,CO001273,new,,2026-10-23,2026-10-23
+redbus,323903,Oficina ASOTAYRONA,CO001606,new,,2026-10-23,2026-10-23
+redbus,324012,Siachoque,CO000526,new,,2026-10-23,2026-10-23
+redbus,324013,Terminal de Siachoque,CO002328,new,,2026-10-23,2026-10-23
+redbus,337522,VALLEDUPAR,CO002426,new,,2026-10-23,2026-10-23
+redbus,349770,Barranquilla - Simon Bolivar,CO002415,new,,2026-10-23,2026-10-23
+redbus,352342,OCANA,CO002525,new,,2026-10-23,2026-10-23
+redbus,359971,GARZON,CO002631,new,,2026-10-23,2026-10-23
+redbus,365932,EL BANCO,CO002635,new,,2026-10-23,2026-10-23
+redbus,366030,GIGANTE,CO002599,new,,2026-10-23,2026-10-23
+redbus,366034,FLORENCIA,CO002576,new,,2026-10-23,2026-10-23
+redbus,366065,PUERTO UMBRIA,CO002603,new,,2026-10-23,2026-10-23
+redbus,366072,VILLAGARZON,CO002434,new,,2026-10-23,2026-10-23
+redbus,366678,ALTAMIRA,CO002577,new,,2026-10-23,2026-10-23
+redbus,366828,SAN MIGUEL,CO002433,new,,2026-10-23,2026-10-23
+redbus,370059,Terminal de Garzan,CO002573,new,,2026-10-23,2026-10-23
+redbus,370394,"ARMENIA, QUI",CO002420,new,,2026-10-23,2026-10-23
+redbus,370555,"PUERTO BOYACA, BOY",CO002564,new,,2026-10-23,2026-10-23
+redbus,370606,"LA DORADA, CAL",CO002470,new,,2026-10-23,2026-10-23
+redbus,371377,EL REPOSO,CO002511,new,,2026-10-23,2026-10-23
+redbus,371919,"CUBARRAL, MET",CO002435,new,,2026-10-23,2026-10-23
+redbus,371962,"PUERTO LOPEZ, MET",CO002429,new,,2026-10-23,2026-10-23
+redbus,372216,Terminal el Castillo,CO002604,new,,2026-10-23,2026-10-23
+redbus,372969,Terminal Sampues,CO002554,new,,2026-10-23,2026-10-23
+redbus,372972,Variante San Onofre,CO002583,new,,2026-10-23,2026-10-23
+redbus,372985,Cerete,CO002553,new,,2026-10-23,2026-10-23
+redbus,372997,Terminal La Ye,CO002555,new,,2026-10-23,2026-10-23
+redbus,373419,MARIQUITA - TOLIMA,CO002526,new,,2026-10-23,2026-10-23
+redbus,374038,Terminal Girardot,CO002626,new,,2026-10-23,2026-10-23
+redbus,375134,TERMINAL NEIVA,CO002423,new,,2026-10-23,2026-10-23
+redbus,375135,TERMINAL BUCARAMANGA,CO002424,new,,2026-10-23,2026-10-23
+redbus,376614,Terminal de Transportes Pitalito,CO002575,new,,2026-10-23,2026-10-23
+redbus,376753,Caucasia,CO002584,new,,2026-10-23,2026-10-23
+redbus,377132,PIEDECUESTA,CO002567,new,,2026-10-23,2026-10-23
+redbus,377139,Terminal de La Loma,CO002539,new,,2026-10-23,2026-10-23
+redbus,377160,Terminal Cuatrovientos,CO002598,new,,2026-10-23,2026-10-23
+redbus,377490,BUGA PASAJES,CO002589,new,,2026-10-23,2026-10-23
+redbus,377598,OLIVAL,CO002596,new,,2026-10-23,2026-10-23
+redbus,377938,PIEDECUESTA-SANTANDER,CO002542,new,,2026-10-23,2026-10-23
+redbus,377942,SAN JUAN DEL CESAR - GUAJIRA,CO002545,new,,2026-10-23,2026-10-23
+redbus,377944,RIONEGRO-SANTANDER,CO002537,new,,2026-10-23,2026-10-23
+redbus,377948,EL PASO-CESAR,CO002527,new,,2026-10-23,2026-10-23
+redbus,378010,GUAMAL - MAGDALENA,CO002524,new,,2026-10-23,2026-10-23
+redbus,378022,CICUCO-BOLIVAR,CO002549,new,,2026-10-23,2026-10-23
+redbus,378318,LOMA-CRUCE,CO002550,new,,2026-10-23,2026-10-23
+redbus,378354,ESPINAL TERMINAL,CO002591,new,,2026-10-23,2026-10-23
+redbus,378667,Variante Romelia,CO002413,new,,2026-10-23,2026-10-23
+redbus,379249,LOMA DEL BALSAMO-CESAR,CO002540,new,,2026-10-23,2026-10-23
+redbus,382304,BELEN DE BAJIRA,CO002502,new,,2026-10-23,2026-10-23
+redbus,391317,URRAO,CO002514,new,,2026-10-23,2026-10-23
+redbus,405879,SOTAQUIRA,CO002622,new,,2026-10-23,2026-10-23
+redbus,421172,GUAMO,CO002592,new,,2026-10-23,2026-10-23
+redbus,440205,Term. VALLEDUPAR,CO002425,new,,2026-10-23,2026-10-23
+redbus,447883,EL VIAJANO - CORDOBA,CO002452,new,,2026-10-23,2026-10-23
+redbus,450486,Terminal de Cienega,CO002430,new,,2026-10-23,2026-10-23
+redbus,450489,Terminal Tierra Negra,CO002431,new,,2026-10-23,2026-10-23
+redbus,450493,Terminal de Ramiriqui,CO002568,new,,2026-10-23,2026-10-23
+redbus,450496,Terminal de Siachoque,CO002328,exact,1.0,2026-10-23,2026-10-23

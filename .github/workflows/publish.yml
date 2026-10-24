@@ -1,0 +1,49 @@
+name: Publiceren
+
+# Bij elke wijziging op main: controleren, bouwen en de release 'latest' bijwerken
+# met stops.sqlite, stops.geojson en map.html.
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/**", "site/**", ".github/workflows/publish.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: CSV controleren
+        run: python scripts/validate.py
+      - name: Bouwen
+        id: build
+        run: |
+          stats=$(python scripts/build.py)
+          echo "$stats"
+          {
+            echo "### Stops gepubliceerd"
+            echo '```'
+            echo "$stats"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Release 'latest' bijwerken
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="Automatisch gebouwd uit ${GITHUB_SHA::7} op $(date -u +%Y-%m-%dT%H:%MZ)"
+          if gh release view latest >/dev/null 2>&1; then
+            gh release edit latest --notes "$notes"
+          else
+            gh release create latest --title "Stops (laatste versie)" --notes "$notes" --latest
+          fi
+          gh release upload latest dist/stops.sqlite dist/stops.geojson dist/map.html --clobber
