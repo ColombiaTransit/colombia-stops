@@ -80,6 +80,7 @@ def main() -> None:
                          "properties": {"id": s["stop_id"], "name": s["name"], "kind": s["kind"],
                                         "city": names.get(s["parent_id"], ""), "department": s["department"],
                                         "coord_source": s["coord_source"], "verified": s["verified"] == "1",
+                                        "url": s.get("url", ""),
                                         "sources": by_stop.get(s["stop_id"], [])}})
     gj = {"type": "FeatureCollection", "features": features}
     with open(os.path.join(DIST, "stops.geojson"), "w", encoding="utf-8") as f:
