@@ -1,0 +1,47 @@
+name: Terminal-details (tijdelijk)
+
+# Tijdelijke analyse: wat staat er in OSM binnen de omtrek van busterminals (perrons,
+# ingangen, taquilla's, ...)? Resultaat in de release 'osm' (terminal_details.csv/.json).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  details:
+    runs-on: ${{ fromJSON(vars.STOPS_RUNNER || '"ubuntu-latest"') }}
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gereedschap
+        run: |
+          SUDO=$(command -v sudo >/dev/null && echo sudo || true)
+          command -v osmium >/dev/null || { $SUDO apt-get update -q && $SUDO apt-get install -y -q osmium-tool; }
+          pip install -q osmium shapely
+      - name: Colombia-extract downloaden (Geofabrik)
+        run: curl -fsSL -o colombia.osm.pbf https://download.geofabrik.de/south-america/colombia-latest.osm.pbf && ls -lh colombia.osm.pbf
+      - name: Busstations filteren
+        run: osmium tags-filter colombia.osm.pbf nwr/amenity=bus_station nwr/public_transport=station -o stations.osm.pbf --overwrite
+      - name: Inhoud van de terminals
+        run: |
+          /usr/bin/time -v python scripts/terminal_details.py stations.osm.pbf colombia.osm.pbf 2> time.log | tee result.json
+          grep -E "Maximum resident|Elapsed" time.log || true
+          {
+            echo "### Terminal-details"
+            echo '```'
+            cat result.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Resultaat in release 'osm'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view osm >/dev/null 2>&1 || gh release create osm --title "OSM-kandidaten" --notes "OSM-uitsnede en koppelrapport" --latest=false
+          gh release upload osm dist/terminal_details.csv dist/terminal_details.json --clobber
