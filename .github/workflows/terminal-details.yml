@@ -1,6 +1,6 @@
 name: Terminal-details (tijdelijk)
 
-# Tijdelijke analyse: wat staat er in OSM binnen de omtrek van busterminals (perrons,
+# Tijdelijke analyse: wat staat er in OSM binnen de grote terminals (TDT-*) (perrons,
 # ingangen, taquilla's, ...)? Resultaat in de release 'osm' (terminal_details.csv/.json).
 on:
   workflow_dispatch:

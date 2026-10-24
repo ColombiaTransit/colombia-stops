@@ -1,12 +1,15 @@
-"""TIJDELIJK / analyse: wat staat er in OpenStreetMap binnen de omtrek van busterminals?
+"""TIJDELIJK / analyse: wat staat er in OpenStreetMap binnen de grote terminals (TDT-*)?
 
-Pas 1 (gefilterd bestand): alle busstations die als vlak getekend zijn, met al hun tags.
+Pas 1 (gefilterd bestand): alle busstations (vlakken en punten) met al hun tags. Per
+TDT-terminal uit stop_sources (bron legacy) wordt het OSM-busstation gekozen:
+  - een vlak dat de stop bevat of binnen 300 m ligt (dichtstbijzijnde);
+  - anders een punt binnen 300 m, met een cirkel van 150 m eromheen;
+  - anders een cirkel van 150 m rond onze eigen coördinaat.
 Pas 2 (volledig extract): alle getagde punten en lijnen/vlakken binnen (30 m rond) die
-omtrekken, ingedeeld in perrons, ingangen, kaartverkoop/kantoren, voorzieningen, enz.
+vormen, ingedeeld in perrons, ingangen, kaartverkoop/kantoren, voorzieningen, enz.
 
 Schrijft dist/terminal_details.json (alles per terminal) en dist/terminal_details.csv
-(één regel per terminal met tellingen), gekoppeld aan de dichtstbijzijnde terminal uit
-stops.csv (binnen 300 m).
+(één regel per TDT-terminal met tellingen).
 
     python scripts/terminal_details.py osm-filtered.osm.pbf colombia.osm.pbf
 """
@@ -58,15 +61,24 @@ def category(tags: dict) -> str | None:
     return "other"
 
 
+def is_station(t) -> bool:
+    return t.get("amenity") == "bus_station" or (t.get("public_transport") == "station" and t.get("bus") == "yes")
+
+
 class Terminals(osmium.SimpleHandler):
     def __init__(self):
         super().__init__()
         self.f = osmium.geom.WKBFactory()
         self.items = []
 
+    def node(self, n):
+        if is_station(n.tags) and n.location.valid():
+            self.items.append({"id": f"node/{n.id}", "tags": dict(n.tags),
+                               "geom": Point(n.location.lon, n.location.lat)})
+
     def area(self, a):
         t = a.tags
-        if t.get("amenity") != "bus_station" and not (t.get("public_transport") == "station" and t.get("bus") == "yes"):
+        if not is_station(t):
             return
         try:
             geom = wkb.loads(self.f.create_multipolygon(a), hex=True)
@@ -80,11 +92,11 @@ class Contents(osmium.SimpleHandler):
     def __init__(self, terminals):
         super().__init__()
         self.terms = terminals
-        self.shapes = [t["geom"].buffer(BUFFER_DEG) for t in terminals]
+        self.shapes = [t["shape"].buffer(BUFFER_DEG) for t in terminals]
         self.prepared = [prep(s) for s in self.shapes]
         self.tree = STRtree(self.shapes)
         self.found = defaultdict(list)
-        self.own = {t["id"] for t in terminals}
+        self.own = {t["id"] for t in terminals if t["id"]}
 
     def _add(self, oid, tags, lon, lat):
         if oid in self.own:
@@ -117,33 +129,58 @@ def area_m2(geom) -> int:
     return int(geom.area * (111_320 ** 2) * math.cos(math.radians(lat)))
 
 
+CIRCLE_DEG = 0.00135    # ~150 m
+
+
 def main() -> None:
     filtered, full = sys.argv[1], sys.argv[2]
     th = Terminals()
     th.apply_file(filtered, locations=True)
-    terms = th.items
-    print(f"{len(terms)} busstations als vlak", flush=True)
+    stations = th.items
+    by_id = {s["stop_id"]: s for s in read("stops")}
+    tdt = sorted(((r["source_stop_id"], by_id[r["stop_id"]]) for r in read("stop_sources")
+                  if r["source"] == "legacy" and r["source_stop_id"].upper().startswith("TDT")
+                  and by_id[r["stop_id"]]["lat"]), key=lambda x: x[0])
+    terms = []
+    for code, stop in tdt:
+        lat, lon = float(stop["lat"]), float(stop["lon"])
+        pt = Point(lon, lat)
+
+        def dist(st):
+            g = st["geom"]
+            if g.geom_type != "Point" and g.covers(pt):
+                return 0.0
+            q = g if g.geom_type == "Point" else g.exterior.interpolate(g.exterior.project(pt)) \
+                if g.geom_type == "Polygon" else min((p.exterior.interpolate(p.exterior.project(pt)) for p in g.geoms),
+                                                     key=lambda x: x.distance(pt))
+            return distance_km(lat, lon, q.y, q.x)
+        polys = sorted(((dist(st), st) for st in stations if st["geom"].geom_type != "Point"), key=lambda x: x[0])
+        nodes = sorted(((dist(st), st) for st in stations if st["geom"].geom_type == "Point"), key=lambda x: x[0])
+        if polys and polys[0][0] <= 0.3:
+            d, st = polys[0]
+            terms.append({**st, "shape": st["geom"], "how": "polygon", "dist_m": int(d * 1000), "code": code, "stop": stop})
+        elif nodes and nodes[0][0] <= 0.3:
+            d, st = nodes[0]
+            terms.append({**st, "shape": st["geom"].buffer(CIRCLE_DEG), "how": "node+150m", "dist_m": int(d * 1000),
+                          "code": code, "stop": stop})
+        else:
+            terms.append({"id": "", "tags": {}, "geom": pt, "shape": pt.buffer(CIRCLE_DEG), "how": "own+150m",
+                          "dist_m": "", "code": code, "stop": stop})
+    print(f"{len(terms)} TDT-terminals; {sum(t['how'] == 'polygon' for t in terms)} als vlak in OSM", flush=True)
 
     ch = Contents(terms)
     ch.apply_file(full, locations=True, idx="flex_mem")
 
-    stops = [s for s in read("stops") if s["kind"] == "terminal" and s["lat"]]
-    legacy_tdt = {r["stop_id"]: r["source_stop_id"] for r in read("stop_sources")
-                  if r["source"] == "legacy" and r["source_stop_id"].upper().startswith("TDT")}
     rows, details = [], []
     for i, t in enumerate(terms):
-        c = t["geom"].centroid
-        near = min(((distance_km(c.y, c.x, float(s["lat"]), float(s["lon"])), s) for s in stops),
-                   default=(None, None), key=lambda x: x[0])
-        stop = near[1] if near[0] is not None and near[0] <= 0.3 else None
         items = ch.found.get(i, [])
         cats = Counter(x["cat"] for x in items)
         operators = sorted({x["tags"].get(k) for x in items for k in ("operator", "brand", "name")
                             if x["cat"] in ("ticket_office", "platform") and x["tags"].get(k)})
         tg = t["tags"]
-        row = {"osm_id": t["id"], "name": tg.get("name", ""), "lat": round(c.y, 6), "lon": round(c.x, 6),
-               "area_m2": area_m2(t["geom"]), "stop_id": stop["stop_id"] if stop else "",
-               "stop_name": stop["name"] if stop else "", "tdt": legacy_tdt.get(stop["stop_id"], "") if stop else "",
+        row = {"tdt": t["code"], "stop_id": t["stop"]["stop_id"], "stop_name": t["stop"]["name"],
+               "osm_id": t["id"], "osm_name": tg.get("name", ""), "how": t["how"], "dist_m": t["dist_m"],
+               "area_m2": area_m2(t["geom"]) if t["how"] == "polygon" else "",
                "objects": len(items), **{f"n_{k}": cats.get(k, 0) for k in
                ("platform", "stop_position", "entrance", "ticket_office", "service", "food_shop",
                 "parking_taxi", "building", "path_indoor", "station", "other")},
@@ -153,7 +190,6 @@ def main() -> None:
         rows.append(row)
         details.append({**row, "tags": tg, "objects_inside": items})
 
-    rows.sort(key=lambda r: (-r["objects"], -r["area_m2"]))
     os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
     with open(os.path.join(ROOT, "dist", "terminal_details.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), lineterminator="\n")
@@ -166,8 +202,8 @@ def main() -> None:
         for k, v in r.items():
             if k.startswith("n_") and v:
                 tot[k] += 1
-    print(json.dumps({"terminals": len(rows), "with_stop": sum(1 for r in rows if r["stop_id"]),
-                      "tdt": sum(1 for r in rows if r["tdt"]), "terminals_with": dict(tot)}, ensure_ascii=False))
+    print(json.dumps({"terminals": len(rows), "by_how": dict(Counter(r["how"] for r in rows)),
+                      "terminals_with": dict(tot)}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
