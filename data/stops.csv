@@ -2110,7 +2110,7 @@ CO002110,Cerritos (Parque principal),stop,CO000816,Risaralda,Cerritos,4.8027920,
 CO002111,Terminal de Nemocón,terminal,CO000908,Cundinamarca,Nemocón,5.0760141,-73.8732283,osm,0,,
 CO002112,Oficina Dinamarca,office,CO000977,Meta,Dinamarca,,,,0,,
 CO002113,Terminal De El Peñon,terminal,CO000565,Bolívar,El Peñon,,,,0,,
-CO002114,Terminal De Tierra Negra,terminal,CO000534,Boyacá,Tierra Negra,,,,0,,
+CO002114,Terminal De Tierra Negra,terminal,CO000534,Boyacá,Tierra Negra,5.4242948,-73.4511343,manual,1,,handmatig gecontroleerd (stop langs de weg Tunja-Ventaquemada)
 CO002115,Terminal De Vuelta Perro,terminal,CO000535,Boyacá,Vuelta Perro,,,,0,,
 CO002116,Terminal De Centro Chia,terminal,CO000625,Cundinamarca,Centro Chia,,,,0,,
 CO002117,Terminal De Cruce Berbeo,terminal,CO000378,Boyacá,Cruce Berbeo,,,,0,,
