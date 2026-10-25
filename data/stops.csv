@@ -2600,7 +2600,7 @@ CO002599,EL BANCO,stop,CO000360,Magdalena,El Banco,9.0049173,-73.9738472,osm,0,,
 CO002600,Villanueva,stop,CO000754,Casanare,Villanueva,4.6147866,-72.9253833,osm,0,,
 CO002601,Terminal de El Venado,terminal,CO000646,Casanare,El Venado,5.0029412,-72.6889559,photon,0,,photon: street
 CO002602,Cruce Cubarral,stop,CO000695,Meta,Cruce Cubarral,,,,0,,
-CO002603,Taquilla Fuentedeoro,office,CO001044,Meta,Fuentedeoro,,,,0,,
+CO002603,Taquilla Fuentedeoro,office,CO001044,Meta,Fuentedeoro,3.4607913,-73.6209936,manual,1,,"handmatig gecontroleerd (stop bij winkeltje langs de weg, geen terminal)"
 CO002604,PASTO,stop,CO001266,Nariño,Pasto,1.2140275,-77.2785096,osm,0,,
 CO002605,Terminal la Cruz,terminal,CO000696,Nariño,La Cruz,1.6007633,-76.971599,legacy,0,,
 CO002606,BARBACOAS,stop,CO000348,Nariño,Barbacoas,1.6741037,-78.1364951,osm,0,,
