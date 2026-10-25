@@ -36,6 +36,15 @@ koppeltabel).
 Redbus heeft voor één terminal vaak meerdere records ('Terminal de Duitama', 'Terminal de
 Transporte Duitama'); die worden bij het importeren één stop.
 
+## Correcties op redbus
+
+Redbus hangt sommige opstappunten onder een stad met het verkeerde departement (bv. SINCERIN
+onder "Bolivar (cau)", SAN JUAN onder "San Juan (Ces)"). `data/redbus_stop_corrections.csv`
+zet ze onder de juiste plaats: regels met status `apply` worden door `import_redbus.py`
+toegepast (nieuwe steden worden zo nodig aangemaakt, OSM-coördinaten van de verkeerde plaats
+gewist); `review` = nog na te kijken. Kandidaten komen uit `check_city_links.py` in
+gtfs-redbus (`data/city_link_candidates.csv`).
+
 ## Coördinaten uit OpenStreetMap
 
 De workflow *OSM-kandidaten* (handmatig starten) downloadt het Colombia-extract van

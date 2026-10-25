@@ -16,7 +16,10 @@ import argparse
 import re
 import sqlite3
 
-from stopslib import next_id, norm, read, terminal_key, write
+import csv
+import os
+
+from stopslib import DATA, distance_km, next_id, norm, read, terminal_key, write
 
 SOURCE = "redbus"
 OFFICE_WORDS = ("agencia", "oficina", "taquilla", "punto de venta")
@@ -121,10 +124,53 @@ def main() -> None:
         by_id[stop["stop_id"]] = stop
         link(rb, stop["stop_id"], "new", name)
 
+    apply_corrections(stops, sources, by_id, mapping, rows, new_id, stats)
     write("stops", stops)
     write("stop_sources", sources)
     print(stats)
 
+
+def apply_corrections(stops, sources, by_id, mapping, rows, new_id, stats) -> None:
+    """Opstappunten die redbus onder een stad met het verkeerde departement hangt
+    (data/redbus_stop_corrections.csv, status 'apply') onder de juiste plaats zetten.
+    De redbus-stad zelf blijft staan (die bestaat vaak echt, bv. Bolívar in Cauca).
+    OSM-coördinaten die bij de verkeerde plaats horen worden gewist; de volgende
+    OSM-run zoekt ze opnieuw."""
+    path = os.path.join(DATA, "redbus_stop_corrections.csv")
+    if not os.path.exists(path):
+        return
+    with open(path, newline="", encoding="utf-8") as f:
+        corr = [r for r in csv.DictReader(f) if r["status"] == "apply" and r["city"] and r["department"]]
+    drop_osm = set()
+    for c in corr:
+        m = mapping.get(c["redbus_stop_id"])
+        st = by_id.get(m["stop_id"]) if m else None
+        if not st or st["kind"] == "city":
+            continue
+        target = next((s for s in stops if s["kind"] == "city" and norm(s["name"]) == norm(c["city"])
+                       and s["department"] == c["department"]), None)
+        if target is None:
+            target = {"stop_id": new_id(), "name": c["city"], "kind": "city", "parent_id": "",
+                      "department": c["department"], "municipality": c["city"], "lat": "", "lon": "",
+                      "coord_source": "", "verified": "0", "url": "",
+                      "notes": "aangemaakt via redbus-correctie"}
+            stops.append(target)
+            by_id[target["stop_id"]] = target
+            stats["corr_cities_new"] = stats.get("corr_cities_new", 0) + 1
+        if st["parent_id"] == target["stop_id"]:
+            continue
+        st["parent_id"], st["department"], st["municipality"] = target["stop_id"], target["department"], target["name"]
+        st["notes"] = (st["notes"] + "; " if st["notes"] else "") + "stad gecorrigeerd (redbus-correctie)"
+        if m["method"] != "manual":
+            m["method"] = "manual"
+        if st["coord_source"] == "osm" and (not target["lat"] or distance_km(
+                st["lat"], st["lon"], target["lat"], target["lon"]) > 30):
+            st["lat"] = st["lon"] = st["coord_source"] = ""
+            drop_osm.add(st["stop_id"])
+        stats["corr_stops_moved"] = stats.get("corr_stops_moved", 0) + 1
+    if drop_osm:
+        sources[:] = [r for r in sources if not (r["source"] == "osm" and r["stop_id"] in drop_osm)]
+        stats["corr_osm_cleared"] = len(drop_osm)
 
 if __name__ == "__main__":
     main()

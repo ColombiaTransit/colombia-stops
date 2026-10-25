@@ -1744,7 +1744,7 @@ CO001742,Terminal De Bolivia,terminal,CO000481,Caldas,Bolivia,,,,0,,
 CO001743,Terminal De Cambao,terminal,CO000721,Cundinamarca,Cambao,,,,0,,
 CO001744,Terminal De Apulo,terminal,CO000263,Cundinamarca,Apulo,4.51848,-74.59413,legacy,0,,
 CO001745,Terminal de Surata,terminal,CO001227,Santander,Surata,,,,0,,
-CO001746,Terminal de Tambo,terminal,CO001187,Tolima,Tambo,,,,0,,
+CO001746,Terminal de Tambo,terminal,CO002734,Huila,Tambo,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO001747,Terminal De Pachavita,terminal,CO000490,Boyacá,Pachavita,,,,0,,
 CO001748,Terminal De Guamera,terminal,CO001051,Santander,Guamera,,,,0,,
 CO001749,Terminal De Armero,terminal,CO000280,Tolima,Armero,4.9558125,-74.9100449,osm,0,,
@@ -1774,7 +1774,7 @@ CO001772,Terminal de Calamar,terminal,CO000483,Bolívar,Calamar,10.2552605,-74.9
 CO001773,Terminal de Calamar,terminal,CO000749,Guaviare,Calamar,,,,0,,
 CO001774,Terminal de Matanza,terminal,CO001054,Huila,Matanza,,,,0,,
 CO001775,Terminal de Patia,terminal,CO001056,Huila,Patias,,,,0,,
-CO001776,Terminal de Paujil,terminal,CO001185,Tolima,Paujil,1.5715791,-75.326586,legacy,0,,
+CO001776,Terminal de Paujil,terminal,CO002732,Caquetá,El Paujil,1.5715791,-75.326586,legacy,0,,stad gecorrigeerd (redbus-correctie)
 CO001777,Terminal de Saldaña,terminal,CO001186,Tolima,Saldaña,3.9299783,-75.0175088,legacy,0,,
 CO001778,Terminal de Salero,terminal,CO001055,Huila,Salero,,,,0,,
 CO001779,Terminal de Cauchos,terminal,CO000756,Huila,Cauchos,,,,0,,
@@ -1828,7 +1828,7 @@ CO001826,Terminal de Fatima,terminal,CO000323,Huila,Fatima,,,,0,,
 CO001827,Terminal de Florencia,terminal,CO000332,Caquetá,Florencia,1.6203328,-75.6113444,legacy,0,https://terminalflorencia.com/,
 CO001828,Terminal de Fundacion,terminal,CO001091,Magdalena,Fundacion,10.523533,-74.1861425,legacy,0,,
 CO001829,Terminal de Gaitania,terminal,CO001115,Tolima,Gaitania,,,,0,,
-CO001830,Terminal de Gallego,terminal,CO001117,Tolima,Gallego,2.26250,-75.96953,legacy,0,,
+CO001830,Terminal de Gallego,terminal,CO002733,Huila,Gallego,2.26250,-75.96953,legacy,0,,stad gecorrigeerd (redbus-correctie)
 CO001831,Terminal de Gamarra,terminal,CO000820,Cesar,Gamarra,8.3222134,-73.7408815,legacy,0,,
 CO001832,Terminal de Garzon,terminal,CO001083,Huila,Garzon,2.19550505,-75.64149141,legacy,0,https://www.terminalgarzon.com/,
 CO001833,Terminal de Laureles,terminal,CO001070,Huila,Laureles,,,,0,,
@@ -1900,7 +1900,7 @@ CO001898,Variante Mulatos,stop,CO001221,Antioquia,Mulatos,,,,0,,
 CO001899,Oficina Mercaderes,office,CO000734,Cauca,Mercaderes,,,,0,,
 CO001900,Parque Principal de Rosas,stop,CO000728,Cauca,Rosas,,,,0,,
 CO001901,Parque Principal de Bolívar,stop,CO000425,Cauca,Bolivar,,,,0,,
-CO001902,Oficina Sevilla,office,CO001283,Valle del Cauca,Sevilla,,,,0,,
+CO001902,Oficina Sevilla,office,CO002730,Magdalena,Sevilla,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO001903,Terminal de Mojarras,terminal,CO000730,Cauca,Mojarras,,,,0,,
 CO001904,Terminal De Olival,terminal,CO000990,Santander,Olival,6.15268,-73.33973,legacy,0,,
 CO001905,Terminal Mendihuaca,terminal,CO001258,Magdalena,Mendihuaca,11.2797573,-73.8717196,legacy,0,,
@@ -2071,7 +2071,7 @@ CO002069,Terminal De Concordia,terminal,CO000852,Meta,Concordia,,,,0,,
 CO002070,Terminal De Lérida,terminal,CO001178,Tolima,Lérida,,,,0,,
 CO002071,Terminal De Humadea,terminal,CO001049,Meta,Humadea,,,,0,,
 CO002072,Terminal De Cubarral,terminal,CO000845,Meta,Cubarral,,,,0,,
-CO002073,Terminal De Belen,terminal,CO000374,Huila,Belen,,,,0,,
+CO002073,Terminal De Belen,terminal,CO000370,Boyacá,Belen,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002074,Terminal De Morrison,terminal,CO000819,Cesar,Morrison,8.08214,-73.55308,legacy,0,,
 CO002075,Terminal De Murujui,terminal,CO001226,Meta,Murujui,,,,0,,
 CO002076,Terminal De Chorillano,terminal,CO000604,Meta,Chorillano,,,,0,,
@@ -2344,7 +2344,7 @@ CO002342,Terminal de Criollos,terminal,CO000693,Huila,Criollos,,,,0,,
 CO002343,Terminal Brucelas,terminal,CO000524,Huila,Brucelas,,,,0,,
 CO002344,Terminal De Isnos,terminal,CO000944,Huila,Isnos,,,,0,,
 CO002345,Terminal De Ospina,terminal,CO000943,Nariño,Ospina,,,,0,,
-CO002346,Terminal de Escaño,terminal,CO000707,Tolima,Escaño,,,,0,,
+CO002346,Terminal de Escaño,terminal,CO002735,Huila,Escaño,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002347,Terminal de Esperanza,terminal,CO000709,Huila,Esperanza,,,,0,,
 CO002348,Terminal de Espinal,terminal,CO000710,Tolima,Espinal,4.1648792,-74.8841182,legacy,0,,
 CO002349,Terminal de Estrella,terminal,CO000708,Huila,Estrella,,,,0,,
@@ -2498,7 +2498,7 @@ CO002496,Ovejas,stop,CO000716,Sucre,Ovejas,9.5267021,-75.2293968,osm,0,,
 CO002497,San Diego,stop,CO000186,Antioquia,San Diego,,,,0,,
 CO002498,La Dorada - Putumayo,stop,CO000982,Putumayo,La Dorada,,,,0,,
 CO002499,Anserma,stop,CO000025,Caldas,Anserma,5.2295674,-75.7878384,osm,0,,
-CO002500,Pereira - Animas,stop,CO000035,Risaralda,Animas,,,,0,,
+CO002500,Pereira - Animas,stop,CO002623,Chocó,Las Ánimas,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002501,EL REPOSO,stop,CO000640,Antioquia,El Reposo,7.8010677,-76.6534469,osm,0,,
 CO002502,Nutibara,stop,CO000154,Antioquia,Nutibara,6.8050190,-76.2470206,osm,0,,
 CO002503,Cisneros,stop,CO000120,Antioquia,Cisneros,6.5382418,-75.0871316,osm,0,,
@@ -2526,7 +2526,7 @@ CO002524,La Gomez,stop,CO001034,Santander,La Gomez,7.3915726,-73.5494070,osm,0,,
 CO002525,Cuatro Vientos,stop,CO000835,Cesar,Cuatro Vientos,9.7407470,-73.7089151,osm,0,,
 CO002526,SAN JUAN DEL CESAR - GUAJIRA,stop,CO000843,La Guajira,San Juan Del Cesar,,,,0,,
 CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,,,,0,,
-CO002528,Arjona,stop,CO000275,Cesar,Arjona,9.5348461,-73.9111778,osm,0,,
+CO002528,Arjona,stop,CO000295,Bolívar,Arjona,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,,,,0,,
 CO002530,CICUCO-BOLIVAR,stop,CO000475,Bolívar,Cicuco,,,,0,,
 CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,,,,0,,
@@ -2537,9 +2537,9 @@ CO002535,GAMBOTE,stop,CO000295,Bolívar,Arjona,10.1631065,-75.2988051,osm,0,,
 CO002536,CARRETO,stop,CO000510,Bolívar,Carreto,10.2554748,-74.5845200,osm,0,,
 CO002537,Terminal de Sabanalrga,terminal,CO000290,Atlántico,Sabanalarga,,,,0,,
 CO002538,MALAGANA,stop,CO000505,Bolívar,Mahates,10.1408931,-75.2277441,osm,0,,
-CO002539,SAN JUAN,stop,CO000833,Cesar,San Juan,,,,0,,
-CO002540,SAN CAYETANO,stop,CO000341,Norte de Santander,San Cayetano,7.8775439,-72.6244091,osm,0,,
-CO002541,SINCERIN,stop,CO000425,Cauca,Bolivar,,,,0,,
+CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
 CO002543,PIEDECUESTA,stop,CO001143,Santander,Piedecuesta,6.9874808,-73.0504129,osm,0,,
 CO002544,Terminal de Ramiriqui,terminal,CO000491,Boyacá,Ramiriqui,5.4011493,-73.3347983,legacy,0,,
@@ -2671,7 +2671,7 @@ CO002669,ESTACION LAGUNA,stop,CO001242,Santander,La Laguna,,,,0,,
 CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,
 CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,,,,0,,
 CO002672,Chipata.,stop,CO000599,Santander,Chipata,,,,0,,
-CO002673,LAS AHUYAMAS,stop,CO000235,Boyacá,Las Ahuyamas,,,,0,,
+CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,,,,0,,
 CO002675,GUARANDA - SUCRE,stop,CO001040,Sucre,Guaranda,,,,0,,
 CO002676,IBAGUE,stop,CO000514,Tolima,Ibague,,,,0,,
@@ -2726,3 +2726,11 @@ CO002724,Terminal La Union - Pasto,terminal,CO001160,Nariño,La Union,,,,0,,
 CO002725,SAMANIEGO,stop,CO001264,Nariño,Samaniego,,,,0,,
 CO002726,Parque Principal,stop,CO000775,Antioquia,Carlosama,,,,0,,
 CO002727,FONTIBON,stop,CO001022,Cundinamarca,Fontibon,,,,0,,
+CO002728,Sincerín,city,,Bolívar,Sincerín,,,,0,,aangemaakt via redbus-correctie
+CO002729,San Cayetano,city,,Bolívar,San Cayetano,,,,0,,aangemaakt via redbus-correctie
+CO002730,Sevilla,city,,Magdalena,Sevilla,,,,0,,aangemaakt via redbus-correctie
+CO002731,Las Ahuyamas,city,,Bolívar,Las Ahuyamas,,,,0,,aangemaakt via redbus-correctie
+CO002732,El Paujil,city,,Caquetá,El Paujil,,,,0,,aangemaakt via redbus-correctie
+CO002733,Gallego,city,,Huila,Gallego,,,,0,,aangemaakt via redbus-correctie
+CO002734,Tambo,city,,Huila,Tambo,,,,0,,aangemaakt via redbus-correctie
+CO002735,Escaño,city,,Huila,Escaño,,,,0,,aangemaakt via redbus-correctie

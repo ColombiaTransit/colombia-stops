@@ -2114,7 +2114,7 @@ redbus,196241,Terminal de Fresno,CO002341,new,,2026-10-23,2026-10-23
 redbus,196242,Terminal de Fundacion,CO001828,new,,2026-10-23,2026-10-23
 redbus,196243,Terminal de Fusagasuga,CO002354,new,,2026-10-23,2026-10-23
 redbus,196244,Terminal de Gaitania,CO001829,new,,2026-10-23,2026-10-23
-redbus,196245,Terminal de Gallego,CO001830,new,,2026-10-23,2026-10-23
+redbus,196245,Terminal de Gallego,CO001830,manual,,2026-10-23,2026-10-23
 redbus,196246,Terminal de Gamarra,CO001831,new,,2026-10-23,2026-10-23
 redbus,196247,Terminal de Garzon,CO001832,new,,2026-10-23,2026-10-23
 redbus,196248,Terminal de Gigante,CO002183,new,,2026-10-23,2026-10-23
@@ -2523,7 +2523,7 @@ redbus,202755,Terminal de Dorado,CO002302,new,,2026-10-23,2026-10-23
 redbus,202756,Terminal de El 22,CO002032,new,,2026-10-23,2026-10-23
 redbus,202757,Terminal de El Cedral,CO002134,new,,2026-10-23,2026-10-23
 redbus,202758,Terminal de El Cerro,CO001970,new,,2026-10-23,2026-10-23
-redbus,202759,Terminal de Escaño,CO002346,new,,2026-10-23,2026-10-23
+redbus,202759,Terminal de Escaño,CO002346,manual,,2026-10-23,2026-10-23
 redbus,202760,Terminal de Esmeralda Alta,CO001486,new,,2026-10-23,2026-10-23
 redbus,202761,Terminal de Esmeralda Baja,CO001971,new,,2026-10-23,2026-10-23
 redbus,202762,Terminal de Horizonte,CO002298,new,,2026-10-23,2026-10-23
@@ -2538,7 +2538,7 @@ redbus,202782,Terminal de Matanza,CO001774,new,,2026-10-23,2026-10-23
 redbus,202783,Terminal de Mollitas,CO002300,new,,2026-10-23,2026-10-23
 redbus,202784,Terminal de El Moral,CO002199,new,,2026-10-23,2026-10-23
 redbus,202785,Terminal de Patia,CO001775,new,,2026-10-23,2026-10-23
-redbus,202787,Terminal de Paujil,CO001776,new,,2026-10-23,2026-10-23
+redbus,202787,Terminal de Paujil,CO001776,manual,,2026-10-23,2026-10-23
 redbus,202788,Terminal de Pinares,CO002376,new,,2026-10-23,2026-10-23
 redbus,202789,Terminal de Potrero Grande,CO002333,new,,2026-10-23,2026-10-23
 redbus,202791,Terminal de Peralta,CO002086,new,,2026-10-23,2026-10-23
@@ -2563,7 +2563,7 @@ redbus,202824,Terminal de Santander de Quilichao,CO001666,new,,2026-10-23,2026-1
 redbus,202825,Terminal de Sierra,CO002140,new,,2026-10-23,2026-10-23
 redbus,202826,Terminal de Soto,CO002289,new,,2026-10-23,2026-10-23
 redbus,202827,Terminal de Surata,CO001745,new,,2026-10-23,2026-10-23
-redbus,202828,Terminal de Tambo,CO001746,new,,2026-10-23,2026-10-23
+redbus,202828,Terminal de Tambo,CO001746,manual,,2026-10-23,2026-10-23
 redbus,202829,Terminal de Tesalia,CO002068,new,,2026-10-23,2026-10-23
 redbus,202830,Terminal de Timana,CO002370,new,,2026-10-23,2026-10-23
 redbus,202831,Terminal de Torres Carraspozo,CO001939,new,,2026-10-23,2026-10-23
@@ -2763,7 +2763,7 @@ redbus,203166,Terminal De El Cocuy,CO002197,new,,2026-10-23,2026-10-23
 redbus,203175,San Pedro,CO001202,new,,2026-10-23,2026-10-23
 redbus,203176,Terminal De San Pedro,CO001959,new,,2026-10-23,2026-10-23
 redbus,203177,Belen,CO000374,new,,2026-10-23,2026-10-23
-redbus,203178,Terminal De Belen,CO002073,new,,2026-10-23,2026-10-23
+redbus,203178,Terminal De Belen,CO002073,manual,,2026-10-23,2026-10-23
 redbus,203180,El Carmen De Oporapa,CO000687,new,,2026-10-23,2026-10-23
 redbus,203181,Terminal De El Carmen,CO002038,new,,2026-10-23,2026-10-23
 redbus,203196,Guadalupe,CO001037,new,,2026-10-23,2026-10-23
@@ -3843,14 +3843,14 @@ redbus,316108,Río Frío,CO000942,new,,2026-10-23,2026-10-23
 redbus,316109,Terminal Río Frío,CO002014,new,,2026-10-23,2026-10-23
 redbus,316276,Terminal La Pintada,CO001510,new,,2026-10-23,2026-10-23
 redbus,316277,Barranquilla,CO002416,new,,2026-10-23,2026-10-23
-redbus,316280,SINCERIN,CO002541,new,,2026-10-23,2026-10-23
-redbus,316281,Arjona,CO002528,new,,2026-10-23,2026-10-23
+redbus,316280,SINCERIN,CO002541,manual,,2026-10-23,2026-10-23
+redbus,316281,Arjona,CO002528,manual,,2026-10-23,2026-10-23
 redbus,316282,PUENTE TURBACO,CO002533,new,,2026-10-23,2026-10-23
 redbus,316283,Terminal Albania,CO001456,exact,1.0,2026-10-24,2026-10-24
 redbus,316284,CARRETO,CO002536,new,,2026-10-23,2026-10-23
 redbus,316285,MALAGANA,CO002538,new,,2026-10-23,2026-10-23
-redbus,316286,SAN CAYETANO,CO002540,new,,2026-10-23,2026-10-23
-redbus,316287,SAN JUAN,CO002539,new,,2026-10-23,2026-10-23
+redbus,316286,SAN CAYETANO,CO002540,manual,,2026-10-23,2026-10-23
+redbus,316287,SAN JUAN,CO002539,manual,,2026-10-23,2026-10-23
 redbus,316288,Terminal San Antero,CO001496,exact,1.0,2026-10-23,2026-10-23
 redbus,316289,EL VISO,CO002532,new,,2026-10-23,2026-10-23
 redbus,316290,GAMBOTE,CO002535,new,,2026-10-23,2026-10-23
@@ -4109,7 +4109,7 @@ redbus,318983,Pereira - Tado,CO002465,new,,2026-10-23,2026-10-23
 redbus,318985,Anserma,CO002499,new,,2026-10-23,2026-10-23
 redbus,318986,Tado,CO002556,new,,2026-10-23,2026-10-23
 redbus,318996,Pereira - Istmina,CO002464,new,,2026-10-23,2026-10-23
-redbus,319000,Pereira - Animas,CO002500,new,,2026-10-23,2026-10-23
+redbus,319000,Pereira - Animas,CO002500,manual,,2026-10-23,2026-10-23
 redbus,319020,El Quince,CO002474,new,,2026-10-23,2026-10-23
 redbus,319040,LOS ALPES,CO002670,new,,2026-10-24,2026-10-24
 redbus,319043,MAMATOCO - MAGDALENA,CO002527,new,,2026-10-23,2026-10-23
@@ -4188,7 +4188,7 @@ redbus,320465,Oficina Chia,CO002174,new,,2026-10-23,2026-10-23
 redbus,320466,Parque Principal de Paispamba,CO001603,new,,2026-10-23,2026-10-23
 redbus,320467,Parque Principal de Bolívar,CO001901,new,,2026-10-23,2026-10-23
 redbus,320468,Parque Principal de Balboa,CO001703,new,,2026-10-23,2026-10-23
-redbus,320469,Oficina Sevilla,CO001902,new,,2026-10-23,2026-10-23
+redbus,320469,Oficina Sevilla,CO001902,manual,,2026-10-23,2026-10-23
 redbus,320470,Santuario de la Virgen de Parraga,CO001604,new,,2026-10-23,2026-10-23
 redbus,320471,Terminal El Estrecho,CO002020,new,,2026-10-23,2026-10-23
 redbus,320472,Terminal de Mojarras,CO001903,new,,2026-10-23,2026-10-23
@@ -4263,7 +4263,7 @@ redbus,366805,GAMARRA,CO002657,new,,2026-10-24,2026-10-24
 redbus,366828,SAN MIGUEL,CO002427,new,,2026-10-23,2026-10-23
 redbus,366835,BUCARAMANGA COLORADOS,CO002650,new,,2026-10-24,2026-10-24
 redbus,366848,CHIQUINQUIRA,CO002719,new,,2026-10-24,2026-10-24
-redbus,366885,LAS AHUYAMAS,CO002673,new,,2026-10-24,2026-10-24
+redbus,366885,LAS AHUYAMAS,CO002673,manual,,2026-10-24,2026-10-24
 redbus,367223,LIZAMA,CO002663,new,,2026-10-24,2026-10-24
 redbus,367282,TERMINAL TAGORE,CO002702,new,,2026-10-24,2026-10-24
 redbus,370059,Terminal de Garzan,CO002549,new,,2026-10-23,2026-10-23
