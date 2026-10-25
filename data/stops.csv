@@ -2533,7 +2533,7 @@ CO002532,EL VISO,stop,CO000581,Bolívar,El Viso,10.1704065,-75.2573172,osm,0,,
 CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,10.3553739,-75.4392955,photon,0,,photon: poi
 CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
 CO002535,GAMBOTE,stop,CO000295,Bolívar,Arjona,10.1631065,-75.2988051,osm,0,,
-CO002536,CARRETO,stop,CO000510,Bolívar,Carreto,10.2554748,-74.5845200,osm,0,,
+CO002536,CARRETO,stop,CO000510,Bolívar,Carreto,10.0691320,-75.0761463,manual,1,,"handmatig gecontroleerd (Cafetería Carreto, Troncal de Occidente)"
 CO002537,Terminal de Sabanalrga,terminal,CO000290,Atlántico,Sabanalarga,,,,0,,
 CO002538,MALAGANA,stop,CO000505,Bolívar,Mahates,10.1408931,-75.2277441,osm,0,,
 CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,stad gecorrigeerd (redbus-correctie); photon: house
