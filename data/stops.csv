@@ -1702,7 +1702,7 @@ CO001701,Terminal De Taminango,terminal,CO001280,Nariño,Taminango,,,,0,,
 CO001702,Terminal De California,terminal,CO000720,Santander,California,,,,0,,
 CO001703,Parque Principal de Balboa,stop,CO000347,Cauca,Balboa,2.0405796,-77.2162466,photon,0,,photon: poi
 CO001704,Terminal De Margarita,terminal,CO000478,Bolívar,Margarita,,,,0,,
-CO001705,Terminal De Maya,terminal,CO001250,Meta,Maya-,,,,0,,
+CO001705,Terminal De Maya,terminal,CO001250,Meta,Maya-,4.4922880,-73.1334491,manual,1,,"handmatig gecontroleerd (vermoedelijke plek, tussen Paratebueno en Villanueva)"
 CO001706,Terminal De Gacheta,terminal,CO000861,Cundinamarca,Gacheta,,,,0,,
 CO001707,Terminal De Guadalupe,terminal,CO001046,Santander,Guadalupe,6.2468676,-73.4186491,legacy,0,,
 CO001708,Terminal De Chima,terminal,CO000600,Santander,Chima,,,,0,,
