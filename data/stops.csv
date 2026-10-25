@@ -1296,7 +1296,6 @@ CO001294,Terminal de Abriaqui,terminal,CO000008,Antioquia,Abriaqui,6.6318603,-76
 CO001295,Aeropuerto Antonio Narino,stop,CO000014,Nariño,Chachagui Aeropuerto Antonio Nariño,,,,0,,
 CO001296,Terminal De San Antonio Alto,terminal,CO000012,Boyacá,San Antonio Alto,,,,0,,
 CO001297,Terminal de Alto del Indio,terminal,CO000013,Antioquia,Alto del Indio,,,,0,,
-CO001298,Aeropuerto Internacional Alfonso Bonilla Aragon,stop,CO000015,Valle del Cauca,Aeropuerto Internacional Alfonso Bonilla Aragon,,,,0,,
 CO001299,Terminal De Anori,terminal,CO000016,Antioquia,Anori,,,,0,,
 CO001300,Terminal De Angelopolis,terminal,CO000017,Antioquia,Angelopolis,,,,0,,
 CO001301,Terminal De Angostura,terminal,CO000018,Antioquia,Angostura,6.8856615,-75.3350377,legacy,0,,
@@ -2617,7 +2616,7 @@ CO002616,Agencia Rincon,office,CO001133,Nariño,Rincon,,,,0,,
 CO002617,ORITO,stop,CO001210,Putumayo,Orito,0.6681858,-76.8745475,legacy,0,,
 CO002618,Popayan,stop,CO000773,Cauca,Popayan,2.4422295,-76.6072368,osm,0,,
 CO002619,Aracataca,stop,CO000284,Magdalena,Aracataca,10.5906011,-74.1876803,osm,0,,
-CO002620,Aeropuerto Cali,airport,CO000787,Valle del Cauca,Cali,3.5358421,-76.3873936,legacy,0,,uit oude stopdatabase
+CO002620,Aeropuerto Cali,airport,CO000787,Valle del Cauca,Cali,3.5343360,-76.3912559,manual,1,,uit oude stopdatabase; busstop bij het vliegveld (handmatig gecontroleerd); ook redbus 266345
 CO002621,Aeropuerto,airport,CO000692,Arauca,Cravo Norte,6.31184,-70.21297,legacy,0,,uit oude stopdatabase
 CO002622,Agustin Codazzi,city,,Cesar,Agustin Codazzi,10.04148,-73.23748,legacy,0,,alleen in oude stopdatabase
 CO002623,Las Ánimas,city,,Chocó,Las Ánimas,5.2813272,-76.6288222,legacy,0,,alleen in oude stopdatabase
