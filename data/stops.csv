@@ -1651,7 +1651,7 @@ CO001650,Santa Cruz,stop,CO000694,Nariño,Santa Cruz,1.5191435,-77.2796582,osm,0
 CO001651,Santa Rosa,stop,CO001199,Nariño,Santa Rosa,,,,0,,
 CO001652,Terminal De Babegas,terminal,CO000356,Norte de Santander,Babegas,,,,0,,
 CO001653,Terminal De La Ceba,terminal,CO000832,Santander,La Ceba,,,,0,,
-CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,4.6877310,-74.1082383,photon,0,,photon: poi
+CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,,,,0,,"NAKIJKEN: Photon-coördinaat lag in Bogotá, gewist; halte van Expreso San Juan de Pasto vanaf Pasto"
 CO001655,Parque principal Santa Ines,stop,CO000690,Nariño,Santa Ines,,,,0,,
 CO001656,Terminal De Santa Lucia,terminal,CO000306,Atlántico,Santa Lucia,,,,0,,
 CO001657,Terminal de El Tambo,terminal,CO000644,Nariño,El Tambo,,,,0,,
@@ -2640,7 +2640,7 @@ CO002640,Tienda Nueva,city,,Boyacá,Tienda Nueva,6.48095,-72.57093,legacy,0,,all
 CO002641,Aeropuerto Internacional José María Córdova,airport,CO000080,Antioquia,Rionegro,6.17138233,-75.42771935,legacy,0,,uit oude stopdatabase
 CO002642,Santa Rosa,city,,Bolívar,Santa Rosa,7.9628301,-74.0534049,legacy,0,,alleen in oude stopdatabase
 CO002643,Animas,stop,CO000036,Chocó,Animas,,,,0,,
-CO002644,Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,,,,0,,
+CO002644,Santa Cecilia,stop,CO002738,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,"handmatig gecontroleerd (Santa Cecilia, Pueblo Rico); stad gecorrigeerd (redbus-correctie)"
 CO002645,CHOCONTA-CUNDINAMARCA,stop,CO000613,Cundinamarca,Choconta,5.1468134,-73.6899902,photon,0,,photon: street
 CO002646,Ofiricna Giron,stop,CO001016,Santander,Giron,,,,0,,
 CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,6.4839379,-74.3901332,photon,0,,photon: street
@@ -2734,3 +2734,4 @@ CO002734,Tambo,city,,Huila,Tambo,,,,0,,aangemaakt via redbus-correctie
 CO002735,Escaño,city,,Huila,Escaño,,,,0,,aangemaakt via redbus-correctie
 CO002736,El Totumo,city,,Antioquia,El Totumo,,,,0,,aangemaakt via redbus-correctie
 CO002737,Sisga,city,,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,0,,aangemaakt via redbus-correctie
+CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,corregimiento van Pueblo Rico; aangemaakt via redbus-correctie
