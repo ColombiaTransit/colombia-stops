@@ -693,7 +693,7 @@ CO000691,Ipiales,city,,Nariño,Ipiales,0.8270108,-77.6316094,legacy,0,,
 CO000692,Cravo Norte,city,,Arauca,Cravo Norte,6.2991553,-70.2064600,osm,0,,
 CO000693,Criollos,city,,Huila,Criollos,,,,0,,
 CO000694,Santa Cruz,city,,Nariño,Santa Cruz,1.5191435,-77.2796582,osm,0,,
-CO000695,Cruce Cubarral,city,,Meta,Cruce Cubarral,,,,0,,
+CO000695,Cruce Cubarral,city,,Meta,Cruce Cubarral,3.8025109,-73.7456680,manual,1,,
 CO000696,La Cruz,city,,Nariño,La Cruz,1.6007633,-76.971599,legacy,0,,
 CO000697,Cruce Loma,city,,Cesar,Cruce Loma,,,,0,,
 CO000698,Cruce Cabuyaro,city,,Meta,Cruce Cabuyaro,,,,0,,
@@ -2598,7 +2598,7 @@ CO002598,SAN AGUSTIN,stop,CO000209,Huila,San Agustin,1.8820760,-76.2728979,osm,0
 CO002599,EL BANCO,stop,CO000360,Magdalena,El Banco,9.0049173,-73.9738472,osm,0,,
 CO002600,Villanueva,stop,CO000754,Casanare,Villanueva,4.6147866,-72.9253833,osm,0,,
 CO002601,Terminal de El Venado,terminal,CO000646,Casanare,El Venado,5.0029412,-72.6889559,photon,0,,photon: street
-CO002602,Cruce Cubarral,stop,CO000695,Meta,Cruce Cubarral,,,,0,,
+CO002602,Cruce Cubarral,stop,CO000695,Meta,Cruce Cubarral,3.8025109,-73.7456680,manual,1,,handmatig gecontroleerd (kruising naar Cubarral)
 CO002603,Taquilla Fuentedeoro,office,CO001044,Meta,Fuentedeoro,3.4607913,-73.6209936,manual,1,,"handmatig gecontroleerd (stop bij winkeltje langs de weg, geen terminal)"
 CO002604,PASTO,stop,CO001266,Nariño,Pasto,1.2140275,-77.2785096,osm,0,,
 CO002605,Terminal la Cruz,terminal,CO000696,Nariño,La Cruz,1.6007633,-76.971599,legacy,0,,
