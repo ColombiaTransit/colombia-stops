@@ -126,9 +126,41 @@ def main() -> None:
 
     apply_corrections(stops, sources, by_id, mapping, rows, new_id, stats)
     apply_geocodes(args.db, by_id, mapping, stats)
+    apply_redbus_coords(args.db, by_id, mapping, stats)
     write("stops", stops)
     write("stop_sources", sources)
     print(stats)
+
+
+def apply_redbus_coords(db: str, by_id, mapping, stats, max_km: float = 15.0) -> None:
+    """Coördinaten die redbus zelf meegeeft (trip_detail_points in gtfs-redbus) voor stops
+    die nog geen coördinaat hebben. Die zijn vaak leeg, '0.0' of het centrum van een verkeerd
+    gekoppelde stad (bv. Oficina Sevilla -> Sevilla in Valle); daarom alleen als de stad hier
+    een coördinaat heeft en het punt binnen max_km daarvan ligt (mediaan over alle ritdetails)."""
+    con = sqlite3.connect(db)
+    try:
+        rows = con.execute("SELECT point_id, lat, lon FROM trip_detail_points WHERE lat BETWEEN -4.3 AND 13.6 "
+                           "AND lon BETWEEN -82 AND -66.8").fetchall()
+    except sqlite3.OperationalError:
+        return
+    finally:
+        con.close()
+    pts = {}
+    for pid, lat, lon in rows:
+        pts.setdefault(pid, []).append((lat, lon))
+    for pid, ll in pts.items():
+        m = mapping.get(pid)
+        st = by_id.get(m["stop_id"]) if m else None
+        if not st or st["lat"] or st["kind"] == "city":
+            continue
+        city = by_id.get(st["parent_id"])
+        lat = sorted(x[0] for x in ll)[len(ll) // 2]
+        lon = sorted(x[1] for x in ll)[len(ll) // 2]
+        if not city or not city["lat"] or distance_km(lat, lon, city["lat"], city["lon"]) > max_km:
+            stats["redbus_coord_rejected"] = stats.get("redbus_coord_rejected", 0) + 1
+            continue
+        st["lat"], st["lon"], st["coord_source"] = f"{lat:.7f}", f"{lon:.7f}", "redbus"
+        stats["redbus_coord"] = stats.get("redbus_coord", 0) + 1
 
 
 def apply_geocodes(db: str, by_id, mapping, stats) -> None:
