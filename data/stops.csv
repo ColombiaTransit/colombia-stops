@@ -773,7 +773,7 @@ CO000771,Manzanares,city,,Caldas,Manzanares,5.2533458,-75.1548074,legacy,0,,
 CO000772,Pensilvania,city,,Caldas,Pensilvania,5.3835035,-75.1607585,legacy,0,,
 CO000773,Popayan,city,,Cauca,Popayan,2.4495398,-76.6107318,legacy,0,,
 CO000774,Campo Dos,city,,Norte de Santander,Campo Dos,8.4907953,-72.6394797,osm,0,,
-CO000775,Carlosama,city,,Antioquia,Carlosama,,,,0,,
+CO000775,Carlosama,city,,Nariño,Carlosama,0.8635021,-77.7270001,manual,1,,"Carlosama (Cuaspud), Nariño; redbus zette hem onder Antioquia"
 CO000776,Guarinocito,city,,Caldas,Guarinocito,5.3427778,-74.7380288,osm,0,,
 CO000777,Irra,city,,Risaralda,Irra,5.2703981,-75.6667218,osm,0,,
 CO000778,Neira,city,,Caldas,Neira,5.1674333,-75.5209779,osm,0,,
@@ -2722,7 +2722,7 @@ CO002722,BELEN,stop,CO000245,Antioquia,Belen De Bajira,7.3707153,-76.7069007,pho
 CO002723,Av. Bolognesi,stop,,,,,,,0,,
 CO002724,Terminal La Union - Pasto,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,photon,0,,photon: poi
 CO002725,SAMANIEGO,stop,CO001264,Nariño,Samaniego,,,,0,,
-CO002726,Parque Principal,stop,CO000775,Antioquia,Carlosama,,,,0,,
+CO002726,Parque Principal,stop,CO000775,Nariño,Carlosama,0.8635021,-77.7270001,manual,1,,handmatig gecontroleerd (parque principal Carlosama)
 CO002727,FONTIBON,stop,CO001022,Cundinamarca,Fontibon,,,,0,,
 CO002728,Sincerín,city,,Bolívar,Sincerín,,,,0,,aangemaakt via redbus-correctie
 CO002729,San Cayetano,city,,Bolívar,San Cayetano,,,,0,,aangemaakt via redbus-correctie
