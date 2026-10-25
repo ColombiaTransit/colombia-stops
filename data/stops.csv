@@ -1372,7 +1372,7 @@ CO001370,Terminal de Anolaima,terminal,CO000090,Cundinamarca,Anolaima,4.7635784,
 CO001371,Terminal de Liborina,terminal,CO000091,Antioquia,Liborina,6.6792049,-75.8121487,legacy,0,,
 CO001372,Terminal de Palmitas,terminal,CO000092,Antioquia,Palmitas,,,,0,,
 CO001373,Terminal de Caucheras,terminal,CO000095,Antioquia,Caucheras,,,,0,,
-CO001374,Terminal de Alpujarra,terminal,CO000096,Tolima,Alpujarra,,,,0,,
+CO001374,Terminal de Alpujarra,terminal,CO000096,Tolima,Alpujarra,3.3909291,-74.9349939,photon,0,,photon: poi
 CO001375,Terminal De Porce,terminal,CO000097,Antioquia,Porce,,,,0,,
 CO001376,Terminal de Ameses,terminal,CO000098,Tolima,Ameses,,,,0,,
 CO001377,Terminal de Rubicon,terminal,CO000099,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
@@ -1437,7 +1437,7 @@ CO001435,Paradero de buses Nutibara (Medellín),stop,CO000151,Antioquia,Medellin
 CO001436,Paradero de buses Exposiciones (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
 CO001437,Oficina de Combuses S.A. San Diego (Medellín),office,CO000151,Antioquia,Medellin,,,,0,,
 CO001438,Terminal de Mutata,terminal,CO000152,Antioquia,Mutata,7.2445144,-76.4370583,legacy,0,,
-CO001439,Terminal de Necocli,terminal,CO000153,Antioquia,Necocli,,,,0,,
+CO001439,Terminal de Necocli,terminal,CO000153,Antioquia,Necocli,8.4251184,-76.7824471,photon,0,,photon: poi
 CO001440,Terminal de Nutibara,terminal,CO000154,Antioquia,Nutibara,6.8047884,-76.2468808,legacy,0,,
 CO001441,Terminal de Arboletes,terminal,CO000155,Antioquia,Arboletes,8.8527041,-76.4269652,legacy,0,,
 CO001442,Variante Arboletes,stop,CO000155,Antioquia,Arboletes,,,,0,,
@@ -1472,9 +1472,9 @@ CO001470,Terminal de El Peñol,terminal,CO000180,Antioquia,El Peñol,6.2174134,-
 CO001471,Terminal de San Rafael,terminal,CO000181,Antioquia,San Rafael,6.295302,-75.028305,legacy,0,,
 CO001472,Terminal de El Retiro,terminal,CO000182,Antioquia,El Retiro,6.05712,-75.50238,legacy,0,,
 CO001473,Terminal De El Bagre,terminal,CO000183,Antioquia,El Bagre,,,,0,,
-CO001474,Terminal De Estacion Cocorna,terminal,CO000184,Antioquia,Estacion Cocorna,,,,0,,
+CO001474,Terminal De Estacion Cocorna,terminal,CO000184,Antioquia,Estacion Cocorna,6.0339033,-74.6401489,photon,0,,photon: house
 CO001475,Terminal De San Francisco,terminal,CO000185,Antioquia,San Francisco,,,,0,,
-CO001476,Terminal de San Diego,terminal,CO000186,Antioquia,San Diego,,,,0,,
+CO001476,Terminal de San Diego,terminal,CO000186,Antioquia,San Diego,6.3785278,-75.4466367,photon,0,,photon: poi
 CO001477,Terminal de San Andres,terminal,CO000187,Santander,San Andres,,,,0,,
 CO001478,Terminal De Alto Menegua,terminal,CO000188,Meta,Alto Menegua,,,,0,,
 CO001479,Terminal de Santa Barbara,terminal,CO000190,Antioquia,Santa Barbara,,,,0,,
@@ -1510,7 +1510,7 @@ CO001508,Terminal de Santa Teresa,terminal,CO000229,Antioquia,Santa Teresa,,,,0,
 CO001509,Terminal de Ciudad Bolivar,terminal,CO000230,Antioquia,Ciudad Bolivar,5.8498547,-76.0213354,osm,0,,
 CO001510,Terminal La Pintada,terminal,CO000231,Antioquia,La Pintada,5.7401055,-75.6060585,osm,0,,
 CO001511,Terminal de El Boton,terminal,CO000232,Antioquia,El Boton,,,,0,,
-CO001512,Parque principal de Los Andes,stop,CO000233,Nariño,Los Andes,,,,0,,
+CO001512,Parque principal de Los Andes,stop,CO000233,Nariño,Los Andes,1.4932877,-77.5222413,photon,0,,photon: poi
 CO001513,Terminal Las Ahuyamas,terminal,CO000235,Boyacá,Las Ahuyamas,,,,0,,
 CO001514,Alto de Mulatos,stop,CO000236,Antioquia,Alto de Mulatos,8.1367641,-76.5504943,osm,0,,
 CO001515,Parada San Adolfo (Hui),stop,CO000237,Huila,San Adolfo,,,,0,,
@@ -1532,29 +1532,29 @@ CO001530,Terminal de El Carmen,terminal,CO000252,Antioquia,El Carmen La Venta,,,
 CO001531,Terminal de Santa Rosa de Osos,terminal,CO000254,Antioquia,Santa Rosa De Osos,6.6507241,-75.4562026,legacy,0,,
 CO001532,Terminal De San José,terminal,CO000255,Antioquia,San José Del Nus,,,,0,,
 CO001533,Terminal De San Juan,terminal,CO000256,Antioquia,San Juan De Uraba,,,,0,,
-CO001534,Variante San Juan de Urabá,stop,CO000256,Antioquia,San Juan De Uraba,,,,0,,
+CO001534,Variante San Juan de Urabá,stop,CO000256,Antioquia,San Juan De Uraba,8.7634245,-76.5263122,photon,0,,photon: house
 CO001535,Agencia parque principal La Cruz,office,CO000696,Nariño,La Cruz,,,,0,,
 CO001536,Termina de Puerto Araujo,stop,CO000309,Santander,Puerto Araujo,6.5211915,-74.1012129,legacy,0,,
 CO001537,Terminal de La Argentina,terminal,CO000308,Huila,La Argenina,,,,0,,
 CO001538,Terminal De La Paila,terminal,CO001244,Valle del Cauca,La Paila,,,,0,,
-CO001539,Terminal San Pablo,terminal,CO001267,Nariño,San Pablo,,,,0,,
+CO001539,Terminal San Pablo,terminal,CO001267,Nariño,San Pablo,1.6667952,-77.0121719,photon,0,,photon: street
 CO001540,Terminal Calima Darién,terminal,CO000807,Valle del Cauca,Calima Darién,,,,0,,
 CO001541,Terminal De Armenia,terminal,CO000304,Antioquia,Armenia Mantequilla,,,,0,,
 CO001542,Terminal De San Jose,terminal,CO000257,Antioquia,San Jose De La Montaña,,,,0,,
 CO001543,Terminal De Paz De Ariporo,terminal,CO000316,Casanare,Paz De Ariporo,5.8787376,-71.8964840,osm,0,,
 CO001544,Terminal De Palmar,terminal,CO000315,Atlántico,Palmar De Varela,,,,0,,
 CO001545,Terminal de La Gabarra,terminal,CO000969,Norte de Santander,La Gabarra,,,,0,,
-CO001546,Terminal de Maria,terminal,CO000366,Bolívar,Maria la Baja,,,,0,,
-CO001547,Terminal De La Carrera,terminal,CO000808,Norte de Santander,La Carrera,,,,0,,
+CO001546,Terminal de Maria,terminal,CO000366,Bolívar,Maria la Baja,9.9740968,-75.2940401,photon,0,,photon: street
+CO001547,Terminal De La Carrera,terminal,CO000808,Norte de Santander,La Carrera,7.6784617,-73.0506117,photon,0,,photon: street
 CO001548,Terminal de Remolino Bajo Patia,terminal,CO000361,Nariño,Remolino Bajo Patia,,,,0,,
 CO001549,Terminal De San Jacinto Del Cauca,terminal,CO000592,Bolívar,San Jacinto Del Cauca,,,,0,,
-CO001550,Terminal de San Juan,terminal,CO000318,Meta,San Juan De Arama,,,,0,,
+CO001550,Terminal de San Juan,terminal,CO000318,Meta,San Juan De Arama,3.3733208,-73.8710876,photon,0,,photon: street
 CO001551,Terminal De Campo De La Cruz,terminal,CO000319,Atlántico,Campo De La Cruz,,,,0,,
 CO001552,Terminal de Arauca,terminal,CO000261,Arauca,Arauca,7.0649938,-70.7338885,legacy,0,,
 CO001553,Pueblo Nuevo (Ara),stop,CO000261,Arauca,Arauca,,,,0,,
 CO001554,Terminal de Santa Marta,terminal,CO001208,Magdalena,Santa Marta,11.22166812,-74.1807121,legacy,0,https://terminaldesantamarta.com/,
 CO001555,Terminal De Santa Barbara,terminal,CO000357,Santander,Santa Barbara,,,,0,,
-CO001556,Oficina de Santa Marta,office,CO001208,Magdalena,Santa Marta,,,,0,,
+CO001556,Oficina de Santa Marta,office,CO001208,Magdalena,Santa Marta,11.2245210,-74.1753574,photon,0,,photon: poi
 CO001557,Terminal De La Laguna,terminal,CO001242,Santander,La Laguna,,,,0,,
 CO001558,Terminal De San Cayetano,terminal,CO000341,Norte de Santander,San Cayetano,,,,0,,
 CO001559,Terminal De San Calixto,terminal,CO000809,Norte de Santander,San Calixto,,,,0,,
@@ -1568,7 +1568,7 @@ CO001566,Terminal De Manati,terminal,CO000266,Atlántico,Manati,,,,0,,
 CO001567,Oficina Simon Bolivar,office,CO000300,Atlántico,Barranquilla,10.9450144,-74.7763193,legacy,0,,
 CO001568,Terminal De Sabanagrande,terminal,CO000283,Atlántico,Sabanagrande,,,,0,,
 CO001569,Terminal De Carpintero,terminal,CO000751,Santander,Carpintero,,,,0,,
-CO001570,Terminal de Tauramena,terminal,CO000753,Casanare,Tauramena,,,,0,,
+CO001570,Terminal de Tauramena,terminal,CO000753,Casanare,Tauramena,5.0188996,-72.7506349,photon,0,,photon: house
 CO001571,Terminal de Pasto,terminal,CO001266,Nariño,Pasto,1.1982307,-77.2693383,legacy,0,https://terminalpasto.gov.co/,
 CO001572,Terminal de Papayal,terminal,CO001269,Santander,Papayal,,,,0,,
 CO001573,Terminal de Barbosa,terminal,CO000353,Santander,Barbosa,5.9305838,-73.6192053,legacy,0,,
@@ -1578,13 +1578,13 @@ CO001576,Terminal de Gambita,terminal,CO001116,Santander,Gambita,5.94646,-73.345
 CO001577,Terminal de Galan,terminal,CO001113,Santander,Galan,,,,0,,
 CO001578,Terminal de Barranquilla,terminal,CO000300,Atlántico,Barranquilla,10.909346,-74.793773,legacy,0,https://www.ttbaq.com.co/,
 CO001579,Terminal de Sabanalarga,terminal,CO000290,Atlántico,Sabanalarga,,,,0,,
-CO001580,Terminal de Ayapel,terminal,CO000320,Córdoba,Ayapel,,,,0,,
+CO001580,Terminal de Ayapel,terminal,CO000320,Córdoba,Ayapel,8.3148153,-75.1355410,photon,0,,photon: poi
 CO001581,Terminal de Baranoa,terminal,CO000296,Atlántico,Baranoa,10.8052583,-74.9131033,osm,0,,
 CO001582,Terminal de Barrancabermeja,terminal,CO000354,Santander,Barrancabermeja,7.0609593,-73.8710468,legacy,0,,
 CO001583,Terminal de Tamalameque,terminal,CO001254,Magdalena,Tamalameque,,,,0,,
 CO001584,Terminal de Paletara,terminal,CO000759,Cauca,Paletara,,,,0,,
 CO001585,Terminal de Palmira,terminal,CO001272,Valle del Cauca,Palmira,3.5276171,-76.3044177,legacy,0,https://www.laterminal.com.co/,
-CO001586,Terminal de Malvinas,terminal,CO000287,Atlántico,Malvinas,,,,0,,
+CO001586,Terminal de Malvinas,terminal,CO000287,Atlántico,Malvinas,10.9531331,-74.8301877,photon,0,,photon: house
 CO001587,Terminal de Manizales,terminal,CO000770,Caldas,Manizales,5.0491627,-75.506198,legacy,0,https://www.terminaldemanizales.com.co/,
 CO001588,Terminal de Manzanares,terminal,CO000771,Caldas,Manzanares,5.2533458,-75.1548074,legacy,0,,
 CO001589,Terminal de Jamundi,terminal,CO001118,Valle del Cauca,Jamundi,,,,0,,
@@ -1602,7 +1602,7 @@ CO001600,Barranquilla (La 93),stop,CO000300,Atlántico,Barranquilla,10.9938599,-
 CO001601,Terminal de Patia,terminal,CO000731,Cauca,Patia,,,,0,,
 CO001602,Terminal de Sanchez,terminal,CO001282,Nariño,Sanchez,,,,0,,
 CO001603,Parque Principal de Paispamba,stop,CO000729,Cauca,Paispamba,,,,0,,
-CO001604,Santuario de la Virgen de Parraga,stop,CO000727,Cauca,Parraga,,,,0,,
+CO001604,Santuario de la Virgen de Parraga,stop,CO000727,Cauca,Parraga,2.2434717,-76.7739648,photon,0,,photon: poi
 CO001605,Oficina Varela,office,CO001257,Magdalena,Varela,,,,0,,
 CO001606,Oficina ASOTAYRONA,office,CO001273,Magdalena,Parque Tayrona,,,,0,,
 CO001607,Terminal de San Vicente,terminal,CO000338,Caquetá,San Vicente del Caguan,2.1140572,-74.7692681,legacy,0,,
@@ -1620,7 +1620,7 @@ CO001618,Terminal De Pamplonita,terminal,CO000952,Norte de Santander,Pamplonita,
 CO001619,Terminal De Ragonvalia,terminal,CO000953,Norte de Santander,Ragonvalia,,,,0,,
 CO001620,Terminal De Arboledas,terminal,CO000259,Norte de Santander,Arboledas,,,,0,,
 CO001621,Terminal De Cacota,terminal,CO000793,Norte de Santander,Cacota,,,,0,,
-CO001622,Terminal De Santa Sofia,terminal,CO000791,Caldas,Santa Sofia,,,,0,,
+CO001622,Terminal De Santa Sofia,terminal,CO000791,Caldas,Santa Sofia,4.5262881,-74.1194313,photon,0,,photon: poi
 CO001623,Terminal De Cachira,terminal,CO000797,Norte de Santander,Cachira,,,,0,,
 CO001624,Terminal De La Capilla,terminal,CO000571,Boyacá,La Capilla,,,,0,,
 CO001625,Terminal De La Fazenda,terminal,CO000322,Meta,La Fazenda,,,,0,,
@@ -1629,7 +1629,7 @@ CO001627,Terminal de San Marcos,terminal,CO001240,Sucre,San Marcos,8.65854,-75.1
 CO001628,Terminal de La Gloria,terminal,CO000652,Magdalena,La Gloria,,,,0,,
 CO001629,Terminal de Vado Real,terminal,CO001278,Santander,Vado Real,6.06903,-73.41359,legacy,0,,
 CO001630,Terminal de San Martin,terminal,CO000839,Cesar,San Martin,8.00137,-73.51249,legacy,0,,
-CO001631,Terminal de San Martin,terminal,CO001259,Meta,San Martin,,,,0,,
+CO001631,Terminal de San Martin,terminal,CO001259,Meta,San Martin,3.6999826,-73.7000044,photon,0,,photon: street
 CO001632,Terminal de San Pablo,terminal,CO000573,Bolívar,San Pablo,7.478177,-73.9220564,legacy,0,,
 CO001633,Terminal de La Lizama,terminal,CO001017,Santander,La Lizama,,,,0,,
 CO001634,Terminal de Puerto Parra,terminal,CO001239,Santander,Puerto Parra,6.6512239,-74.0556606,legacy,0,,
@@ -1652,7 +1652,7 @@ CO001650,Santa Cruz,stop,CO000694,Nariño,Santa Cruz,1.5191435,-77.2796582,osm,0
 CO001651,Santa Rosa,stop,CO001199,Nariño,Santa Rosa,,,,0,,
 CO001652,Terminal De Babegas,terminal,CO000356,Norte de Santander,Babegas,,,,0,,
 CO001653,Terminal De La Ceba,terminal,CO000832,Santander,La Ceba,,,,0,,
-CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,,,,0,,
+CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,4.6877310,-74.1082383,photon,0,,photon: poi
 CO001655,Parque principal Santa Ines,stop,CO000690,Nariño,Santa Ines,,,,0,,
 CO001656,Terminal De Santa Lucia,terminal,CO000306,Atlántico,Santa Lucia,,,,0,,
 CO001657,Terminal de El Tambo,terminal,CO000644,Nariño,El Tambo,,,,0,,
@@ -1670,7 +1670,7 @@ CO001668,Terminal de Los Patios,terminal,CO000970,Norte de Santander,Los Patios,
 CO001669,Terminal Campo Dos,terminal,CO000774,Norte de Santander,Campo Dos,,,,0,,
 CO001670,Temrinal De La Union,stop,CO000964,Norte de Santander,La Union,,,,0,,
 CO001671,Terminal La Punta,terminal,CO000965,Norte de Santander,La Punta,,,,0,,
-CO001672,Terminal Pantano de Vargas,terminal,CO000585,Boyacá,Pantano de Vargas,,,,0,,
+CO001672,Terminal Pantano de Vargas,terminal,CO000585,Boyacá,Pantano de Vargas,5.7382681,-73.0712159,photon,0,,photon: poi
 CO001673,Terminal De Vega,terminal,CO000966,Norte de Santander,La Vega,,,,0,,
 CO001674,Terminal de San Pedro,terminal,CO000812,Nariño,San Pedro de Cartago,,,,0,,
 CO001675,Terminal El Tarra,terminal,CO000639,Norte de Santander,El Tarra,,,,0,,
@@ -1694,34 +1694,34 @@ CO001692,Terminal De Transportes De Sardinata,terminal,CO000958,Norte de Santand
 CO001693,Terminal de San Gil,terminal,CO001020,Santander,San Gil,6.55446,-73.14883,legacy,0,https://terminalsangil.gov.co/,
 CO001694,Terminal De Los Santos (san),terminal,CO001201,Santander,Los Santos,6.7563111,-73.1026521,osm,0,,
 CO001695,Terminal De Puerto Santander,terminal,CO000971,Norte de Santander,Puerto Santander,8.3659507,-72.4018481,osm,0,,
-CO001696,Terminal de Cartagena,terminal,CO000337,Caquetá,Cartagena Del Chaira,1.3342970,-74.8436372,osm,0,,
+CO001696,Terminal de Cartagena,terminal,CO000518,Bolívar,Cartagena,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO001697,Terminal de Sabana de Torres,terminal,CO000987,Santander,Sabana de Torres,7.3967189,-73.4933601,legacy,0,,
 CO001698,Terminal de San Vicente,terminal,CO000631,Santander,San Vicente de Chucuri,6.8795432,-73.4098454,legacy,0,,
 CO001699,Terminal De Caparrapi,terminal,CO000719,Cundinamarca,Caparrapi,,,,0,,
 CO001700,Terminal de Sacama,terminal,CO001281,Casanare,Sacama,6.099476483549871,-72.24894806406678,legacy,0,,
 CO001701,Terminal De Taminango,terminal,CO001280,Nariño,Taminango,,,,0,,
 CO001702,Terminal De California,terminal,CO000720,Santander,California,,,,0,,
-CO001703,Parque Principal de Balboa,stop,CO000347,Cauca,Balboa,,,,0,,
+CO001703,Parque Principal de Balboa,stop,CO000347,Cauca,Balboa,2.0405796,-77.2162466,photon,0,,photon: poi
 CO001704,Terminal De Margarita,terminal,CO000478,Bolívar,Margarita,,,,0,,
 CO001705,Terminal De Maya,terminal,CO001250,Meta,Maya-,,,,0,,
 CO001706,Terminal De Gacheta,terminal,CO000861,Cundinamarca,Gacheta,,,,0,,
 CO001707,Terminal De Guadalupe,terminal,CO001046,Santander,Guadalupe,6.2468676,-73.4186491,legacy,0,,
 CO001708,Terminal De Chima,terminal,CO000600,Santander,Chima,,,,0,,
-CO001709,Terminal De Suaita,terminal,CO001223,Santander,Suaita,,,,0,,
+CO001709,Terminal De Suaita,terminal,CO001223,Santander,Suaita,6.1057787,-73.4395189,photon,0,,photon: street
 CO001710,Terminal De Pacho,terminal,CO000860,Cundinamarca,Pacho,5.1307713,-74.1570540,osm,0,,
 CO001711,Terminal De Paime,terminal,CO000867,Cundinamarca,Paime,,,,0,,
 CO001712,Terminal De Arbelaez,terminal,CO000258,Cundinamarca,Arbelaez,4.2719490,-74.4133665,osm,0,,
 CO001713,Terminal Del Cerrito,terminal,CO000817,Santander,Cerrito,6.8438288,-72.6938452,legacy,0,,
-CO001714,Terminal De Cajica,terminal,CO000733,Cundinamarca,Cajica,,,,0,,
-CO001715,Terminal Cra 6 Velez,terminal,CO001285,Santander,Velez,,,,0,,
+CO001714,Terminal De Cajica,terminal,CO000733,Cundinamarca,Cajica,4.9171929,-74.0261292,photon,0,,photon: poi
+CO001715,Terminal Cra 6 Velez,terminal,CO001285,Santander,Velez,6.0133776,-73.6717917,photon,0,,photon: house
 CO001716,Terminal De Piojo,terminal,CO000267,Atlántico,Piojo,,,,0,,
 CO001717,Terminal De Polonuevo,terminal,CO000268,Atlántico,Polonuevo,,,,0,,
 CO001718,Terminal De Gachancipa,terminal,CO000864,Cundinamarca,Gachancipa,,,,0,,
 CO001719,Terminal De Pauna,terminal,CO000409,Boyacá,Pauna,,,,0,,
 CO001720,Terminal De Paya,terminal,CO000437,Boyacá,Paya,,,,0,,
 CO001721,Terminal De Saboya,terminal,CO000442,Boyacá,Saboya,,,,0,,
-CO001722,Terminal De Sachica,terminal,CO000443,Boyacá,Sachica,,,,0,,
-CO001723,Terminal De Samaca,terminal,CO000444,Boyacá,Samaca,,,,0,,
+CO001722,Terminal De Sachica,terminal,CO000443,Boyacá,Sachica,5.5879392,-73.5323512,photon,0,,photon: street
+CO001723,Terminal De Samaca,terminal,CO000444,Boyacá,Samaca,5.4917705,-73.4853225,photon,0,,photon: poi
 CO001724,Terminal De Gachantiva,terminal,CO000455,Boyacá,Gachantiva,5.7521949,-73.5490485,legacy,0,,
 CO001725,Terminal De Gameza,terminal,CO000456,Boyacá,Gameza,,,,0,,
 CO001726,Terminal De Labranzagrande,terminal,CO000397,Boyacá,Labranzagrande,,,,0,,
@@ -1761,7 +1761,7 @@ CO001759,Terminal de Piendamo,terminal,CO000746,Cauca,Piendamo,2.6394052,-76.530
 CO001760,Terminal de Piamonte,terminal,CO000747,Cauca,Piamonte,,,,0,,
 CO001761,Terminal De Cajamarca,terminal,CO000748,Tolima,Cajamarca,4.4412605,-75.4299009,legacy,0,,
 CO001762,Terminal de Padua,terminal,CO001189,Tolima,Padua,,,,0,,
-CO001763,Terminal de Cartagenita,terminal,CO000742,Cundinamarca,Cartagenita,,,,0,,
+CO001763,Terminal de Cartagenita,terminal,CO000742,Cundinamarca,Cartagenita,4.8163547,-74.3620185,photon,0,,photon: poi
 CO001764,Terminal de Garagoa,terminal,CO000486,Boyacá,Garagoa,5.0825788,-73.3676537,legacy,0,,
 CO001765,Terminal de Monterrey,terminal,CO000750,Casanare,Monterrey,4.8840622,-72.8934286,legacy,0,,
 CO001766,Terminal de Buenaventura,terminal,CO000516,Valle del Cauca,Buenaventura,3.8897954,-77.0742223,legacy,0,,
@@ -1783,7 +1783,7 @@ CO001781,Terminal de Paratebueno,terminal,CO001262,Meta,Paratebueno,,,,0,,
 CO001782,Terminal de Cabuyaro,terminal,CO000755,Meta,Cabuyaro,4.28851,-72.79011,legacy,0,,
 CO001783,Terminal de Manta,terminal,CO000883,Cundinamarca,Manta,,,,0,,
 CO001784,Terminal de Zapatoca,terminal,CO001276,Santander,Zapatoca,6.8145157,-73.2712463,legacy,0,,
-CO001785,Terminal de Purace,terminal,CO000760,Cauca,Purace,,,,0,,
+CO001785,Terminal de Purace,terminal,CO000760,Cauca,Purace,2.3819568,-76.4550042,photon,0,,photon: house
 CO001786,Terminal de Cachipay,terminal,CO000741,Cundinamarca,Cachipay,4.7302737,-74.4363501,legacy,0,,
 CO001787,Terminal de Paipa,terminal,CO000499,Boyacá,Paipa,5.78310,-73.12003,legacy,0,,
 CO001788,Terminal de Yopal,terminal,CO000763,Casanare,Yopal,5.335791,-72.3902114,legacy,0,,
@@ -1820,7 +1820,7 @@ CO001818,Terminal de Nataga,terminal,CO001073,Huila,Nagata,,,,0,,
 CO001819,Terminal de Oiba,terminal,CO001141,Santander,Oiba,6.26511,-73.30060,legacy,0,,
 CO001820,Terminal de Paicol,terminal,CO001074,Huila,Paicol,2.449101,-75.7746388,legacy,0,,
 CO001821,Terminal de Pailitas,terminal,CO000826,Cesar,Pailitas,8.9588109,-73.6231268,legacy,0,,
-CO001822,Terminal de Palermo,terminal,CO001075,Huila,Palermo,,,,0,,
+CO001822,Terminal de Palermo,terminal,CO001075,Huila,Palermo,2.8905263,-75.4377252,photon,0,,photon: street
 CO001823,Terminal de Palomino,terminal,CO001093,La Guajira,Palomino,11.244447,-73.560853,legacy,0,,
 CO001824,Terminal de Paraguachon,terminal,CO001087,La Guajira,Paraguachon,,,,0,,
 CO001825,Terminal de Pensilvania,terminal,CO000772,Caldas,Pensilvania,5.3835035,-75.1607585,legacy,0,,
@@ -1855,18 +1855,18 @@ CO001853,Terminal de Arizona,terminal,CO000281,Huila,Arizona,,,,0,,
 CO001854,Terminal de Arjona,terminal,CO000295,Bolívar,Arjona,10.2546706,-75.3431557,legacy,0,,
 CO001855,Terminal de Armenia,terminal,CO000298,Quindío,Armenia,4.5275769,-75.6837263,legacy,0,,
 CO001856,Terminal de Astrea,terminal,CO000293,Cesar,Astrea,,,,0,,
-CO001857,Bucaramanga Centro,stop,CO000517,Santander,Bucaramanga,,,,0,,
+CO001857,Bucaramanga Centro,stop,CO000517,Santander,Bucaramanga,7.0928329,-73.1241561,photon,0,,photon: poi
 CO001858,Terminal De Sotomayor,terminal,CO001173,Nariño,Sotomayor,,,,0,,
 CO001859,Terminal De Iles,terminal,CO000933,Nariño,Iles,,,,0,,
-CO001860,Terminal De Ricaurte,terminal,CO001134,Nariño,Ricaurte,,,,0,,
-CO001861,Terminal De Gualmatan,terminal,CO001045,Nariño,Gualmatan,,,,0,,
+CO001860,Terminal De Ricaurte,terminal,CO001134,Nariño,Ricaurte,1.2105535,-77.9939984,photon,0,,photon: poi
+CO001861,Terminal De Gualmatan,terminal,CO001045,Nariño,Gualmatan,0.9173516,-77.5684733,photon,0,,photon: street
 CO001862,Puerres (parque Principal),stop,CO001217,Nariño,Puerres,0.8855995,-77.5019248,osm,0,,
-CO001863,Terminal De Charta,terminal,CO000602,Santander,Charta,,,,0,,
+CO001863,Terminal De Charta,terminal,CO000602,Santander,Charta,7.2815004,-72.9685250,photon,0,,photon: house
 CO001864,Terminal De Aposentos,terminal,CO000272,Boyacá,Aposentos,,,,0,,
 CO001865,Terminal De Carboneras,terminal,CO000426,Boyacá,Carboneras,,,,0,,
-CO001866,Terminal Sativanorte,terminal,CO000413,Boyacá,Sativanorte,,,,0,,
-CO001867,Oficina de Cartagena,office,CO000518,Bolívar,Cartagena,,,,0,,
-CO001868,Oficina de Apia,office,CO000270,Risaralda,Apia,,,,0,,
+CO001866,Terminal Sativanorte,terminal,CO000413,Boyacá,Sativanorte,6.1320107,-72.7076851,photon,0,,photon: poi
+CO001867,Oficina de Cartagena,office,CO000518,Bolívar,Cartagena,10.4004639,-75.4583308,photon,0,,photon: poi
+CO001868,Oficina de Apia,office,CO000270,Risaralda,Apia,5.1077576,-75.9453763,photon,0,,photon: street
 CO001869,Remolino,stop,CO001263,Nariño,Remolino,,,,0,,
 CO001870,Terminal Flota Cachira,terminal,CO000517,Santander,Bucaramanga,7.0885883,-73.1292197,osm,0,,
 CO001871,Terminal De Vetas,terminal,CO001284,Santander,Vetas,,,,0,,
@@ -1891,20 +1891,20 @@ CO001889,Terminal de Esmeraldas,terminal,CO000706,Nariño,Esmeraldas,,,,0,,
 CO001890,Terminal de Rosario,terminal,CO001171,Nariño,Rosario,,,,0,,
 CO001891,Terminal de Sidon,terminal,CO001130,Nariño,Sidon,,,,0,,
 CO001892,Terminal de Pizanda,terminal,CO001131,Nariño,Pizanda,,,,0,,
-CO001893,Terminal de Victoria,terminal,CO000722,Caldas,Victoria,,,,0,,
-CO001894,Terminal de Tucurinca,terminal,CO001233,Magdalena,Tucurinca,,,,0,,
+CO001893,Terminal de Victoria,terminal,CO000722,Caldas,Victoria,5.3121784,-74.9125459,photon,0,,photon: street
+CO001894,Terminal de Tucurinca,terminal,CO001233,Magdalena,Tucurinca,10.6421804,-74.1626826,photon,0,,photon: street
 CO001895,Terminal de Guamachito,terminal,CO001097,Magdalena,Guamachito,,,,0,,
 CO001896,Terminal Morelia,terminal,CO000333,Caquetá,Morelia,,,,0,,
 CO001897,Terminal Santiago,terminal,CO001234,Putumayo,Santiago,,,,0,,
 CO001898,Variante Mulatos,stop,CO001221,Antioquia,Mulatos,,,,0,,
 CO001899,Oficina Mercaderes,office,CO000734,Cauca,Mercaderes,,,,0,,
 CO001900,Parque Principal de Rosas,stop,CO000728,Cauca,Rosas,,,,0,,
-CO001901,Parque Principal de Bolívar,stop,CO000425,Cauca,Bolivar,,,,0,,
+CO001901,Parque Principal de Bolívar,stop,CO000425,Cauca,Bolivar,1.8362470,-76.9661760,photon,0,,photon: poi
 CO001902,Oficina Sevilla,office,CO002730,Magdalena,Sevilla,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO001903,Terminal de Mojarras,terminal,CO000730,Cauca,Mojarras,,,,0,,
 CO001904,Terminal De Olival,terminal,CO000990,Santander,Olival,6.15268,-73.33973,legacy,0,,
 CO001905,Terminal Mendihuaca,terminal,CO001258,Magdalena,Mendihuaca,11.2797573,-73.8717196,legacy,0,,
-CO001906,Terminal De La Gran Via,terminal,CO001000,Cundinamarca,La Gran Via,,,,0,,
+CO001906,Terminal De La Gran Via,terminal,CO001000,Cundinamarca,La Gran Via,4.6616385,-74.4233948,photon,0,,photon: street
 CO001907,Terminal De Puerto Colombia,terminal,CO000305,Atlántico,Puerto Colombia,,,,0,,
 CO001908,Terminal De La M,terminal,CO000385,Boyacá,La M,,,,0,,
 CO001909,Terminal De La Playa,terminal,CO000544,Boyacá,La Playa,,,,0,,
@@ -1932,7 +1932,7 @@ CO001930,Terminal De La Cooperativa,terminal,CO000917,Meta,La Cooperativa,,,,0,,
 CO001931,Terminal De Santa Rita,terminal,CO001127,Vichada,Santa Rita,,,,0,,
 CO001932,Terminal De Silos,terminal,CO000956,Norte de Santander,Silos,,,,0,,
 CO001933,Terminal De Teorama,terminal,CO000957,Norte de Santander,Teorama,,,,0,,
-CO001934,Terminal De La Vega,terminal,CO000911,Cundinamarca,La Vega,,,,0,,
+CO001934,Terminal De La Vega,terminal,CO000911,Cundinamarca,La Vega,4.9983251,-74.3405829,photon,0,,photon: house
 CO001935,Terminal de San Luis,terminal,CO001102,Huila,San Luis,,,,0,,
 CO001936,Terminal de san Pedro,terminal,CO001103,Huila,San Pedro,,,,0,,
 CO001937,Terminal de San Roque,terminal,CO001104,Huila,San Roque,,,,0,,
@@ -2006,7 +2006,7 @@ CO002004,Terminal de San Joaquin,terminal,CO001033,Huila,San Joaquin,,,,0,,
 CO002005,Terminal de EL Bordo,terminal,CO000579,Cauca,El Bordo,,,,0,,
 CO002006,Terminal de El Dificil,terminal,CO000672,Magdalena,El Dificil,9.8472946,-74.240816,legacy,0,,
 CO002007,Campo Dos,stop,,,,8.4907953,-72.6394797,osm,0,,
-CO002008,La Virginia Parque Principal ,stop,CO001126,Risaralda,La Virginia,,,,0,,
+CO002008,La Virginia Parque Principal ,stop,CO001126,Risaralda,La Virginia,4.9014151,-75.8841820,photon,0,,photon: poi
 CO002009,Terminal De Santa Sofia,terminal,CO000557,Boyacá,Santa Sofia,5.7137582,-73.6021125,legacy,0,,
 CO002010,Terminal De Cilos,terminal,CO000831,Norte de Santander,Cilos,,,,0,,
 CO002011,Terminal De La Virginia,terminal,CO001126,Risaralda,La Virginia,4.8934145,-75.8830128,osm,0,,
@@ -2016,12 +2016,12 @@ CO002014,Terminal Río Frío,terminal,CO000942,Magdalena,Río Frío,,,,0,,
 CO002015,Terminal San Pedro,terminal,CO001241,Putumayo,San Pedro,0.6332348,-76.5822875,legacy,0,,
 CO002016,Puente Internacional de San Miguel,stop,CO001150,Putumayo,San Miguel,,,,0,,
 CO002017,Oficina Palmeras,office,CO001008,Meta,Vda. Palmeras,,,,0,,
-CO002018,Variante San Pelayo,stop,CO000927,Córdoba,San Pelayo,,,,0,,
+CO002018,Variante San Pelayo,stop,CO000927,Córdoba,San Pelayo,8.9507363,-75.8322540,photon,0,,photon: street
 CO002019,Terminal de Piedra Sentada,terminal,CO000789,Cauca,Piedra Sentada,,,,0,,
-CO002020,Terminal El Estrecho,terminal,CO000645,Cauca,El Estrecho,,,,0,,
+CO002020,Terminal El Estrecho,terminal,CO000645,Cauca,El Estrecho,1.9620990,-77.1217474,photon,0,,photon: poi
 CO002021,Terminal San Luis (Tol),terminal,CO001207,Tolima,San Luis,,,,0,,
 CO002022,Terminal De Hatillo De Loba,terminal,CO000586,Bolívar,Hatillo De Loba,,,,0,,
-CO002023,Terminal De Barranca De Upia,terminal,CO000363,Meta,Barranca De Upia,,,,0,,
+CO002023,Terminal De Barranca De Upia,terminal,CO000363,Meta,Barranca De Upia,4.5633063,-72.9627791,photon,0,,photon: street
 CO002024,Terminal De Vigia Del Fuerte,terminal,CO000239,Antioquia,Vigia Del Fuerte,,,,0,,
 CO002025,Terminal de Juntas De Uramita,terminal,CO000246,Antioquia,Juntas De Uramita,6.92357,-76.03090,legacy,0,,
 CO002026,Terminal De Medellín Del Ariarí,terminal,CO000317,Meta,Medellin del Ariari,,,,0,,
@@ -2046,7 +2046,7 @@ CO002044,Terminal de Pelaya,terminal,CO000825,Cesar,Pelaya,8.6889571,-73.6631825
 CO002045,Terminal De Pueblo Bello,terminal,CO000377,Cesar,Pueblo Bello,,,,0,,
 CO002046,Terminal de Vista Hermosa,terminal,CO001009,Meta,Vista Hermosa,,,,0,,
 CO002047,Terminal De Leonas,terminal,CO001125,Meta,Leonas Pueblo Nuevo,,,,0,,
-CO002048,Cruce De Chiriguana,stop,CO000628,Cesar,Cruce De Chiriguana,,,,0,,
+CO002048,Cruce De Chiriguana,stop,CO000628,Cesar,Cruce De Chiriguana,9.3758539,-73.5342729,photon,0,,photon: street
 CO002049,Terminal de Villa De Leyva,terminal,CO000588,Boyacá,Villa De Leyva,5.6312013,-73.5257977,legacy,0,,
 CO002050,Oficina Cerro de Burgos,office,CO000386,Bolívar,Cerro de Burgos,,,,0,,
 CO002051,Terminal De San Miguel De Sema,terminal,CO000590,Boyacá,San Miguel De Sema,5.5186034,-73.7229042,osm,0,,
@@ -2071,7 +2071,7 @@ CO002069,Terminal De Concordia,terminal,CO000852,Meta,Concordia,,,,0,,
 CO002070,Terminal De Lérida,terminal,CO001178,Tolima,Lérida,,,,0,,
 CO002071,Terminal De Humadea,terminal,CO001049,Meta,Humadea,,,,0,,
 CO002072,Terminal De Cubarral,terminal,CO000845,Meta,Cubarral,,,,0,,
-CO002073,Terminal De Belen,terminal,CO000370,Boyacá,Belen,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO002073,Terminal De Belen,terminal,CO000370,Boyacá,Belen,5.9895237,-72.9133479,photon,0,,stad gecorrigeerd (redbus-correctie); photon: poi
 CO002074,Terminal De Morrison,terminal,CO000819,Cesar,Morrison,8.08214,-73.55308,legacy,0,,
 CO002075,Terminal De Murujui,terminal,CO001226,Meta,Murujui,,,,0,,
 CO002076,Terminal De Chorillano,terminal,CO000604,Meta,Chorillano,,,,0,,
@@ -2101,7 +2101,7 @@ CO002099,Terminal de Leticia,terminal,CO001188,Tolima,Leticia,,,,0,,
 CO002100,Terminal de Desquite,terminal,CO000932,Huila,Desquite,,,,0,,
 CO002101,Terminal de Delicias,terminal,CO000931,Huila,Delicias,,,,0,,
 CO002102,Terminal de Chiriguana,terminal,CO000615,Cesar,Chiriguana,,,,0,,
-CO002103,Terminal de Codazzi,terminal,CO000822,Cesar,Codazzi,,,,0,,
+CO002103,Terminal de Codazzi,terminal,CO000822,Cesar,Codazzi,10.0430688,-73.2293554,photon,0,,photon: street
 CO002104,Terminal de Cerete,terminal,CO000824,Córdoba,Cerete,8.8821829,-75.7903802,legacy,0,,
 CO002105,Terminal de Chimichagua,terminal,CO000612,Cesar,Chimichagua,9.2572851,-73.8169728,legacy,0,,
 CO002106,Terminal De Berbero,terminal,CO000369,Boyacá,Berbero,,,,0,,
@@ -2127,7 +2127,7 @@ CO002125,Terminal De El Dorado,terminal,CO000650,Meta,El Dorado,,,,0,,
 CO002126,Terminal De Brio Bioenergy,terminal,CO000380,Meta,Brio Bioenergy,,,,0,,
 CO002127,Terminal De Bonga Toro,terminal,CO000568,Meta,Bonga Toro,,,,0,,
 CO002128,Conex. Monteria-Medellin,stop,CO000915,Córdoba,Montería Conex. Medellin,,,,0,,
-CO002129,Terminal de Puerto Lleras,terminal,CO000936,Meta,Puerto Lleras,,,,0,,
+CO002129,Terminal de Puerto Lleras,terminal,CO000936,Meta,Puerto Lleras,3.2701913,-73.3777439,photon,0,,photon: house
 CO002130,Terminal de Puerto Lopez,terminal,CO001205,Meta,Puerto Lopez,4.0838157,-72.9648638,osm,0,,
 CO002131,Terminal de Puerto Rico,terminal,CO001151,Meta,Puerto Rico,,,,0,,
 CO002132,Terminal de Puerto Negro,terminal,CO000576,Bolívar,Puerto Negro,,,,0,,
@@ -2137,7 +2137,7 @@ CO002135,Terminal de Cuatro Vientos,terminal,CO000835,Cesar,Cuatro Vientos,9.740
 CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.6620859,legacy,0,,
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
 CO002138,Terminal Loma-Potrerillo,terminal,CO000840,Cesar,Loma-Potrerillo,,,,0,,
-CO002139,Terminal De Paz De Rio,terminal,CO000345,Boyacá,Paz De Rio,,,,0,,
+CO002139,Terminal De Paz De Rio,terminal,CO000345,Boyacá,Paz De Rio,5.9858222,-72.7474221,photon,0,,photon: street
 CO002140,Terminal de Sierra,terminal,CO000985,Huila,Sierra de Gramal,,,,0,,
 CO002141,Terminal de Puerta,terminal,CO000986,Sucre,Puerta de Hierro,9.42712,-75.24047,legacy,0,,
 CO002142,Terminal de San Juan,terminal,CO000587,Bolívar,San Juan Nepomuceno,9.9620618,-75.0804072,legacy,0,,
@@ -2178,7 +2178,7 @@ CO002176,Terminal De Firavitoba,terminal,CO000453,Boyacá,Firavitoba,,,,0,,
 CO002177,Terminal De Miraflores,terminal,CO000399,Boyacá,Miraflores,5.1982648,-73.1463889,legacy,0,,
 CO002178,Terminal De Oicata,terminal,CO000404,Boyacá,Oicata,,,,0,,
 CO002179,Terminal De Distraccion,terminal,CO000976,La Guajira,Distraccion,,,,0,,
-CO002180,Terminal de Libano,terminal,CO001013,Tolima,Libano,,,,0,,
+CO002180,Terminal de Libano,terminal,CO001013,Tolima,Libano,4.9124586,-75.0470348,photon,0,,photon: street
 CO002181,Terminal de Mingueo,terminal,CO001088,La Guajira,Mingueo,11.2152938,-73.3996962,legacy,0,,
 CO002182,Terminal de Mirador,terminal,CO001071,Huila,Mirador,,,,0,,
 CO002183,Terminal de Gigante,terminal,CO001015,Huila,Gigante,2.3880782,-75.5473433,legacy,0,,
@@ -2209,14 +2209,14 @@ CO002207,Terminal de El Bongo,terminal,CO000583,Sucre,El Bongo,,,,0,,
 CO002208,Terminal de El Espejo,terminal,CO000665,Huila,El Espejo,,,,0,,
 CO002209,Terminal de El Jordan,terminal,CO000666,Huila,El Jordan,,,,0,,
 CO002210,El Triunfo,stop,CO000647,Cundinamarca,El Triunfo,,,,0,,
-CO002211,Terminal De El Guamo,terminal,CO000564,Bolívar,El Guamo,,,,0,,
+CO002211,Terminal De El Guamo,terminal,CO000564,Bolívar,El Guamo,10.0439523,-74.9953753,photon,0,,photon: street
 CO002212,Terminal El Tigre ,terminal,CO000684,Putumayo,El Tigre,,,,0,,
 CO002213,Variante El Viso,stop,CO000581,Bolívar,El Viso,,,,0,,
 CO002214,Terminal De El Zulia,terminal,CO000685,Norte de Santander,El Zulia,,,,0,,
 CO002215,Terminal De Poso Hondo,terminal,CO000548,Boyacá,Poso Hondo,,,,0,,
 CO002216,Variante Los Córdobas,stop,CO000847,Córdoba,Los Córdobas,,,,0,,
-CO002217,Terminal De Soraca,terminal,CO000434,Boyacá,Soraca,,,,0,,
-CO002218,Terminal De Rosales,terminal,CO000430,Boyacá,Rosales,,,,0,,
+CO002217,Terminal De Soraca,terminal,CO000434,Boyacá,Soraca,5.5307468,-73.3452062,photon,0,,photon: poi
+CO002218,Terminal De Rosales,terminal,CO000430,Boyacá,Rosales,5.3252429,-73.4884821,photon,0,,photon: house
 CO002219,Terminal De Honduras,terminal,CO000424,Boyacá,Honduras,,,,0,,
 CO002220,Terminal De Rondon,terminal,CO000441,Boyacá,Rondon,,,,0,,
 CO002221,Terminal De Combita,terminal,CO000446,Boyacá,Combita,,,,0,,
@@ -2237,7 +2237,7 @@ CO002235,Terminal de Mongui,terminal,CO000482,Boyacá,Monguí,,,,0,,
 CO002236,Terminal de Monteria,terminal,CO000887,Córdoba,Monteria,8.7483364,-75.8676178,legacy,0,https://www.terminaldemonteria.com/,
 CO002237,Terminal de Sogamoso,terminal,CO000506,Boyacá,Sogamoso,5.7182479,-72.9336721,legacy,0,https://www.terminalsogamoso.com.co/,
 CO002238,Terminal de Lorica,terminal,CO000906,Córdoba,Lorica,9.2330477,-75.8144885,legacy,0,,
-CO002239,Terminal Sotaquira,terminal,CO000414,Boyacá,Sotaquira,,,,0,,
+CO002239,Terminal Sotaquira,terminal,CO000414,Boyacá,Sotaquira,5.7654872,-73.2478258,photon,0,,photon: poi
 CO002240,Terminal De Cordoba,terminal,CO000476,Bolívar,Cordoba,,,,0,,
 CO002241,Variante Moñitos,stop,CO000910,Córdoba,Moñitos,,,,0,,
 CO002242,Somondoco,stop,CO000525,Boyacá,Somondoco,4.9859635,-73.4326170,osm,0,,
@@ -2265,13 +2265,13 @@ CO002263,Terminal De Tibasosa,terminal,CO000420,Boyacá,Tibasosa,,,,0,,
 CO002264,Terminal De Tota,terminal,CO000421,Boyacá,Tota,,,,0,,
 CO002265,Terminal De Villapinzon,terminal,CO000421,Boyacá,Tota,,,,0,,
 CO002266,Terminal De Zetaquira,terminal,CO000423,Boyacá,Zetaquira,5.2845062,-73.1703798,legacy,0,,
-CO002267,Terminal De Ventaquemada,terminal,CO000418,Boyacá,Ventaquemada,,,,0,,
+CO002267,Terminal De Ventaquemada,terminal,CO000418,Boyacá,Ventaquemada,5.3664419,-73.5214029,photon,0,,photon: poi
 CO002268,Terminal De Cogua,terminal,CO000844,Cundinamarca,Cogua,,,,0,,
 CO002269,Terminal De Juracambita,terminal,CO000428,Boyacá,Juracambita,,,,0,,
 CO002270,Terminal De Jurata,terminal,CO000429,Boyacá,Jurata,,,,0,,
 CO002271,Terminal De Pisba,terminal,CO000439,Boyacá,Pisba,,,,0,,
 CO002272,Terminal De Quipama,terminal,CO000440,Boyacá,Quipama,,,,0,,
-CO002273,Terminal De Cucaita,terminal,CO000450,Boyacá,Cucaita,,,,0,,
+CO002273,Terminal De Cucaita,terminal,CO000450,Boyacá,Cucaita,5.5330399,-73.4584774,photon,0,,photon: street
 CO002274,Terminal De Cuitiva,terminal,CO000451,Boyacá,Cuitiva,,,,0,,
 CO002275,Terminal De Guacamayas,terminal,CO000457,Boyacá,Guacamayas,6.4596684,-72.5011786,legacy,0,,
 CO002276,Terminal De Iza,terminal,CO000343,Boyacá,Iza,,,,0,,
@@ -2288,12 +2288,12 @@ CO002286,Terminal De Simiti,terminal,CO000473,Bolívar,Simiti,7.9559619,-73.9471
 CO002287,Terminal De Tibana,terminal,CO000492,Boyacá,Tibana,,,,0,,
 CO002288,Terminal De Turbaco,terminal,CO000512,Bolívar,Turbaco,10.3391643,-75.4156883,osm,0,,
 CO002289,Terminal de Soto,terminal,CO001057,Huila,Soto,,,,0,,
-CO002290,Terminal De Turmeque,terminal,CO000395,Boyacá,Turmeque,,,,0,,
+CO002290,Terminal De Turmeque,terminal,CO000395,Boyacá,Turmeque,5.3252429,-73.4884821,photon,0,,photon: house
 CO002291,Terminal De Fosca,terminal,CO000875,Cundinamarca,Fosca,,,,0,,
 CO002292,Terminal De Cubara,terminal,CO000503,Boyacá,Cubara,,,,0,,
-CO002293,Terminal De Guayata,terminal,CO000488,Boyacá,Guayata,,,,0,,
+CO002293,Terminal De Guayata,terminal,CO000488,Boyacá,Guayata,4.9604562,-73.5083976,photon,0,,photon: poi
 CO002294,Terminal de Bolivia,terminal,CO000497,Huila,Bolivia,,,,0,,
-CO002295,Terminal de Mosquera,terminal,CO000894,Cundinamarca,Mosquera,,,,0,,
+CO002295,Terminal de Mosquera,terminal,CO000894,Cundinamarca,Mosquera,4.7124701,-74.2179066,photon,0,,photon: street
 CO002296,Terminal de Guateque,terminal,CO000487,Boyacá,Guateque,5.0076267,-73.4743612,legacy,0,,
 CO002297,Terminal de Tunja,terminal,CO000520,Boyacá,Tunja,5.528721,-73.3598113,legacy,0,,
 CO002298,Terminal de Horizonte,terminal,CO001023,Huila,Horizonte,,,,0,,
@@ -2314,14 +2314,14 @@ CO002312,Terminal de Honda,terminal,CO001029,Tolima,Honda,5.2136213,-74.7377979,
 CO002313,Terminal de Jordan,terminal,CO001027,Huila,Jordan,,,,0,,
 CO002314,Terminal de Coveñas,terminal,CO000905,Sucre,Coveñas,9.400635,-75.6797187,legacy,0,,
 CO002315,Terminal de Coyaima,terminal,CO000880,Tolima,Coyaima,,,,0,,
-CO002316,Terminal de Dolores,terminal,CO000978,Tolima,Dolores,,,,0,,
+CO002316,Terminal de Dolores,terminal,CO000978,Tolima,Dolores,3.5396715,-74.8980652,photon,0,,photon: poi
 CO002317,Terminal de Cocal,terminal,CO000891,Huila,Cocal,,,,0,,
 CO002318,Terminal de Colombia,terminal,CO000890,Huila,Colombia,,,,0,,
 CO002319,Terminal de Corozal,terminal,CO000904,Sucre,Corozal,9.3240446,-75.2929109,legacy,0,,
 CO002320,Terminal De Briceño,terminal,CO000382,Cundinamarca,Briceño,,,,0,,
-CO002321,Terminal Tuta,terminal,CO000410,Boyacá,Tuta,,,,0,,
-CO002322,Terminal Tutaza,terminal,CO000411,Boyacá,Tutaza,,,,0,,
-CO002323,Terminal Cuche,terminal,CO000412,Boyacá,Cuche,,,,0,,
+CO002321,Terminal Tuta,terminal,CO000410,Boyacá,Tuta,5.6901997,-73.2276907,photon,0,,photon: poi
+CO002322,Terminal Tutaza,terminal,CO000411,Boyacá,Tutaza,6.0319663,-72.8566363,photon,0,,photon: poi
+CO002323,Terminal Cuche,terminal,CO000412,Boyacá,Cuche,5.8038802,-72.9744631,photon,0,,photon: street
 CO002324,Portada,stop,CO001167,Cundinamarca,Portada,,,,0,,
 CO002325,Terminal Colón,terminal,CO000909,Putumayo,Colón,,,,0,,
 CO002326,Variante Turbaco,stop,CO000512,Bolívar,Turbaco,,,,0,,
@@ -2337,7 +2337,7 @@ CO002335,Terminal de Pueblo Nuevo,terminal,CO000926,Córdoba,Pueblo Nuevo,,,,0,,
 CO002336,Terminal de Costa Rica,terminal,CO000921,Tolima,Costa Rica,,,,0,,
 CO002337,Terminal de Oporapa,terminal,CO000997,Huila,Oporapa,,,,0,,
 CO002338,Terminal de Iquira,terminal,CO000330,Huila,Iquira,,,,0,,
-CO002339,Parador Briceño,stop,CO000382,Cundinamarca,Briceño,,,,0,,
+CO002339,Parador Briceño,stop,CO000382,Cundinamarca,Briceño,4.9491048,-73.9637489,photon,0,,photon: poi
 CO002340,Terminal de Brisas,terminal,CO000498,Tolima,Brisas,,,,0,,
 CO002341,Terminal de Fresno,terminal,CO000941,Tolima,Fresno,,,,0,,
 CO002342,Terminal de Criollos,terminal,CO000693,Huila,Criollos,,,,0,,
@@ -2360,7 +2360,7 @@ CO002358,Cruce fusagasuga,stop,CO000901,Cundinamarca,Fusagasuga,,,,0,,
 CO002359,Terminal de  Buena vista,terminal,CO000575,Huila,Buena vista,,,,0,,
 CO002360,Terminal Buesaco,terminal,CO000394,Nariño,Buesaco,,,,0,,
 CO002361,Terminal de Curillo,terminal,CO000850,Caquetá,Curillo,,,,0,,
-CO002362,Terminal De Quetame,terminal,CO000863,Cundinamarca,Quetame,,,,0,,
+CO002362,Terminal De Quetame,terminal,CO000863,Cundinamarca,Quetame,4.3306926,-73.8629454,photon,0,,photon: poi
 CO002363,Terminal De Tocancipa,terminal,CO000857,Cundinamarca,Tocancipa,,,,0,,
 CO002364,Terminal De Vergara,terminal,CO000859,Cundinamarca,Vergara,5.1188086,-74.345552,legacy,0,,
 CO002365,Terminal De Yacopi,terminal,CO000865,Cundinamarca,Yacopi,,,,0,,
@@ -2411,25 +2411,25 @@ CO002409,Terminal de Tolu,terminal,CO001163,Sucre,Tolú,9.5201209,-75.5789304,le
 CO002410,Terminal De Puli,terminal,CO001218,Cundinamarca,Puli,4.68073,-74.71366,legacy,0,,
 CO002411,Riohacha Conexión Barranquilla,stop,CO001080,La Guajira,Riohacha,,,,0,,
 CO002412,Variante Romelia,stop,CO001146,Risaralda,Pereira,,,,0,,
-CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,,,,0,,
-CO002414,Barranquilla - Simon Bolivar,stop,CO000300,Atlántico,Barranquilla,,,,0,,
+CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,10.9523717,-74.7479432,photon,0,,photon: poi
+CO002414,Barranquilla - Simon Bolivar,stop,CO000300,Atlántico,Barranquilla,10.9441793,-74.7768802,photon,0,,photon: poi
 CO002415,Terminal Terrestre,terminal,CO001147,Sucre,Sincelejo,9.2945753,-75.3838742,osm,0,,
 CO002416,Barranquilla,stop,CO000300,Atlántico,Barranquilla,10.9938599,-74.7926118,osm,0,,
 CO002417,CALI VIA POPAYAN,stop,CO000787,Valle del Cauca,Cali,,,,0,,
 CO002418,"ARMENIA, QUI",stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
 CO002419,Terminal Bogota Sur,terminal,CO000574,Cundinamarca,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002420,ARMENIA,stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
-CO002421,Term. VALLEDUPAR,stop,CO000827,Cesar,Valledupar,,,,0,,
+CO002421,Term. VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4443578,-73.2430164,photon,0,,photon: poi
 CO002422,VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4651733,-73.2529512,osm,0,,
-CO002423,Taquilla Puerto LLeras,office,CO000936,Meta,Puerto Lleras,,,,0,,
-CO002424,Taquilla de Granada,office,CO000998,Meta,Granada,,,,0,,
+CO002423,Taquilla Puerto LLeras,office,CO000936,Meta,Puerto Lleras,3.2701913,-73.3777439,photon,0,,photon: house
+CO002424,Taquilla de Granada,office,CO000998,Meta,Granada,3.5387948,-73.7073059,photon,0,,photon: poi
 CO002425,"PUERTO LOPEZ, MET",stop,CO001205,Meta,Puerto Lopez,4.0850130,-72.9584671,osm,0,,
 CO002426,Terminal de Cienega,terminal,CO000445,Boyacá,Cienaga,,,,0,,
 CO002427,SAN MIGUEL,stop,CO000996,Caldas,San Miguel,5.3553026,-75.1148260,osm,0,,
 CO002428,VILLAGARZON,stop,CO001140,Putumayo,Villagarzón,1.0306708,-76.6169100,osm,0,,
 CO002429,"CUBARRAL, MET",stop,CO000845,Meta,Cubarral,3.7943159,-73.8390382,osm,0,,
 CO002430,Agencia Acacias,office,CO000007,Meta,Acacias,,,,0,,
-CO002431,Agencia Villavicencio,office,CO001145,Meta,Villavicencio,,,,0,,
+CO002431,Agencia Villavicencio,office,CO001145,Meta,Villavicencio,4.1514131,-73.6364704,photon,0,,photon: poi
 CO002432,Agencia Granada,office,CO000998,Meta,Granada,,,,0,,
 CO002433,Agencia Fuente de Oro,office,CO001044,Meta,Fuentedeoro,,,,0,,
 CO002434,Lorica,stop,CO000906,Córdoba,Lorica,9.2394583,-75.8139786,osm,0,,
@@ -2445,7 +2445,7 @@ CO002443,EL VIAJANO - CORDOBA,stop,CO000676,Córdoba,El Viajano,,,,0,,
 CO002444,La Apartada,stop,CO000311,Córdoba,La Apartada,8.0484697,-75.3336510,osm,0,,
 CO002445,Corozal,stop,CO000904,Sucre,Corozal,9.3192389,-75.2947262,osm,0,,
 CO002446,San Marcos,stop,CO001240,Sucre,San Marcos,8.6618609,-75.1307644,osm,0,,
-CO002447,Carmen de Bolívar,stop,CO000393,Bolívar,El Carmen De Bolivar,,,,0,,
+CO002447,Carmen de Bolívar,stop,CO000393,Bolívar,El Carmen De Bolivar,9.7117746,-75.1091963,photon,0,,photon: street
 CO002448,Ciudad Bolívar,stop,CO000230,Antioquia,Ciudad Bolivar,5.8500342,-76.0208666,osm,0,,
 CO002449,Quibdo,stop,CO000618,Chocó,Quibdo,5.6912838,-76.6531337,osm,0,,
 CO002450,Istmina,stop,CO000619,Chocó,Istmina,5.1593099,-76.6855280,osm,0,,
@@ -2482,9 +2482,9 @@ CO002480,Pueblo Nuevo,stop,CO000926,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,
 CO002481,Guaduas,stop,CO000903,Cundinamarca,Guaduas,5.0674669,-74.5950774,osm,0,,
 CO002482,El Siete,stop,CO000674,Santander,El Siete,7.3281448,-73.8532175,osm,0,,
 CO002483,Sampues,stop,CO001228,Sucre,Sampues,9.1845583,-75.3802368,osm,0,,
-CO002484,LA YE-CORDOBA,stop,CO000924,Córdoba,La Ye,,,,0,,
-CO002485,San Juan de Nepomuceno,stop,CO000587,Bolívar,San Juan Nepomuceno,,,,0,,
-CO002486,Mompox,stop,CO000504,Bolívar,Mompox,,,,0,,
+CO002484,LA YE-CORDOBA,stop,CO000924,Córdoba,La Ye,8.8204107,-75.5205321,photon,0,,photon: street
+CO002485,San Juan de Nepomuceno,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,photon: house
+CO002486,Mompox,stop,CO000504,Bolívar,Mompox,9.2362535,-74.4268082,photon,0,,photon: poi
 CO002487,Puerto Caicedo,stop,CO000794,Putumayo,Puerto Caicedo,0.6841941,-76.6044095,osm,0,,
 CO002488,El Brasil,stop,CO000200,Antioquia,El Brasil,,,,0,,
 CO002489,Providencia,stop,CO000089,Antioquia,Providencia,6.5171095,-74.9047227,osm,0,,
@@ -2496,7 +2496,7 @@ CO002494,El Junco,stop,CO000193,Antioquia,El Junco,6.8069766,-75.8241194,legacy,
 CO002495,Llanadas,stop,CO000088,Antioquia,Llanadas,6.6126587,-75.7645675,osm,0,,
 CO002496,Ovejas,stop,CO000716,Sucre,Ovejas,9.5267021,-75.2293968,osm,0,,
 CO002497,San Diego,stop,CO000186,Antioquia,San Diego,,,,0,,
-CO002498,La Dorada - Putumayo,stop,CO000982,Putumayo,La Dorada,,,,0,,
+CO002498,La Dorada - Putumayo,stop,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,photon,0,,photon: poi
 CO002499,Anserma,stop,CO000025,Caldas,Anserma,5.2295674,-75.7878384,osm,0,,
 CO002500,Pereira - Animas,stop,CO002623,Chocó,Las Ánimas,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002501,EL REPOSO,stop,CO000640,Antioquia,El Reposo,7.8010677,-76.6534469,osm,0,,
@@ -2507,46 +2507,46 @@ CO002505,Concordia,stop,CO000122,Antioquia,Concordia,6.0457595,-75.9074199,osm,0
 CO002506,Terminal de Arauquita,terminal,CO000260,Arauca,Arauquita,7.0283508,-71.4235077,legacy,0,,
 CO002507,GUAMAL - MAGDALENA,stop,CO001094,Magdalena,Guamal,,,,0,,
 CO002508,OCANA,stop,CO000961,Norte de Santander,Ocaña,8.2354064,-73.3538495,osm,0,,
-CO002509,MARIQUITA - TOLIMA,stop,CO001193,Tolima,Mariquita,,,,0,,
-CO002510,EL PASO-CESAR,stop,CO000677,Cesar,El Paso,,,,0,,
+CO002509,MARIQUITA - TOLIMA,stop,CO001193,Tolima,Mariquita,5.2073995,-74.8954204,photon,0,,photon: street
+CO002510,EL PASO-CESAR,stop,CO000677,Cesar,El Paso,9.6600577,-73.7669061,photon,0,,photon: street
 CO002511,Puerto Valdivia,stop,CO000218,Antioquia,Puerto Valdivia,7.2890955,-75.3940120,osm,0,,
 CO002512,Valdivia,stop,CO000116,Antioquia,Valdivia,7.1655190,-75.4386140,osm,0,,
 CO002513,ARCABUCO,stop,CO000294,Boyacá,Arcabuco,5.7543040,-73.4364107,osm,0,,
 CO002514,CAMARONES-GUAJIRA,stop,CO000768,La Guajira,Camarones,,,,0,,
-CO002515,EL PLAYON-SANTANDER,stop,CO000671,Santander,El Playon,,,,0,,
+CO002515,EL PLAYON-SANTANDER,stop,CO000671,Santander,El Playon,7.4669181,-73.2025457,photon,0,,photon: poi
 CO002516,Santa Rosa de Osos,stop,CO000254,Antioquia,Santa Rosa De Osos,6.6453171,-75.4614576,osm,0,,
-CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,,,,0,,
-CO002518,RIONEGRO-SANTANDER,stop,CO001142,Santander,Rionegro,,,,0,,
+CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,9.3056657,-73.5138583,photon,0,,photon: street
+CO002518,RIONEGRO-SANTANDER,stop,CO001142,Santander,Rionegro,7.2480993,-73.1485181,photon,0,,photon: street
 CO002519,Oiba,stop,CO001141,Santander,Oiba,6.2641995,-73.2987804,osm,0,,
 CO002520,Terminal de La Loma,terminal,CO000836,Cesar,La Loma,9.60626,-73.61078,legacy,0,,
 CO002521,LOMA DEL BALSAMO-CESAR,stop,CO000836,Cesar,La Loma,,,,0,,
 CO002522,Terminal de Vadoreal,terminal,CO001278,Santander,Vado Real,,,,0,,
-CO002523,PIEDECUESTA-SANTANDER,stop,CO001143,Santander,Piedecuesta,,,,0,,
+CO002523,PIEDECUESTA-SANTANDER,stop,CO001143,Santander,Piedecuesta,6.9847950,-73.0433387,photon,0,,photon: street
 CO002524,La Gomez,stop,CO001034,Santander,La Gomez,7.3915726,-73.5494070,osm,0,,
 CO002525,Cuatro Vientos,stop,CO000835,Cesar,Cuatro Vientos,9.7407470,-73.7089151,osm,0,,
-CO002526,SAN JUAN DEL CESAR - GUAJIRA,stop,CO000843,La Guajira,San Juan Del Cesar,,,,0,,
-CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,,,,0,,
-CO002528,Arjona,stop,CO000295,Bolívar,Arjona,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO002526,SAN JUAN DEL CESAR - GUAJIRA,stop,CO000843,La Guajira,San Juan Del Cesar,10.7745473,-73.0002838,photon,0,,photon: street
+CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,11.2245613,-74.1642471,photon,0,,photon: street
+CO002528,Arjona,stop,CO000295,Bolívar,Arjona,10.2489051,-75.3187993,photon,0,,stad gecorrigeerd (redbus-correctie); photon: street
 CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,,,,0,,
 CO002530,CICUCO-BOLIVAR,stop,CO000475,Bolívar,Cicuco,,,,0,,
 CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,,,,0,,
 CO002532,EL VISO,stop,CO000581,Bolívar,El Viso,10.1704065,-75.2573172,osm,0,,
-CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,,,,0,,
+CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,10.3553739,-75.4392955,photon,0,,photon: poi
 CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
 CO002535,GAMBOTE,stop,CO000295,Bolívar,Arjona,10.1631065,-75.2988051,osm,0,,
 CO002536,CARRETO,stop,CO000510,Bolívar,Carreto,10.2554748,-74.5845200,osm,0,,
 CO002537,Terminal de Sabanalrga,terminal,CO000290,Atlántico,Sabanalarga,,,,0,,
 CO002538,MALAGANA,stop,CO000505,Bolívar,Mahates,10.1408931,-75.2277441,osm,0,,
-CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,stad gecorrigeerd (redbus-correctie); photon: house
 CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,,,,0,,stad gecorrigeerd (redbus-correctie)
-CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1361965,-75.2648087,photon,0,,stad gecorrigeerd (redbus-correctie); photon: street
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
 CO002543,PIEDECUESTA,stop,CO001143,Santander,Piedecuesta,6.9874808,-73.0504129,osm,0,,
 CO002544,Terminal de Ramiriqui,terminal,CO000491,Boyacá,Ramiriqui,5.4011493,-73.3347983,legacy,0,,
 CO002545,T009,stop,CO000520,Boyacá,Tunja,,,,0,,
 CO002546,Terminal de Bogota Salitre,terminal,CO000574,Cundinamarca,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002547,PAZ DE ARIPORO,stop,CO000316,Casanare,Paz De Ariporo,5.8815393,-71.8929380,osm,0,,
-CO002548,CARTAGO CENTRO,stop,CO000769,Valle del Cauca,Cartago,,,,0,,
+CO002548,CARTAGO CENTRO,stop,CO000769,Valle del Cauca,Cartago,4.7479072,-75.9095997,photon,0,,photon: poi
 CO002549,Terminal de Garzan,terminal,CO001083,Huila,Garzon,2.1956397,-75.6419752,osm,0,,
 CO002550,PACORA,stop,CO000780,Caldas,Pacora,5.5272323,-75.4594449,osm,0,,
 CO002551,FLORENCIA,stop,CO000332,Caquetá,Florencia,1.6158666,-75.6143045,osm,0,,
@@ -2556,10 +2556,10 @@ CO002554,BELALCAZAR,stop,CO000368,Cauca,Belalcazar,4.99291,-75.81248,legacy,0,,
 CO002555,El dieciocho,stop,CO000675,Santander,El Dieciocho,8.5345244,-75.8116929,osm,0,,
 CO002556,Tado,stop,CO000607,Chocó,Tado,5.2633780,-76.5621239,osm,0,,
 CO002557,BUENAVENTURA,stop,CO000516,Valle del Cauca,Buenaventura,3.8881929,-77.0738324,osm,0,,
-CO002558,Variante San Onofre,stop,CO000940,Sucre,San Onofre,,,,0,,
+CO002558,Variante San Onofre,stop,CO000940,Sucre,San Onofre,9.7396934,-75.5277744,photon,0,,photon: house
 CO002559,Caucasia,stop,CO000143,Antioquia,Caucasia,7.9877579,-75.1983745,osm,0,,
 CO002560,Coveñas conexion Medellin,stop,CO000905,Sucre,Coveñas,,,,0,,
-CO002561,Var. BUGA,stop,CO000515,Valle del Cauca,Buga,,,,0,,
+CO002561,Var. BUGA,stop,CO000515,Valle del Cauca,Buga,3.8929393,-76.3136663,photon,0,,photon: street
 CO002562,BUGA PASAJES,stop,CO000515,Valle del Cauca,Buga,,,,0,,
 CO002563,GUAMO,stop,CO001092,Tolima,Guamo,4.0303906,-74.9679007,osm,0,,
 CO002564,Terminal Capitanejo,terminal,CO000766,Santander,Capitanejo,6.5301534,-72.6973646,legacy,0,,
@@ -2568,21 +2568,21 @@ CO002566,ANAPOIMA,stop,CO000003,Cundinamarca,Anapoima,4.5493011,-74.5359119,osm,
 CO002567,Terminal Cuatrovientos,terminal,CO000835,Cesar,Cuatro Vientos,,,,0,,
 CO002568,GIGANTE,stop,CO001015,Huila,Gigante,2.3881745,-75.5468663,osm,0,,
 CO002569,Paipa,stop,CO000499,Boyacá,Paipa,5.7812701,-73.1176532,osm,0,,
-CO002570,Terminal San Jose de Isnos,terminal,CO000973,Huila,San Jose De Isnos,,,,0,,
+CO002570,Terminal San Jose de Isnos,terminal,CO000973,Huila,San Jose De Isnos,1.8745821,-76.2500351,photon,0,,photon: poi
 CO002571,LA HORMIGA,stop,CO001031,Putumayo,La Hormiga,0.4251351,-76.9037138,osm,0,,
 CO002572,PUERTO UMBRIA,stop,CO001158,Putumayo,Puerto Umbria,0.8607717,-76.5802439,osm,0,,
 CO002573,Terminal el Castillo,terminal,CO000653,Meta,El Castillo,3.5643652,-73.7951988,legacy,0,,
 CO002574,TOCAIMA,stop,CO000886,Cundinamarca,Tocaima,4.4552426,-74.6344863,osm,0,,
-CO002575,TOCAIMA VIA MESITAS,stop,CO000886,Cundinamarca,Tocaima,,,,0,,
+CO002575,TOCAIMA VIA MESITAS,stop,CO000886,Cundinamarca,Tocaima,4.4512714,-74.6510052,photon,0,,photon: street
 CO002576,Terminal Villanueva,terminal,CO000754,Casanare,Villanueva,,,,0,,
 CO002577,GUICAN,stop,CO000484,Boyacá,Guican,6.4616779,-72.4119937,osm,0,,
 CO002578,Chiscas,stop,CO000485,Boyacá,Chiscas,6.5535107,-72.5003939,osm,0,,
 CO002579,Raquira,stop,CO000328,Boyacá,Raquira,5.5380119,-73.6322224,osm,0,,
 CO002580,Terminal Curce de Chiriguana,terminal,CO000628,Cesar,Cruce De Chiriguana,9.3709116,-73.5328373,legacy,0,,
-CO002581,Rionegro - Marinilla,stop,CO000080,Antioquia,Rionegro,,,,0,,
+CO002581,Rionegro - Marinilla,stop,CO000080,Antioquia,Rionegro,6.1551527,-75.3703261,photon,0,,photon: poi
 CO002582,APULO,stop,CO000263,Cundinamarca,Apulo,4.5205450,-74.5938265,osm,0,,
 CO002583,EL PORVENIR RUBIALES,stop,CO001180,Meta,Porvenir,,,,0,,
-CO002584,RICAURTE - CUNDINAMARCA,stop,CO000868,Cundinamarca,Ricaurte,,,,0,,
+CO002584,RICAURTE - CUNDINAMARCA,stop,CO000868,Cundinamarca,Ricaurte,4.2857153,-74.7726461,photon,0,,photon: street
 CO002585,AGUA DE DIOS - CUNDINAMARCA,stop,CO000242,Cundinamarca,Agua De Dios,4.3766399,-74.6694552,legacy,0,,
 CO002586,Terminal Riosucio,terminal,CO000738,Caldas,Riosucio,5.4230954,-75.7049666,osm,0,,
 CO002587,Terminal de Soata,terminal,CO000435,Boyacá,Soata,6.33525,-72.68094,legacy,0,,
@@ -2599,18 +2599,18 @@ CO002597,GARZON,stop,CO001083,Huila,Garzon,2.1960126,-75.6274845,osm,0,,
 CO002598,SAN AGUSTIN,stop,CO000209,Huila,San Agustin,1.8820760,-76.2728979,osm,0,,
 CO002599,EL BANCO,stop,CO000360,Magdalena,El Banco,9.0049173,-73.9738472,osm,0,,
 CO002600,Villanueva,stop,CO000754,Casanare,Villanueva,4.6147866,-72.9253833,osm,0,,
-CO002601,Terminal de El Venado,terminal,CO000646,Casanare,El Venado,,,,0,,
+CO002601,Terminal de El Venado,terminal,CO000646,Casanare,El Venado,5.0029412,-72.6889559,photon,0,,photon: street
 CO002602,Cruce Cubarral,stop,CO000695,Meta,Cruce Cubarral,,,,0,,
 CO002603,Taquilla Fuentedeoro,office,CO001044,Meta,Fuentedeoro,,,,0,,
 CO002604,PASTO,stop,CO001266,Nariño,Pasto,1.2140275,-77.2785096,osm,0,,
 CO002605,Terminal la Cruz,terminal,CO000696,Nariño,La Cruz,1.6007633,-76.971599,legacy,0,,
 CO002606,BARBACOAS,stop,CO000348,Nariño,Barbacoas,1.6741037,-78.1364951,osm,0,,
-CO002607,Agencia Pasto,office,CO001266,Nariño,Pasto,,,,0,,
+CO002607,Agencia Pasto,office,CO001266,Nariño,Pasto,1.2143111,-77.2794157,photon,0,,photon: house
 CO002608,Agencia CUMBITARA,office,CO000855,Nariño,Cumbitara,,,,0,,
 CO002609,Terminal San Jose,terminal,CO001036,Antioquia,San Jose(pas),,,,0,,
 CO002610,Agencia Policarpa,office,CO001165,Nariño,Policarpa,,,,0,,
 CO002611,Agencia Remolino BP,office,CO001263,Nariño,Remolino,,,,0,,
-CO002612,Agencia Santa Rosa,office,CO001199,Nariño,Santa Rosa,,,,0,,
+CO002612,Agencia Santa Rosa,office,CO001199,Nariño,Santa Rosa,1.6128563,-77.0607087,photon,0,,photon: street
 CO002613,Agencia Rosario,office,CO001171,Nariño,Rosario,,,,0,,
 CO002614,Agencia Esmeraldas,office,CO000706,Nariño,Esmeraldas,,,,0,,
 CO002615,Agencia Pisanda,office,CO001132,Nariño,Pisanda,,,,0,,
@@ -2643,52 +2643,52 @@ CO002641,Aeropuerto Internacional José María Córdova,airport,CO000080,Antioqu
 CO002642,Santa Rosa,city,,Bolívar,Santa Rosa,7.9628301,-74.0534049,legacy,0,,alleen in oude stopdatabase
 CO002643,Animas,stop,CO000036,Chocó,Animas,,,,0,,
 CO002644,Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,,,,0,,
-CO002645,CHOCONTA-CUNDINAMARCA,stop,CO000613,Cundinamarca,Choconta,,,,0,,
+CO002645,CHOCONTA-CUNDINAMARCA,stop,CO000613,Cundinamarca,Choconta,5.1468134,-73.6899902,photon,0,,photon: street
 CO002646,Ofiricna Giron,stop,CO001016,Santander,Giron,,,,0,,
-CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,,,,0,,
-CO002648,SABANA DE TORRES,stop,CO000987,Santander,Sabana de Torres,,,,0,,
+CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,6.4839379,-74.3901332,photon,0,,photon: street
+CO002648,SABANA DE TORRES,stop,CO000987,Santander,Sabana de Torres,7.3930906,-73.4925010,photon,0,,photon: poi
 CO002649,SAN GIL,stop,CO001020,Santander,San Gil,,,,0,,
-CO002650,BUCARAMANGA COLORADOS,stop,CO000517,Santander,Bucaramanga,,,,0,,
-CO002651,Terminal Aguachica - Urbano,terminal,CO000128,Cesar,Aguachica,,,,0,,
-CO002652,SAN ALBERTO,stop,CO000225,Cesar,San Alberto,,,,0,,
-CO002653,DAGOTA,stop,CO000975,Santander,Dagota,,,,0,,
-CO002654,PLAYON,stop,CO000671,Santander,El Playon,,,,0,,
-CO002655,SAN MARTIN,stop,CO000839,Cesar,San Martin,,,,0,,
-CO002656,PUERTO PARRA,stop,CO001239,Santander,Puerto Parra,,,,0,,
+CO002650,BUCARAMANGA COLORADOS,stop,CO000517,Santander,Bucaramanga,7.1092243,-73.1145411,photon,0,,photon: poi
+CO002651,Terminal Aguachica - Urbano,terminal,CO000128,Cesar,Aguachica,8.3060026,-73.6219451,photon,0,,photon: poi
+CO002652,SAN ALBERTO,stop,CO000225,Cesar,San Alberto,7.7770509,-73.3983458,photon,0,,photon: street
+CO002653,DAGOTA,stop,CO000975,Santander,Dagota,7.1290960,-73.5692649,photon,0,,photon: street
+CO002654,PLAYON,stop,CO000671,Santander,El Playon,7.4669181,-73.2025457,photon,0,,photon: poi
+CO002655,SAN MARTIN,stop,CO000839,Cesar,San Martin,8.0004602,-73.5200994,photon,0,,photon: street
+CO002656,PUERTO PARRA,stop,CO001239,Santander,Puerto Parra,6.6502537,-74.0543045,photon,0,,photon: house
 CO002657,GAMARRA,stop,CO000820,Cesar,Gamarra,,,,0,,
 CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,,,,0,,
-CO002659,LA PALESTINA,stop,CO000762,Caldas,Palestina,,,,0,,
+CO002659,LA PALESTINA,stop,CO000762,Caldas,Palestina,5.0291429,-75.6186185,photon,0,,photon: street
 CO002660,MORRISON,stop,CO000819,Cesar,Morrison,,,,0,,
-CO002661,LA MATA,stop,CO000834,Cesar,La Mata,,,,0,,
+CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,photon: street
 CO002662,LA REFORMA,stop,CO001010,Huila,La Reforma,,,,0,,
 CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,,,,0,,
-CO002664,GAMBITA,stop,CO001116,Santander,Gambita,,,,0,,
-CO002665,EL ESPINO,stop,CO000570,Boyacá,El Espino,,,,0,,
-CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,,,,0,,
-CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,,,,0,,
+CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,,photon: street
+CO002665,EL ESPINO,stop,CO000570,Boyacá,El Espino,6.4827024,-72.4965630,photon,0,,photon: street
+CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,0,,photon: house
+CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
 CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,,,,0,,
 CO002669,ESTACION LAGUNA,stop,CO001242,Santander,La Laguna,,,,0,,
 CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,
-CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,,,,0,,
-CO002672,Chipata.,stop,CO000599,Santander,Chipata,,,,0,,
+CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,5.2986204,-75.0345624,photon,0,,photon: street
+CO002672,Chipata.,stop,CO000599,Santander,Chipata,6.0626181,-73.6374574,photon,0,,photon: poi
 CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,,,,0,,
 CO002675,GUARANDA - SUCRE,stop,CO001040,Sucre,Guaranda,,,,0,,
-CO002676,IBAGUE,stop,CO000514,Tolima,Ibague,,,,0,,
-CO002677,Los Almendros,stop,CO000769,Valle del Cauca,Cartago,,,,0,,
-CO002678,LA UNION,stop,CO001160,Nariño,La Union,,,,0,,
-CO002679,Terminal de San Juan del Cesar,terminal,CO000833,Cesar,San Juan,,,,0,,
-CO002680,FRESNO-TOLIMA,stop,CO000941,Tolima,Fresno,,,,0,,
+CO002676,IBAGUE,stop,CO000514,Tolima,Ibague,4.4227454,-75.2329196,photon,0,,photon: street
+CO002677,Los Almendros,stop,CO000769,Valle del Cauca,Cartago,4.7610328,-75.9006921,photon,0,,photon: poi
+CO002678,LA UNION,stop,CO001160,Nariño,La Union,1.5997906,-77.1320802,photon,0,,photon: house
+CO002679,Terminal de San Juan del Cesar,terminal,CO000833,Cesar,San Juan,10.7736911,-73.0019975,photon,0,,photon: poi
+CO002680,FRESNO-TOLIMA,stop,CO000941,Tolima,Fresno,5.1561366,-75.0341613,photon,0,,photon: street
 CO002681,CISNEROS-ANTIOQUIA,stop,CO000120,Antioquia,Cisneros,,,,0,,
-CO002682,BERLIN-SANTANDER,stop,CO000376,Santander,Berlin,,,,0,,
-CO002683,AGUSTIN CODAZZI,stop,CO000822,Cesar,Codazzi,,,,0,,
-CO002684,Terminal Hatonuevo,terminal,CO001110,La Guajira,Hato Nuevo,,,,0,,
-CO002685,LA DONJUANA-NORTE DE SANTANDER,stop,CO000983,Santander,La Donjuana,,,,0,,
-CO002686,LURUACO-ATLANTICO,stop,CO000288,Atlántico,Luruaco,,,,0,,
+CO002682,BERLIN-SANTANDER,stop,CO000376,Santander,Berlin,7.1823702,-72.8956400,photon,0,,photon: street
+CO002683,AGUSTIN CODAZZI,stop,CO000822,Cesar,Codazzi,10.0346557,-73.2284515,photon,0,,photon: poi
+CO002684,Terminal Hatonuevo,terminal,CO001110,La Guajira,Hato Nuevo,11.0647936,-72.7658322,photon,0,,photon: poi
+CO002685,LA DONJUANA-NORTE DE SANTANDER,stop,CO000983,Santander,La Donjuana,7.6923995,-72.6069847,photon,0,,photon: street
+CO002686,LURUACO-ATLANTICO,stop,CO000288,Atlántico,Luruaco,10.6103822,-75.1437232,photon,0,,photon: house
 CO002687,LA ESPERANZA-SANTANDER,stop,CO000714,Santander,La Esperanza,,,,0,,
-CO002688,ARJONA-BOLIVAR,stop,CO000295,Bolívar,Arjona,,,,0,,
+CO002688,ARJONA-BOLIVAR,stop,CO000295,Bolívar,Arjona,10.2489051,-75.3187993,photon,0,,photon: street
 CO002689,AGUAS CLARAS-NORTE DE SANTANDE,stop,CO000244,Norte de Santander,Aguas Claras,,,,0,,
-CO002690,VARIANTE VILLANUEVA-GUAJIRA,stop,CO001089,La Guajira,Villanueva,,,,0,,
+CO002690,VARIANTE VILLANUEVA-GUAJIRA,stop,CO001089,La Guajira,Villanueva,10.6020214,-72.9911446,photon,0,,photon: street
 CO002691,URUMITA-CESAR,stop,CO000818,Cesar,Urumita,,,,0,,
 CO002692,DON MATIAS-ANTIOQUIA,stop,CO000215,Antioquia,Don Matias,,,,0,,
 CO002693,Facatativa,stop,CO000325,Cundinamarca,Facatativa,,,,0,,
@@ -2712,17 +2712,17 @@ CO002710,Terminal Ica,terminal,,,,,,,0,,
 CO002711,NASCA,stop,,,,,,,0,,
 CO002712,Terminal Chalhuanca,terminal,,,,,,,0,,
 CO002713,CARTAGO ALMENDROS,stop,CO000769,Valle del Cauca,Cartago,,,,0,,
-CO002714,Parque Antonio Narino,stop,CO001266,Nariño,Pasto,,,,0,,
-CO002715,CURUMANI,stop,CO000821,Cesar,Curumani,,,,0,,
-CO002716,Soacha,stop,CO000900,Cundinamarca,Soacha,,,,0,,
-CO002717,Marinilla,stop,CO000111,Antioquia,Marinilla,,,,0,,
-CO002718,ZAPATOCA,stop,CO001276,Santander,Zapatoca,,,,0,,
+CO002714,Parque Antonio Narino,stop,CO001266,Nariño,Pasto,1.2145972,-77.2782834,photon,0,,photon: poi
+CO002715,CURUMANI,stop,CO000821,Cesar,Curumani,9.1949456,-73.5676079,photon,0,,photon: street
+CO002716,Soacha,stop,CO000900,Cundinamarca,Soacha,4.5790381,-74.2161722,photon,0,,photon: house
+CO002717,Marinilla,stop,CO000111,Antioquia,Marinilla,6.1718558,-75.3363021,photon,0,,photon: poi
+CO002718,ZAPATOCA,stop,CO001276,Santander,Zapatoca,6.8255691,-73.2683035,photon,0,,photon: street
 CO002719,CHIQUINQUIRA,stop,CO000502,Boyacá,Chiquinquira,,,,0,,
-CO002720,SAN PABLO,stop,CO000573,Bolívar,San Pablo,,,,0,,
-CO002721,Caqueza.,stop,CO000329,Cundinamarca,Caqueza,,,,0,,
-CO002722,BELEN,stop,CO000245,Antioquia,Belen De Bajira,,,,0,,
+CO002720,SAN PABLO,stop,CO000573,Bolívar,San Pablo,7.4916156,-73.9378331,photon,0,,photon: street
+CO002721,Caqueza.,stop,CO000329,Cundinamarca,Caqueza,4.4221379,-73.9470204,photon,0,,photon: street
+CO002722,BELEN,stop,CO000245,Antioquia,Belen De Bajira,7.3707153,-76.7069007,photon,0,,photon: street
 CO002723,Av. Bolognesi,stop,,,,,,,0,,
-CO002724,Terminal La Union - Pasto,terminal,CO001160,Nariño,La Union,,,,0,,
+CO002724,Terminal La Union - Pasto,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,photon,0,,photon: poi
 CO002725,SAMANIEGO,stop,CO001264,Nariño,Samaniego,,,,0,,
 CO002726,Parque Principal,stop,CO000775,Antioquia,Carlosama,,,,0,,
 CO002727,FONTIBON,stop,CO001022,Cundinamarca,Fontibon,,,,0,,

@@ -19,3 +19,4 @@ redbus_stop_id,redbus_name,redbus_city,city,department,status,note
 316607,El Paso,El Paso (Ces),,Antioquia,review,"Rápido Ochoa; buren in Antioquia (65/65) - El Paso in Antioquia?"
 365918,RIONEGRO,Rionegro (Ant),,Santander,review,"Sotramagdalena; buren in Santander (28/28) - Rionegro (Santander)?"
 198024,"Terminal de Primavera, Primavera (Ant)",Primavera (Ant),,Huila,review,"Coomotor; buren in Huila (10/10)"
+202860,"Terminal de Cartagena, Cartagena Del Chaira (Caq)",Cartagena Del Chaira (Caq),Cartagena,Bolívar,apply,"Rápido El Carmen/Brasilia vanuit Cartagena (Bolívar); GraphHopper-validatie: 4 van 5 legs onmogelijk snel"

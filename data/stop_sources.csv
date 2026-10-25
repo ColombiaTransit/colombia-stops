@@ -501,7 +501,6 @@ osm,node/3931812358,Liborina,CO002490,fuzzy,,2026-10-23,2026-10-23
 osm,node/3958812204,San Carlos,CO000173,fuzzy,,2026-10-23,2026-10-23
 osm,node/4073537150,Yacopí,CO000865,fuzzy,,2026-10-23,2026-10-23
 osm,node/4083719789,Sociedad de Transportadores de La Virginia S.A.,CO002011,fuzzy,,2026-10-23,2026-10-23
-osm,node/4119357209,estación de autobus,CO001696,fuzzy,,2026-10-23,2026-10-23
 osm,node/414505957,Turmequé,CO000395,fuzzy,,2026-10-23,2026-10-23
 osm,node/4166766304,la Granja,CO002288,fuzzy,,2026-10-23,2026-10-23
 osm,node/4185468738,Coopetransa,CO001483,fuzzy,,2026-10-23,2026-10-23
@@ -2590,7 +2589,7 @@ redbus,202854,Calamar,CO000749,new,,2026-10-23,2026-10-23
 redbus,202855,Terminal de Calamar,CO001772,new,,2026-10-23,2026-10-23
 redbus,202856,Terminal de Calamar,CO001773,new,,2026-10-23,2026-10-23
 redbus,202858,Cartagena Del Chaira,CO000337,new,,2026-10-23,2026-10-23
-redbus,202860,Terminal de Cartagena,CO001696,new,,2026-10-23,2026-10-23
+redbus,202860,Terminal de Cartagena,CO001696,manual,,2026-10-23,2026-10-23
 redbus,202861,Cruce De Chiriguana,CO000628,new,,2026-10-23,2026-10-23
 redbus,202862,Cruce De Chiriguana,CO002048,new,,2026-10-23,2026-10-23
 redbus,202863,Cruce Loma,CO000697,new,,2026-10-23,2026-10-23
