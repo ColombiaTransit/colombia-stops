@@ -2011,7 +2011,7 @@ CO002010,Terminal De Cilos,terminal,CO000831,Norte de Santander,Cilos,,,,0,,
 CO002011,Terminal De La Virginia,terminal,CO001126,Risaralda,La Virginia,4.8934145,-75.8830128,osm,0,,
 CO002012,El Ejido Parque principal,stop,CO000632,Nariño,El Ejido,,,,0,,
 CO002013,Terminal de Puerto Remolino,terminal,CO001232,Nariño,Puerto Remolino,,,,0,,
-CO002014,Terminal Río Frío,terminal,CO000942,Magdalena,Río Frío,10.9056820,-74.1717890,redbus,0,,
+CO002014,Terminal Río Frío,terminal,CO000942,Magdalena,Río Frío,10.9057319,-74.1737043,manual,1,,handmatig gecontroleerd
 CO002015,Terminal San Pedro,terminal,CO001241,Putumayo,San Pedro,0.6332348,-76.5822875,legacy,0,,
 CO002016,Puente Internacional de San Miguel,stop,CO001150,Putumayo,San Miguel,,,,0,,
 CO002017,Oficina Palmeras,office,CO001008,Meta,Vda. Palmeras,,,,0,,
