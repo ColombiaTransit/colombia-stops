@@ -1372,7 +1372,7 @@ CO001372,Terminal de Palmitas,terminal,CO000092,Antioquia,Palmitas,,,,0,,
 CO001373,Terminal de Caucheras,terminal,CO000095,Antioquia,Caucheras,,,,0,,
 CO001374,Terminal de Alpujarra,terminal,CO000096,Tolima,Alpujarra,3.3909291,-74.9349939,photon,0,,photon: poi
 CO001375,Terminal De Porce,terminal,CO000097,Antioquia,Porce,,,,0,,
-CO001376,Terminal de Ameses,terminal,CO000098,Tolima,Ameses,,,,0,,
+CO001376,Terminal de Ameses,terminal,CO000098,Tolima,Ameses,3.4917782,-74.8733446,manual,1,,"handmatig gecontroleerd (Ameses, Tolima; Neiva 235 min past)"
 CO001377,Terminal de Rubicon,terminal,CO000099,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
 CO001378,Terminal De Almeida,terminal,CO000100,Boyacá,Almeida,,,,0,,
 CO001379,Terminal de Alban,terminal,CO000101,Cundinamarca,Alban,4.8816704,-74.4399181,legacy,0,,
