@@ -2256,7 +2256,7 @@ CO002255,Terminal Solita,terminal,CO001168,Caquetá,Solita,,,,0,,
 CO002256,Terminal Mondomo,terminal,CO001169,Cauca,Mondomo,,,,0,,
 CO002257,Cravo Norte,stop,CO000692,Arauca,Cravo Norte,6.2991553,-70.2064600,osm,0,,
 CO002258,Terminal De Fomeque,terminal,CO000862,Cundinamarca,Fomeque,4.4864886,-73.8937187,osm,0,,
-CO002259,Terminal De Sisga,terminal,CO000431,Boyacá,Sisga,,,,0,,
+CO002259,Terminal De Sisga,terminal,CO000431,Boyacá,Sisga,5.0890232,-73.7246498,manual,1,,handmatig gecontroleerd (kruising bij embalse del Sisga)
 CO002260,Terminal De Siza,terminal,CO000432,Boyacá,Siza,,,,0,,
 CO002261,Terminal De Sopo,terminal,CO000856,Cundinamarca,Sopo,,,,0,,
 CO002262,Terminal De Sutarriba,terminal,CO000419,Boyacá,Sutarriba,,,,0,,
