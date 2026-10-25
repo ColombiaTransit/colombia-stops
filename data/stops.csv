@@ -2104,7 +2104,7 @@ CO002103,Terminal de Codazzi,terminal,CO000822,Cesar,Codazzi,10.0430688,-73.2293
 CO002104,Terminal de Cerete,terminal,CO000824,Córdoba,Cerete,8.8821829,-75.7903802,legacy,0,,
 CO002105,Terminal de Chimichagua,terminal,CO000612,Cesar,Chimichagua,9.2572851,-73.8169728,legacy,0,,
 CO002106,Terminal De Berbero,terminal,CO000369,Boyacá,Berbero,,,,0,,
-CO002107,Terminal Belencito,terminal,CO000367,Boyacá,Belencito,,,,0,,
+CO002107,Terminal Belencito,terminal,CO000367,Boyacá,Belencito,5.7725143,-72.8949940,manual,1,,"handmatig gecontroleerd (Cootrachica-bus op Street View, Belencito/Acerías Paz del Río)"
 CO002108,Oficina de Pereira,office,CO001146,Risaralda,Pereira,,,,0,,
 CO002109,Terminal De Cerritos,terminal,CO000816,Risaralda,Cerritos,,,,0,,
 CO002110,Cerritos (Parque principal),stop,CO000816,Risaralda,Cerritos,,,,0,,
