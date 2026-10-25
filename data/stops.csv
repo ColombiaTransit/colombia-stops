@@ -2015,7 +2015,7 @@ CO002015,Terminal San Pedro,terminal,CO001241,Putumayo,San Pedro,0.6332348,-76.5
 CO002016,Puente Internacional de San Miguel,stop,CO001150,Putumayo,San Miguel,,,,0,,
 CO002017,Oficina Palmeras,office,CO001008,Meta,Vda. Palmeras,,,,0,,
 CO002018,Variante San Pelayo,stop,CO000927,Córdoba,San Pelayo,8.9507363,-75.8322540,photon,0,,photon: street
-CO002019,Terminal de Piedra Sentada,terminal,CO000789,Cauca,Piedra Sentada,,,,0,,
+CO002019,Terminal de Piedra Sentada,terminal,CO000789,Cauca,Piedra Sentada,2.1707243,-76.8978588,manual,1,,"handmatig gecontroleerd (Piedra Sentada, 0,3 km van redbus-coördinaat)"
 CO002020,Terminal El Estrecho,terminal,CO000645,Cauca,El Estrecho,1.9620990,-77.1217474,photon,0,,photon: poi
 CO002021,Terminal San Luis (Tol),terminal,CO001207,Tolima,San Luis,,,,0,,
 CO002022,Terminal De Hatillo De Loba,terminal,CO000586,Bolívar,Hatillo De Loba,,,,0,,
