@@ -1899,7 +1899,7 @@ CO001898,Variante Mulatos,stop,CO001221,Antioquia,Mulatos,,,,0,,
 CO001899,Oficina Mercaderes,office,CO000734,Cauca,Mercaderes,,,,0,,
 CO001900,Parque Principal de Rosas,stop,CO000728,Cauca,Rosas,,,,0,,
 CO001901,Parque Principal de Bolívar,stop,CO000425,Cauca,Bolivar,1.8362470,-76.9661760,photon,0,,photon: poi
-CO001902,Oficina Sevilla,office,CO002730,Magdalena,Sevilla,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO001902,Oficina Sevilla,office,CO002730,Magdalena,Sevilla,10.7646339,-74.1365476,manual,1,,"stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (letters 'Yo amo Sevilla', Calle 5, Zona Bananera)"
 CO001903,Terminal de Mojarras,terminal,CO000730,Cauca,Mojarras,,,,0,,
 CO001904,Terminal De Olival,terminal,CO000990,Santander,Olival,6.15268,-73.33973,legacy,0,,
 CO001905,Terminal Mendihuaca,terminal,CO001258,Magdalena,Mendihuaca,11.2797573,-73.8717196,legacy,0,,
