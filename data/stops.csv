@@ -1537,7 +1537,7 @@ CO001535,Agencia parque principal La Cruz,office,CO000696,Nariño,La Cruz,,,,0,,
 CO001536,Termina de Puerto Araujo,stop,CO000309,Santander,Puerto Araujo,6.5211915,-74.1012129,legacy,0,,
 CO001537,Terminal de La Argentina,terminal,CO000308,Huila,La Argenina,,,,0,,
 CO001538,Terminal De La Paila,terminal,CO001244,Valle del Cauca,La Paila,,,,0,,
-CO001539,Terminal San Pablo,terminal,CO001267,Nariño,San Pablo,1.6667952,-77.0121719,photon,0,,photon: street
+CO001539,Terminal San Pablo,terminal,CO000573,Bolívar,San Pablo,,,,0,,photon: street; stad gecorrigeerd (redbus-correctie)
 CO001540,Terminal Calima Darién,terminal,CO000807,Valle del Cauca,Calima Darién,,,,0,,
 CO001541,Terminal De Armenia,terminal,CO000304,Antioquia,Armenia Mantequilla,,,,0,,
 CO001542,Terminal De San Jose,terminal,CO000257,Antioquia,San Jose De La Montaña,,,,0,,
@@ -2670,7 +2670,7 @@ CO002669,ESTACION LAGUNA,stop,CO001242,Santander,La Laguna,,,,0,,
 CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,
 CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,5.2986204,-75.0345624,photon,0,,photon: street
 CO002672,Chipata.,stop,CO000599,Santander,Chipata,6.0626181,-73.6374574,photon,0,,photon: poi
-CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,,,,0,,stad gecorrigeerd (redbus-correctie)
+CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,7.7276090,-73.9513130,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (restaurant Las Ahuyamas langs de weg Simití - San Pablo)
 CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,,,,0,,
 CO002675,GUARANDA - SUCRE,stop,CO001040,Sucre,Guaranda,,,,0,,
 CO002676,IBAGUE,stop,CO000514,Tolima,Ibague,4.4227454,-75.2329196,photon,0,,photon: street

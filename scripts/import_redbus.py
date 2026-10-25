@@ -193,8 +193,8 @@ def apply_corrections(stops, sources, by_id, mapping, rows, new_id, stats) -> No
     """Opstappunten die redbus onder een stad met het verkeerde departement hangt
     (data/redbus_stop_corrections.csv, status 'apply') onder de juiste plaats zetten.
     De redbus-stad zelf blijft staan (die bestaat vaak echt, bv. Bolívar in Cauca).
-    OSM-coördinaten die bij de verkeerde plaats horen worden gewist; de volgende
-    OSM-run zoekt ze opnieuw."""
+    Automatisch gevonden coördinaten (OSM, Photon, redbus) die bij de verkeerde plaats horen
+    worden gewist; handmatige en legacy-coördinaten blijven staan."""
     path = os.path.join(DATA, "redbus_stop_corrections.csv")
     if not os.path.exists(path):
         return
@@ -222,7 +222,7 @@ def apply_corrections(stops, sources, by_id, mapping, rows, new_id, stats) -> No
         st["notes"] = (st["notes"] + "; " if st["notes"] else "") + "stad gecorrigeerd (redbus-correctie)"
         if m["method"] != "manual":
             m["method"] = "manual"
-        if st["coord_source"] == "osm" and (not target["lat"] or distance_km(
+        if st["coord_source"] in ("osm", "photon", "redbus") and (not target["lat"] or distance_km(
                 st["lat"], st["lon"], target["lat"], target["lon"]) > 30):
             st["lat"] = st["lon"] = st["coord_source"] = ""
             drop_osm.add(st["stop_id"])
