@@ -1659,7 +1659,7 @@ CO001657,Terminal de El Tambo,terminal,CO000644,Nariño,El Tambo,,,,0,,
 CO001658,Terminal de El Palmar,terminal,CO000641,Nariño,El Palmar,,,,0,,
 CO001659,La Paz,stop,CO000344,Cesar,La Paz,10.3866045,-73.1710014,osm,0,,
 CO001660,Terminal de Cerro Azul,terminal,CO000321,Magdalena,Cerro Azul,10.6118850,-74.1476600,redbus,0,,
-CO001661,Terminal de Santa Rosalía,terminal,CO001206,Magdalena,Santa Rosalía,10.8333730,-74.1217820,redbus,0,,
+CO001661,Terminal de Santa Rosalía,terminal,CO001206,Magdalena,Santa Rosalía,10.8334354,-74.1218135,manual,1,,handmatig gecontroleerd
 CO001662,Oficina Pamplona,office,CO000962,Norte de Santander,Pamplona,,,,0,,
 CO001663,San Joaquin (san),stop,CO000811,Cauca,Santander de Quilichao,2.3966682,-76.7489288,osm,0,,
 CO001664,Terminal De Villa Caro,terminal,CO000810,Norte de Santander,Villa Caro,,,,0,,
