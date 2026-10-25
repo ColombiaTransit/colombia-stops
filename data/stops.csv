@@ -2106,7 +2106,7 @@ CO002106,Terminal De Berbero,terminal,CO000369,Boyacá,Berbero,,,,0,,
 CO002107,Terminal Belencito,terminal,CO000367,Boyacá,Belencito,5.7725143,-72.8949940,manual,1,,"handmatig gecontroleerd (Cootrachica-bus op Street View, Belencito/Acerías Paz del Río)"
 CO002108,Oficina de Pereira,office,CO001146,Risaralda,Pereira,,,,0,,
 CO002109,Terminal De Cerritos,terminal,CO000816,Risaralda,Cerritos,,,,0,,
-CO002110,Cerritos (Parque principal),stop,CO000816,Risaralda,Cerritos,,,,0,,
+CO002110,Cerritos (Parque principal),stop,CO000816,Risaralda,Cerritos,4.8027920,-75.8425229,manual,1,,handmatig gecontroleerd (Parque principal Cerritos)
 CO002111,Terminal de Nemocón,terminal,CO000908,Cundinamarca,Nemocón,5.0760141,-73.8732283,osm,0,,
 CO002112,Oficina Dinamarca,office,CO000977,Meta,Dinamarca,,,,0,,
 CO002113,Terminal De El Peñon,terminal,CO000565,Bolívar,El Peñon,,,,0,,
