@@ -242,7 +242,7 @@ CO000240,Juan De Acosta,city,,Atlántico,Juan De Acosta,10.8291974,-75.0347039,o
 CO000241,Armenia (ant),city,,Antioquia,Armenia (ant),,,,0,,
 CO000242,Agua De Dios,city,,Cundinamarca,Agua De Dios,4.3766399,-74.6694552,legacy,0,,
 CO000243,Altos Del Rosario,city,,Bolívar,Altos Del Rosario,8.7920971,-74.1639876,osm,0,,
-CO000244,Aguas Claras,city,,Norte de Santander,Aguas Claras,8.3361595,-72.7560757,osm,0,,
+CO000244,Aguas Claras,city,,Norte de Santander,Aguas Claras,8.3361595,-72.7560757,osm,0,,"NAKIJKEN: OSM-coördinaat bij Cúcuta, mogelijk Aguas Claras bij Ocaña bedoeld"
 CO000245,Belen De Bajira,city,,Antioquia,Belen De Bajira,7.37203,-76.71394,legacy,0,,
 CO000246,Juntas De Uramita,city,,Antioquia,Juntas De Uramita,6.92357,-76.03090,legacy,0,,
 CO000247,Alto San Pedro,city,,Huila,Alto San Pedro,,,,0,,
@@ -2527,7 +2527,7 @@ CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,11.2245613,-74.16
 CO002528,Arjona,stop,CO000295,Bolívar,Arjona,10.2489051,-75.3187993,photon,0,,stad gecorrigeerd (redbus-correctie); photon: street
 CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,,,,0,,
 CO002530,CICUCO-BOLIVAR,stop,CO000475,Bolívar,Cicuco,,,,0,,
-CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,1,,handmatig gecontroleerd (cruce La Loma)
+CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,0,,"NAKIJKEN: coördinaat cruce La Loma onzeker; tijden van/naar El Burro, Aguas Claras en Planeta Rica onmogelijk; handmatig gecontroleerd (cruce La Loma)"
 CO002532,EL VISO,stop,CO000581,Bolívar,El Viso,10.1704065,-75.2573172,osm,0,,
 CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,10.3553739,-75.4392955,photon,0,,photon: poi
 CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
@@ -2685,7 +2685,7 @@ CO002685,LA DONJUANA-NORTE DE SANTANDER,stop,CO000983,Santander,La Donjuana,7.69
 CO002686,LURUACO-ATLANTICO,stop,CO000288,Atlántico,Luruaco,10.6103822,-75.1437232,photon,0,,photon: house
 CO002687,LA ESPERANZA-SANTANDER,stop,CO000714,Santander,La Esperanza,,,,0,,
 CO002688,ARJONA-BOLIVAR,stop,CO000295,Bolívar,Arjona,10.2489051,-75.3187993,photon,0,,photon: street
-CO002689,AGUAS CLARAS-NORTE DE SANTANDE,stop,CO000244,Norte de Santander,Aguas Claras,,,,0,,
+CO002689,AGUAS CLARAS-NORTE DE SANTANDE,stop,CO000244,Norte de Santander,Aguas Claras,,,,0,,NAKIJKEN: geen coördinaat; route via La Loma wijst op Aguas Claras bij Ocaña
 CO002690,VARIANTE VILLANUEVA-GUAJIRA,stop,CO001089,La Guajira,Villanueva,10.6020214,-72.9911446,photon,0,,photon: street
 CO002691,URUMITA-CESAR,stop,CO000818,Cesar,Urumita,,,,0,,
 CO002692,DON MATIAS-ANTIOQUIA,stop,CO000215,Antioquia,Don Matias,,,,0,,
