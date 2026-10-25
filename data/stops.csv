@@ -1260,7 +1260,7 @@ CO001258,Mendihuaca,city,,Magdalena,Mendihuaca,11.2797573,-73.8717196,legacy,0,,
 CO001259,San Martin,city,,Meta,San Martin,3.6943897,-73.6952914,osm,0,,
 CO001260,Mesetas,city,,Meta,Mesetas,3.3818076,-74.0458711,legacy,0,,
 CO001261,Pachaquiaro,city,,Meta,Pachaquiaro,4.0563240,-73.1731829,osm,0,,
-CO001262,Paratebueno,city,,Meta,Paratebueno,3.6882764,-73.1781956,osm,0,,
+CO001262,Paratebueno,city,,Meta,Paratebueno,4.3763334,-73.2156332,manual,0,,stadscoördinaat = stop langs de weg (OSM-plaats lag 77 km verkeerd)
 CO001263,Remolino,city,,Nariño,Remolino,,,,0,,
 CO001264,Samaniego,city,,Nariño,Samaniego,1.3389525,-77.5933795,osm,0,,
 CO001265,Sandona,city,,Nariño,Sandona,1.2863843,-77.4710722,osm,0,,
@@ -1778,7 +1778,7 @@ CO001777,Terminal de Saldaña,terminal,CO001186,Tolima,Saldaña,3.9299783,-75.01
 CO001778,Terminal de Salero,terminal,CO001055,Huila,Salero,,,,0,,
 CO001779,Terminal de Cauchos,terminal,CO000756,Huila,Cauchos,,,,0,,
 CO001780,Terminal de Cauchitos,terminal,CO000752,Huila,Cauchitos,,,,0,,
-CO001781,Terminal de Paratebueno,terminal,CO001262,Meta,Paratebueno,,,,0,,
+CO001781,Terminal de Paratebueno,terminal,CO001262,Meta,Paratebueno,4.3763334,-73.2156332,manual,1,,handmatig gecontroleerd (stop langs de weg)
 CO001782,Terminal de Cabuyaro,terminal,CO000755,Meta,Cabuyaro,4.28851,-72.79011,legacy,0,,
 CO001783,Terminal de Manta,terminal,CO000883,Cundinamarca,Manta,,,,0,,
 CO001784,Terminal de Zapatoca,terminal,CO001276,Santander,Zapatoca,6.8145157,-73.2712463,legacy,0,,
