@@ -1293,7 +1293,7 @@ CO001291,Terminal De Albania,terminal,CO000006,Antioquia,Albania,,,,0,,
 CO001292,Terminal de Anapoima,terminal,CO000003,Cundinamarca,Anapoima,4.5513843,-74.5365079,legacy,0,,
 CO001293,Terminal de Acacias,terminal,CO000007,Meta,Acacias,3.9866463,-73.7642653,legacy,0,,
 CO001294,Terminal de Abriaqui,terminal,CO000008,Antioquia,Abriaqui,6.6318603,-76.0644301,legacy,0,,
-CO001295,Aeropuerto Antonio Narino,stop,CO000014,Nariño,Chachagui Aeropuerto Antonio Nariño,,,,0,,
+CO001295,Aeropuerto Antonio Narino,stop,CO000014,Nariño,Chachagui Aeropuerto Antonio Nariño,1.3956760,-77.2895678,manual,1,,handmatig gecontroleerd (Aeropuerto Antonio Nariño)
 CO001296,Terminal De San Antonio Alto,terminal,CO000012,Boyacá,San Antonio Alto,,,,0,,
 CO001297,Terminal de Alto del Indio,terminal,CO000013,Antioquia,Alto del Indio,,,,0,,
 CO001299,Terminal De Anori,terminal,CO000016,Antioquia,Anori,,,,0,,
