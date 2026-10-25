@@ -14,7 +14,7 @@ redbus_stop_id,redbus_name,redbus_city,city,department,status,note
 203176,"Terminal De San Pedro, San Pedro (Tol)",San Pedro (Tol),,Putumayo,review,"Coomotor; buren in Putumayo (50/50) - welke plaats?"
 318407,AGUAS CLARAS-NORTE DE SANTANDE,Aguas Claras (N. San),,Cesar,review,"Expreso Brasilia; buren in Cesar (42/42)"
 366701,GAMBITA,Gambita (San),,Cesar,review,"Cootransmagdalena; buren in Cesar (14/14), Gámbita ligt in Santander"
-323055,"El Totumo, Totumo",Totumo,,Antioquia,review,"Cootransuroccidente; buren in Antioquia (295/295), El Totumo bij Necoclí?"
+323055,"El Totumo, Totumo",Totumo,El Totumo,Antioquia,apply,"Cootransuroccidente Turbo - Necoclí; handmatig geplaatst langs de weg bij Necoclí"
 377944,RIONEGRO-SANTANDER,Rionegro (San),,,review,"Expreso Brasilia; buren Santander 35 / Cesar 21"
 316607,El Paso,El Paso (Ces),,Antioquia,review,"Rápido Ochoa; buren in Antioquia (65/65) - El Paso in Antioquia?"
 365918,RIONEGRO,Rionegro (Ant),,Santander,review,"Sotramagdalena; buren in Santander (28/28) - Rionegro (Santander)?"
