@@ -805,7 +805,7 @@ CO000803,Las Coles,city,,Caldas,Las Coles,5.4782164,-75.4782355,osm,0,,
 CO000804,San Peregrino,city,,Caldas,San Peregrino,5.0579892,-75.5720777,osm,0,,
 CO000805,Tres Puertas,city,,Caldas,Tres Puertas,5.0881414,-75.6508240,osm,0,,
 CO000806,Puerto Caldas,city,,Risaralda,Puerto Caldas,,,,0,,
-CO000807,Calima Darién,city,,Valle del Cauca,Calima Darién,,,,0,,
+CO000807,Calima Darién,city,,Valle del Cauca,Calima Darién,3.9316091,-76.4838629,manual,1,,
 CO000808,La Carrera,city,,Norte de Santander,La Carrera,7.6716800,-73.0417808,osm,0,,
 CO000809,San Calixto,city,,Norte de Santander,San Calixto,8.4028985,-73.2075592,osm,0,,
 CO000810,Villa Caro,city,,Norte de Santander,Villa Caro,7.9138728,-72.9724555,osm,0,,
@@ -1537,7 +1537,7 @@ CO001536,Termina de Puerto Araujo,stop,CO000309,Santander,Puerto Araujo,6.521191
 CO001537,Terminal de La Argentina,terminal,CO000308,Huila,La Argenina,,,,0,,
 CO001538,Terminal De La Paila,terminal,CO001244,Valle del Cauca,La Paila,,,,0,,
 CO001539,Terminal San Pablo,terminal,CO000573,Bolívar,San Pablo,,,,0,,photon: street; stad gecorrigeerd (redbus-correctie)
-CO001540,Terminal Calima Darién,terminal,CO000807,Valle del Cauca,Calima Darién,,,,0,,
+CO001540,Terminal Calima Darién,terminal,CO000807,Valle del Cauca,Calima Darién,3.9316091,-76.4838629,manual,1,,"handmatig gecontroleerd (El Darién, Cra. 6A calles 9-10)"
 CO001541,Terminal De Armenia,terminal,CO000304,Antioquia,Armenia Mantequilla,,,,0,,
 CO001542,Terminal De San Jose,terminal,CO000257,Antioquia,San Jose De La Montaña,,,,0,,
 CO001543,Terminal De Paz De Ariporo,terminal,CO000316,Casanare,Paz De Ariporo,5.8787376,-71.8964840,osm,0,,
