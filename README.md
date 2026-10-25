@@ -9,7 +9,7 @@ krijgt zo meteen de coördinaten.
 
 | Bestand | Inhoud |
 |---|---|
-| `stops.csv` | `stop_id` (eigen, vast: `CO000001`), `name`, `kind` (`city`, `terminal`, `stop`, `office`, `airport`), `parent_id` (de city), `department`, `municipality`, `lat`, `lon`, `coord_source` (`manual`, `osm`, `redbus`, `legacy`), `verified` (0/1), `url`, `notes` |
+| `stops.csv` | `stop_id` (eigen, vast: `CO000001`), `name`, `kind` (`city`, `terminal`, `stop`, `office`, `airport`), `parent_id` (de city), `department`, `municipality`, `lat`, `lon`, `coord_source` (`manual`, `osm`, `redbus`, `legacy`, `photon`), `verified` (0/1), `url`, `notes` |
 | `stop_sources.csv` | koppeling per bron: `source`, `source_stop_id`, `source_name`, `stop_id`, `method` (`exact`, `fuzzy`, `manual`, `import`, `new`), `confidence`, `first_seen`, `last_seen` |
 | `aliases.csv` | andere namen voor een stop (helpt bij het koppelen van nieuwe bronnen) |
 
@@ -44,6 +44,13 @@ zet ze onder de juiste plaats: regels met status `apply` worden door `import_red
 toegepast (nieuwe steden worden zo nodig aangemaakt, OSM-coördinaten van de verkeerde plaats
 gewist); `review` = nog na te kijken. Kandidaten komen uit `check_city_links.py` in
 gtfs-redbus (`data/city_link_candidates.csv`).
+
+## Coördinaten via Photon (adressen)
+
+`geocode_points.py` in gtfs-redbus geocodeert elk opstappunt met Photon (naam van het punt
+en de adressen uit de ritdetails) naar tabel `point_geocodes`. `import_redbus.py` neemt die
+over voor stops zonder coördinaat (`coord_source = photon`, kwaliteit `poi`/`house`/`street`
+in `notes`), alleen binnen 15 km van de plaats en 20 km van de stad hier.
 
 ## Coördinaten uit OpenStreetMap
 

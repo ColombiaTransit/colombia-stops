@@ -20,7 +20,7 @@ FILES = {
 
 KINDS = {"city", "terminal", "stop", "office", "airport"}   # city = plaats (groepering), geen echte halte
 METHODS = {"exact", "fuzzy", "manual", "import", "new", "legacy"}
-COORD_SOURCES = {"", "manual", "osm", "redbus", "legacy"}
+COORD_SOURCES = {"", "manual", "osm", "redbus", "legacy", "photon"}
 # ruime grenzen van Colombia (incl. San Andrés)
 BBOX = (-82.0, -4.3, -66.8, 13.6)   # lon_min, lat_min, lon_max, lat_max
 

@@ -125,9 +125,36 @@ def main() -> None:
         link(rb, stop["stop_id"], "new", name)
 
     apply_corrections(stops, sources, by_id, mapping, rows, new_id, stats)
+    apply_geocodes(args.db, by_id, mapping, stats)
     write("stops", stops)
     write("stop_sources", sources)
     print(stats)
+
+
+def apply_geocodes(db: str, by_id, mapping, stats) -> None:
+    """Coördinaten uit point_geocodes (geocode_points.py in gtfs-redbus, via Photon) voor
+    stops die nog geen coördinaat hebben. Alleen kwaliteit poi/house/street binnen 15 km van
+    de plaats volgens Photon, en - als de stad hier een coördinaat heeft - binnen 20 km daarvan."""
+    con = sqlite3.connect(db)
+    try:
+        rows = con.execute("SELECT point_id, lat, lon, quality, km_to_city FROM point_geocodes "
+                           "WHERE quality IN ('poi', 'house', 'street') AND lat IS NOT NULL").fetchall()
+    except sqlite3.OperationalError:
+        return                                   # nog niet gegeocodeerd
+    finally:
+        con.close()
+    for pid, lat, lon, quality, kmc in rows:
+        m = mapping.get(pid)
+        st = by_id.get(m["stop_id"]) if m else None
+        if not st or st["lat"] or st["kind"] == "city" or (kmc is not None and kmc > 15):
+            continue
+        city = by_id.get(st["parent_id"])
+        if city and city["lat"] and distance_km(lat, lon, city["lat"], city["lon"]) > 20:
+            stats["photon_rejected_far"] = stats.get("photon_rejected_far", 0) + 1
+            continue
+        st["lat"], st["lon"], st["coord_source"] = f"{lat:.7f}", f"{lon:.7f}", "photon"
+        st["notes"] = (st["notes"] + "; " if st["notes"] else "") + f"photon: {quality}"
+        stats[f"photon_{quality}"] = stats.get(f"photon_{quality}", 0) + 1
 
 
 def apply_corrections(stops, sources, by_id, mapping, rows, new_id, stats) -> None:
