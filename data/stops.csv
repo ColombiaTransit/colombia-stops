@@ -1014,7 +1014,7 @@ CO001013,Libano,city,,Tolima,Libano,4.9229399,-75.0647738,osm,0,,
 CO001014,Lindosa,city,,Huila,Lindosa,,,,0,,
 CO001015,Gigante,city,,Huila,Gigante,2.3880782,-75.5473433,legacy,0,,
 CO001016,Giron,city,,Santander,Giron,7.0724004,-73.1725438,legacy,0,,
-CO001017,La Lizama,city,,Santander,La Lizama,,,,0,,
+CO001017,La Lizama,city,,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,
 CO001018,La Libertad,city,,Huila,La Libertad,,,,0,,
 CO001019,La Linea,city,,Huila,La Linea,2.3392969,-75.8563342,osm,0,,
 CO001020,San Gil,city,,Santander,San Gil,6.55446,-73.14883,legacy,0,,
@@ -2658,7 +2658,7 @@ CO002659,LA PALESTINA,stop,CO000762,Caldas,Palestina,5.0291429,-75.6186185,photo
 CO002660,MORRISON,stop,CO000819,Cesar,Morrison,,,,0,,
 CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,photon: street
 CO002662,LA REFORMA,stop,CO001010,Huila,La Reforma,,,,0,,
-CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,,,,0,,
+CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,"handmatig gecontroleerd (La Lizama, stop bij hotel aan de weg Bucaramanga-Barrancabermeja)"
 CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,,photon: street
 CO002665,EL ESPINO,stop,CO000570,Boyacá,El Espino,6.4827024,-72.4965630,photon,0,,photon: street
 CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,0,,photon: house
