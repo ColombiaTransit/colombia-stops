@@ -1033,7 +1033,7 @@ CO001032,La Joya,city,,Santander,La Joya,,,,0,,
 CO001033,San Joaquin,city,,Huila,San Joaquin,2.2305216,-75.8342136,osm,0,,
 CO001034,La Gomez,city,,Santander,La Gomez,7.3880049,-73.5490452,legacy,0,,
 CO001035,San Jose (pasto),city,,Nariño,San Jose (pasto),,,,0,,
-CO001036,San Jose(pas),city,,Antioquia,San Jose(pas),,,,0,,
+CO001036,San Jose(pas),city,,Nariño,San Jose(pas),1.1402740,-77.2247040,manual,1,,vereda/corregimiento van Pasto (Nariño); redbus zette hem onder Antioquia
 CO001037,Guadalupe,city,,Huila,Guadalupe,2.0255078,-75.7557359,legacy,0,,
 CO001038,Juntas,city,,Huila,Juntas,3.6031280,-74.6888236,osm,0,,
 CO001039,La Julia,city,,Huila,La Julia,3.1028802,-75.5242919,osm,0,,
@@ -2604,7 +2604,7 @@ CO002605,Terminal la Cruz,terminal,CO000696,Nariño,La Cruz,1.6007633,-76.971599
 CO002606,BARBACOAS,stop,CO000348,Nariño,Barbacoas,1.6741037,-78.1364951,osm,0,,
 CO002607,Agencia Pasto,office,CO001266,Nariño,Pasto,1.2143111,-77.2794157,photon,0,,photon: house
 CO002608,Agencia CUMBITARA,office,CO000855,Nariño,Cumbitara,,,,0,,
-CO002609,Terminal San Jose,terminal,CO001036,Antioquia,San Jose(pas),,,,0,,
+CO002609,Terminal San Jose,terminal,CO001036,Nariño,San Jose(pas),1.1402740,-77.2247040,manual,1,,"handmatig gecontroleerd (San José, Pasto; 23 km over de weg via Catambuco, ~1 u met de auto)"
 CO002610,Agencia Policarpa,office,CO001165,Nariño,Policarpa,,,,0,,
 CO002611,Agencia Remolino BP,office,CO001263,Nariño,Remolino,,,,0,,
 CO002612,Agencia Santa Rosa,office,CO001199,Nariño,Santa Rosa,1.6128563,-77.0607087,photon,0,,photon: street
