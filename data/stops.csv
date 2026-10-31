@@ -1804,7 +1804,7 @@ CO001805,Terminal de Bolivar,terminal,CO000496,Santander,Bolivar,,,,0,,
 CO001806,Terminal de Bucaramanga,terminal,CO000517,Santander,Bucaramanga,7.088310,-73.129440,legacy,0,https://terminalbucaramanga.com/,
 CO001807,Terminal de Bugalagrande,terminal,CO000495,Valle del Cauca,Bugalagrande,4.2120794,-76.1566085,legacy,0,,
 CO001808,Terminal de Sampues,terminal,CO001228,Sucre,Sampues,9.1860265,-75.3806077,legacy,0,,
-CO001809,Terminal de Santana,terminal,CO000507,Boyacá,Santana,6.05588,-73.48116,legacy,0,,
+CO001809,Terminal de Santana,terminal,CO000507,Boyacá,Santana,6.05588,-73.48116,legacy,0,,LET OP: redbus 196378 wordt ook door Coomotor gebruikt voor Santana (Putumayo); Copetran = Boyacá
 CO001810,Terminal de Santuario,terminal,CO001144,Risaralda,Santuario,,,,0,,
 CO001811,Terminal de Socorro,terminal,CO001194,Santander,Socorro,6.4696814,-73.2636107,legacy,0,,
 CO001812,Terminal de Suan,terminal,CO000297,Atlántico,Suan,10.3354007,-74.8820297,legacy,0,,
@@ -1954,7 +1954,7 @@ CO001955,Terminal De Bochalema,terminal,CO000566,Norte de Santander,Bochalema,,,
 CO001956,Terminal De Bucarasica,terminal,CO000567,Norte de Santander,Bucarasica,,,,0,,
 CO001957,Terminal De Chinacota,terminal,CO000626,Norte de Santander,Chinacota,,,,0,,
 CO001958,Terminal De Puerto Nuevo,terminal,CO001215,Santander,Puerto Nuevo,,,,0,,
-CO001959,Terminal De San Pedro,terminal,CO001202,Tolima,San Pedro,,,,0,,
+CO001959,Terminal De San Pedro,terminal,CO002742,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,"handmatig gecontroleerd (San Pedro, tussen Puerto Caicedo en Santana, Putumayo); stad gecorrigeerd (redbus-correctie)"
 CO001960,Terminal De La Cristalina,terminal,CO000699,Meta,La Cristalina,4.26317,-71.63303,legacy,0,,
 CO001961,Terminal De La Union,terminal,CO001161,Tolima,La Union,1.5995476,-77.1308984,legacy,0,,
 CO001962,Terminal de San Pedro,terminal,CO001238,Sucre,San Pedro,9.4016878,-75.0609647,legacy,0,,
@@ -2737,3 +2737,4 @@ CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manua
 CO002739,Montebello,city,,Huila,Montebello,3.2571008,-75.0743322,manual,1,,"vereda bij Baraya, tussen Delicias en El Desquite; aangemaakt via redbus-correctie"
 CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-correctie
 CO002741,El Paso,city,,Antioquia,El Paso,,,,0,,aangemaakt via redbus-correctie
+CO002742,San Pedro,city,,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,tussen Puerto Caicedo en Santana; aangemaakt via redbus-correctie
