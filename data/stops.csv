@@ -2025,7 +2025,7 @@ CO002026,Terminal De Medellín Del Ariarí,terminal,CO000317,Meta,Medellin del A
 CO002027,Terminal Ubate,terminal,CO001122,Cundinamarca,Ubate,5.3087880,-73.8130460,redbus,0,,
 CO002028,Terminal de Ibague,terminal,CO000514,Tolima,Ibague,4.436818,-75.235507,legacy,0,https://terminalibague.com/,
 CO002029,Terminal Ubaque,terminal,CO000907,Cundinamarca,Ubaque,4.5007607,-73.9700509,redbus,0,,
-CO002030,Variante El Ébano,stop,CO002745,Cundinamarca,El Ébano,,,,0,,"NAKIJKEN: Coomofu Bogotá - Viotá, ~23 min voor El Triunfo (4.5423,-74.4731); stad gecorrigeerd (redbus-correctie, was Córdoba)"
+CO002030,Variante El Ébano,stop,CO002745,Cundinamarca,El Ébano,,,,0,,"NAKIJKEN: Coomofu Bogotá - Viotá; in de ritten heet dit uitstappunt 'MESITAS' (Salitre → 90 min), ~23 min voor El Triunfo: waarschijnlijk de variante bij Mesitas del Colegio; stad gecorrigeerd (redbus-correctie, was Córdoba)"
 CO002031,Terminal De Barranco De Loba,terminal,CO000365,Bolívar,Barranco De Loba,,,,0,,
 CO002032,Terminal de El 22,terminal,CO000659,Huila,El 22,,,,0,,
 CO002033,Terminal del Sur,terminal,CO000574,Cundinamarca,Bogota,4.5965297,-74.1764209,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-sur,
