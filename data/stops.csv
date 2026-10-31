@@ -2665,7 +2665,7 @@ CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,
 CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
 CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,,,,0,,
 CO002669,ESTACION LAGUNA,stop,CO001242,Santander,La Laguna,,,,0,,
-CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,
+CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Flota Cachirá 112 km over de weg vanaf Bucaramanga, ~45 km voorbij El Playón richting Cachirá (Santander/Norte de Santander, niet Boyacá)"
 CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,5.2986204,-75.0345624,photon,0,,photon: street
 CO002672,Chipata.,stop,CO000599,Santander,Chipata,6.0626181,-73.6374574,photon,0,,photon: poi
 CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,7.7276090,-73.9513130,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (restaurant Las Ahuyamas langs de weg Simití - San Pablo)
