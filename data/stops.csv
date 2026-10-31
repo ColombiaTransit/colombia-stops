@@ -664,7 +664,7 @@ CO000663,El Triunfo,city,,Huila,El Triunfo,,,,0,,
 CO000664,El Cedral,city,,Huila,El Cedral,2.9289012,-75.6593878,osm,0,,
 CO000665,El Espejo,city,,Huila,El Espejo,,,,0,,
 CO000666,El Jordan,city,,Huila,El Jordan,,,,0,,
-CO000667,Villa Flor,city,,Putumayo,Villa Flor,0.7886195,-76.5745813,legacy,0,,NAKIJKEN: oude coördinaat valt samen met La Joya (toeristische attractie); Villa Flor ligt volgens Coomotor 10-30 min verder richting Puerto Caicedo
+CO000667,Villa Flor,city,,Putumayo,Villa Flor,0.7562964,-76.5861261,manual,1,,handmatig gecontroleerd (tussen La Joya en Puerto Caicedo); oude coördinaat lag op La Joya; departement Putumayo i.p.v. Casanare
 CO000668,El Venadito,city,,Huila,El Venadito,,,,0,,
 CO000669,El Tablazo,city,,Tolima,El Tablazo,5.1935079,-75.0829222,osm,0,,
 CO000670,El Copey,city,,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
@@ -1935,7 +1935,7 @@ CO001936,Terminal de san Pedro,terminal,CO001103,Huila,San Pedro,,,,0,,
 CO001937,Terminal de San Roque,terminal,CO001104,Huila,San Roque,2.0603000,-76.0086000,redbus,0,,
 CO001938,Terminal de Santa Rita,terminal,CO001105,Huila,Santa Rita,,,,0,,
 CO001939,Terminal de Torres Carraspozo,terminal,CO000795,Huila,Torres Carraspozo,,,,0,,
-CO001940,Terminal de Villa Flor,terminal,CO000667,Putumayo,Villa Flor,0.7886195,-76.5745813,legacy,0,,NAKIJKEN: oude coördinaat valt samen met La Joya (toeristische attractie); Villa Flor ligt volgens Coomotor 10-30 min verder richting Puerto Caicedo
+CO001940,Terminal de Villa Flor,terminal,CO000667,Putumayo,Villa Flor,0.7562964,-76.5861261,manual,1,,handmatig gecontroleerd (tussen La Joya en Puerto Caicedo); oude coördinaat lag op La Joya; departement Putumayo i.p.v. Casanare
 CO001941,Terminal De La Dorada,terminal,CO000981,Meta,La Dorada,,,,0,,
 CO001942,Terminal De Las Juntas,terminal,CO000527,Boyacá,Las Juntas,4.9735117,-73.9653634,legacy,0,,
 CO001943,Terminal De Campo Hermoso,terminal,CO000788,Meta,Campo Hermoso,,,,0,,
