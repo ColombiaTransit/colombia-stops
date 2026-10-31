@@ -30,3 +30,5 @@ redbus_stop_id,redbus_name,redbus_city,city,department,status,note
 316607,El Paso,El Paso,El Paso,Antioquia,apply,"Rápido Ochoa op de route Caicedo - Urrao (Antioquia); was op naam gekoppeld aan El Paso (Cesar)"
 318212,Terminal San Jose,San Jose(pas)(nar),San Jose(pas),Nariño,apply,"Cootranscol pendel vanaf Pasto (90 min); San José de Albán (Nariño), niet Antioquia"
 203176,"Terminal De San Pedro, San Pedro (Tol)",San Pedro (Tol),San Pedro,Putumayo,apply,"Coomotor Mocoa - Villagarzón - Puerto Umbría - San Pedro, tussen Puerto Caicedo en Santana (Putumayo); niet Tolima"
+196277,"Terminal de La Joya, La Joya (San)",La Joya (San),La Joya,Putumayo,apply,"Coomotor Mocoa - Puerto Umbría - La Joya - Villa Flor (Putumayo); toeristische attractie langs de weg; niet Santander"
+202834,"Terminal de Villa Flor, Villa Flor (Cas)",Villa Flor (Cas),Villa Flor,Putumayo,apply,"Coomotor tussen La Joya en Puerto Caicedo (Putumayo); niet Casanare"

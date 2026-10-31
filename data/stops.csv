@@ -664,7 +664,7 @@ CO000663,El Triunfo,city,,Huila,El Triunfo,,,,0,,
 CO000664,El Cedral,city,,Huila,El Cedral,2.9289012,-75.6593878,osm,0,,
 CO000665,El Espejo,city,,Huila,El Espejo,,,,0,,
 CO000666,El Jordan,city,,Huila,El Jordan,,,,0,,
-CO000667,Villa Flor,city,,Casanare,Villa Flor,0.7886195,-76.5745813,legacy,0,,
+CO000667,Villa Flor,city,,Putumayo,Villa Flor,0.7886195,-76.5745813,legacy,0,,NAKIJKEN: oude coördinaat valt samen met La Joya (toeristische attractie); Villa Flor ligt volgens Coomotor 10-30 min verder richting Puerto Caicedo
 CO000668,El Venadito,city,,Huila,El Venadito,,,,0,,
 CO000669,El Tablazo,city,,Tolima,El Tablazo,5.1935079,-75.0829222,osm,0,,
 CO000670,El Copey,city,,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
@@ -1637,7 +1637,7 @@ CO001637,Terminal de Pamplona,terminal,CO000962,Norte de Santander,Pamplona,7.37
 CO001638,Terminal de La Dorada,terminal,CO000798,Caldas,La Dorada,5.4526588,-74.6645887,legacy,0,,
 CO001639,Terminal de La Esperanza,terminal,CO000714,Santander,La Esperanza,7.6397086,-73.3276429,legacy,0,,
 CO001640,Terminal de La Gomez,terminal,CO001034,Santander,La Gomez,7.3880049,-73.5490452,legacy,0,,
-CO001641,Terminal de La Joya,terminal,CO001032,Santander,La Joya,,,,0,,
+CO001641,Terminal de La Joya,terminal,CO002743,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,"toeristische attractie langs de weg (La Joya), handmatig gecontroleerd; stad gecorrigeerd (redbus-correctie)"
 CO001642,Terminal de La Mata,terminal,CO000834,Cesar,La Mata,8.6120335,-73.6356159,legacy,0,,
 CO001643,Terminal de las Palmas,terminal,CO001106,Huila,Las Palmas,,,,0,,
 CO001644,Terminal de La Cañada,terminal,CO000796,Huila,La Cañada,,,,0,,
@@ -1935,7 +1935,7 @@ CO001936,Terminal de san Pedro,terminal,CO001103,Huila,San Pedro,,,,0,,
 CO001937,Terminal de San Roque,terminal,CO001104,Huila,San Roque,2.0603000,-76.0086000,redbus,0,,
 CO001938,Terminal de Santa Rita,terminal,CO001105,Huila,Santa Rita,,,,0,,
 CO001939,Terminal de Torres Carraspozo,terminal,CO000795,Huila,Torres Carraspozo,,,,0,,
-CO001940,Terminal de Villa Flor,terminal,CO000667,Casanare,Villa Flor,0.7886195,-76.5745813,legacy,0,,
+CO001940,Terminal de Villa Flor,terminal,CO000667,Putumayo,Villa Flor,0.7886195,-76.5745813,legacy,0,,NAKIJKEN: oude coördinaat valt samen met La Joya (toeristische attractie); Villa Flor ligt volgens Coomotor 10-30 min verder richting Puerto Caicedo
 CO001941,Terminal De La Dorada,terminal,CO000981,Meta,La Dorada,,,,0,,
 CO001942,Terminal De Las Juntas,terminal,CO000527,Boyacá,Las Juntas,4.9735117,-73.9653634,legacy,0,,
 CO001943,Terminal De Campo Hermoso,terminal,CO000788,Meta,Campo Hermoso,,,,0,,
@@ -2738,3 +2738,4 @@ CO002739,Montebello,city,,Huila,Montebello,3.2571008,-75.0743322,manual,1,,"vere
 CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-correctie
 CO002741,El Paso,city,,Antioquia,El Paso,,,,0,,aangemaakt via redbus-correctie
 CO002742,San Pedro,city,,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,tussen Puerto Caicedo en Santana; aangemaakt via redbus-correctie
+CO002743,La Joya,city,,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,aangemaakt via redbus-correctie
