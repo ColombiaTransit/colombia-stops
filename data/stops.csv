@@ -1360,7 +1360,7 @@ CO001360,Terminal de Cordoba,terminal,CO000078,Antioquia,Cordoba,,,,0,,
 CO001361,Terminal de Sabanalarga,terminal,CO000079,Antioquia,Sabanalarga,6.8503096,-75.8180431,legacy,0,,
 CO001362,Terminal de Rionegro,terminal,CO000080,Antioquia,Rionegro,6.1514265,-75.3728662,legacy,0,,
 CO001363,Terminal De Pato,terminal,CO000081,Antioquia,Pato,,,,0,,
-CO001364,Terminal De Aleluyas,terminal,CO000082,Huila,Aleluyas,,,,0,,
+CO001364,Terminal De Aleluyas,terminal,CO000082,Huila,Aleluyas,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva → Palermo → Aleluyas (85 min na Palermo), waarschijnlijk ten westen van Palermo"
 CO001365,Terminal de Alvarado,terminal,CO000083,Tolima,Alvarado,,,,0,,
 CO001366,Terminal de Sucre,terminal,CO000085,Antioquia,Sucre,,,,0,,
 CO001367,Terminal de Olaya,terminal,CO000087,Antioquia,Olaya,,,,0,,
