@@ -28,4 +28,4 @@ redbus_stop_id,redbus_name,redbus_city,city,department,status,note
 205052,"Terminal De Montebello, Montebello (ant)",Montebello (ant),Montebello,Huila,apply,"Coomotor alleen vanaf Neiva; tussen Delicias (15 min) en El Desquite (10 min), gemeente Baraya; niet Montebello (Antioquia)"
 318437,LA REFORMA,La Reforma (Hui),La Reforma,Santander,apply,"Flota Cachirá vanuit Bucaramanga: La Reforma tussen La Playa en Charta (Santander); dezelfde redbus-ID wordt ook gebruikt voor een plek tussen La Vega en El Reposo richting Cachirá (Norte de Santander); niet Huila"
 316607,El Paso,El Paso,El Paso,Antioquia,apply,"Rápido Ochoa op de route Caicedo - Urrao (Antioquia); was op naam gekoppeld aan El Paso (Cesar)"
-318212,Terminal San Jose,San Jose(pas)(nar),San Jose(pas),Nariño,apply,"Cootranscol pendel vanaf Pasto (90 min, ~23 km via Catambuco); vereda/corregimiento van Pasto, niet Antioquia"
+318212,Terminal San Jose,San Jose(pas)(nar),San Jose(pas),Nariño,apply,"Cootranscol pendel vanaf Pasto (90 min); San José de Albán (Nariño), niet Antioquia"
