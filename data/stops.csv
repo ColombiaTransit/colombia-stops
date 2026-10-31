@@ -184,7 +184,7 @@ CO000182,El Retiro,city,,Antioquia,El Retiro,6.05712,-75.50238,legacy,0,,
 CO000183,El Bagre,city,,Antioquia,El Bagre,7.5989686,-74.8046507,osm,0,,
 CO000184,Estacion Cocorna,city,,Antioquia,Estacion Cocorna,6.0346611,-74.6387233,osm,0,,
 CO000185,San Francisco,city,,Antioquia,San Francisco,5.9649036,-75.1022061,osm,0,,
-CO000186,San Diego,city,,Antioquia,San Diego,,,,0,,
+CO000186,San Diego,city,,Antioquia,San Diego,6.7196602,-75.7754451,manual,1,,
 CO000187,San Andres,city,,Santander,San Andres,6.8100668,-72.8506351,osm,0,,
 CO000188,Alto Menegua,city,,Meta,Alto Menegua,,,,0,,
 CO000189,El Tigre,city,,Antioquia,El Tigre,,,,0,,
@@ -2492,7 +2492,7 @@ CO002493,SANTA BARBARA,stop,CO000190,Antioquia,Santa Barbara,5.8743766,-75.56795
 CO002494,El Junco,stop,CO000193,Antioquia,El Junco,6.8069766,-75.8241194,legacy,0,,
 CO002495,Llanadas,stop,CO000088,Antioquia,Llanadas,6.6126587,-75.7645675,osm,0,,
 CO002496,Ovejas,stop,CO000716,Sucre,Ovejas,9.5267021,-75.2293968,osm,0,,
-CO002497,San Diego,stop,CO000186,Antioquia,San Diego,,,,0,,
+CO002497,San Diego,stop,CO000186,Antioquia,San Diego,6.7196602,-75.7754451,manual,1,,"handmatig gecontroleerd (San Diego, op de route Medellín - Peque)"
 CO002498,La Dorada - Putumayo,stop,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,photon,0,,photon: poi
 CO002499,Anserma,stop,CO000025,Caldas,Anserma,5.2295674,-75.7878384,osm,0,,
 CO002500,Pereira - Animas,stop,CO002623,Chocó,Las Ánimas,,,,0,,stad gecorrigeerd (redbus-correctie)
