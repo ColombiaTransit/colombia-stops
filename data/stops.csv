@@ -889,7 +889,7 @@ CO000888,Girardot,city,,Cundinamarca,Girardot,4.3027997,-74.8049587,legacy,0,,
 CO000889,Villeta,city,,Cundinamarca,Villeta,5.0079124,-74.4731031,legacy,0,,
 CO000890,Colombia,city,,Huila,Colombia,3.3758991,-74.8019303,osm,0,,
 CO000891,Cocal,city,,Huila,Cocal,,,,0,,
-CO000892,Mesitas,city,,Cundinamarca,Mesitas,4.7555895,-73.4085795,osm,0,,
+CO000892,Mesitas,city,,Cundinamarca,Mesitas,4.5803716,-74.4433550,manual,1,,Mesitas del Colegio (El Colegio); OSM-koppeling wees naar een andere Mesitas in oost-Cundinamarca (116 km verderop)
 CO000893,Silvania,city,,Cundinamarca,Silvania,4.4028503,-74.3876569,legacy,0,,
 CO000894,Mosquera,city,,Cundinamarca,Mosquera,4.7002001,-74.2385058,osm,0,,
 CO000895,Cuestecita,city,,La Guajira,Cuestecita,,,,0,,
@@ -2091,7 +2091,7 @@ CO002092,Terminal De Cumaral,terminal,CO000881,Meta,Cumaral,4.2694383,-73.489144
 CO002093,Terminal de Bosconia,terminal,CO000513,Cesar,Bosconia,9.9726849,-73.8860885,legacy,0,,
 CO002094,Terminal de Tello,terminal,CO001060,Huila,Tello,3.0674000,-75.1565000,redbus,0,,
 CO002095,Terminal de Melgar,terminal,CO001190,Tolima,Melgar,4.228114,-74.620895,legacy,0,https://www.terminalmelgar.com/,
-CO002096,Terminal de Mesitas,terminal,CO000892,Cundinamarca,Mesitas,,,,0,,
+CO002096,Terminal de Mesitas,terminal,CO000892,Cundinamarca,Mesitas,4.5803716,-74.4433550,manual,1,,handmatig gecontroleerd (Mesitas del Colegio)
 CO002097,Terminal de Neiva,terminal,CO001082,Huila,Neiva,2.9175176,-75.2831209,legacy,0,https://www.elterminalneiva.com/,
 CO002098,Terminal de Pereira,terminal,CO001146,Risaralda,Pereira,4.8015987,-75.6933009,legacy,0,http://www.terminalpereira.com/ttp/,
 CO002099,Terminal de Leticia,terminal,CO001188,Tolima,Leticia,4.0360000,-75.3433000,redbus,0,,
