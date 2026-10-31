@@ -1481,7 +1481,7 @@ CO001481,Terminal de El Tres,terminal,CO000196,Antioquia,El Tres,,,,0,,
 CO001482,Terminal de La Honda,terminal,CO000198,Antioquia,La Honda,,,,0,,
 CO001483,Terminal De Santo Domingo,terminal,CO000199,Antioquia,Santo Domingo,6.4710652,-75.1641684,osm,0,,
 CO001484,Terminal De El Brasil,terminal,CO000200,Antioquia,El Brasil,,,,0,,
-CO001485,Terminal de Alto Cocal,terminal,CO000202,Huila,Alto Cocal,,,,0,,
+CO001485,Terminal de Alto Cocal,terminal,CO000202,Huila,Alto Cocal,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Alto Cocal 415 min"
 CO001486,Terminal de Esmeralda Alta,terminal,CO000203,Tolima,Esmeralda Alta,,,,0,,
 CO001487,Terminal de Alto Roblar,terminal,CO000204,Huila,Alto Roblar,,,,0,,
 CO001488,Terminal De La Quiebra,terminal,CO000205,Antioquia,La Quiebra,,,,0,,
@@ -1968,7 +1968,7 @@ CO001969,Terminal de Puerto Wilches,terminal,CO001153,Santander,Puerto Wilches,7
 CO001970,Terminal de El Cerro,terminal,CO000658,Santander,El Cerro,,,,0,,
 CO001971,Terminal de Esmeralda Baja,terminal,CO000359,Tolima,Esmeralda Baja,,,,0,,
 CO001972,Terminal de La Lupa,terminal,CO001100,Huila,La Lupa,,,,0,,
-CO001973,Terminal de La Urraca,terminal,CO001099,Huila,La Urraca,,,,0,,
+CO001973,Terminal de La Urraca,terminal,CO001099,Huila,La Urraca,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → La Urraca 150 min"
 CO001974,Terminal de Puerto Tolima,terminal,CO000336,Caquetá,Puerto Tolima,,,,0,,
 CO001975,Terminal de Puerto Gaitan,terminal,CO001121,Meta,Puerto Gaitan,4.3125609,-72.0779724,legacy,0,,
 CO001976,Terminal de Cucuta,terminal,CO000920,Norte de Santander,Cucuta,7.895596,-72.507781,legacy,0,https://home.terminalcucuta.gov.co/,
@@ -1983,7 +1983,7 @@ CO001984,Terminal de Hato Nuevo,terminal,CO001110,La Guajira,Hato Nuevo,11.06831
 CO001985,Terminal de La Granja,terminal,CO001003,Tolima,La Granja,,,,0,,"NIET EXPORTEREN: waarschijnlijk winkel langs de weg bij Planadas, plek niet te vinden (Coomotor: 5 min naar Planadas, 30 min naar Río Claro)"
 CO001986,Terminal de la Hormiga,terminal,CO001031,Putumayo,La Hormiga,0.4244469,-76.9046693,legacy,0,,
 CO001987,Terminal de La Julia,terminal,CO001039,Huila,La Julia,,,,0,,
-CO001988,Terminal de La Libertad,terminal,CO001018,Huila,La Libertad,,,,0,,
+CO001988,Terminal de La Libertad,terminal,CO001018,Huila,La Libertad,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → La Libertad 405 min, bij El Limón"
 CO001989,Terminal de La Linea,terminal,CO001019,Huila,La Linea,,,,0,,
 CO001990,Terminal de La Plata,terminal,CO000994,Huila,La Plata,2.4030475,-75.8774018,legacy,0,,
 CO001991,Terminal de La Ye,terminal,CO000924,Córdoba,La Ye,8.82091,-75.50051,legacy,0,,
@@ -2164,7 +2164,7 @@ CO002165,Terminal de Quibdo,terminal,CO000618,Chocó,Quibdo,5.6536126,-76.646925
 CO002166,Terminal de Chinu,terminal,CO000614,Córdoba,Chinu,9.1092498,-75.4022528,legacy,0,,
 CO002167,Terminal de Choconta,terminal,CO000613,Cundinamarca,Choconta,5.1452272,-73.6854615,legacy,0,,
 CO002168,Terminal de Condoto,terminal,CO000608,Chocó,Condoto,5.0900578,-76.6524412,legacy,0,,
-CO002169,Terminal de Chapinero,terminal,CO000606,Huila,Chapinero,,,,0,,
+CO002169,Terminal de Chapinero,terminal,CO000606,Huila,Chapinero,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Chapinero 420 min"
 CO002170,Terminal De Chaguani,terminal,CO000601,Cundinamarca,Chaguani,5.0132237,-74.470661,legacy,0,,
 CO002171,Taquilla Chaparral,office,CO000603,Tolima,Chaparral,,,,0,,
 CO002172,Terminal Chipaque,terminal,CO000622,Cundinamarca,Chipaque,4.4425000,-74.0442000,redbus,0,,
@@ -2196,15 +2196,15 @@ CO002197,Terminal De El Cocuy,terminal,CO000569,Boyacá,El Cocuy,6.4080173,-72.4
 CO002198,Terminal De Rio Claro,terminal,CO000649,Tolima,Rio Claro,,,,0,,
 CO002199,Terminal de El Moral,terminal,CO000654,Huila,El Moral,,,,0,,
 CO002200,Terminal de El Espino,terminal,CO000570,Boyacá,El Espino,6.4825869,-72.496081,legacy,0,,
-CO002201,Cruce Florida,stop,CO000657,Huila,Cruce Florida,,,,0,,
+CO002201,Cruce Florida,stop,CO000657,Huila,Cruce Florida,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Cruce Florida 435-495 min, bij Alto Cocal/Aipecito"
 CO002202,Terminal de El Once,terminal,CO000673,Córdoba,El once,,,,0,,
 CO002203,Terminal de El Roble,terminal,CO000662,Huila,El Roble,,,,0,,
-CO002204,Terminal de El Triunfo,terminal,CO000663,Huila,El Triunfo,,,,0,,
+CO002204,Terminal de El Triunfo,terminal,CO000663,Huila,El Triunfo,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → El Triunfo 455-525 min, bij Aipecito/Pradera"
 CO002205,Terminal de El Venadito,terminal,CO000668,Huila,El Venadito,,,,0,,
 CO002206,Terminal de El Viajano,terminal,CO000676,Córdoba,El Viajano,8.63190,-75.48149,legacy,0,,
 CO002207,Terminal de El Bongo,terminal,CO000583,Sucre,El Bongo,,,,0,,
 CO002208,Terminal de El Espejo,terminal,CO000665,Huila,El Espejo,,,,0,,
-CO002209,Terminal de El Jordan,terminal,CO000666,Huila,El Jordan,,,,0,,
+CO002209,Terminal de El Jordan,terminal,CO000666,Huila,El Jordan,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → El Jordán 180 min, tussen Garzón en Altamira"
 CO002210,El Triunfo,stop,CO000647,Cundinamarca,El Triunfo,4.5423158,-74.4730751,manual,1,,"handmatig gecontroleerd (El Triunfo, weg naar Viotá)"
 CO002211,Terminal De El Guamo,terminal,CO000564,Bolívar,El Guamo,10.0439523,-74.9953753,photon,0,,photon: street
 CO002212,Terminal El Tigre ,terminal,CO000684,Putumayo,El Tigre,,,,0,,
@@ -2312,7 +2312,7 @@ CO002313,Terminal de Jordan,terminal,CO001027,Huila,Jordan,,,,0,,
 CO002314,Terminal de Coveñas,terminal,CO000905,Sucre,Coveñas,9.400635,-75.6797187,legacy,0,,
 CO002315,Terminal de Coyaima,terminal,CO000880,Tolima,Coyaima,,,,0,,
 CO002316,Terminal de Dolores,terminal,CO000978,Tolima,Dolores,3.5396715,-74.8980652,photon,0,,photon: poi
-CO002317,Terminal de Cocal,terminal,CO000891,Huila,Cocal,,,,0,,
+CO002317,Terminal de Cocal,terminal,CO000891,Huila,Cocal,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Cocal 375 min"
 CO002318,Terminal de Colombia,terminal,CO000890,Huila,Colombia,,,,0,,
 CO002319,Terminal de Corozal,terminal,CO000904,Sucre,Corozal,9.3240446,-75.2929109,legacy,0,,
 CO002320,Terminal De Briceño,terminal,CO000382,Cundinamarca,Briceño,,,,0,,
