@@ -2384,7 +2384,7 @@ CO002385,Terminal de Suaza,terminal,CO001058,Huila,Suaza,1.9777602,-75.7974901,l
 CO002386,Terminal de Pital,terminal,CO001079,Huila,Pital,,,,0,,
 CO002387,Terminal de Pitalito,terminal,CO001084,Huila,Pitalito,1.8594221,-76.0441896,legacy,0,https://tuterminalpitalito.com/,
 CO002388,Terminal de Guamo,terminal,CO001092,Tolima,Guamo,4.0304276,-74.9664769,legacy,0,,
-CO002389,Terminal de Llanitos,terminal,CO000934,Huila,Llanitos,,,,0,,
+CO002389,Terminal de Llanitos,terminal,CO000934,Huila,Llanitos,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva ↔ Llanitos 60 min, langs Ruta 45 tussen Tambo en Aipe"
 CO002390,Viota,stop,CO000870,Cundinamarca,Viota,4.4388882,-74.5233576,osm,0,,
 CO002391,Pubenza,stop,CO001220,Cundinamarca,Pubenza,4.4013295,-74.7348763,osm,0,,
 CO002392,Piñal,stop,CO001129,Cundinamarca,Piñal,,,,0,,
