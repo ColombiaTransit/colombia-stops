@@ -1334,7 +1334,7 @@ CO001334,Terminal De Itagui,terminal,CO000052,Antioquia,Itagui,6.1691771,-75.607
 CO001335,Terminal De Ituango,terminal,CO000053,Antioquia,Ituango,,,,0,,
 CO001336,Terminal De Jerico,terminal,CO000054,Antioquia,Jerico,5.7914891,-75.7858161,legacy,0,,
 CO001337,Terminal De Maceo,terminal,CO000055,Antioquia,Maceo,,,,0,,
-CO001338,Terminal De Montebello,terminal,CO000056,Antioquia,Montebello,5.9465000,-75.5291000,redbus,0,,"NAKIJKEN: alleen Coomotor vanaf Neiva, 15 min van Delicias (Huila); waarschijnlijk een Montebello in Huila, niet Antioquia"
+CO001338,Terminal De Montebello,terminal,CO002739,Huila,Montebello,3.2571008,-75.0743322,manual,1,,handmatig gecontroleerd (tussen Delicias en El Desquite); stad gecorrigeerd (redbus-correctie)
 CO001339,Terminal De Murindo,terminal,CO000057,Antioquia,Murindo,,,,0,,
 CO001340,Terminal De Nariño,terminal,CO000058,Antioquia,Nariño,,,,0,,
 CO001341,Terminal De Nechi,terminal,CO000059,Antioquia,Nechi,,,,0,,
@@ -2734,3 +2734,4 @@ CO002735,Escaño,city,,Huila,Escaño,,,,0,,aangemaakt via redbus-correctie
 CO002736,El Totumo,city,,Antioquia,El Totumo,,,,0,,aangemaakt via redbus-correctie
 CO002737,Sisga,city,,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,0,,aangemaakt via redbus-correctie
 CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,corregimiento van Pueblo Rico; aangemaakt via redbus-correctie
+CO002739,Montebello,city,,Huila,Montebello,3.2571008,-75.0743322,manual,1,,"vereda bij Baraya, tussen Delicias en El Desquite; aangemaakt via redbus-correctie"
