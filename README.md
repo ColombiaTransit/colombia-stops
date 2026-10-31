@@ -16,6 +16,11 @@ krijgt zo meteen de coördinaten.
 Een `city` is een plaats om stops onder te groeperen, geen echte halte. Steden en stops
 zonder coördinaat mogen; ze worden later aangevuld.
 
+Markeringen aan het begin van `notes`:
+- `NAKIJKEN:` coördinaat of koppeling twijfelachtig; staat op `verified=0` en de notitie zegt wat er mis is.
+- `NIET EXPORTEREN:` plek niet te vinden (of één bron-ID voor meerdere plekken); blijft zonder
+  coördinaat en hoort niet in een GTFS-export. Ritten houden hun andere haltes.
+
 Regels:
 - `stop_id` verandert nooit. Twee stops samenvoegen = de koppelingen van de ene naar de
   andere zetten en de overbodige stop verwijderen.

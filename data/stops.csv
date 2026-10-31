@@ -2012,7 +2012,7 @@ CO002013,Terminal de Puerto Remolino,terminal,CO001232,Nariño,Puerto Remolino,,
 CO002014,Terminal Río Frío,terminal,CO000942,Magdalena,Río Frío,10.9057319,-74.1737043,manual,1,,handmatig gecontroleerd
 CO002015,Terminal San Pedro,terminal,CO001241,Putumayo,San Pedro,0.6332348,-76.5822875,legacy,0,,
 CO002016,Puente Internacional de San Miguel,stop,CO001150,Putumayo,San Miguel,,,,0,,
-CO002017,Oficina Palmeras,office,CO001008,Meta,Vda. Palmeras,,,,0,,
+CO002017,Oficina Palmeras,office,CO001008,Meta,Vda. Palmeras,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Taxmeta-tijden onderling tegenstrijdig (2 u van Villavicencio, 1 u naar Puerto Gaitán, 30 min naar Granada/El Castillo)"
 CO002018,Variante San Pelayo,stop,CO000927,Córdoba,San Pelayo,8.9507363,-75.8322540,photon,0,,photon: street
 CO002019,Terminal de Piedra Sentada,terminal,CO000789,Cauca,Piedra Sentada,2.1707243,-76.8978588,manual,1,,"handmatig gecontroleerd (Piedra Sentada, 0,3 km van redbus-coördinaat)"
 CO002020,Terminal El Estrecho,terminal,CO000645,Cauca,El Estrecho,1.9620990,-77.1217474,photon,0,,photon: poi
@@ -2463,7 +2463,7 @@ CO002464,Pereira - Istmina,stop,CO000619,Chocó,Istmina,,,,0,,
 CO002465,Pereira - Tado,stop,CO000607,Chocó,Tado,,,,0,,
 CO002466,Pereira - Condoto,stop,CO000608,Chocó,Condoto,,,,0,,
 CO002467,Terminal Pereira,terminal,CO001231,Quindío,Salento,4.6410408,-75.5718492,osm,0,,
-CO002468,El Bongo,stop,CO000583,Sucre,El Bongo,,,,0,,
+CO002468,El Bongo,stop,CO000583,Sucre,El Bongo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Rápido Ochoa Ovejas 10 min → El Bongo → 20 min San Jacinto, maar echte rijtijd Ovejas–San Jacinto is ~48 min"
 CO002469,Betulia,stop,CO000129,Antioquia,Betulia,6.1134294,-75.9845433,osm,0,,
 CO002470,Camiloce,stop,CO000132,Antioquia,Camiloce,6.0262195,-75.6988204,osm,0,,
 CO002471,Doradal,stop,CO000123,Antioquia,Doradal,5.8994679,-74.7340584,osm,0,,
@@ -2483,7 +2483,7 @@ CO002484,LA YE-CORDOBA,stop,CO000924,Córdoba,La Ye,8.8204107,-75.5205321,photon
 CO002485,San Juan de Nepomuceno,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,photon: house
 CO002486,Mompox,stop,CO000504,Bolívar,Mompox,9.2362535,-74.4268082,photon,0,,photon: poi
 CO002487,Puerto Caicedo,stop,CO000794,Putumayo,Puerto Caicedo,0.6841941,-76.6044095,osm,0,,
-CO002488,El Brasil,stop,CO000200,Antioquia,El Brasil,,,,0,,
+CO002488,El Brasil,stop,CO000200,Antioquia,El Brasil,,,,0,,"NIET EXPORTEREN: plek niet te vinden; alleen Rápido Ochoa Terminal del Norte (Medellín) → El Brasil 180 min, geen tussenhaltes"
 CO002489,Providencia,stop,CO000089,Antioquia,Providencia,6.5171095,-74.9047227,osm,0,,
 CO002490,LIBORINA(2),stop,CO000091,Antioquia,Liborina,6.6781311,-75.8112309,osm,0,,
 CO002491,La Honda,stop,CO000198,Antioquia,La Honda,6.7802722,-75.8276703,osm,0,,
@@ -2657,7 +2657,7 @@ CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,,,,0,,
 CO002659,LA PALESTINA,stop,CO000762,Caldas,Palestina,5.0291429,-75.6186185,photon,0,,photon: street
 CO002660,MORRISON,stop,CO000819,Cesar,Morrison,,,,0,,
 CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,photon: street
-CO002662,LA REFORMA,stop,CO001010,Huila,La Reforma,,,,0,,
+CO002662,LA REFORMA,stop,CO002740,Santander,La Reforma,,,,0,,"NIET EXPORTEREN: plek niet te vinden; redbus-ID dekt twee plekken (Flota Cachirá: 64 min na Bucaramanga tussen La Playa en Charta, en 188 min tussen La Vega en El Reposo richting Cachirá)"
 CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,"handmatig gecontroleerd (La Lizama, stop bij hotel aan de weg Bucaramanga-Barrancabermeja)"
 CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,,photon: street
 CO002665,EL ESPINO,stop,CO000570,Boyacá,El Espino,6.4827024,-72.4965630,photon,0,,photon: street
@@ -2735,3 +2735,4 @@ CO002736,El Totumo,city,,Antioquia,El Totumo,,,,0,,aangemaakt via redbus-correct
 CO002737,Sisga,city,,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,0,,aangemaakt via redbus-correctie
 CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,corregimiento van Pueblo Rico; aangemaakt via redbus-correctie
 CO002739,Montebello,city,,Huila,Montebello,3.2571008,-75.0743322,manual,1,,"vereda bij Baraya, tussen Delicias en El Desquite; aangemaakt via redbus-correctie"
+CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-correctie
