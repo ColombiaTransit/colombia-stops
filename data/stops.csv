@@ -594,7 +594,7 @@ CO000593,San Martin De Loba,city,,Bolívar,San Martin De Loba,8.9370479,-74.0383
 CO000594,Santa Rosa Del Sur,city,,Bolívar,Santa Rosa Del Sur,7.9635222,-74.0506379,osm,0,,
 CO000595,San Luis De Gaceno,city,,Boyacá,San Luis De Gaceno,4.8206297,-73.1678724,osm,0,,
 CO000596,La Jagua De Ibirico,city,,Cesar,La Jagua De Ibirico,9.5642452,-73.3358282,legacy,0,,
-CO000597,Oficina Surimena,city,,Meta,Oficina Surimena,,,,0,,
+CO000597,Oficina Surimena,office,CO001235,Meta,Surimena,3.8605471,-73.3138825,manual,1,,"handmatig gecontroleerd (Surimena, 0,1 km van OSM-plaats); redbus geeft hem als eigen 'stad' Oficina Surimena (Todos)"
 CO000598,Chinauta,city,,Cundinamarca,Chinauta,4.2846386,-74.4672658,osm,0,,
 CO000599,Chipata,city,,Santander,Chipata,6.0624774,-73.6372532,osm,0,,
 CO000600,Chima,city,,Santander,Chima,6.3443969,-73.3727428,osm,0,,
