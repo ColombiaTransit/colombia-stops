@@ -1260,7 +1260,7 @@ CO001259,San Martin,city,,Meta,San Martin,3.6943897,-73.6952914,osm,0,,
 CO001260,Mesetas,city,,Meta,Mesetas,3.3818076,-74.0458711,legacy,0,,
 CO001261,Pachaquiaro,city,,Meta,Pachaquiaro,4.0563240,-73.1731829,osm,0,,
 CO001262,Paratebueno,city,,Meta,Paratebueno,4.3763334,-73.2156332,manual,0,,stadscoördinaat = stop langs de weg (OSM-plaats lag 77 km verkeerd)
-CO001263,Remolino,city,,Nariño,Remolino,,,,0,,
+CO001263,Remolino,city,,Nariño,Remolino,1.6747720,-77.3304252,manual,1,,
 CO001264,Samaniego,city,,Nariño,Samaniego,1.3389525,-77.5933795,osm,0,,
 CO001265,Sandona,city,,Nariño,Sandona,1.2863843,-77.4710722,osm,0,,
 CO001266,Pasto,city,,Nariño,Pasto,1.1982307,-77.2693383,legacy,0,,
@@ -2606,7 +2606,7 @@ CO002607,Agencia Pasto,office,CO001266,Nariño,Pasto,1.2143111,-77.2794157,photo
 CO002608,Agencia CUMBITARA,office,CO000855,Nariño,Cumbitara,,,,0,,
 CO002609,Terminal San Jose,terminal,CO001036,Nariño,San Jose(pas),1.4745107,-77.0815341,manual,1,,"handmatig gecontroleerd (San José de Albán; Pasto 90 min, 37 km hemelsbreed)"
 CO002610,Agencia Policarpa,office,CO001165,Nariño,Policarpa,,,,0,,
-CO002611,Agencia Remolino BP,office,CO001263,Nariño,Remolino,,,,0,,
+CO002611,Agencia Remolino BP,office,CO001263,Nariño,Remolino,1.6747720,-77.3304252,manual,1,,"handmatig gecontroleerd (El Remolino, Panamericana; Transcordillera noteert 360 min vanaf Pasto, met de auto ~2 u)"
 CO002612,Agencia Santa Rosa,office,CO001199,Nariño,Santa Rosa,1.6128563,-77.0607087,photon,0,,photon: street
 CO002613,Agencia Rosario,office,CO001171,Nariño,Rosario,,,,0,,
 CO002614,Agencia Esmeraldas,office,CO000706,Nariño,Esmeraldas,,,,0,,
