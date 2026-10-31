@@ -929,7 +929,7 @@ CO000928,San Pedro De Jagua,city,,Cundinamarca,San Pedro De Jagua,4.6457216,-73.
 CO000929,Delicias,city,,Santander,Delicias,,,,0,,
 CO000930,Delgaditas,city,,Tolima,Delgaditas,5.0987430,-75.2362233,osm,0,,
 CO000931,Delicias,city,,Huila,Delicias,3.2800695,-74.9733971,manual,1,,
-CO000932,Desquite,city,,Huila,Desquite,,,,0,,
+CO000932,Desquite,city,,Huila,Desquite,3.1950000,-75.0310000,manual,1,,
 CO000933,Iles,city,,Nariño,Iles,0.9698295,-77.5201636,osm,0,,
 CO000934,Llanitos,city,,Huila,Llanitos,,,,0,,
 CO000935,La Llanada,city,,Santander,La Llanada,6.5607618,-73.2337155,osm,0,,
@@ -2095,7 +2095,7 @@ CO002096,Terminal de Mesitas,terminal,CO000892,Cundinamarca,Mesitas,,,,0,,
 CO002097,Terminal de Neiva,terminal,CO001082,Huila,Neiva,2.9175176,-75.2831209,legacy,0,https://www.elterminalneiva.com/,
 CO002098,Terminal de Pereira,terminal,CO001146,Risaralda,Pereira,4.8015987,-75.6933009,legacy,0,http://www.terminalpereira.com/ttp/,
 CO002099,Terminal de Leticia,terminal,CO001188,Tolima,Leticia,4.0360000,-75.3433000,redbus,0,,
-CO002100,Terminal de Desquite,terminal,CO000932,Huila,Desquite,,,,0,,
+CO002100,Terminal de Desquite,terminal,CO000932,Huila,Desquite,3.1950000,-75.0310000,manual,1,,"handmatig gecontroleerd (Desquite, ongeveer; 2,3 km van redbus-coördinaat)"
 CO002101,Terminal de Delicias,terminal,CO000931,Huila,Delicias,3.2800695,-74.9733971,manual,1,,"handmatig gecontroleerd (Delicias, kruispunt)"
 CO002102,Terminal de Chiriguana,terminal,CO000615,Cesar,Chiriguana,,,,0,,
 CO002103,Terminal de Codazzi,terminal,CO000822,Cesar,Codazzi,10.0430688,-73.2293554,photon,0,,photon: street
