@@ -644,7 +644,7 @@ CO000643,El Duende,city,,Santander,El Duende,6.8296752,-72.7649267,osm,0,,
 CO000644,El Tambo,city,,Nariño,El Tambo,1.4093115,-77.3923306,osm,0,,
 CO000645,El Estrecho,city,,Cauca,El Estrecho,1.9666698,-77.1193961,osm,0,,
 CO000646,El Venado,city,,Casanare,El Venado,5.0032119,-72.6890718,osm,0,,
-CO000647,El Triunfo,city,,Cundinamarca,El Triunfo,,,,0,,
+CO000647,El Triunfo,city,,Cundinamarca,El Triunfo,4.5423158,-74.4730751,manual,1,,
 CO000648,El Tope,city,,Santander,El Tope,,,,0,,
 CO000649,Rio Claro,city,,Tolima,Rio Claro,3.1125522,-75.6609925,osm,0,,
 CO000650,El Dorado,city,,Meta,El Dorado,3.7393505,-73.8350537,osm,0,,
@@ -2205,7 +2205,7 @@ CO002206,Terminal de El Viajano,terminal,CO000676,Córdoba,El Viajano,8.63190,-7
 CO002207,Terminal de El Bongo,terminal,CO000583,Sucre,El Bongo,,,,0,,
 CO002208,Terminal de El Espejo,terminal,CO000665,Huila,El Espejo,,,,0,,
 CO002209,Terminal de El Jordan,terminal,CO000666,Huila,El Jordan,,,,0,,
-CO002210,El Triunfo,stop,CO000647,Cundinamarca,El Triunfo,,,,0,,
+CO002210,El Triunfo,stop,CO000647,Cundinamarca,El Triunfo,4.5423158,-74.4730751,manual,1,,"handmatig gecontroleerd (El Triunfo, weg naar Viotá)"
 CO002211,Terminal De El Guamo,terminal,CO000564,Bolívar,El Guamo,10.0439523,-74.9953753,photon,0,,photon: street
 CO002212,Terminal El Tigre ,terminal,CO000684,Putumayo,El Tigre,,,,0,,
 CO002213,Variante El Viso,stop,CO000581,Bolívar,El Viso,,,,0,,
