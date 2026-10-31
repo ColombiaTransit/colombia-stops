@@ -383,7 +383,7 @@ CO000382,Briceño,city,,Cundinamarca,Briceño,4.9426886,-73.9629679,osm,0,,
 CO000383,Briceño,city,,Boyacá,Briceño,4.94208,-73.9612462,legacy,0,,
 CO000384,Busbanza,city,,Boyacá,Busbanza,5.8307833,-72.8838946,osm,0,,
 CO000385,La M,city,,Boyacá,La M,,,,0,,
-CO000386,Cerro de Burgos,city,,Bolívar,Cerro de Burgos,,,,0,,
+CO000386,Cerro de Burgos,city,,Bolívar,Cerro de Burgos,7.9764713,-73.9007035,manual,1,,
 CO000387,Bosavita,city,,Boyacá,Bosavita,,,,0,,
 CO000388,Boavita,city,,Boyacá,Boavita,6.3291974,-72.5857787,legacy,0,,
 CO000389,Boyaca,city,,Boyacá,Boyaca,5.4545233,-73.3615406,osm,0,,
@@ -2045,7 +2045,7 @@ CO002046,Terminal de Vista Hermosa,terminal,CO001009,Meta,Vista Hermosa,3.127883
 CO002047,Terminal De Leonas,terminal,CO001125,Meta,Leonas Pueblo Nuevo,,,,0,,
 CO002048,Cruce De Chiriguana,stop,CO000628,Cesar,Cruce De Chiriguana,9.3758539,-73.5342729,photon,0,,photon: street
 CO002049,Terminal de Villa De Leyva,terminal,CO000588,Boyacá,Villa De Leyva,5.6312013,-73.5257977,legacy,0,,
-CO002050,Oficina Cerro de Burgos,office,CO000386,Bolívar,Cerro de Burgos,,,,0,,
+CO002050,Oficina Cerro de Burgos,office,CO000386,Bolívar,Cerro de Burgos,7.9764713,-73.9007035,manual,1,,"handmatig gecontroleerd (plein Cerro de Burgos; 0,7 km van redbus-coördinaat)"
 CO002051,Terminal De San Miguel De Sema,terminal,CO000590,Boyacá,San Miguel De Sema,5.5186034,-73.7229042,osm,0,,
 CO002052,Terminal de San Juan,terminal,CO000843,La Guajira,San Juan Del Cesar,10.77445,-73.00062,legacy,0,,
 CO002053,Terminal De Mesetas,terminal,CO001260,Meta,Mesetas,3.3818076,-74.0458711,legacy,0,,
