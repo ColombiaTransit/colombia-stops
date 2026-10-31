@@ -2450,7 +2450,7 @@ CO002451,Condoto,stop,CO000608,Chocó,Condoto,5.0921969,-76.6513567,osm,0,,
 CO002452,Bolombolo,stop,CO000130,Antioquia,Bolombolo,5.9705417,-75.8372203,osm,0,,
 CO002453,Primavera,stop,CO000061,Antioquia,Primavera,5.6630191,-75.1724711,osm,0,,
 CO002454,San Jerónimo,stop,CO000227,Antioquia,San Jeronimo,6.4427228,-75.7279370,osm,0,,
-CO002455,El Paso,stop,CO000677,Cesar,El Paso,9.6589481,-73.7504695,osm,0,,
+CO002455,El Paso,stop,CO002741,Antioquia,El Paso,,,,0,,"NAKIJKEN: Rápido Ochoa tussen Caicedo en Urrao (Antioquia), zoek coördinaat; OSM-coördinaat van El Paso (Cesar) gewist; stad gecorrigeerd (redbus-correctie)"
 CO002456,Andes,stop,CO000019,Antioquia,Andes,5.6556134,-75.8776753,osm,0,,
 CO002457,El Barroso,stop,CO000219,Antioquia,El Barroso,5.8975578,-75.9160381,osm,0,,
 CO002458,Hispania,stop,CO000124,Antioquia,Hispania,5.7995350,-75.9073763,osm,0,,
@@ -2467,7 +2467,7 @@ CO002468,El Bongo,stop,CO000583,Sucre,El Bongo,,,,0,,"NIET EXPORTEREN: plek niet
 CO002469,Betulia,stop,CO000129,Antioquia,Betulia,6.1134294,-75.9845433,osm,0,,
 CO002470,Camiloce,stop,CO000132,Antioquia,Camiloce,6.0262195,-75.6988204,osm,0,,
 CO002471,Doradal,stop,CO000123,Antioquia,Doradal,5.8994679,-74.7340584,osm,0,,
-CO002472,El Plan,stop,CO000220,Antioquia,El Plan,,,,0,,
+CO002472,El Plan,stop,CO000220,Antioquia,El Plan,6.4246965,-75.9311286,manual,1,,"handmatig gecontroleerd (El Plan, punt langs de weg bij Caicedo)"
 CO002473,San Jacinto,stop,CO000582,Bolívar,San Jacinto,9.8296174,-75.1218628,osm,0,,
 CO002474,El Quince,stop,CO000221,Antioquia,El Quince,7.4054362,-75.3061440,osm,0,,
 CO002475,Manglar,stop,CO000125,Antioquia,Manglar,6.6940954,-75.9498596,osm,0,,
@@ -2736,3 +2736,4 @@ CO002737,Sisga,city,,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,0,,aangemaa
 CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,corregimiento van Pueblo Rico; aangemaakt via redbus-correctie
 CO002739,Montebello,city,,Huila,Montebello,3.2571008,-75.0743322,manual,1,,"vereda bij Baraya, tussen Delicias en El Desquite; aangemaakt via redbus-correctie"
 CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-correctie
+CO002741,El Paso,city,,Antioquia,El Paso,,,,0,,aangemaakt via redbus-correctie
