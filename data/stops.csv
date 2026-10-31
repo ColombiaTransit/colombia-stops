@@ -2399,7 +2399,7 @@ CO002400,Terminal de Villagarzon,terminal,CO001140,Putumayo,Villagarzón,1.03024
 CO002401,Terminal Sibundoy,terminal,CO001148,Putumayo,Sibundoy,1.2008720,-76.9130653,osm,0,,
 CO002402,Terminal de Tolu Viejo,terminal,CO001152,Sucre,Tolu Viejo,9.450791,-75.4421825,legacy,0,,
 CO002403,El Totumo,stop,CO002736,Antioquia,El Totumo,8.3302175,-76.7428131,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (langs de weg Turbo - Necoclí)
-CO002404,Terminal de Planadas,terminal,CO000991,Tolima,Planadas,3.1972000,-75.6541000,redbus,0,,
+CO002404,Terminal de Planadas,terminal,CO000991,Tolima,Planadas,3.1953210,-75.6456220,manual,1,,handmatig gecontroleerd (terminal Planadas)
 CO002405,Terminal de Puerto Umbria,terminal,CO001158,Putumayo,Puerto Umbria,0.8601735,-76.5806254,legacy,0,,
 CO002406,Terminal De Purificación,terminal,CO001175,Tolima,Purificación,3.8533794,-74.9325739,legacy,0,,
 CO002407,Terminal De Prado,terminal,CO001176,Tolima,Prado,3.750556,-74.929529,legacy,0,,
