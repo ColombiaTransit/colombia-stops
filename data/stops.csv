@@ -2342,7 +2342,7 @@ CO002343,Terminal Brucelas,terminal,CO000524,Huila,Brucelas,,,,0,,
 CO002344,Terminal De Isnos,terminal,CO000944,Huila,Isnos,,,,0,,
 CO002345,Terminal De Ospina,terminal,CO000943,Nariño,Ospina,,,,0,,
 CO002346,Terminal de Escaño,terminal,CO002735,Huila,Escaño,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Planadas → Escaño 200 min, Neiva → Escaño 210 min; departement (Huila/Tolima) onzeker; stad gecorrigeerd (redbus-correctie)"
-CO002347,Terminal de Esperanza,terminal,CO000709,Huila,Esperanza,,,,0,,"NAKIJKEN: niet gevonden; Coomotor Neiva ↔ Esperanza 155 min, in de reconstructie tussen La Plata en Paicol; waarschijnlijk NIET EXPORTEREN"
+CO002347,Terminal de Esperanza,terminal,CO000709,Huila,Esperanza,2.4804136,-75.8152674,manual,1,,"plek langs de weg, naam niet gevonden: Cruce Nolasco (ruta 24 La Plata - Paicol, afslag Itaibe); Coomotor La Plata 25 min, Paicol 20 min; Cootranshuila-busje staat er stil op Street View (sep 2024)"
 CO002348,Terminal de Espinal,terminal,CO000710,Tolima,Espinal,4.1648792,-74.8841182,legacy,0,,
 CO002349,Terminal de Estrella,terminal,CO000708,Huila,Estrella,,,,0,,
 CO002350,Terminal de Tres Esquinas,terminal,CO000712,Huila,Tres Esquinas,,,,0,,
