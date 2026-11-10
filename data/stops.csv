@@ -80,7 +80,7 @@ CO000078,Cordoba,city,,Antioquia,Cordoba,6.5183654,-75.7693333,osm,0,,
 CO000079,Sabanalarga,city,,Antioquia,Sabanalarga,6.8503096,-75.8180431,legacy,0,,
 CO000080,Rionegro,city,,Antioquia,Rionegro,6.1514265,-75.3728662,legacy,0,,
 CO000081,Pato,city,,Antioquia,Pato,7.4962536,-74.9232600,osm,0,,
-CO000082,Aleluyas,city,,Huila,Aleluyas,,,,0,,
+CO000082,Aleluyas,city,,Huila,Aleluyas,2.9806600,-75.4880330,manual,1,,"vereda van Palermo (Escuela Aleluyas) aan de weg Palermo - San Luis, bij de afslag Vía a Gaitania"
 CO000083,Alvarado,city,,Tolima,Alvarado,4.5671690,-74.9538251,osm,0,,
 CO000084,Bejuquillo,city,,Antioquia,Bejuquillo,7.3653950,-76.5041900,osm,0,,
 CO000085,Sucre,city,,Antioquia,Sucre,6.5950870,-75.7959717,osm,0,,
@@ -1360,7 +1360,7 @@ CO001360,Terminal de Cordoba,terminal,CO000078,Antioquia,Cordoba,,,,0,,
 CO001361,Terminal de Sabanalarga,terminal,CO000079,Antioquia,Sabanalarga,6.8503096,-75.8180431,legacy,0,,
 CO001362,Terminal de Rionegro,terminal,CO000080,Antioquia,Rionegro,6.1514265,-75.3728662,legacy,0,,
 CO001363,Terminal De Pato,terminal,CO000081,Antioquia,Pato,,,,0,,
-CO001364,Terminal De Aleluyas,terminal,CO000082,Huila,Aleluyas,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva → Palermo → Aleluyas (85 min na Palermo), waarschijnlijk ten westen van Palermo"
+CO001364,Terminal De Aleluyas,terminal,CO000082,Huila,Aleluyas,2.9806600,-75.4880330,manual,1,,"handmatig gecontroleerd (Escuela Aleluyas, Coomotor Neiva - Palermo - Aleluyas - Corozal)"
 CO001365,Terminal de Alvarado,terminal,CO000083,Tolima,Alvarado,,,,0,,
 CO001366,Terminal de Sucre,terminal,CO000085,Antioquia,Sucre,,,,0,,
 CO001367,Terminal de Olaya,terminal,CO000087,Antioquia,Olaya,,,,0,,
