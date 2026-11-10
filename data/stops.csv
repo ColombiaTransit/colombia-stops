@@ -826,7 +826,7 @@ CO000825,Pelaya,city,,Cesar,Pelaya,8.6889571,-73.6631825,legacy,0,,
 CO000826,Pailitas,city,,Cesar,Pailitas,8.9588109,-73.6231268,legacy,0,,
 CO000827,Valledupar,city,,Cesar,Valledupar,10.4447541,-73.24544,legacy,0,,
 CO000828,Cimitarra,city,,Santander,Cimitarra,6.3137303,-73.947695,legacy,0,,
-CO000829,Santa Cecilia,city,,Nariño,Santa Cecilia,,,,0,,
+CO000829,Santa Cecilia,city,,Nariño,Santa Cecilia,1.5577758,-77.2134787,manual,1,,"corregimiento van San Lorenzo (parque principal), ten westen van La Unión"
 CO000830,Puerto Oculto,city,,Cesar,Puerto Oculto,,,,0,,
 CO000831,Cilos,city,,Norte de Santander,Cilos,,,,0,,
 CO000832,La Ceba,city,,Santander,La Ceba,,,,0,,
@@ -1650,7 +1650,7 @@ CO001650,Santa Cruz,stop,CO000694,Nariño,Santa Cruz,1.5191435,-77.2796582,osm,0
 CO001651,Santa Rosa,stop,CO001199,Nariño,Santa Rosa,,,,0,,
 CO001652,Terminal De Babegas,terminal,CO000356,Norte de Santander,Babegas,,,,0,,
 CO001653,Terminal De La Ceba,terminal,CO000832,Santander,La Ceba,,,,0,,
-CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,,,,0,,"NAKIJKEN: Photon-coördinaat lag in Bogotá, gewist; halte van Expreso San Juan de Pasto vanaf Pasto"
+CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,1.5577758,-77.2134787,manual,1,,"handmatig gecontroleerd (parque principal Santa Cecilia, San Lorenzo; Expreso San Juan de Pasto via La Unión)"
 CO001655,Parque principal Santa Ines,stop,CO000690,Nariño,Santa Ines,,,,0,,
 CO001656,Terminal De Santa Lucia,terminal,CO000306,Atlántico,Santa Lucia,,,,0,,
 CO001657,Terminal de El Tambo,terminal,CO000644,Nariño,El Tambo,,,,0,,
