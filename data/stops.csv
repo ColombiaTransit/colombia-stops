@@ -371,7 +371,7 @@ CO000370,Belen,city,,Boyacá,Belen,5.988784,-72.9124759,legacy,0,,
 CO000371,Berbeo,city,,Boyacá,Berbeo,5.2261415,-73.1265012,osm,0,,
 CO000372,Beteitiva,city,,Boyacá,Beteitiva,5.9108483,-72.8089216,osm,0,,
 CO000373,Betulia,city,,Santander,Betulia,6.9009558,-73.2834658,legacy,0,,
-CO000374,Belen,city,,Huila,Belen,,,,0,,
+CO000374,Belen,city,,Huila,Belen,2.2009693,-76.0482561,manual,1,,"corregimiento van La Plata aan de weg naar Puracé; redbus 203178 is bij Coomotor deze Belén (override in gtfs-redbus), bij Cootrachica Belén (Boyacá)"
 CO000375,Becerril,city,,Cesar,Becerril,9.7034543,-73.280116,legacy,0,,
 CO000376,Berlin,city,,Santander,Berlin,,,,0,,
 CO000377,Pueblo Bello,city,,Cesar,Pueblo Bello,10.4119057,-73.5909603,osm,0,,
