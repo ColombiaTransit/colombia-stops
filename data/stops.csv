@@ -2094,7 +2094,7 @@ CO002095,Terminal de Melgar,terminal,CO001190,Tolima,Melgar,4.228114,-74.620895,
 CO002096,Terminal de Mesitas,terminal,CO000892,Cundinamarca,Mesitas,4.5803716,-74.4433550,manual,1,,handmatig gecontroleerd (Mesitas del Colegio)
 CO002097,Terminal de Neiva,terminal,CO001082,Huila,Neiva,2.9175176,-75.2831209,legacy,0,https://www.elterminalneiva.com/,
 CO002098,Terminal de Pereira,terminal,CO001146,Risaralda,Pereira,4.8015987,-75.6933009,legacy,0,http://www.terminalpereira.com/ttp/,
-CO002099,Terminal de Leticia,terminal,CO001188,Tolima,Leticia,4.0360000,-75.3433000,redbus,0,,
+CO002099,Terminal de Leticia,terminal,CO002747,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,handmatig gecontroleerd (Coomotor La Plata/Belén - Puracé - Popayán); stad gecorrigeerd (redbus-correctie)
 CO002100,Terminal de Desquite,terminal,CO000932,Huila,Desquite,3.1950000,-75.0310000,manual,1,,"handmatig gecontroleerd (Desquite, ongeveer; 2,3 km van redbus-coördinaat); El Desquite: caserío/vereda in de gemeente Baraya (Huila)"
 CO002101,Terminal de Delicias,terminal,CO000931,Huila,Delicias,3.2800695,-74.9733971,manual,1,,"handmatig gecontroleerd (Delicias, kruispunt)"
 CO002102,Terminal de Chiriguana,terminal,CO000615,Cesar,Chiriguana,,,,0,,
@@ -2741,3 +2741,4 @@ CO002743,La Joya,city,,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,aangemaa
 CO002744,El Palmar,city,,Santander,El Palmar,,,,0,,aangemaakt via redbus-correctie
 CO002745,El Ébano,city,,Cundinamarca,El Ébano,,,,0,,aangemaakt via redbus-correctie
 CO002746,Oficina Sotramagdalena Puerto Wilches,office,CO001153,Santander,Puerto Wilches,7.3462506,-73.9043492,manual,1,,"handmatig gecontroleerd (Calle 4, Sotramagdalena-busje op Street View); redbus noemt het punt 'Oficina Puerto Wilches' maar hangt het onder 'Yuto (Cho)'"
+CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,"bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie"
