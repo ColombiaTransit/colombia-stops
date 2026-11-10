@@ -2742,3 +2742,4 @@ CO002744,El Palmar,city,,Santander,El Palmar,,,,0,,aangemaakt via redbus-correct
 CO002745,El Ébano,city,,Cundinamarca,El Ébano,,,,0,,aangemaakt via redbus-correctie
 CO002746,Oficina Sotramagdalena Puerto Wilches,office,CO001153,Santander,Puerto Wilches,7.3462506,-73.9043492,manual,1,,"handmatig gecontroleerd (Calle 4, Sotramagdalena-busje op Street View); redbus noemt het punt 'Oficina Puerto Wilches' maar hangt het onder 'Yuto (Cho)'"
 CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,"bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie"
+CO002748,Corozal,city,,Huila,Corozal,2.9893440,-75.5112610,manual,1,,"vereda van Palermo aan de Vía a Gaitania (Coomotor Neiva - Palermo - Aipecito); redbus 196177 is bij Coomotor deze Corozal (override in gtfs-redbus), bij Expreso Brasilia Corozal (Sucre)"
