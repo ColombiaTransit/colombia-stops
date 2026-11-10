@@ -2526,7 +2526,7 @@ CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,11.2245613,-74.16
 CO002528,Arjona,stop,CO000295,Bolívar,Arjona,10.2489051,-75.3187993,photon,0,,stad gecorrigeerd (redbus-correctie); photon: street
 CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,,,,0,,
 CO002530,CICUCO-BOLIVAR,stop,CO000475,Bolívar,Cicuco,,,,0,,
-CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,0,,"NAKIJKEN: coördinaat cruce La Loma onzeker; tijden van/naar El Burro, Aguas Claras en Planeta Rica onmogelijk; handmatig gecontroleerd (cruce La Loma)"
+CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,1,,"handmatig gecontroleerd (cruce La Loma, Ruta 45); buren Cuatro Vientos (56 ritten), Cruce de Chiriguaná (91) en Bosconia passen; onmogelijke tijden naar El Burro, Aguas Claras en Planeta Rica komen uit de door elkaar gehaalde haltevolgorde van Expreso Brasilia"
 CO002532,EL VISO,stop,CO000581,Bolívar,El Viso,10.1704065,-75.2573172,osm,0,,
 CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,10.3553739,-75.4392955,photon,0,,photon: poi
 CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
