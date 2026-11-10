@@ -1885,7 +1885,7 @@ CO001886,Guachucal,stop,CO001041,Nariño,Guachucal,0.9573434,-77.7333581,osm,0,,
 CO001887,Consaca Parque principal,stop,CO000851,Nariño,Consaca,,,,0,,
 CO001888,Terminal El Rincon,terminal,CO001133,Nariño,Rincon,,,,0,,
 CO001889,Terminal de Esmeraldas,terminal,CO000706,Nariño,Esmeraldas,,,,0,,
-CO001890,Terminal de Rosario,terminal,CO001171,Nariño,Rosario,,,,0,,
+CO001890,Terminal de Rosario,terminal,CO002749,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"handmatig gecontroleerd (centrum El Rosario; Transcordillera Pasto - El Rosario 180 min - Policarpa); stad gecorrigeerd (redbus-correctie)"
 CO001891,Terminal de Sidon,terminal,CO001130,Nariño,Sidon,,,,0,,
 CO001892,Terminal de Pizanda,terminal,CO001131,Nariño,Pizanda,,,,0,,
 CO001893,Terminal de Victoria,terminal,CO000722,Caldas,Victoria,5.3121784,-74.9125459,photon,0,,photon: street
@@ -2608,7 +2608,7 @@ CO002609,Terminal San Jose,terminal,CO001036,Nariño,San Jose(pas),1.4745107,-77
 CO002610,Agencia Policarpa,office,CO001165,Nariño,Policarpa,,,,0,,
 CO002611,Agencia Remolino BP,office,CO001263,Nariño,Remolino,1.6747720,-77.3304252,manual,1,,"handmatig gecontroleerd (El Remolino, Panamericana; Transcordillera noteert 360 min vanaf Pasto, met de auto ~2 u)"
 CO002612,Agencia Santa Rosa,office,CO001199,Nariño,Santa Rosa,1.6128563,-77.0607087,photon,0,,photon: street
-CO002613,Agencia Rosario,office,CO001171,Nariño,Rosario,,,,0,,
+CO002613,Agencia Rosario,office,CO002749,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"handmatig gecontroleerd (centrum El Rosario; Transcordillera Pasto - El Rosario 180 min - Policarpa); stad gecorrigeerd (redbus-correctie)"
 CO002614,Agencia Esmeraldas,office,CO000706,Nariño,Esmeraldas,,,,0,,
 CO002615,Agencia Pisanda,office,CO001132,Nariño,Pisanda,,,,0,,
 CO002616,Agencia Rincon,office,CO001133,Nariño,Rincon,,,,0,,NIET EXPORTEREN: plek niet te vinden; Transcordillera Agencia Pasto → Rincón 240 min
@@ -2743,3 +2743,4 @@ CO002745,El Ébano,city,,Cundinamarca,El Ébano,,,,0,,aangemaakt via redbus-corr
 CO002746,Oficina Sotramagdalena Puerto Wilches,office,CO001153,Santander,Puerto Wilches,7.3462506,-73.9043492,manual,1,,"handmatig gecontroleerd (Calle 4, Sotramagdalena-busje op Street View); redbus noemt het punt 'Oficina Puerto Wilches' maar hangt het onder 'Yuto (Cho)'"
 CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,"bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie"
 CO002748,Corozal,city,,Huila,Corozal,2.9893440,-75.5112610,manual,1,,"vereda van Palermo aan de Vía a Gaitania (Coomotor Neiva - Palermo - Aipecito); redbus 196177 is bij Coomotor deze Corozal (override in gtfs-redbus), bij Expreso Brasilia Corozal (Sucre)"
+CO002749,El Rosario,city,,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"gemeente El Rosario, noordelijk van El Remolino (Panamericana); redbus noemt het Rosario (nar); aangemaakt via redbus-correctie"
