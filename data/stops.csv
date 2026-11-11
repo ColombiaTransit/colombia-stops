@@ -2077,7 +2077,7 @@ CO002078,Terminal De Pipiral,terminal,CO001139,Meta,Pipiral,,,,0,,
 CO002079,Terminal de Maracos,terminal,CO001145,Meta,Villavicencio,4.1322520,-73.6035986,osm,0,,
 CO002080,Terminal de Montecarlo,terminal,CO001145,Meta,Villavicencio,4.1322520,-73.6035986,osm,0,,
 CO002081,Terminal de Urumita,terminal,CO000818,Cesar,Urumita,10.5654,-73.0169559,legacy,0,,
-CO002082,Terminal De Mesitas,terminal,CO001050,Huila,Mesitas,,,,0,,
+CO002082,Terminal De Mesitas,terminal,CO001050,Huila,Mesitas,3.3127410,-75.5224340,manual,1,,"handmatig gecontroleerd (dorp La Ceja - Mesitas, Aipe, aan de weg Santa Rita - Praga; Coomotor Planadas - Primavera - Mesitas - Escaño - Praga); de plaats CO001050 (OSM bij 2.75,-75.24) is een andere Mesitas"
 CO002083,Terminal De Tobasias,terminal,CO001182,Meta,Tobasias,,,,0,,
 CO002084,Terminal de Guamal,terminal,CO001095,Meta,Guamal,,,,0,,
 CO002085,Terminal de Medina,terminal,CO000884,Cundinamarca,Medina,4.510408,-73.3510921,legacy,0,,
