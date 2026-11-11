@@ -2403,7 +2403,7 @@ CO002404,Terminal de Planadas,terminal,CO000991,Tolima,Planadas,3.1953210,-75.64
 CO002405,Terminal de Puerto Umbria,terminal,CO001158,Putumayo,Puerto Umbria,0.8601735,-76.5806254,legacy,0,,
 CO002406,Terminal De Purificación,terminal,CO001175,Tolima,Purificación,3.8533794,-74.9325739,legacy,0,,
 CO002407,Terminal De Prado,terminal,CO001176,Tolima,Prado,3.750556,-74.929529,legacy,0,,
-CO002408,Terminal De Pradera,terminal,CO001179,Tolima,Pradera,,,,0,,
+CO002408,Terminal De Pradera,terminal,CO002759,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"handmatig gecontroleerd (Iglesia de La Pradera, vereda La Pradera, Neiva; Coomotor Aipecito 20-45 min - La Pradera); stad gecorrigeerd (redbus-correctie, redbus zet hem in Tolima)"
 CO002409,Terminal de Tolu,terminal,CO001163,Sucre,Tolú,9.5201209,-75.5789304,legacy,0,,
 CO002410,Terminal De Puli,terminal,CO001218,Cundinamarca,Puli,4.68073,-74.71366,legacy,0,,
 CO002411,Riohacha Conexión Barranquilla,stop,CO001080,La Guajira,Riohacha,,,,0,,
@@ -2753,3 +2753,4 @@ CO002755,El Dieciocho,city,,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,
 CO002756,El Quince,city,,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,"km 15 aan de Ruta 60 (El Carmen de Atrato - Quibdó); aangemaakt via redbus-correctie"
 CO002757,La Gran Vía,city,,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"corregimiento in de Zona Bananera, tussen Sevilla en Varela"
 CO002758,Terminal De La Gran Via (Cootracar),terminal,CO002757,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"handmatig gecontroleerd (La Gran Vía, Zona Bananera); redbus 242764 is bij Cootracar deze halte (override in gtfs-redbus), bij Expreso Sol La Gran Vía in Cundinamarca"
+CO002759,Pradera,city,,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"vereda La Pradera (Neiva), 7,7 km ten zuidwesten van Aipecito; aangemaakt via redbus-correctie"
