@@ -1534,7 +1534,7 @@ CO001535,Agencia parque principal La Cruz,office,CO000696,Nariño,La Cruz,,,,0,,
 CO001536,Termina de Puerto Araujo,stop,CO000309,Santander,Puerto Araujo,6.5211915,-74.1012129,legacy,0,,
 CO001537,Terminal de La Argentina,terminal,CO002629,Huila,La Argentina,2.1964933,-75.9804084,manual,1,,"handmatig gecontroleerd (La Argentina, Huila; 0,3 km van redbus-coördinaat)"
 CO001538,Terminal De La Paila,terminal,CO001244,Valle del Cauca,La Paila,,,,0,,
-CO001539,Terminal San Pablo,terminal,CO000573,Bolívar,San Pablo,,,,0,,photon: street; stad gecorrigeerd (redbus-correctie)
+CO001539,Terminal San Pablo,terminal,CO000573,Bolívar,San Pablo,7.4793700,-73.9218630,manual,1,,"handmatig gecontroleerd (Calle 17 No 6-13, San Pablo, Bolívar; Sotramagdalena); stad gecorrigeerd (redbus-correctie); photon: street; stad gecorrigeerd (redbus-correctie)"
 CO001540,Terminal Calima Darién,terminal,CO000807,Valle del Cauca,Calima Darién,3.9316091,-76.4838629,manual,1,,"handmatig gecontroleerd (El Darién, Cra. 6A calles 9-10)"
 CO001541,Terminal De Armenia,terminal,CO000304,Antioquia,Armenia Mantequilla,,,,0,,"NIET EXPORTEREN: alleen gebruikt door testmaatschappij van redbus (Colombiatest1 / OL_Colombiatest), geen echte dienst"
 CO001542,Terminal De San Jose,terminal,CO000257,Antioquia,San Jose De La Montaña,,,,0,,
