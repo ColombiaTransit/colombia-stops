@@ -200,7 +200,7 @@ CO000198,La Honda,city,,Antioquia,La Honda,6.7802722,-75.8276703,osm,0,,
 CO000199,Santo Domingo,city,,Antioquia,Santo Domingo,6.4712210,-75.1643724,osm,0,,
 CO000200,El Brasil,city,,Antioquia,El Brasil,,,,0,,
 CO000201,Cruce Aipe,city,,Huila,Cruce Aipe,,,,0,,
-CO000202,Alto Cocal,city,,Huila,Alto Cocal,,,,0,,
+CO000202,Alto Cocal,city,,Huila,Alto Cocal,3.1418690,-75.5162041,manual,1,,"vereda Alto Cocal aan de weg San Luis - Aipecito (Neiva)"
 CO000203,Esmeralda Alta,city,,Tolima,Esmeralda Alta,,,,0,,
 CO000204,Alto Roblar,city,,Huila,Alto Roblar,,,,0,,
 CO000205,La Quiebra,city,,Antioquia,La Quiebra,,,,0,,
@@ -1481,7 +1481,7 @@ CO001481,Terminal de El Tres,terminal,CO000196,Antioquia,El Tres,,,,0,,
 CO001482,Terminal de La Honda,terminal,CO000198,Antioquia,La Honda,,,,0,,
 CO001483,Terminal De Santo Domingo,terminal,CO000199,Antioquia,Santo Domingo,6.4710652,-75.1641684,osm,0,,
 CO001484,Terminal De El Brasil,terminal,CO000200,Antioquia,El Brasil,,,,0,,
-CO001485,Terminal de Alto Cocal,terminal,CO000202,Huila,Alto Cocal,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Alto Cocal 415 min"
+CO001485,Terminal de Alto Cocal,terminal,CO000202,Huila,Alto Cocal,3.1418690,-75.5162041,manual,1,,"handmatig gecontroleerd (school Alto Cocal, weg San Luis - Aipecito, Neiva; Coomotor El Cocal 40 min - Alto Cocal - Cruce Florida - Aipecito)"
 CO001486,Terminal de Esmeralda Alta,terminal,CO000203,Tolima,Esmeralda Alta,,,,0,,
 CO001487,Terminal de Alto Roblar,terminal,CO000204,Huila,Alto Roblar,,,,0,,
 CO001488,Terminal De La Quiebra,terminal,CO000205,Antioquia,La Quiebra,,,,0,,
