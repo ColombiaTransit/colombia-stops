@@ -2256,7 +2256,7 @@ CO002257,Cravo Norte,stop,CO000692,Arauca,Cravo Norte,6.2991553,-70.2064600,osm,
 CO002258,Terminal De Fomeque,terminal,CO000862,Cundinamarca,Fomeque,4.4864886,-73.8937187,osm,0,,
 CO002259,Terminal De Sisga,terminal,CO002737,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,1,,handmatig gecontroleerd (kruising bij embalse del Sisga); stad gecorrigeerd (redbus-correctie)
 CO002260,Terminal De Siza,terminal,CO000432,Boyacá,Siza,,,,0,,
-CO002261,Terminal De Sopo,terminal,CO000856,Cundinamarca,Sopo,,,,0,,
+CO002261,Terminal De Sopo,terminal,CO000856,Cundinamarca,Sopo,4.9078771,-73.9400237,manual,1,,"handmatig gecontroleerd (centrum Sopó; Cootracar; redbus-adres Cra. 14b # 9-16 Chía is het kantoor, niet de halte)"
 CO002262,Terminal De Sutarriba,terminal,CO000419,Boyacá,Sutarriba,,,,0,,
 CO002263,Terminal De Tibasosa,terminal,CO000420,Boyacá,Tibasosa,,,,0,,
 CO002264,Terminal De Tota,terminal,CO000421,Boyacá,Tota,,,,0,,
