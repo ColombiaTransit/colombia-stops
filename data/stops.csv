@@ -2641,7 +2641,6 @@ CO002642,Santa Rosa,city,,Bolívar,Santa Rosa,7.9628301,-74.0534049,legacy,0,,al
 CO002643,Animas,stop,CO000036,Chocó,Animas,,,,0,,
 CO002644,Santa Cecilia,stop,CO002738,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,"handmatig gecontroleerd (Santa Cecilia, Pueblo Rico); stad gecorrigeerd (redbus-correctie)"
 CO002645,CHOCONTA-CUNDINAMARCA,stop,CO000613,Cundinamarca,Choconta,5.1468134,-73.6899902,photon,0,,photon: street
-CO002646,Ofiricna Giron,stop,CO001016,Santander,Giron,7.0712840,-73.1727860,manual,1,,"handmatig gecontroleerd (kleine terminal de transporte Girón, Carrera 29 # 34A-185, zelfde plek als Terminal Girón CO002674; Sotramagdalena)"
 CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,6.4839379,-74.3901332,photon,0,,photon: street
 CO002648,SABANA DE TORRES,stop,CO000987,Santander,Sabana de Torres,7.3930906,-73.4925010,photon,0,,photon: poi
 CO002649,SAN GIL,stop,CO001020,Santander,San Gil,,,,0,,
@@ -2669,7 +2668,7 @@ CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,"NIET EXPORTEREN: plek 
 CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,5.2986204,-75.0345624,photon,0,,photon: street
 CO002672,Chipata.,stop,CO000599,Santander,Chipata,6.0626181,-73.6374574,photon,0,,photon: poi
 CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,7.7276090,-73.9513130,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (restaurant Las Ahuyamas langs de weg Simití - San Pablo)
-CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,7.0712840,-73.1727860,manual,1,,handmatig gecontroleerd (Girón; Copetran / Cootransmagdalena)
+CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,7.0712840,-73.1727860,manual,1,,"handmatig gecontroleerd (kleine terminal de transporte Girón, Carrera 29 # 34A-185; Copetran, Cootransmagdalena, Sotramagdalena); CO002646 (Oficina Girón) hierin opgegaan"
 CO002675,GUARANDA - SUCRE,stop,CO001040,Sucre,Guaranda,,,,0,,
 CO002676,IBAGUE,stop,CO000514,Tolima,Ibague,4.4227454,-75.2329196,photon,0,,photon: street
 CO002677,Los Almendros,stop,CO000769,Valle del Cauca,Cartago,4.7610328,-75.9006921,photon,0,,photon: poi
