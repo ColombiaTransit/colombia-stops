@@ -1930,7 +1930,7 @@ CO001931,Terminal De Santa Rita,terminal,CO001127,Vichada,Santa Rita,,,,0,,
 CO001932,Terminal De Silos,terminal,CO000956,Norte de Santander,Silos,,,,0,,
 CO001933,Terminal De Teorama,terminal,CO000957,Norte de Santander,Teorama,,,,0,,
 CO001934,Terminal De La Vega,terminal,CO000911,Cundinamarca,La Vega,4.9983251,-74.3405829,photon,0,,photon: house
-CO001935,Terminal de San Luis,terminal,CO001102,Huila,San Luis,3.0818000,-75.4875000,redbus,0,,
+CO001935,Terminal de San Luis,terminal,CO001102,Huila,San Luis,3.0817440,-75.4846250,manual,1,,"handmatig gecontroleerd (corregimiento San Luis, Neiva; Coomotor Palermo - Corozal - San Luis - Cocal - Aipecito)"
 CO001936,Terminal de san Pedro,terminal,CO001103,Huila,San Pedro,,,,0,,
 CO001937,Terminal de San Roque,terminal,CO001104,Huila,San Roque,2.0603000,-76.0086000,redbus,0,,
 CO001938,Terminal de Santa Rita,terminal,CO001105,Huila,Santa Rita,3.2422400,-75.5669900,manual,1,,"handmatig gecontroleerd (dorpskern Santa Rita volgens OSM, Aipe; Coomotor Planadas - Santa Rita - Primavera - Mesitas - Praga - Aipe)"
