@@ -2425,7 +2425,7 @@ CO002426,Terminal de Cienega,terminal,CO000445,Boyacá,Ciénega,5.4096121,-73.29
 CO002427,SAN MIGUEL,stop,CO000996,Caldas,San Miguel,5.3553026,-75.1148260,osm,0,,
 CO002428,VILLAGARZON,stop,CO001140,Putumayo,Villagarzón,1.0306708,-76.6169100,osm,0,,
 CO002429,"CUBARRAL, MET",stop,CO000845,Meta,Cubarral,3.7943159,-73.8390382,osm,0,,
-CO002430,Agencia Acacias,office,CO000007,Meta,Acacias,,,,0,,
+CO002430,Agencia Acacias,office,CO000007,Meta,Acacias,3.9866000,-73.7643000,manual,1,,benadering: centrum Acacías (kantoor Rápido los Centauros niet apart gevonden)
 CO002431,Agencia Villavicencio,office,CO001145,Meta,Villavicencio,4.1514131,-73.6364704,photon,0,,photon: poi
 CO002432,Agencia Granada,office,CO000998,Meta,Granada,,,,0,,
 CO002433,Agencia Fuente de Oro,office,CO001044,Meta,Fuentedeoro,3.4602885,-73.6196183,manual,1,,"handmatig gecontroleerd (kantoor Rápido los Centauros, Calle 10 # 14-21)"
