@@ -2669,7 +2669,7 @@ CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,"NIET EXPORTEREN: plek 
 CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,5.2986204,-75.0345624,photon,0,,photon: street
 CO002672,Chipata.,stop,CO000599,Santander,Chipata,6.0626181,-73.6374574,photon,0,,photon: poi
 CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,7.7276090,-73.9513130,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (restaurant Las Ahuyamas langs de weg Simití - San Pablo)
-CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,,,,0,,
+CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,7.0712840,-73.1727860,manual,1,,handmatig gecontroleerd (Girón; Copetran / Cootransmagdalena)
 CO002675,GUARANDA - SUCRE,stop,CO001040,Sucre,Guaranda,,,,0,,
 CO002676,IBAGUE,stop,CO000514,Tolima,Ibague,4.4227454,-75.2329196,photon,0,,photon: street
 CO002677,Los Almendros,stop,CO000769,Valle del Cauca,Cartago,4.7610328,-75.9006921,photon,0,,photon: poi
