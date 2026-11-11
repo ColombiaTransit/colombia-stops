@@ -2341,7 +2341,7 @@ CO002342,Terminal de Criollos,terminal,CO000693,Huila,Criollos,,,,0,,
 CO002343,Terminal Brucelas,terminal,CO000524,Huila,Brucelas,,,,0,,
 CO002344,Terminal De Isnos,terminal,CO000944,Huila,Isnos,,,,0,,
 CO002345,Terminal De Ospina,terminal,CO000943,Nariño,Ospina,,,,0,,
-CO002346,Terminal de Escaño,terminal,CO002735,Huila,Escaño,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Planadas → Escaño 200 min, Neiva → Escaño 210 min; departement (Huila/Tolima) onzeker; stad gecorrigeerd (redbus-correctie)"
+CO002346,Terminal de Escaño,terminal,CO002735,Huila,Escaño,3.3057890,-75.4977790,manual,1,,"plek langs de weg Praga - La Ceja (Aipe), 20 min na Mesitas en 30 min voor Praga; stad gecorrigeerd (redbus-correctie)"
 CO002347,Terminal de Esperanza,terminal,CO000709,Huila,Esperanza,2.4804136,-75.8152674,manual,1,,"plek langs de weg, naam niet gevonden: Cruce Nolasco (ruta 24 La Plata - Paicol, afslag Itaibe); Coomotor La Plata 25 min, Paicol 20 min; Cootranshuila-busje staat er stil op Street View (sep 2024)"
 CO002348,Terminal de Espinal,terminal,CO000710,Tolima,Espinal,4.1648792,-74.8841182,legacy,0,,
 CO002349,Terminal de Estrella,terminal,CO000708,Huila,Estrella,,,,0,,
@@ -2729,7 +2729,7 @@ CO002730,Sevilla,city,,Magdalena,Sevilla,,,,0,,aangemaakt via redbus-correctie
 CO002731,Las Ahuyamas,city,,Bolívar,Las Ahuyamas,,,,0,,aangemaakt via redbus-correctie
 CO002732,El Paujil,city,,Caquetá,El Paujil,,,,0,,aangemaakt via redbus-correctie
 CO002733,Gallego,city,,Huila,Gallego,,,,0,,aangemaakt via redbus-correctie
-CO002735,Escaño,city,,Huila,Escaño,,,,0,,aangemaakt via redbus-correctie
+CO002735,Escaño,city,,Huila,Escaño,3.3057890,-75.4977790,manual,1,,"langs de weg Praga - La Ceja (Aipe); aangemaakt via redbus-correctie"
 CO002736,El Totumo,city,,Antioquia,El Totumo,,,,0,,aangemaakt via redbus-correctie
 CO002737,Sisga,city,,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,0,,aangemaakt via redbus-correctie
 CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,corregimiento van Pueblo Rico; aangemaakt via redbus-correctie
