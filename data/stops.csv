@@ -2550,7 +2550,7 @@ CO002551,FLORENCIA,stop,CO000332,Caquetá,Florencia,1.6158666,-75.6143045,osm,0,
 CO002552,ALTAMIRA,stop,CO000107,Huila,Altamira,2.0644000,-75.7874126,osm,0,,
 CO002553,ISNOS,stop,CO000973,Huila,San Jose De Isnos,1.9301058,-76.2150064,osm,0,,
 CO002554,BELALCAZAR,stop,CO000368,Cauca,Belalcazar,4.99291,-75.81248,legacy,0,,
-CO002555,El dieciocho,stop,CO000675,Santander,El Dieciocho,8.5345244,-75.8116929,osm,0,,
+CO002555,El dieciocho,stop,CO002755,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,"handmatig gecontroleerd (El 18 Vía Medellín, km 18 aan de Ruta 60 Quibdó - Medellín, tussen Careperro en Puente Barbudo); Rápido Ochoa: Quibdó 30 min-2 u (tijden wisselen), El Siete 150 min; stad gecorrigeerd (redbus-correctie, was Santander)"
 CO002556,Tado,stop,CO000607,Chocó,Tado,5.2633780,-76.5621239,osm,0,,
 CO002557,BUENAVENTURA,stop,CO000516,Valle del Cauca,Buenaventura,3.8881929,-77.0738324,osm,0,,
 CO002558,Variante San Onofre,stop,CO000940,Sucre,San Onofre,9.7396934,-75.5277744,photon,0,,photon: house
@@ -2749,3 +2749,4 @@ CO002751,Terminal De La Union,terminal,CO002750,Tolima,La Union,3.2021779,-75.57
 CO002752,Primavera,city,,Huila,Primavera,3.2564210,-75.5512910,manual,1,,"benadering langs de weg Santa Rita - Praga (Aipe); aangemaakt via redbus-correctie"
 CO002753,Tambo,city,,Huila,Tambo,3.3186700,-75.3259300,manual,1,,"langs de weg Aipe - Praga (Aipe); aangemaakt via redbus-correctie"
 CO002754,El Siete,city,,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"corregimiento van El Carmen de Atrato; aangemaakt via redbus-correctie"
+CO002755,El Dieciocho,city,,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,"km 18 aan de Ruta 60 (Quibdó - El Carmen de Atrato); aangemaakt via redbus-correctie"
