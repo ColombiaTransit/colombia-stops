@@ -2641,7 +2641,7 @@ CO002642,Santa Rosa,city,,Bolívar,Santa Rosa,7.9628301,-74.0534049,legacy,0,,al
 CO002643,Animas,stop,CO000036,Chocó,Animas,,,,0,,
 CO002644,Santa Cecilia,stop,CO002738,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,"handmatig gecontroleerd (Santa Cecilia, Pueblo Rico); stad gecorrigeerd (redbus-correctie)"
 CO002645,CHOCONTA-CUNDINAMARCA,stop,CO000613,Cundinamarca,Choconta,5.1468134,-73.6899902,photon,0,,photon: street
-CO002646,Ofiricna Giron,stop,CO001016,Santander,Giron,,,,0,,
+CO002646,Ofiricna Giron,stop,CO001016,Santander,Giron,7.0712840,-73.1727860,manual,1,,"handmatig gecontroleerd (kleine terminal de transporte Girón, Carrera 29 # 34A-185, zelfde plek als Terminal Girón CO002674; Sotramagdalena)"
 CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,6.4839379,-74.3901332,photon,0,,photon: street
 CO002648,SABANA DE TORRES,stop,CO000987,Santander,Sabana de Torres,7.3930906,-73.4925010,photon,0,,photon: poi
 CO002649,SAN GIL,stop,CO001020,Santander,San Gil,,,,0,,
