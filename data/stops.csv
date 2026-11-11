@@ -2751,3 +2751,5 @@ CO002753,Tambo,city,,Huila,Tambo,3.3186700,-75.3259300,manual,1,,"langs de weg A
 CO002754,El Siete,city,,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"corregimiento van El Carmen de Atrato; aangemaakt via redbus-correctie"
 CO002755,El Dieciocho,city,,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,"km 18 aan de Ruta 60 (Quibdó - El Carmen de Atrato); aangemaakt via redbus-correctie"
 CO002756,El Quince,city,,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,"km 15 aan de Ruta 60 (El Carmen de Atrato - Quibdó); aangemaakt via redbus-correctie"
+CO002757,La Gran Vía,city,,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"corregimiento in de Zona Bananera, tussen Sevilla en Varela"
+CO002758,Terminal De La Gran Via (Cootracar),terminal,CO002757,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"handmatig gecontroleerd (La Gran Vía, Zona Bananera); redbus 242764 is bij Cootracar deze halte (override in gtfs-redbus), bij Expreso Sol La Gran Vía in Cundinamarca"
