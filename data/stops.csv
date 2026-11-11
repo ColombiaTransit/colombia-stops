@@ -2469,7 +2469,7 @@ CO002470,Camiloce,stop,CO000132,Antioquia,Camiloce,6.0262195,-75.6988204,osm,0,,
 CO002471,Doradal,stop,CO000123,Antioquia,Doradal,5.8994679,-74.7340584,osm,0,,
 CO002472,El Plan,stop,CO000220,Antioquia,El Plan,6.4246965,-75.9311286,manual,1,,"handmatig gecontroleerd (El Plan, punt langs de weg bij Caicedo)"
 CO002473,San Jacinto,stop,CO000582,Bolívar,San Jacinto,9.8296174,-75.1218628,osm,0,,
-CO002474,El Quince,stop,CO000221,Antioquia,El Quince,7.4054362,-75.3061440,osm,0,,
+CO002474,El Quince,stop,CO002756,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,"handmatig gecontroleerd (km 15 aan de Ruta 60 vanaf El Carmen de Atrato, tussen El Siete en El 18); Rápido Ochoa: Medellín 6 u, El Siete 2 u; stad gecorrigeerd (redbus-correctie)"
 CO002475,Manglar,stop,CO000125,Antioquia,Manglar,6.6940954,-75.9498596,osm,0,,
 CO002476,La floresta,stop,CO000223,Antioquia,La Floresta,6.6353915,-74.8625112,osm,0,,
 CO002477,Tutunendo,stop,CO000616,Chocó,Tutunendo,5.7440680,-76.5416730,manual,1,,"handmatig gecontroleerd (Tutunendo aan de Ruta 60 Quibdó - Medellín)"
@@ -2750,3 +2750,4 @@ CO002752,Primavera,city,,Huila,Primavera,3.2564210,-75.5512910,manual,1,,"benade
 CO002753,Tambo,city,,Huila,Tambo,3.3186700,-75.3259300,manual,1,,"langs de weg Aipe - Praga (Aipe); aangemaakt via redbus-correctie"
 CO002754,El Siete,city,,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"corregimiento van El Carmen de Atrato; aangemaakt via redbus-correctie"
 CO002755,El Dieciocho,city,,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,"km 18 aan de Ruta 60 (Quibdó - El Carmen de Atrato); aangemaakt via redbus-correctie"
+CO002756,El Quince,city,,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,"km 15 aan de Ruta 60 (El Carmen de Atrato - Quibdó); aangemaakt via redbus-correctie"
