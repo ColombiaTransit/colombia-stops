@@ -1592,7 +1592,7 @@ CO001592,Terminal de Cartago,terminal,CO000769,Valle del Cauca,Cartago,4.7491913
 CO001593,Terminal de Ataco,terminal,CO000282,Tolima,Ataco,,,,0,,
 CO001594,Terminal De Samaniego,terminal,CO001264,Nariño,Samaniego,1.3357849,-77.5935821,osm,0,,
 CO001595,Terminal De Cachiri,terminal,CO000739,Santander,Cachiri,,,,0,,
-CO001596,Oficina de Barranquilla,office,CO000300,Atlántico,Barranquilla,,,,0,,
+CO001596,Oficina de Barranquilla,office,CO000300,Atlántico,Barranquilla,11.0059730,-74.8264380,manual,1,,"handmatig gecontroleerd (Calle 93 # 47-13, local D, Barranquilla; Transportes Marsol)"
 CO001597,Madrigal,stop,CO001249,Nariño,Madrigal,1.7491327,-77.5088517,osm,0,,
 CO001598,Terminal De Matanza,terminal,CO001251,Santander,Matanza,,,,0,,
 CO001599,Terminal De Barbacoas,terminal,CO000348,Nariño,Barbacoas,1.6702606,-78.1397417,legacy,0,,
