@@ -1764,7 +1764,7 @@ CO001765,Terminal de Monterrey,terminal,CO000750,Casanare,Monterrey,4.8840622,-7
 CO001766,Terminal de Buenaventura,terminal,CO000516,Valle del Cauca,Buenaventura,3.8897954,-77.0742223,legacy,0,,
 CO001767,Terminal de Tumaco,terminal,CO001229,Nariño,Tumaco,1.7875697,-78.7896911,legacy,0,,
 CO001768,Terminal de Caqueza,terminal,CO000329,Cundinamarca,Caqueza,,,,0,,
-CO001769,Terminal de Arjona,terminal,CO000275,Cesar,Arjona,,,,0,,
+CO001769,Terminal de Arjona,terminal,CO000275,Cesar,Arjona,9.5352400,-73.9113800,manual,1,,"handmatig gecontroleerd (Arjona, gemeente Astrea, Cesar; Expreso Brasilia Bosconia - El Paso - Arjona - Chimichagua - El Banco; redbus-punt 316281 via override in gtfs-redbus)"
 CO001770,Terminal de Barrancas,terminal,CO000349,La Guajira,Barrancas,10.949171,-72.799833,legacy,0,,
 CO001771,Terminal de Buritaca,terminal,CO000509,Magdalena,Buritaca,11.2618436,-73.7687913,legacy,0,,
 CO001772,Terminal de Calamar,terminal,CO000483,Bolívar,Calamar,10.2552605,-74.9185205,legacy,0,,
