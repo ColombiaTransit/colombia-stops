@@ -1000,7 +1000,7 @@ CO000999,Sub Granada,city,,Meta,Sub Granada,,,,0,,
 CO001000,La Gran Via,city,,Cundinamarca,La Gran Via,4.6508922,-74.4144584,osm,0,,
 CO001001,Tunja Grande,city,,Nariño,Tunja Grande,1.3561387,-77.3128429,osm,0,,
 CO001002,Potrero Grande,city,,Huila,Potrero Grande,,,,0,,
-CO001003,La Granja,city,,Tolima,La Granja,,,,0,,
+CO001003,La Granja,city,,Tolima,La Granja,3.1972070,-75.6131800,manual,1,,"langs de weg Planadas - Santa Rita"
 CO001004,Nueva Granada,city,,Magdalena,Nueva Granada,9.8018198,-74.3923786,osm,0,,
 CO001005,Valle De San Jose,city,,Santander,Valle De San Jose,6.4480153,-73.1443007,osm,0,,
 CO001006,Valle de San Juan,city,,Tolima,Valle de San Juan,4.2003577,-75.1180693,osm,0,,
@@ -1980,7 +1980,7 @@ CO001981,Terminal de San Diego,terminal,CO000837,Cesar,San Diego,10.3312264,-73.
 CO001982,Terminal de San Onofre,terminal,CO000940,Sucre,San Onofre,9.7399099,-75.5232548,legacy,0,,
 CO001983,Terminal de Ocaña,terminal,CO000961,Norte de Santander,Ocaña,8.233622,-73.3406596,legacy,0,,
 CO001984,Terminal de Hato Nuevo,terminal,CO001110,La Guajira,Hato Nuevo,11.068312,-72.7638164,legacy,0,,
-CO001985,Terminal de La Granja,terminal,CO001003,Tolima,La Granja,,,,0,,"NIET EXPORTEREN: waarschijnlijk winkel langs de weg bij Planadas, plek niet te vinden (Coomotor: 5 min naar Planadas, 30 min naar Río Claro)"
+CO001985,Terminal de La Granja,terminal,CO001003,Tolima,La Granja,3.1972070,-75.6131800,manual,1,,"plek langs de weg Planadas - Río Claro (3,6 km van Planadas); Coomotor: 5 min naar Planadas, 30 min naar Río Claro"
 CO001986,Terminal de la Hormiga,terminal,CO001031,Putumayo,La Hormiga,0.4244469,-76.9046693,legacy,0,,
 CO001987,Terminal de La Julia,terminal,CO001039,Huila,La Julia,,,,0,,
 CO001988,Terminal de La Libertad,terminal,CO001018,Huila,La Libertad,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → La Libertad 405 min, bij El Limón"
