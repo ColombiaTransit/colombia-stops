@@ -2477,7 +2477,7 @@ CO002478,Pinguro,stop,CO000127,Antioquia,Pinguro,6.6742076,-75.9016512,osm,0,,
 CO002479,San José del Nus,stop,CO000255,Antioquia,San José Del Nus,6.4963666,-74.8308372,osm,0,,
 CO002480,Pueblo Nuevo,stop,CO000926,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,osm,0,,
 CO002481,Guaduas,stop,CO000903,Cundinamarca,Guaduas,5.0674669,-74.5950774,osm,0,,
-CO002482,El Siete,stop,CO000674,Santander,El Siete,7.3281448,-73.8532175,osm,0,,
+CO002482,El Siete,stop,CO002754,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"handmatig gecontroleerd (bushalte corregimiento El Siete, El Carmen de Atrato, aan de weg Medellín - Quibdó; Rápido Ochoa Medellín 4 u); stad gecorrigeerd (redbus-correctie, was Santander)"
 CO002483,Sampues,stop,CO001228,Sucre,Sampues,9.1845583,-75.3802368,osm,0,,
 CO002484,LA YE-CORDOBA,stop,CO000924,Córdoba,La Ye,8.8204107,-75.5205321,photon,0,,photon: street
 CO002485,San Juan de Nepomuceno,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,photon: house
@@ -2748,3 +2748,4 @@ CO002750,La Union,city,,Tolima,La Union,3.2021779,-75.5738361,manual,1,,"vereda 
 CO002751,Terminal De La Union,terminal,CO002750,Tolima,La Union,3.2021779,-75.5738361,manual,1,,"handmatig gecontroleerd (weg Planadas - Santa Rita, op de klim na de Río Claro; Coomotor Río Claro 30 min - La Unión - Santa Rita 30 min); redbus 203212, los van CO001961 (La Unión, Nariño)"
 CO002752,Primavera,city,,Huila,Primavera,3.2564210,-75.5512910,manual,1,,"benadering langs de weg Santa Rita - Praga (Aipe); aangemaakt via redbus-correctie"
 CO002753,Tambo,city,,Huila,Tambo,3.3186700,-75.3259300,manual,1,,"langs de weg Aipe - Praga (Aipe); aangemaakt via redbus-correctie"
+CO002754,El Siete,city,,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"corregimiento van El Carmen de Atrato; aangemaakt via redbus-correctie"
