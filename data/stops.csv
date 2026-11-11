@@ -749,7 +749,7 @@ CO000748,Cajamarca,city,,Tolima,Cajamarca,4.4412605,-75.4299009,legacy,0,,
 CO000749,Calamar,city,,Guaviare,Calamar,1.9607924,-72.6548396,osm,0,,
 CO000750,Monterrey,city,,Casanare,Monterrey,4.8840622,-72.8934286,legacy,0,,
 CO000751,Carpintero,city,,Santander,Carpintero,8.1075274,-73.8045836,osm,0,,
-CO000752,Cauchitos,city,,Huila,Cauchitos,,,,0,,
+CO000752,Cauchitos,city,,Huila,Cauchitos,3.2757400,-75.4003700,manual,1,,"langs de weg Aipe - Praga (Aipe)"
 CO000753,Tauramena,city,,Casanare,Tauramena,5.0134140,-72.7507084,osm,0,,
 CO000754,Villanueva,city,,Casanare,Villanueva,4.6147866,-72.9253833,osm,0,,
 CO000755,Cabuyaro,city,,Meta,Cabuyaro,4.28851,-72.79011,legacy,0,,
@@ -1775,7 +1775,7 @@ CO001776,Terminal de Paujil,terminal,CO002732,Caquetá,El Paujil,1.5715791,-75.3
 CO001777,Terminal de Saldaña,terminal,CO001186,Tolima,Saldaña,3.9299783,-75.0175088,legacy,0,,
 CO001778,Terminal de Salero,terminal,CO001055,Huila,Salero,,,,0,,
 CO001779,Terminal de Cauchos,terminal,CO000756,Huila,Cauchos,,,,0,,
-CO001780,Terminal de Cauchitos,terminal,CO000752,Huila,Cauchitos,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Planadas → Cauchitos 260 min, Neiva → Cauchitos 150 min"
+CO001780,Terminal de Cauchitos,terminal,CO000752,Huila,Cauchitos,3.2757400,-75.4003700,manual,1,,"plek langs de weg Aipe - Praga (Cuchilla San Pedro); Coomotor: Praga 30 min, Tambo 40 min, Neiva 150 min"
 CO001781,Terminal de Paratebueno,terminal,CO001262,Meta,Paratebueno,4.3763334,-73.2156332,manual,1,,handmatig gecontroleerd (stop langs de weg)
 CO001782,Terminal de Cabuyaro,terminal,CO000755,Meta,Cabuyaro,4.28851,-72.79011,legacy,0,,
 CO001783,Terminal de Manta,terminal,CO000883,Cundinamarca,Manta,,,,0,,
