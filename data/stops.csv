@@ -1445,7 +1445,7 @@ CO001445,Terminal de Bello,terminal,CO000158,Antioquia,Bello,,,,0,,
 CO001446,Terminal de Betania,terminal,CO000159,Antioquia,Betania,,,,0,,
 CO001447,Terminal de Buritica,terminal,CO000160,Antioquia,Buritica,6.71970,-75.90690,legacy,0,,
 CO001448,Terminal de Cañasgordas,terminal,CO000161,Antioquia,Cañasgordas,6.7498592,-76.0253457,legacy,0,,
-CO001449,Agencia Transoriente,office,CO000574,Cundinamarca,Bogota,,,,0,,
+CO001449,Agencia Transoriente,office,CO000574,Cundinamarca,Bogota,4.5979150,-74.0854560,manual,1,,"handmatig gecontroleerd (Transoriente 'Para Choachí', Calle 6 # 15-28, Bogotá; in OSM als busstation)"
 CO001450,Variante Zapata,stop,CO000162,Antioquia,Zapata,,,,0,,
 CO001451,Variante Uveros,stop,CO000163,Antioquia,Uveros,,,,0,,
 CO001452,Variante Damaquiel,stop,CO000164,Antioquia,Damaquiel,,,,0,,
