@@ -931,7 +931,7 @@ CO000930,Delgaditas,city,,Tolima,Delgaditas,5.0987430,-75.2362233,osm,0,,
 CO000931,Delicias,city,,Huila,Delicias,3.2800695,-74.9733971,manual,1,,
 CO000932,Desquite,city,,Huila,Desquite,3.1950000,-75.0310000,manual,1,,El Desquite: caserío/vereda in de gemeente Baraya (Huila)
 CO000933,Iles,city,,Nariño,Iles,0.9698295,-77.5201636,osm,0,,
-CO000934,Llanitos,city,,Huila,Llanitos,,,,0,,
+CO000934,Llanitos,city,,Huila,Llanitos,3.2840280,-75.2667030,manual,1,,"langs de weg Aipe - Praga (Aipe)"
 CO000935,La Llanada,city,,Santander,La Llanada,6.5607618,-73.2337155,osm,0,,
 CO000936,Puerto Lleras,city,,Meta,Puerto Lleras,3.2697276,-73.3756016,osm,0,,
 CO000937,La Llana,city,,Norte de Santander,La Llana,8.3685338,-72.6056556,osm,0,,
@@ -2384,7 +2384,7 @@ CO002385,Terminal de Suaza,terminal,CO001058,Huila,Suaza,1.9777602,-75.7974901,l
 CO002386,Terminal de Pital,terminal,CO001079,Huila,Pital,,,,0,,
 CO002387,Terminal de Pitalito,terminal,CO001084,Huila,Pitalito,1.8594221,-76.0441896,legacy,0,https://tuterminalpitalito.com/,
 CO002388,Terminal de Guamo,terminal,CO001092,Tolima,Guamo,4.0304276,-74.9664769,legacy,0,,
-CO002389,Terminal de Llanitos,terminal,CO000934,Huila,Llanitos,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva ↔ Llanitos 60 min, langs Ruta 45 tussen Tambo en Aipe"
+CO002389,Terminal de Llanitos,terminal,CO000934,Huila,Llanitos,3.2840280,-75.2667030,manual,1,,"plek langs de weg Aipe - Praga, kort na de afslag van de Ruta 45; Coomotor: Aipe 15 min, Neiva 60 min, Tambo 50 min"
 CO002390,Viota,stop,CO000870,Cundinamarca,Viota,4.4388882,-74.5233576,osm,0,,
 CO002391,Pubenza,stop,CO001220,Cundinamarca,Pubenza,4.4013295,-74.7348763,osm,0,,
 CO002392,Piñal,stop,CO001129,Cundinamarca,Piñal,,,,0,,
