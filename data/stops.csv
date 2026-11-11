@@ -2427,7 +2427,7 @@ CO002428,VILLAGARZON,stop,CO001140,Putumayo,Villagarzón,1.0306708,-76.6169100,o
 CO002429,"CUBARRAL, MET",stop,CO000845,Meta,Cubarral,3.7943159,-73.8390382,osm,0,,
 CO002430,Agencia Acacias,office,CO000007,Meta,Acacias,3.9866000,-73.7643000,manual,1,,benadering: centrum Acacías (kantoor Rápido los Centauros niet apart gevonden)
 CO002431,Agencia Villavicencio,office,CO001145,Meta,Villavicencio,4.1514131,-73.6364704,photon,0,,photon: poi
-CO002432,Agencia Granada,office,CO000998,Meta,Granada,,,,0,,
+CO002432,Agencia Granada,office,CO000998,Meta,Granada,3.5433000,-73.7077000,manual,1,,benadering: centrum Granada (Meta); kantoor Rápido los Centauros niet apart gevonden
 CO002433,Agencia Fuente de Oro,office,CO001044,Meta,Fuentedeoro,3.4602885,-73.6196183,manual,1,,"handmatig gecontroleerd (kantoor Rápido los Centauros, Calle 10 # 14-21)"
 CO002434,Lorica,stop,CO000906,Córdoba,Lorica,9.2394583,-75.8139786,osm,0,,
 CO002435,Taraza,stop,CO000115,Antioquia,Taraza,7.5804751,-75.3998498,osm,0,,
