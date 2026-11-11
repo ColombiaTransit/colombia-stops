@@ -2437,7 +2437,7 @@ CO002439,Tabacal,stop,CO000136,Antioquia,Tabacal,6.8070951,-75.9146070,osm,0,,
 CO002440,San Pascual,stop,CO000228,Antioquia,San Pascual,6.8466058,-76.0475047,osm,0,,
 CO002441,Magangue,stop,CO000519,Bolívar,Magangue,9.2412097,-74.7567413,osm,0,,
 CO002442,Chinu,stop,CO000614,Córdoba,Chinu,9.1063553,-75.3989007,osm,0,,
-CO002443,EL VIAJANO - CORDOBA,stop,CO000676,Córdoba,El Viajano,,,,0,,
+CO002443,EL VIAJANO - CORDOBA,stop,CO000676,Córdoba,El Viajano,8.6319000,-75.4815000,manual,1,,"handmatig gecontroleerd (El Viajano, Sahagún, aan de Troncal de Occidente tussen Sahagún en Planeta Rica; Expreso Brasilia)"
 CO002444,La Apartada,stop,CO000311,Córdoba,La Apartada,8.0484697,-75.3336510,osm,0,,
 CO002445,Corozal,stop,CO000904,Sucre,Corozal,9.3192389,-75.2947262,osm,0,,
 CO002446,San Marcos,stop,CO001240,Sucre,San Marcos,8.6618609,-75.1307644,osm,0,,
