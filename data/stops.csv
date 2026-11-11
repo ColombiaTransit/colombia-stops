@@ -1800,7 +1800,7 @@ CO001802,Terminal de Baraya,terminal,CO000350,Huila,Baraya,3.1517000,-75.0645000
 CO001803,Terminal de Bayunca,terminal,CO000339,Bolívar,Bayunca,,,,0,,
 CO001804,Terminal de Berlin,terminal,CO000376,Santander,Berlin,,,,0,,
 CO001805,Terminal de Bolivar,terminal,CO000496,Santander,Bolivar,,,,0,,
-CO001806,Terminal de Bucaramanga,terminal,CO000517,Santander,Bucaramanga,7.088310,-73.129440,legacy,0,https://terminalbucaramanga.com/,
+CO001806,Terminal de Bucaramanga,terminal,CO000517,Santander,Bucaramanga,7.0883000,-73.1294000,manual,1,https://terminalbucaramanga.com/,"handmatig gecontroleerd (Terminal de Transportes de Bucaramanga, Transversal Central; ook Agencia Bucaramanga van Sotramagdalena)"
 CO001807,Terminal de Bugalagrande,terminal,CO000495,Valle del Cauca,Bugalagrande,4.2120794,-76.1566085,legacy,0,,
 CO001808,Terminal de Sampues,terminal,CO001228,Sucre,Sampues,9.1860265,-75.3806077,legacy,0,,
 CO001809,Terminal de Santana,terminal,CO000507,Boyacá,Santana,6.05588,-73.48116,legacy,0,,LET OP: redbus 196378 wordt ook door Coomotor gebruikt voor Santana (Putumayo); Copetran = Boyacá
