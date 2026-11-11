@@ -1158,7 +1158,7 @@ CO001157,Sincelejo (Suc),city,,Sucre,Sincelejo (Suc),,,,0,,
 CO001158,Puerto Umbria,city,,Putumayo,Puerto Umbria,0.8601735,-76.5806254,legacy,0,,
 CO001159,La Union,city,,Valle del Cauca,La Union,4.5318814,-76.1031689,osm,0,,
 CO001160,La Union,city,,Nariño,La Union,1.5989976,-77.1305999,osm,0,,
-CO001161,La Union,city,,Tolima,La Union,1.5995476,-77.1308984,legacy,0,,
+CO001161,La Union,city,,Tolima,La Union,3.2021779,-75.5738361,manual,1,,"redbus-stad La Union (Tol) (203211) = vereda aan de weg Planadas - Santa Rita, zelfde plek als CO002750; coördinaat van La Unión (Nariño) vervangen"
 CO001162,Rovira,city,,Tolima,Rovira,4.2393393,-75.2400005,osm,0,,
 CO001163,Tolú,city,,Sucre,Tolú,9.5201209,-75.5789304,legacy,0,,
 CO001164,Totoro,city,,Cauca,Totoro,2.5109533,-76.4011501,osm,0,,
@@ -1956,7 +1956,7 @@ CO001957,Terminal De Chinacota,terminal,CO000626,Norte de Santander,Chinacota,,,
 CO001958,Terminal De Puerto Nuevo,terminal,CO001215,Santander,Puerto Nuevo,,,,0,,
 CO001959,Terminal De San Pedro,terminal,CO002742,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,"handmatig gecontroleerd (San Pedro, tussen Puerto Caicedo en Santana, Putumayo); stad gecorrigeerd (redbus-correctie)"
 CO001960,Terminal De La Cristalina,terminal,CO000699,Meta,La Cristalina,4.26317,-71.63303,legacy,0,,
-CO001961,Terminal De La Union,terminal,CO001161,Tolima,La Union,1.5995476,-77.1308984,legacy,0,,
+CO001961,Terminal De La Union,terminal,CO001160,Nariño,La Union,1.5995476,-77.1308984,legacy,0,,"legacy La Unión (Nariño) en teletiquete LA UNION; departement gecorrigeerd (stond op Tolima door de oude redbus-koppeling van 203212, die nu naar CO002751 gaat)"
 CO001962,Terminal de San Pedro,terminal,CO001238,Sucre,San Pedro,9.4016878,-75.0609647,legacy,0,,
 CO001963,Terminal de Puerto Rico,terminal,CO000335,Caquetá,Puerto Rico,1.9088278,-75.1607178,legacy,0,,
 CO001964,Terminal De San Miguel,terminal,CO001150,Putumayo,San Miguel,0.3426953,-76.9116555,legacy,0,,
