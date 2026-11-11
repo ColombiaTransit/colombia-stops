@@ -2303,7 +2303,7 @@ CO002304,Terminal de Duitama,terminal,CO000521,Boyacá,Duitama,5.8074814,-73.032
 CO002305,Terminal de  Buenavista,terminal,CO000511,Córdoba,Buenavista,8.222253,-75.4847417,legacy,0,,
 CO002306,Terminal de Soacha,terminal,CO000900,Cundinamarca,Soacha,4.5791634,-74.218289,legacy,0,,
 CO002307,Terminal de Mocoa,terminal,CO001192,Putumayo,Mocoa,1.1470309,-76.6483843,legacy,0,,
-CO002308,Terminal de Montañita,terminal,CO001072,Huila,Montañita,2.0789000,-75.7000000,redbus,0,,
+CO002308,Terminal de Montañita,terminal,CO000334,Caquetá,La Montañita,1.4809455,-75.4359544,manual,1,,"handmatig gecontroleerd (hoofdweg La Montañita, Caquetá; Coomotor El Paujil - La Montañita - Florencia); stad gecorrigeerd (redbus-correctie, redbus zet hem in Huila)"
 CO002309,Terminal de Fonseca,terminal,CO001028,La Guajira,Fonseca,10.8881974,-72.8539719,legacy,0,,
 CO002310,Terminal de Fortalecillas,terminal,CO001025,Huila,Fortalecillas,,,,0,,
 CO002311,Terminal de Hobo,terminal,CO001026,Huila,Hobo,2.5839849,-75.4514935,legacy,0,,
