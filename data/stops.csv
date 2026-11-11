@@ -2450,7 +2450,7 @@ CO002451,Condoto,stop,CO000608,Chocó,Condoto,5.0921969,-76.6513567,osm,0,,
 CO002452,Bolombolo,stop,CO000130,Antioquia,Bolombolo,5.9705417,-75.8372203,osm,0,,
 CO002453,Primavera,stop,CO000061,Antioquia,Primavera,6.0689730,-75.6348400,manual,1,,"POI langs de Troncal de Occidente (sector Primavera, Caldas – Antioquia), geen echt station; handmatig gecontroleerd. LET OP: redbus 316603 wordt door Flota Cachirá ook gebruikt voor een Primavera op de route Bucaramanga – Cachirá"
 CO002454,San Jerónimo,stop,CO000227,Antioquia,San Jeronimo,6.4427228,-75.7279370,osm,0,,
-CO002455,El Paso,stop,CO002741,Antioquia,El Paso,,,,0,,"NAKIJKEN: Rápido Ochoa tussen Caicedo en Urrao (Antioquia), zoek coördinaat; OSM-coördinaat van El Paso (Cesar) gewist; stad gecorrigeerd (redbus-correctie)"
+CO002455,El Paso,stop,CO002741,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,"handmatig gecontroleerd (kruispunt Ruta 62 bij Puente El Paso over de Cauca, aansluiting naar Bolombolo; Rápido Ochoa Santa Fe de Antioquia 20 min - El Paso - San Jerónimo 20 min); stad gecorrigeerd (redbus-correctie)"
 CO002456,Andes,stop,CO000019,Antioquia,Andes,5.6556134,-75.8776753,osm,0,,
 CO002457,El Barroso,stop,CO000219,Antioquia,El Barroso,5.8975578,-75.9160381,osm,0,,
 CO002458,Hispania,stop,CO000124,Antioquia,Hispania,5.7995350,-75.9073763,osm,0,,
@@ -2735,7 +2735,7 @@ CO002737,Sisga,city,,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,0,,aangemaa
 CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,corregimiento van Pueblo Rico; aangemaakt via redbus-correctie
 CO002739,Montebello,city,,Huila,Montebello,3.2571008,-75.0743322,manual,1,,"vereda bij Baraya, tussen Delicias en El Desquite; aangemaakt via redbus-correctie"
 CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-correctie
-CO002741,El Paso,city,,Antioquia,El Paso,,,,0,,aangemaakt via redbus-correctie
+CO002741,El Paso,city,,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,"Puente El Paso over de Cauca (Santa Fe de Antioquia - San Jerónimo); aangemaakt via redbus-correctie"
 CO002742,San Pedro,city,,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,tussen Puerto Caicedo en Santana; aangemaakt via redbus-correctie
 CO002743,La Joya,city,,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,aangemaakt via redbus-correctie
 CO002744,El Palmar,city,,Santander,El Palmar,,,,0,,aangemaakt via redbus-correctie
