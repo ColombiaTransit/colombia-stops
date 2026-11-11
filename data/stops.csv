@@ -2508,7 +2508,7 @@ CO002510,EL PASO-CESAR,stop,CO000677,Cesar,El Paso,9.6600577,-73.7669061,photon,
 CO002511,Puerto Valdivia,stop,CO000218,Antioquia,Puerto Valdivia,7.2890955,-75.3940120,osm,0,,
 CO002512,Valdivia,stop,CO000116,Antioquia,Valdivia,7.1655190,-75.4386140,osm,0,,
 CO002513,ARCABUCO,stop,CO000294,Boyacá,Arcabuco,5.7543040,-73.4364107,osm,0,,
-CO002514,CAMARONES-GUAJIRA,stop,CO000768,La Guajira,Camarones,,,,0,,
+CO002514,CAMARONES-GUAJIRA,stop,CO000768,La Guajira,Camarones,11.4231910,-73.0628229,manual,1,,"handmatig gecontroleerd (Camarones, Riohacha, La Guajira; Expreso Brasilia, Unitransco)"
 CO002515,EL PLAYON-SANTANDER,stop,CO000671,Santander,El Playon,7.4669181,-73.2025457,photon,0,,photon: poi
 CO002516,Santa Rosa de Osos,stop,CO000254,Antioquia,Santa Rosa De Osos,6.6453171,-75.4614576,osm,0,,
 CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,9.3056657,-73.5138583,photon,0,,photon: street
