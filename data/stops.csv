@@ -2588,7 +2588,7 @@ CO002589,SANTANA,stop,CO001222,Putumayo,Santana,0.5979579,-76.5692108,legacy,0,,
 CO002590,BOGOTA D.C.,stop,CO000574,Cundinamarca,Bogota,4.6533817,-74.0836331,osm,0,,
 CO002591,SOTAQUIRA,stop,CO000414,Boyacá,Sotaquira,5.7654530,-73.2478186,osm,0,,
 CO002592,Agencia Bogotá,office,CO000574,Cundinamarca,Bogota,,,,0,,
-CO002593,Agencia Calera,office,CO000725,Cundinamarca,Calera,,,,0,,
+CO002593,Agencia Calera,office,CO000725,Cundinamarca,Calera,4.7204380,-73.9676080,manual,1,,"handmatig gecontroleerd (Calle 8 # 2A-17, La Calera; Transportadora el Triunfo)"
 CO002594,Terminal Guasca,terminal,CO000853,Cundinamarca,Guasca,4.8689936,-73.8751931,osm,0,,
 CO002595,Maicao,stop,CO001081,La Guajira,Maicao,11.3773054,-72.2387633,osm,0,,
 CO002596,Ciénaga de Oro,stop,CO000842,Córdoba,Cienaga de oro,8.8746769,-75.6210036,osm,0,,
