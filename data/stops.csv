@@ -888,7 +888,7 @@ CO000887,Monteria,city,,Córdoba,Monteria,8.7483364,-75.8676178,legacy,0,,
 CO000888,Girardot,city,,Cundinamarca,Girardot,4.3027997,-74.8049587,legacy,0,,
 CO000889,Villeta,city,,Cundinamarca,Villeta,5.0079124,-74.4731031,legacy,0,,
 CO000890,Colombia,city,,Huila,Colombia,3.3758991,-74.8019303,osm,0,,
-CO000891,Cocal,city,,Huila,Cocal,,,,0,,
+CO000891,Cocal,city,,Huila,Cocal,3.1202350,-75.4922373,manual,1,,"vereda El Cocal aan de weg San Luis - Aipecito (Neiva)"
 CO000892,Mesitas,city,,Cundinamarca,Mesitas,4.5803716,-74.4433550,manual,1,,Mesitas del Colegio (El Colegio); OSM-koppeling wees naar een andere Mesitas in oost-Cundinamarca (116 km verderop)
 CO000893,Silvania,city,,Cundinamarca,Silvania,4.4028503,-74.3876569,legacy,0,,
 CO000894,Mosquera,city,,Cundinamarca,Mosquera,4.7002001,-74.2385058,osm,0,,
@@ -2312,7 +2312,7 @@ CO002313,Terminal de Jordan,terminal,CO001027,Huila,Jordan,,,,0,,
 CO002314,Terminal de Coveñas,terminal,CO000905,Sucre,Coveñas,9.400635,-75.6797187,legacy,0,,
 CO002315,Terminal de Coyaima,terminal,CO000880,Tolima,Coyaima,,,,0,,
 CO002316,Terminal de Dolores,terminal,CO000978,Tolima,Dolores,3.5396715,-74.8980652,photon,0,,photon: poi
-CO002317,Terminal de Cocal,terminal,CO000891,Huila,Cocal,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Cocal 375 min"
+CO002317,Terminal de Cocal,terminal,CO000891,Huila,Cocal,3.1202350,-75.4922373,manual,1,,"handmatig gecontroleerd (El Cocal, weg San Luis - Aipecito, Neiva; Coomotor San Luis 15 min - El Cocal - Alto Cocal)"
 CO002318,Terminal de Colombia,terminal,CO000890,Huila,Colombia,,,,0,,
 CO002319,Terminal de Corozal,terminal,CO000904,Sucre,Corozal,9.3240446,-75.2929109,legacy,0,,
 CO002320,Terminal De Briceño,terminal,CO000382,Cundinamarca,Briceño,,,,0,,
