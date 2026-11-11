@@ -2000,7 +2000,7 @@ CO002001,Terminal de Juan Arias,terminal,CO000310,Bolívar,Juan Arias,,,,0,,
 CO002002,Terminal de Puerto Asís,terminal,CO000313,Putumayo,Puerto Asis,0.4956109,-76.5042134,legacy,0,,
 CO002003,Terminal de Puerto Caicedo,terminal,CO000794,Putumayo,Puerto Caicedo,0.682611,-76.6046692,legacy,0,,
 CO002004,Terminal de San Joaquin,terminal,CO001033,Huila,San Joaquin,,,,0,,
-CO002005,Terminal de EL Bordo,terminal,CO000579,Cauca,El Bordo,,,,0,,
+CO002005,Terminal de EL Bordo,terminal,CO000579,Cauca,El Bordo,2.1158680,-76.9849880,manual,1,,"handmatig gecontroleerd (terminal El Bordo, Panamericana; Cootranstimbio Mercaderes - El Bordo - Popayán)"
 CO002006,Terminal de El Dificil,terminal,CO000672,Magdalena,El Dificil,9.8472946,-74.240816,legacy,0,,
 CO002007,Campo Dos,stop,,,,8.4907953,-72.6394797,osm,0,,
 CO002008,La Virginia Parque Principal ,stop,CO001126,Risaralda,La Virginia,4.9014151,-75.8841820,photon,0,,photon: poi
