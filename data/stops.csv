@@ -2073,7 +2073,7 @@ CO002074,Terminal De Morrison,terminal,CO000819,Cesar,Morrison,8.08214,-73.55308
 CO002075,Terminal De Murujui,terminal,CO001226,Meta,Murujui,,,,0,,
 CO002076,Terminal De Chorillano,terminal,CO000604,Meta,Chorillano,,,,0,,
 CO002077,Terminal De Pompeya,terminal,CO001183,Meta,Pompeya,,,,0,,
-CO002078,Terminal De Pipiral,terminal,CO001139,Meta,Pipiral,,,,0,,
+CO002078,Terminal De Pipiral,terminal,CO001139,Meta,Pipiral,4.2015543,-73.7261978,manual,1,,"handmatig gecontroleerd (doorgaande weg in Pipiral, Bogotá - Villavicencio; Cotranscolor)"
 CO002079,Terminal de Maracos,terminal,CO001145,Meta,Villavicencio,4.1322520,-73.6035986,osm,0,,
 CO002080,Terminal de Montecarlo,terminal,CO001145,Meta,Villavicencio,4.1322520,-73.6035986,osm,0,,
 CO002081,Terminal de Urumita,terminal,CO000818,Cesar,Urumita,10.5654,-73.0169559,legacy,0,,
