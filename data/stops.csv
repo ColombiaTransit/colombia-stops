@@ -2472,7 +2472,7 @@ CO002473,San Jacinto,stop,CO000582,Bolívar,San Jacinto,9.8296174,-75.1218628,os
 CO002474,El Quince,stop,CO000221,Antioquia,El Quince,7.4054362,-75.3061440,osm,0,,
 CO002475,Manglar,stop,CO000125,Antioquia,Manglar,6.6940954,-75.9498596,osm,0,,
 CO002476,La floresta,stop,CO000223,Antioquia,La Floresta,6.6353915,-74.8625112,osm,0,,
-CO002477,Tutunendo,stop,CO000616,Chocó,Tutunendo,5.7442973,-76.5407797,osm,0,,
+CO002477,Tutunendo,stop,CO000616,Chocó,Tutunendo,5.7440680,-76.5416730,manual,1,,"handmatig gecontroleerd (Tutunendo aan de Ruta 60 Quibdó - Medellín)"
 CO002478,Pinguro,stop,CO000127,Antioquia,Pinguro,6.6742076,-75.9016512,osm,0,,
 CO002479,San José del Nus,stop,CO000255,Antioquia,San José Del Nus,6.4963666,-74.8308372,osm,0,,
 CO002480,Pueblo Nuevo,stop,CO000926,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,osm,0,,
