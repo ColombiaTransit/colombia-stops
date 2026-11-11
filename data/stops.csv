@@ -1184,7 +1184,7 @@ CO001183,Pompeya,city,,Meta,Pompeya,4.0682137,-73.4075893,osm,0,,
 CO001184,Natagaima,city,,Tolima,Natagaima,3.6219534,-75.0959149,legacy,0,,
 CO001185,Paujil,city,,Tolima,Paujil,1.5715791,-75.326586,legacy,0,,
 CO001186,Saldaña,city,,Tolima,Saldaña,3.9299783,-75.0175088,legacy,0,,
-CO001187,Tambo,city,,Tolima,Tambo,3.6746600,-75.0861900,manual,1,,
+CO001187,Tambo,city,,Tolima,Tambo,,,,0,,"redbus-stad Tambo (Tol); coördinaat bij Natagaima gewist (de Coomotor-halte ligt in Aipe, Huila: CO002753)"
 CO001188,Leticia,city,,Tolima,Leticia,4.0414253,-75.3313124,osm,0,,
 CO001189,Padua,city,,Tolima,Padua,5.1327754,-75.1436171,osm,0,,
 CO001190,Melgar,city,,Tolima,Melgar,4.228114,-74.620895,legacy,0,,
@@ -1741,7 +1741,7 @@ CO001742,Terminal De Bolivia,terminal,CO000481,Caldas,Bolivia,,,,0,,
 CO001743,Terminal De Cambao,terminal,CO000721,Cundinamarca,Cambao,,,,0,,
 CO001744,Terminal De Apulo,terminal,CO000263,Cundinamarca,Apulo,4.51848,-74.59413,legacy,0,,
 CO001745,Terminal de Surata,terminal,CO001227,Santander,Surata,,,,0,,
-CO001746,Terminal de Tambo,terminal,CO001187,Tolima,Tambo,3.6746600,-75.0861900,manual,1,,"handmatig gecontroleerd (punt langs Ruta 45, ~6 km ten noorden van Natagaima); eerdere correctie naar Huila was fout"
+CO001746,Terminal de Tambo,terminal,CO002753,Huila,Tambo,3.3186700,-75.3259300,manual,1,,"plek langs de weg Aipe - Praga (hoogste punt), Coomotor: Aipe 65 min, Neiva 110 min, Cauchitos 40 min, Llanitos 50 min; eerdere coördinaat bij Natagaima (Ruta 45) was fout; stad gecorrigeerd (redbus-correctie)"
 CO001747,Terminal De Pachavita,terminal,CO000490,Boyacá,Pachavita,,,,0,,
 CO001748,Terminal De Guamera,terminal,CO001051,Santander,Guamera,,,,0,,
 CO001749,Terminal De Armero,terminal,CO000280,Tolima,Armero,4.9558125,-74.9100449,osm,0,,
@@ -2747,3 +2747,4 @@ CO002749,El Rosario,city,,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"ge
 CO002750,La Union,city,,Tolima,La Union,3.2021779,-75.5738361,manual,1,,"vereda aan de weg Planadas - Santa Rita (Coomotor-lijn Planadas - Aipe - Neiva); niet La Unión (Nariño)"
 CO002751,Terminal De La Union,terminal,CO002750,Tolima,La Union,3.2021779,-75.5738361,manual,1,,"handmatig gecontroleerd (weg Planadas - Santa Rita, op de klim na de Río Claro; Coomotor Río Claro 30 min - La Unión - Santa Rita 30 min); redbus 203212, los van CO001961 (La Unión, Nariño)"
 CO002752,Primavera,city,,Huila,Primavera,3.2564210,-75.5512910,manual,1,,"benadering langs de weg Santa Rita - Praga (Aipe); aangemaakt via redbus-correctie"
+CO002753,Tambo,city,,Huila,Tambo,3.3186700,-75.3259300,manual,1,,"langs de weg Aipe - Praga (Aipe); aangemaakt via redbus-correctie"
