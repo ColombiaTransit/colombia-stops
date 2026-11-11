@@ -2193,7 +2193,7 @@ CO002194,Terminal De El Molino,terminal,CO000542,Boyacá,El Molino,,,,0,,
 CO002195,Terminal De El Pino,terminal,CO000537,Boyacá,El Pino,,,,0,,
 CO002196,Terminal De El Viso,terminal,CO000581,Bolívar,El Viso,10.13455,-75.24293,legacy,0,,
 CO002197,Terminal De El Cocuy,terminal,CO000569,Boyacá,El Cocuy,6.4080173,-72.4455197,legacy,0,,
-CO002198,Terminal De Rio Claro,terminal,CO000649,Tolima,Rio Claro,,,,0,,
+CO002198,Terminal De Rio Claro,terminal,CO000649,Tolima,Rio Claro,3.1727180,-75.5983080,manual,1,,"plek langs de weg: brug over de Río Claro op de weg Planadas - Santa Rita (Coomotor Planadas 04:00 - Río Claro 05:20 - La Unión - Santa Rita); de plaats CO000649 (OSM 3.11,-75.66) is een ander punt"
 CO002199,Terminal de El Moral,terminal,CO000654,Huila,El Moral,,,,0,,
 CO002200,Terminal de El Espino,terminal,CO000570,Boyacá,El Espino,6.4825869,-72.496081,legacy,0,,
 CO002201,Cruce Florida,stop,CO000657,Huila,Cruce Florida,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Cruce Florida 435-495 min, bij Alto Cocal/Aipecito"
