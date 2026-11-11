@@ -1339,7 +1339,7 @@ CO001339,Terminal De Murindo,terminal,CO000057,Antioquia,Murindo,,,,0,,
 CO001340,Terminal De Nariño,terminal,CO000058,Antioquia,Nariño,,,,0,,
 CO001341,Terminal De Nechi,terminal,CO000059,Antioquia,Nechi,,,,0,,
 CO001342,Terminal de Guatape,terminal,CO000060,Antioquia,Guatape,6.23494113,-75.16113997,legacy,0,,
-CO001343,Terminal de Primavera,terminal,CO000061,Antioquia,Primavera,,,,0,,"NAKIJKEN: redbus 198024 'Primavera (Ant)' wordt gebruikt door Coomotor met buren in Huila (Santa Rita, Mesitas, Neiva); waarschijnlijk een Primavera in Huila, niet deze in Antioquia"
+CO001343,Terminal de Primavera,terminal,CO002752,Huila,Primavera,3.2564210,-75.5512910,manual,1,,"plek langs de weg, naam niet gevonden: weg Santa Rita - La Ceja - Praga (Aipe), ~20 min na Santa Rita; stad gecorrigeerd (redbus-correctie)"
 CO001344,Terminal De Achi,terminal,CO000062,Bolívar,Achi,,,,0,,
 CO001345,Terminal De Argelia,terminal,CO000063,Antioquia,Argelia,,,,0,,
 CO001346,Terminal De Belmira,terminal,CO000064,Antioquia,Belmira,,,,0,,
@@ -2746,3 +2746,4 @@ CO002748,Corozal,city,,Huila,Corozal,2.9893440,-75.5112610,manual,1,,"vereda van
 CO002749,El Rosario,city,,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"gemeente El Rosario, noordelijk van El Remolino (Panamericana); redbus noemt het Rosario (nar); aangemaakt via redbus-correctie"
 CO002750,La Union,city,,Tolima,La Union,,,,0,,"vereda op de Coomotor-lijn Planadas - Aipe - Neiva (tussen Río Claro en Santa Rita); niet La Unión (Nariño)"
 CO002751,Terminal De La Union,terminal,CO002750,Tolima,La Union,,,,0,,"NAKIJKEN: redbus 203212, alleen Coomotor Planadas 04:00 - Río Claro 05:20 - La Unión 05:50 - Santa Rita 06:20 - Primavera - Mesitas - Praga - Aipe - Neiva; plek tussen Planadas (3.195,-75.646) en Praga (3.268,-75.502) zoeken; losgemaakt van CO001961 (coördinaat La Unión, Nariño)"
+CO002752,Primavera,city,,Huila,Primavera,3.2564210,-75.5512910,manual,1,,"benadering langs de weg Santa Rita - Praga (Aipe); aangemaakt via redbus-correctie"

@@ -17,7 +17,7 @@ redbus_stop_id,redbus_name,redbus_city,city,department,status,note
 377944,RIONEGRO-SANTANDER,Rionegro (San),,,review,"Expreso Brasilia; buren Santander 35 / Cesar 21"
 316607,El Paso,El Paso (Ces),,Antioquia,review,"Rápido Ochoa; buren in Antioquia (65/65) - El Paso in Antioquia?"
 365918,RIONEGRO,Rionegro (Ant),,Santander,review,"Sotramagdalena; buren in Santander (28/28) - Rionegro (Santander)?"
-198024,"Terminal de Primavera, Primavera (Ant)",Primavera (Ant),,Huila,review,"Coomotor; buren in Huila (10/10)"
+198024,"Terminal de Primavera, Primavera (Ant)",Primavera (Ant),Primavera,Huila,apply,"Coomotor Planadas - Santa Rita (20 min) - Primavera - Mesitas - Praga - Aipe; punt langs de weg Santa Rita - La Ceja (Aipe), niet Primavera (Antioquia)"
 202860,"Terminal de Cartagena, Cartagena Del Chaira (Caq)",Cartagena Del Chaira (Caq),Cartagena,Bolívar,apply,"Rápido El Carmen/Brasilia vanuit Cartagena (Bolívar); GraphHopper-validatie: 4 van 5 legs onmogelijk snel"
 313074,"Terminal San Pablo, San Pablo (nar)",San Pablo (nar),San Pablo,Bolívar,apply,"Sotramagdalena: alle ritten zoeken San Pablo (Bol) (Bucaramanga, Girón, Cantagallo, Puerto Wilches, Las Ahuyamas); Photon plaatste hem in Nariño"
 221816,"Terminal De Sisga, Sisga (boy)",Sisga (boy),Sisga,Cundinamarca,apply,"kruising bij het stuwmeer van Sisga aan de weg Bogotá - Tunja; ligt in Cundinamarca, niet in Boyacá"
