@@ -1894,7 +1894,7 @@ CO001895,Terminal de Guamachito,terminal,CO001097,Magdalena,Guamachito,10.691928
 CO001896,Terminal Morelia,terminal,CO000333,Caquetá,Morelia,,,,0,,
 CO001897,Terminal Santiago,terminal,CO001234,Putumayo,Santiago,1.1465965,-77.0069540,redbus,0,,
 CO001898,Variante Mulatos,stop,CO001221,Antioquia,Mulatos,,,,0,,
-CO001899,Oficina Mercaderes,office,CO000734,Cauca,Mercaderes,,,,0,,
+CO001899,Oficina Mercaderes,office,CO000734,Cauca,Mercaderes,1.8003249,-77.1660287,manual,1,,benadering: centrum Mercaderes (kantoor Cootranstimbio niet gevonden)
 CO001900,Parque Principal de Rosas,stop,CO000728,Cauca,Rosas,,,,0,,
 CO001901,Parque Principal de Bolívar,stop,CO000425,Cauca,Bolivar,1.8362470,-76.9661760,photon,0,,photon: poi
 CO001902,Oficina Sevilla,office,CO002730,Magdalena,Sevilla,10.7646339,-74.1365476,manual,1,,"stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (letters 'Yo amo Sevilla', Calle 5, Zona Bananera)"
