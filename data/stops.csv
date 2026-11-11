@@ -2025,7 +2025,7 @@ CO002026,Terminal De Medellín Del Ariarí,terminal,CO000317,Meta,Medellin del A
 CO002027,Terminal Ubate,terminal,CO001122,Cundinamarca,Ubate,5.3087880,-73.8130460,redbus,0,,
 CO002028,Terminal de Ibague,terminal,CO000514,Tolima,Ibague,4.436818,-75.235507,legacy,0,https://terminalibague.com/,
 CO002029,Terminal Ubaque,terminal,CO000907,Cundinamarca,Ubaque,4.5007607,-73.9700509,redbus,0,,
-CO002030,Variante El Ébano,stop,CO002745,Cundinamarca,El Ébano,,,,0,,"NAKIJKEN: Coomofu Bogotá - Viotá; in de ritten heet dit uitstappunt 'MESITAS' (Salitre → 90 min), ~23 min voor El Triunfo: waarschijnlijk de variante bij Mesitas del Colegio; stad gecorrigeerd (redbus-correctie, was Córdoba)"
+CO002030,Variante El Ébano,stop,CO002745,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,"benadering: variante bij Mesitas del Colegio, naam niet gevonden; Coomofu Salitre - El Ébano (in de ritten 'MESITAS') - El Triunfo 23 min - Viotá; coördinaat = Mesitas; stad gecorrigeerd (redbus-correctie, was Córdoba)"
 CO002031,Terminal De Barranco De Loba,terminal,CO000365,Bolívar,Barranco De Loba,,,,0,,
 CO002032,Terminal de El 22,terminal,CO000659,Huila,El 22,,,,0,,
 CO002033,Terminal del Sur,terminal,CO000574,Cundinamarca,Bogota,4.5965297,-74.1764209,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-sur,
@@ -2739,7 +2739,7 @@ CO002741,El Paso,city,,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,"Puente
 CO002742,San Pedro,city,,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,tussen Puerto Caicedo en Santana; aangemaakt via redbus-correctie
 CO002743,La Joya,city,,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,aangemaakt via redbus-correctie
 CO002744,El Palmar,city,,Santander,El Palmar,,,,0,,aangemaakt via redbus-correctie
-CO002745,El Ébano,city,,Cundinamarca,El Ébano,,,,0,,aangemaakt via redbus-correctie
+CO002745,El Ébano,city,,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,"benadering (Mesitas del Colegio); aangemaakt via redbus-correctie"
 CO002746,Oficina Sotramagdalena Puerto Wilches,office,CO001153,Santander,Puerto Wilches,7.3462506,-73.9043492,manual,1,,"handmatig gecontroleerd (Calle 4, Sotramagdalena-busje op Street View); redbus noemt het punt 'Oficina Puerto Wilches' maar hangt het onder 'Yuto (Cho)'"
 CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,"bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie"
 CO002748,Corozal,city,,Huila,Corozal,2.9893440,-75.5112610,manual,1,,"vereda van Palermo aan de Vía a Gaitania (Coomotor Neiva - Palermo - Aipecito); redbus 196177 is bij Coomotor deze Corozal (override in gtfs-redbus), bij Expreso Brasilia Corozal (Sucre)"
