@@ -1529,7 +1529,7 @@ CO001529,Terminal Del Carmen Viboral,terminal,CO000250,Antioquia,El Carmen De Vi
 CO001530,Terminal de El Carmen,terminal,CO000252,Antioquia,El Carmen La Venta,,,,0,,
 CO001531,Terminal de Santa Rosa de Osos,terminal,CO000254,Antioquia,Santa Rosa De Osos,6.6507241,-75.4562026,legacy,0,,
 CO001532,Terminal De San José,terminal,CO000255,Antioquia,San José Del Nus,,,,0,,
-CO001533,Terminal De San Juan,terminal,CO000256,Antioquia,San Juan De Uraba,,,,0,,
+CO001533,Terminal De San Juan,terminal,CO000256,Antioquia,San Juan De Uraba,8.7605360,-76.5280806,manual,1,,"handmatig gecontroleerd (San Juan de Urabá); ook doel van de override voor Gómez Hernández (redbus 196372, eigenlijk San Juan del Cesar)"
 CO001534,Variante San Juan de Urabá,stop,CO000256,Antioquia,San Juan De Uraba,8.7634245,-76.5263122,photon,0,,photon: house
 CO001535,Agencia parque principal La Cruz,office,CO000696,Nariño,La Cruz,,,,0,,
 CO001536,Termina de Puerto Araujo,stop,CO000309,Santander,Puerto Araujo,6.5211915,-74.1012129,legacy,0,,
