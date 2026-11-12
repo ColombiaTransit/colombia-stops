@@ -1653,7 +1653,7 @@ CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,1.55
 CO001655,Parque principal Santa Ines,stop,CO000690,Nariño,Santa Ines,,,,0,,
 CO001656,Terminal De Santa Lucia,terminal,CO000306,Atlántico,Santa Lucia,,,,0,,
 CO001657,Terminal de El Tambo,terminal,CO000644,Nariño,El Tambo,1.4102061,-77.3950100,manual,1,,"handmatig gecontroleerd (agencia parque principal El Tambo, Nariño; Cootaxtambo)"
-CO001658,Terminal de El Palmar,terminal,CO002744,Santander,El Palmar,7.2520119,-73.0473622,manual,1,,"handmatig gecontroleerd (Balneario El Palmar aan de weg Bucaramanga - Matanza, gemeente Charta, Santander; Flota Cachirá Bucaramanga 42 min, tussen El Espino en La Playa); stad gecorrigeerd (redbus-correctie)"
+CO001658,Terminal de El Palmar,stop,CO000602,Santander,Charta,7.2520119,-73.0473622,manual,1,,"handmatig gecontroleerd (POI Balneario El Palmar aan de weg Bucaramanga - Matanza, gemeente Charta, Santander; Flota Cachirá Bucaramanga 42 min, tussen El Espino en La Playa); stad gecorrigeerd (redbus-correctie)"
 CO001659,La Paz,stop,CO000344,Cesar,La Paz,10.3866045,-73.1710014,osm,0,,
 CO001660,Terminal de Cerro Azul,terminal,CO000321,Magdalena,Cerro Azul,10.6118850,-74.1476600,redbus,0,,
 CO001661,Terminal de Santa Rosalía,terminal,CO001206,Magdalena,Santa Rosalía,10.8334354,-74.1218135,manual,1,,handmatig gecontroleerd
@@ -1903,7 +1903,7 @@ CO001905,Terminal Mendihuaca,terminal,CO001258,Magdalena,Mendihuaca,11.2797573,-
 CO001906,Terminal De La Gran Via,terminal,CO001000,Cundinamarca,La Gran Via,4.6616385,-74.4233948,photon,0,,photon: street
 CO001907,Terminal De Puerto Colombia,terminal,CO000305,Atlántico,Puerto Colombia,,,,0,,
 CO001908,Terminal De La M,terminal,CO000385,Boyacá,La M,,,,0,,
-CO001909,Terminal De La Playa,terminal,CO002761,Santander,La Playa,7.2796336,-73.0299131,manual,1,,"handmatig gecontroleerd (Tienda La Playa, kruising Bucaramanga - Matanza / Bucaramanga - Charta, gemeente Charta, Santander; Flota Cachirá Bucaramanga 56 min); stad gecorrigeerd (redbus-correctie, redbus: La Playa (Boy))"
+CO001909,Terminal De La Playa,stop,CO000602,Santander,Charta,7.2796336,-73.0299131,manual,1,,"handmatig gecontroleerd (POI Tienda La Playa, kruising Bucaramanga - Matanza / Bucaramanga - Charta, gemeente Charta, Santander; Flota Cachirá Bucaramanga 56 min); stad gecorrigeerd (redbus-correctie, redbus: La Playa (Boy))"
 CO001910,Terminal De Las Escuelas,terminal,CO000545,Boyacá,Las Escuelas,5.4196126,-73.4543414,manual,1,,"handmatig gecontroleerd (kruising, ongemarkeerde stop langs de weg Tunja-Ventaquemada)"
 CO001911,Terminal De Puerto Pacho,terminal,CO000550,Boyacá,Puerto Pacho,,,,0,,
 CO001912,Terminal De Puerto Raton,terminal,CO000551,Boyacá,Puerto Raton,,,,0,,
@@ -2657,7 +2657,7 @@ CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,pho
 CO002662,LA REFORMA,stop,CO002740,Santander,La Reforma,,,,0,,"NIET EXPORTEREN: plek niet te vinden; redbus-ID dekt twee plekken (Flota Cachirá: 64 min na Bucaramanga tussen La Playa en Charta, en 188 min tussen La Vega en El Reposo richting Cachirá)"
 CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,"handmatig gecontroleerd (La Lizama, stop bij hotel aan de weg Bucaramanga-Barrancabermeja)"
 CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,,photon: street
-CO002665,EL ESPINO,stop,CO002762,Santander,El Espino,7.2371276,-73.0508905,manual,1,,"handmatig gecontroleerd (Ecoparque El Espino aan de weg Bucaramanga - Matanza, Santander; Flota Cachirá Bucaramanga 28 min); stad gecorrigeerd (redbus-correctie, redbus: El Espino (Boy))"
+CO002665,EL ESPINO,stop,CO001251,Santander,Matanza,7.2371276,-73.0508905,manual,1,,"handmatig gecontroleerd (POI Ecoparque El Espino aan de weg Bucaramanga - Matanza, gemeente Matanza, Santander; Flota Cachirá Bucaramanga 28 min); stad gecorrigeerd (redbus-correctie, redbus: El Espino (Boy))"
 CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,0,,photon: house
 CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
 CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,,,,0,,
@@ -2735,7 +2735,6 @@ CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-corre
 CO002741,El Paso,city,,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,"Puente El Paso over de Cauca (Santa Fe de Antioquia - San Jerónimo); aangemaakt via redbus-correctie"
 CO002742,San Pedro,city,,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,tussen Puerto Caicedo en Santana; aangemaakt via redbus-correctie
 CO002743,La Joya,city,,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,aangemaakt via redbus-correctie
-CO002744,El Palmar,city,,Santander,El Palmar,7.2520119,-73.0473622,manual,1,,"plek aan de weg Bucaramanga - Matanza (gemeente Charta, Santander); aangemaakt via redbus-correctie"
 CO002745,El Ébano,city,,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,"benadering (Mesitas del Colegio); aangemaakt via redbus-correctie"
 CO002746,Oficina Sotramagdalena Puerto Wilches,office,CO001153,Santander,Puerto Wilches,7.3462506,-73.9043492,manual,1,,"handmatig gecontroleerd (Calle 4, Sotramagdalena-busje op Street View); redbus noemt het punt 'Oficina Puerto Wilches' maar hangt het onder 'Yuto (Cho)'"
 CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,"bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie"
@@ -2752,5 +2751,3 @@ CO002757,La Gran Vía,city,,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual
 CO002758,Terminal De La Gran Via (Cootracar),terminal,CO002757,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"handmatig gecontroleerd (La Gran Vía, Zona Bananera); redbus 242764 is bij Cootracar deze halte (override in gtfs-redbus), bij Expreso Sol La Gran Vía in Cundinamarca"
 CO002759,Pradera,city,,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"vereda La Pradera (Neiva), 7,7 km ten zuidwesten van Aipecito; aangemaakt via redbus-correctie"
 CO002760,Loma del Bálsamo,city,,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"plaats in Magdalena (vermoedelijk gemeente Algarrobo) aan de Ruta 45 tussen Fundación en El Copey; aangemaakt via redbus-correctie"
-CO002761,La Playa,city,,Santander,La Playa,7.2796336,-73.0299131,manual,1,,"vereda/kruising in de gemeente Charta (Santander) aan de weg Bucaramanga - Matanza; aangemaakt via redbus-correctie"
-CO002762,El Espino,city,,Santander,El Espino,7.2371276,-73.0508905,manual,1,,"plek aan de weg Bucaramanga - Matanza (Santander), ~5 km ten zuiden van La Playa; niet El Espino in Boyacá; aangemaakt via redbus-correctie"
