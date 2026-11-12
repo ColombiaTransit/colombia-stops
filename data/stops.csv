@@ -2523,7 +2523,7 @@ CO002525,Cuatro Vientos,stop,CO000835,Cesar,Cuatro Vientos,9.7407470,-73.7089151
 CO002526,SAN JUAN DEL CESAR - GUAJIRA,stop,CO000843,La Guajira,San Juan Del Cesar,10.7745473,-73.0002838,photon,0,,photon: street
 CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,11.2245613,-74.1642471,photon,0,,photon: street
 CO002528,Arjona,stop,CO000295,Bolívar,Arjona,10.2489051,-75.3187993,photon,0,,stad gecorrigeerd (redbus-correctie); photon: street
-CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,,,,0,,
+CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,10.2545260,-74.9182710,manual,1,,"handmatig gecontroleerd (Calamar, Bolívar, aan de Ruta 25; Expreso Brasilia; Barranquilla ~2 uur, redbus geeft deels 37 min)"
 CO002530,CICUCO-BOLIVAR,stop,CO000475,Bolívar,Cicuco,,,,0,,
 CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,1,,"handmatig gecontroleerd (cruce La Loma, Ruta 45); buren Cuatro Vientos (56 ritten), Cruce de Chiriguaná (91) en Bosconia passen; onmogelijke tijden naar El Burro, Aguas Claras en Planeta Rica komen uit de door elkaar gehaalde haltevolgorde van Expreso Brasilia"
 CO002532,EL VISO,stop,CO000581,Bolívar,El Viso,10.1704065,-75.2573172,osm,0,,
