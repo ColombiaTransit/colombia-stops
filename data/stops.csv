@@ -1147,7 +1147,7 @@ CO001146,Pereira,city,,Risaralda,Pereira,4.8015987,-75.6933009,legacy,0,,
 CO001147,Sincelejo,city,,Sucre,Sincelejo,9.29380225,-75.38404763,legacy,0,,
 CO001148,Sibundoy,city,,Putumayo,Sibundoy,1.2054134,-76.9160037,osm,0,,
 CO001149,San Miguel,city,,Meta,San Miguel,,,,0,,
-CO001150,San Miguel,city,,Putumayo,San Miguel,0.3426953,-76.9116555,legacy,0,,
+CO001150,San Miguel,city,,Putumayo,San Miguel,0.3436648,-76.9149389,manual,1,,"gemeente San Miguel (Putumayo), hoofdplaats La Dorada; coördinaat van de terminal"
 CO001151,Puerto Rico,city,,Meta,Puerto Rico,2.9402122,-73.2051337,osm,0,,
 CO001152,Tolu Viejo,city,,Sucre,Tolu Viejo,9.450791,-75.4421825,legacy,0,,
 CO001153,Puerto Wilches,city,,Santander,Puerto Wilches,7.349379,-73.90366673,legacy,0,,
@@ -2421,7 +2421,7 @@ CO002423,Taquilla Puerto LLeras,office,CO000936,Meta,Puerto Lleras,3.2701913,-73
 CO002424,Taquilla de Granada,office,CO000998,Meta,Granada,3.5387948,-73.7073059,photon,0,,photon: poi
 CO002425,"PUERTO LOPEZ, MET",stop,CO001205,Meta,Puerto Lopez,4.0850130,-72.9584671,osm,0,,
 CO002426,Terminal de Cienega,terminal,CO000445,Boyacá,Ciénega,5.4096121,-73.2968115,manual,1,,"handmatig gecontroleerd (Ciénega, Boyacá; Tunja 60 min)"
-CO002427,SAN MIGUEL,stop,CO000996,Caldas,San Miguel,5.3553026,-75.1148260,osm,0,,
+CO002427,SAN MIGUEL,stop,CO000982,Putumayo,La Dorada,0.3439248,-76.9114816,manual,1,,"handmatig gecontroleerd (Cootransmayo, La Dorada, San Miguel, Putumayo; ~400 m van de terminal de transportes); stad gecorrigeerd (redbus-correctie, was San Miguel in Caldas)"
 CO002428,VILLAGARZON,stop,CO001140,Putumayo,Villagarzón,1.0306708,-76.6169100,osm,0,,
 CO002429,"CUBARRAL, MET",stop,CO000845,Meta,Cubarral,3.7943159,-73.8390382,osm,0,,
 CO002430,Agencia Acacias,office,CO000007,Meta,Acacias,3.9866000,-73.7643000,manual,1,,benadering: centrum Acacías (kantoor Rápido los Centauros niet apart gevonden)
@@ -2492,7 +2492,7 @@ CO002494,El Junco,stop,CO000193,Antioquia,El Junco,6.8069766,-75.8241194,legacy,
 CO002495,Llanadas,stop,CO000088,Antioquia,Llanadas,6.6126587,-75.7645675,osm,0,,
 CO002496,Ovejas,stop,CO000716,Sucre,Ovejas,9.5267021,-75.2293968,osm,0,,
 CO002497,San Diego,stop,CO000186,Antioquia,San Diego,6.7196602,-75.7754451,manual,1,,"handmatig gecontroleerd (San Diego, op de route Medellín - Peque)"
-CO002498,La Dorada - Putumayo,stop,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,photon,0,,photon: poi
+CO002498,La Dorada - Putumayo,terminal,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,manual,1,,"handmatig gecontroleerd (terminal de transportes La Dorada, San Miguel, Putumayo; Coomotor)"
 CO002499,Anserma,stop,CO000025,Caldas,Anserma,5.2295674,-75.7878384,osm,0,,
 CO002500,Pereira - Animas,stop,CO002623,Chocó,Las Ánimas,,,,0,,stad gecorrigeerd (redbus-correctie)
 CO002501,EL REPOSO,stop,CO000640,Antioquia,El Reposo,7.8010677,-76.6534469,osm,0,,
