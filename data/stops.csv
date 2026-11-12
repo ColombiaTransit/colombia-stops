@@ -2207,7 +2207,7 @@ CO002209,Terminal de El Jordan,terminal,CO000666,Huila,El Jordan,,,,0,,"NIET EXP
 CO002210,El Triunfo,stop,CO000647,Cundinamarca,El Triunfo,4.5423158,-74.4730751,manual,1,,"handmatig gecontroleerd (El Triunfo, weg naar Viotá)"
 CO002211,Terminal De El Guamo,terminal,CO000564,Bolívar,El Guamo,10.0439523,-74.9953753,photon,0,,photon: street
 CO002212,Terminal El Tigre ,terminal,CO000684,Putumayo,El Tigre,,,,0,,
-CO002213,Variante El Viso,stop,CO000581,Bolívar,El Viso,,,,0,,
+CO002213,Variante El Viso,stop,CO000581,Bolívar,El Viso,10.1344940,-75.2428720,manual,1,,"handmatig gecontroleerd (Variante El Viso, Bolívar; Sotracor Variante San Onofre - El Viso - Arjona; tijd vanaf San Onofre (30 min) te kort)"
 CO002214,Terminal De El Zulia,terminal,CO000685,Norte de Santander,El Zulia,,,,0,,
 CO002215,Terminal De Poso Hondo,terminal,CO000548,Boyacá,Poso Hondo,,,,0,,
 CO002216,Variante Los Córdobas,stop,CO000847,Córdoba,Los Córdobas,,,,0,,
