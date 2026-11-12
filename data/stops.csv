@@ -2561,7 +2561,7 @@ CO002563,GUAMO,stop,CO001092,Tolima,Guamo,4.0303906,-74.9679007,osm,0,,
 CO002564,Terminal Capitanejo,terminal,CO000766,Santander,Capitanejo,6.5301534,-72.6973646,legacy,0,,
 CO002565,OLIVAL,stop,CO000990,Santander,Olival,6.1521743,-73.3395971,osm,0,,
 CO002566,ANAPOIMA,stop,CO000003,Cundinamarca,Anapoima,4.5493011,-74.5359119,osm,0,,
-CO002567,Terminal Cuatrovientos,terminal,CO000835,Cesar,Cuatro Vientos,,,,0,,
+CO002567,Terminal Cuatrovientos,terminal,CO000835,Cesar,Cuatro Vientos,9.7396340,-73.7096250,manual,1,,"handmatig gecontroleerd (Copetran, Calle 6 Carrera 7-29 barrio la Esperanza, Cuatro Vientos, El Paso, Cesar)"
 CO002568,GIGANTE,stop,CO001015,Huila,Gigante,2.3881745,-75.5468663,osm,0,,
 CO002569,Paipa,stop,CO000499,Boyacá,Paipa,5.7812701,-73.1176532,osm,0,,
 CO002570,Terminal San Jose de Isnos,terminal,CO000973,Huila,San Jose De Isnos,1.8745821,-76.2500351,photon,0,,photon: poi
