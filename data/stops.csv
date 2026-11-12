@@ -2039,7 +2039,7 @@ CO002041,Terminal De Lejanias,terminal,CO001021,Meta,Lejanias,3.52749,-74.02312,
 CO002042,Terminal De Peralonso,terminal,CO001124,Meta,Peralonso,,,,0,,
 CO002043,Terminal de Becerril,terminal,CO000375,Cesar,Becerril,9.7034543,-73.280116,legacy,0,,
 CO002044,Terminal de Pelaya,terminal,CO000825,Cesar,Pelaya,8.6889571,-73.6631825,legacy,0,,
-CO002045,Terminal De Pueblo Bello,terminal,CO000377,Cesar,Pueblo Bello,,,,0,,
+CO002045,Terminal De Pueblo Bello,terminal,CO000377,Cesar,Pueblo Bello,10.4125683,-73.5912277,manual,1,,"handmatig gecontroleerd (Calle 9 # 5-58 Centro, Pueblo Bello, Cesar; Cootransnevada)"
 CO002046,Terminal de Vista Hermosa,terminal,CO001009,Meta,Vista Hermosa,3.1278830,-73.7525120,redbus,0,,
 CO002047,Terminal De Leonas,terminal,CO001125,Meta,Leonas Pueblo Nuevo,,,,0,,
 CO002048,Cruce De Chiriguana,stop,CO000628,Cesar,Cruce De Chiriguana,9.3758539,-73.5342729,photon,0,,photon: street
