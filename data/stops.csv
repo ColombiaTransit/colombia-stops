@@ -1825,7 +1825,7 @@ CO001827,Terminal de Florencia,terminal,CO000332,Caquetá,Florencia,1.6203328,-7
 CO001828,Terminal de Fundacion,terminal,CO001091,Magdalena,Fundacion,10.523533,-74.1861425,legacy,0,,
 CO001829,Terminal de Gaitania,terminal,CO001115,Tolima,Gaitania,,,,0,,
 CO001830,Terminal de Gallego,terminal,CO002733,Huila,Gallego,2.26250,-75.96953,legacy,0,,stad gecorrigeerd (redbus-correctie)
-CO001831,Terminal de Gamarra,terminal,CO000820,Cesar,Gamarra,8.3222575,-73.7409195,manual,1,,"handmatig gecontroleerd (Terminal de Gamarra, Cra 3 # 4-34 El Comercio; Transsander)"
+CO001831,Terminal de Gamarra,terminal,CO000820,Cesar,Gamarra,8.3222575,-73.7409195,manual,1,,"handmatig gecontroleerd (Terminal de Gamarra, Cra 3 # 4-34 El Comercio; Transsander en Sotramagdalena, pont naar Morales)"
 CO001832,Terminal de Garzon,terminal,CO001083,Huila,Garzon,2.19550505,-75.64149141,legacy,0,https://www.terminalgarzon.com/,
 CO001833,Terminal de Laureles,terminal,CO001070,Huila,Laureles,,,,0,,
 CO001834,Terminal de Lebrija,terminal,CO001246,Santander,Lebrija,,,,0,,
@@ -2650,7 +2650,6 @@ CO002653,DAGOTA,stop,CO000975,Santander,Dagota,7.1290960,-73.5692649,photon,0,,p
 CO002654,PLAYON,stop,CO000671,Santander,El Playon,7.4669181,-73.2025457,photon,0,,photon: poi
 CO002655,SAN MARTIN,stop,CO000839,Cesar,San Martin,8.0004602,-73.5200994,photon,0,,photon: street
 CO002656,PUERTO PARRA,stop,CO001239,Santander,Puerto Parra,6.6502537,-74.0543045,photon,0,,photon: house
-CO002657,GAMARRA,stop,CO000820,Cesar,Gamarra,8.3222575,-73.7409195,manual,1,,"handmatig gecontroleerd (Gamarra, Cesar; Sotramagdalena, pont naar Morales; zelfde punt als Terminal de Gamarra)"
 CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,,,,0,,
 CO002659,LA PALESTINA,stop,CO000762,Caldas,Palestina,5.0291429,-75.6186185,photon,0,,photon: street
 CO002660,MORRISON,stop,CO000819,Cesar,Morrison,,,,0,,
