@@ -2657,7 +2657,7 @@ CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,pho
 CO002662,LA REFORMA,stop,CO002740,Santander,La Reforma,,,,0,,"NIET EXPORTEREN: plek niet te vinden; redbus-ID dekt twee plekken (Flota Cachirá: 64 min na Bucaramanga tussen La Playa en Charta, en 188 min tussen La Vega en El Reposo richting Cachirá)"
 CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,"handmatig gecontroleerd (La Lizama, stop bij hotel aan de weg Bucaramanga-Barrancabermeja)"
 CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,,photon: street
-CO002665,EL ESPINO,stop,CO000570,Boyacá,El Espino,6.4827024,-72.4965630,photon,0,,photon: street
+CO002665,EL ESPINO,stop,CO002762,Santander,El Espino,7.2371276,-73.0508905,manual,1,,"handmatig gecontroleerd (Ecoparque El Espino aan de weg Bucaramanga - Matanza, Santander; Flota Cachirá Bucaramanga 28 min); stad gecorrigeerd (redbus-correctie, redbus: El Espino (Boy))"
 CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,0,,photon: house
 CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
 CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,,,,0,,
@@ -2753,3 +2753,4 @@ CO002758,Terminal De La Gran Via (Cootracar),terminal,CO002757,Magdalena,La Gran
 CO002759,Pradera,city,,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"vereda La Pradera (Neiva), 7,7 km ten zuidwesten van Aipecito; aangemaakt via redbus-correctie"
 CO002760,Loma del Bálsamo,city,,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"plaats in Magdalena (vermoedelijk gemeente Algarrobo) aan de Ruta 45 tussen Fundación en El Copey; aangemaakt via redbus-correctie"
 CO002761,La Playa,city,,Santander,La Playa,7.2796336,-73.0299131,manual,1,,"vereda/kruising in de gemeente Charta (Santander) aan de weg Bucaramanga - Matanza; aangemaakt via redbus-correctie"
+CO002762,El Espino,city,,Santander,El Espino,7.2371276,-73.0508905,manual,1,,"plek aan de weg Bucaramanga - Matanza (Santander), ~5 km ten zuiden van La Playa; niet El Espino in Boyacá; aangemaakt via redbus-correctie"
