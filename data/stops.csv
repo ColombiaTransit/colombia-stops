@@ -2065,7 +2065,7 @@ CO002067,Terminal De Petaqueros,terminal,CO001181,Tolima,Petaqueros,,,,0,,
 CO002068,Terminal de Tesalia,terminal,CO001061,Huila,Tesalia,2.4869905,-75.7307262,legacy,0,,
 CO002069,Terminal De Concordia,terminal,CO000852,Meta,Concordia,,,,0,,
 CO002070,Terminal De Lérida,terminal,CO001178,Tolima,Lérida,,,,0,,
-CO002071,Terminal De Humadea,terminal,CO001049,Meta,Humadea,,,,0,,
+CO002071,Terminal De Humadea,terminal,CO001049,Meta,Humadea,3.8151733,-73.7503762,manual,1,,"handmatig gecontroleerd (Humadea, Guamal, Meta; Avenida principal; Rápido los Centauros)"
 CO002072,Terminal De Cubarral,terminal,CO000845,Meta,Cubarral,,,,0,,
 CO002073,Terminal De Belen,terminal,CO000370,Boyacá,Belen,5.9895237,-72.9133479,photon,0,,stad gecorrigeerd (redbus-correctie); photon: poi
 CO002074,Terminal De Morrison,terminal,CO000819,Cesar,Morrison,8.08214,-73.55308,legacy,0,,
