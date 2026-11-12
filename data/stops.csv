@@ -2652,7 +2652,7 @@ CO002655,SAN MARTIN,stop,CO000839,Cesar,San Martin,8.0004602,-73.5200994,photon,
 CO002656,PUERTO PARRA,stop,CO001239,Santander,Puerto Parra,6.6502537,-74.0543045,photon,0,,photon: house
 CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,,,,0,,
 CO002659,LA PALESTINA,stop,CO000762,Caldas,Palestina,5.0291429,-75.6186185,photon,0,,photon: street
-CO002660,MORRISON,stop,CO000819,Cesar,Morrison,,,,0,,
+CO002660,MORRISON,stop,CO000819,Cesar,Morrison,8.0822642,-73.5532326,manual,1,,"handmatig gecontroleerd (Morrison, Cesar, kleine plaats aan de Ruta 45 tussen Aguachica en San Alberto, afslag Ocaña; COTAXI)"
 CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,photon: street
 CO002662,LA REFORMA,stop,CO002740,Santander,La Reforma,,,,0,,"NIET EXPORTEREN: plek niet te vinden; redbus-ID dekt twee plekken (Flota Cachirá: 64 min na Bucaramanga tussen La Playa en Charta, en 188 min tussen La Vega en El Reposo richting Cachirá)"
 CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,"handmatig gecontroleerd (La Lizama, stop bij hotel aan de weg Bucaramanga-Barrancabermeja)"
