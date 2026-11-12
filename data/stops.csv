@@ -2125,7 +2125,7 @@ CO002127,Terminal De Bonga Toro,terminal,CO000568,Meta,Bonga Toro,,,,0,,
 CO002128,Conex. Monteria-Medellin,stop,CO000915,Córdoba,Montería Conex. Medellin,,,,0,,
 CO002129,Terminal de Puerto Lleras,terminal,CO000936,Meta,Puerto Lleras,3.2701913,-73.3777439,photon,0,,photon: house
 CO002130,Terminal de Puerto Lopez,terminal,CO001205,Meta,Puerto Lopez,4.0838157,-72.9648638,osm,0,,
-CO002131,Terminal de Puerto Rico,terminal,CO001151,Meta,Puerto Rico,,,,0,,
+CO002131,Terminal de Puerto Rico,terminal,CO001151,Meta,Puerto Rico,2.9392823,-73.2132832,manual,1,,"handmatig gecontroleerd (Calle 12 # 2-17 Centro, Puerto Rico, Meta; Flota La Macarena)"
 CO002132,Terminal de Puerto Negro,terminal,CO000576,Bolívar,Puerto Negro,8.8519000,-74.1691000,redbus,0,,"NIET EXPORTEREN: alleen Coomotor (3 ritten), vereda bij Palermo (Huila) tussen El Recreo en Corozal, plek niet te vinden; niet Puerto Negro (Bolívar)"
 CO002133,Terminal de El Recreo,terminal,CO000660,Huila,El Recreo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva - Palermo - Aleluyas (40 min) - El Recreo - Puerto Negro - Corozal (Vía a Gaitania, Palermo), niet El Recreo bij Garzón"
 CO002134,Terminal de El Cedral,terminal,CO000664,Huila,El Cedral,,,,0,,
