@@ -2515,7 +2515,7 @@ CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,9.3056657,-73.5138583,pho
 CO002518,RIONEGRO-SANTANDER,stop,CO001142,Santander,Rionegro,7.2480993,-73.1485181,photon,0,,photon: street
 CO002519,Oiba,stop,CO001141,Santander,Oiba,6.2641995,-73.2987804,osm,0,,
 CO002520,Terminal de La Loma,terminal,CO000836,Cesar,La Loma,9.60626,-73.61078,legacy,0,,
-CO002521,LOMA DEL BALSAMO-CESAR,stop,CO000513,Cesar,Bosconia,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Expreso Brasilia, tijden tegenstrijdig (meestal tussen El Copey en Bosconia, soms tussen Fundación en El Copey); stond onder La Loma (El Paso), dat is ~40 km zuidelijker en zeker fout"
+CO002521,LOMA DEL BALSAMO-CESAR,stop,CO002760,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"handmatig gecontroleerd (Loma del Bálsamo (Magdalena, vermoedelijk gemeente Algarrobo), aan de Ruta 45 tussen Fundación en El Copey; Expreso Brasilia)"
 CO002522,Terminal de Vadoreal,terminal,CO001278,Santander,Vado Real,6.0690174,-73.4137282,manual,1,,"handmatig gecontroleerd (Copetran, Carrera 8 # 5-43, Vado Real, Suaita)"
 CO002523,PIEDECUESTA-SANTANDER,stop,CO001143,Santander,Piedecuesta,6.9847950,-73.0433387,photon,0,,photon: street
 CO002524,La Gomez,stop,CO001034,Santander,La Gomez,7.3915726,-73.5494070,osm,0,,
@@ -2751,3 +2751,4 @@ CO002756,El Quince,city,,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,"km 15
 CO002757,La Gran Vía,city,,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"corregimiento in de Zona Bananera, tussen Sevilla en Varela"
 CO002758,Terminal De La Gran Via (Cootracar),terminal,CO002757,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"handmatig gecontroleerd (La Gran Vía, Zona Bananera); redbus 242764 is bij Cootracar deze halte (override in gtfs-redbus), bij Expreso Sol La Gran Vía in Cundinamarca"
 CO002759,Pradera,city,,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"vereda La Pradera (Neiva), 7,7 km ten zuidwesten van Aipecito; aangemaakt via redbus-correctie"
+CO002760,Loma del Bálsamo,city,,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"plaats in Magdalena (vermoedelijk gemeente Algarrobo) aan de Ruta 45 tussen Fundación en El Copey; aangemaakt via redbus-correctie"
