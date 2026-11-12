@@ -1653,7 +1653,7 @@ CO001654,Parque principal Santa Cecilia,stop,CO000829,Nariño,Santa Cecilia,1.55
 CO001655,Parque principal Santa Ines,stop,CO000690,Nariño,Santa Ines,,,,0,,
 CO001656,Terminal De Santa Lucia,terminal,CO000306,Atlántico,Santa Lucia,,,,0,,
 CO001657,Terminal de El Tambo,terminal,CO000644,Nariño,El Tambo,1.4102061,-77.3950100,manual,1,,"handmatig gecontroleerd (agencia parque principal El Tambo, Nariño; Cootaxtambo)"
-CO001658,Terminal de El Palmar,terminal,CO002744,Santander,El Palmar,,,,0,,NIET EXPORTEREN: plek niet te vinden; Flota Cachirá 35 km over de weg vanaf Bucaramanga richting Charta; stad gecorrigeerd (redbus-correctie)
+CO001658,Terminal de El Palmar,terminal,CO002744,Santander,El Palmar,7.2520119,-73.0473622,manual,1,,"handmatig gecontroleerd (Balneario El Palmar aan de weg Bucaramanga - Matanza, gemeente Charta, Santander; Flota Cachirá Bucaramanga 42 min, tussen El Espino en La Playa); stad gecorrigeerd (redbus-correctie)"
 CO001659,La Paz,stop,CO000344,Cesar,La Paz,10.3866045,-73.1710014,osm,0,,
 CO001660,Terminal de Cerro Azul,terminal,CO000321,Magdalena,Cerro Azul,10.6118850,-74.1476600,redbus,0,,
 CO001661,Terminal de Santa Rosalía,terminal,CO001206,Magdalena,Santa Rosalía,10.8334354,-74.1218135,manual,1,,handmatig gecontroleerd
@@ -2735,7 +2735,7 @@ CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-corre
 CO002741,El Paso,city,,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,"Puente El Paso over de Cauca (Santa Fe de Antioquia - San Jerónimo); aangemaakt via redbus-correctie"
 CO002742,San Pedro,city,,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,tussen Puerto Caicedo en Santana; aangemaakt via redbus-correctie
 CO002743,La Joya,city,,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,aangemaakt via redbus-correctie
-CO002744,El Palmar,city,,Santander,El Palmar,,,,0,,aangemaakt via redbus-correctie
+CO002744,El Palmar,city,,Santander,El Palmar,7.2520119,-73.0473622,manual,1,,"plek aan de weg Bucaramanga - Matanza (gemeente Charta, Santander); aangemaakt via redbus-correctie"
 CO002745,El Ébano,city,,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,"benadering (Mesitas del Colegio); aangemaakt via redbus-correctie"
 CO002746,Oficina Sotramagdalena Puerto Wilches,office,CO001153,Santander,Puerto Wilches,7.3462506,-73.9043492,manual,1,,"handmatig gecontroleerd (Calle 4, Sotramagdalena-busje op Street View); redbus noemt het punt 'Oficina Puerto Wilches' maar hangt het onder 'Yuto (Cho)'"
 CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,"bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie"
