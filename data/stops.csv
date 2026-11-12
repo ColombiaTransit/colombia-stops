@@ -2570,7 +2570,7 @@ CO002572,PUERTO UMBRIA,stop,CO001158,Putumayo,Puerto Umbria,0.8607717,-76.580243
 CO002573,Terminal el Castillo,terminal,CO000653,Meta,El Castillo,3.5643652,-73.7951988,legacy,0,,
 CO002574,TOCAIMA,stop,CO000886,Cundinamarca,Tocaima,4.4552426,-74.6344863,osm,0,,
 CO002575,TOCAIMA VIA MESITAS,stop,CO000886,Cundinamarca,Tocaima,4.4512714,-74.6510052,photon,0,,photon: street
-CO002576,Terminal Villanueva,terminal,CO000754,Casanare,Villanueva,,,,0,,
+CO002576,Terminal Villanueva,terminal,CO000754,Casanare,Villanueva,4.6112060,-72.9284500,manual,1,,"handmatig gecontroleerd (Calle 11 # 10-57 Centro, Villanueva, Casanare; Flota La Macarena)"
 CO002577,GUICAN,stop,CO000484,Boyacá,Guican,6.4616779,-72.4119937,osm,0,,
 CO002578,Chiscas,stop,CO000485,Boyacá,Chiscas,6.5535107,-72.5003939,osm,0,,
 CO002579,Raquira,stop,CO000328,Boyacá,Raquira,5.5380119,-73.6322224,osm,0,,
