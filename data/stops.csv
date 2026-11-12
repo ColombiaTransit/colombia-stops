@@ -2637,7 +2637,7 @@ CO002639,Santa Ana,city,,Magdalena,Santa Ana,9.3239585,-74.5680018,legacy,0,,all
 CO002640,Tienda Nueva,city,,Boyacá,Tienda Nueva,6.48095,-72.57093,legacy,0,,alleen in oude stopdatabase
 CO002641,Aeropuerto Internacional José María Córdova,airport,CO000080,Antioquia,Rionegro,6.17138233,-75.42771935,legacy,0,,uit oude stopdatabase
 CO002642,Santa Rosa,city,,Bolívar,Santa Rosa,7.9628301,-74.0534049,legacy,0,,alleen in oude stopdatabase
-CO002643,Animas,stop,CO000036,Chocó,Animas,,,,0,,
+CO002643,Animas,stop,CO000036,Chocó,Animas,5.2814068,-76.6287762,manual,1,,"handmatig gecontroleerd (Ánimas, Unión Panamericana, Chocó; kruispunt Tadó - Quibdó; Flota Occidental)"
 CO002644,Santa Cecilia,stop,CO002738,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,"handmatig gecontroleerd (Santa Cecilia, Pueblo Rico); stad gecorrigeerd (redbus-correctie)"
 CO002645,CHOCONTA-CUNDINAMARCA,stop,CO000613,Cundinamarca,Choconta,5.1468134,-73.6899902,photon,0,,photon: street
 CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,6.4839379,-74.3901332,photon,0,,photon: street
