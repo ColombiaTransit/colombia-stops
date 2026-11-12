@@ -1903,7 +1903,7 @@ CO001905,Terminal Mendihuaca,terminal,CO001258,Magdalena,Mendihuaca,11.2797573,-
 CO001906,Terminal De La Gran Via,terminal,CO001000,Cundinamarca,La Gran Via,4.6616385,-74.4233948,photon,0,,photon: street
 CO001907,Terminal De Puerto Colombia,terminal,CO000305,Atlántico,Puerto Colombia,,,,0,,
 CO001908,Terminal De La M,terminal,CO000385,Boyacá,La M,,,,0,,
-CO001909,Terminal De La Playa,terminal,CO000544,Boyacá,La Playa,,,,0,,
+CO001909,Terminal De La Playa,terminal,CO002761,Santander,La Playa,7.2796336,-73.0299131,manual,1,,"handmatig gecontroleerd (Tienda La Playa, kruising Bucaramanga - Matanza / Bucaramanga - Charta, gemeente Charta, Santander; Flota Cachirá Bucaramanga 56 min); stad gecorrigeerd (redbus-correctie, redbus: La Playa (Boy))"
 CO001910,Terminal De Las Escuelas,terminal,CO000545,Boyacá,Las Escuelas,5.4196126,-73.4543414,manual,1,,"handmatig gecontroleerd (kruising, ongemarkeerde stop langs de weg Tunja-Ventaquemada)"
 CO001911,Terminal De Puerto Pacho,terminal,CO000550,Boyacá,Puerto Pacho,,,,0,,
 CO001912,Terminal De Puerto Raton,terminal,CO000551,Boyacá,Puerto Raton,,,,0,,
@@ -2752,3 +2752,4 @@ CO002757,La Gran Vía,city,,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual
 CO002758,Terminal De La Gran Via (Cootracar),terminal,CO002757,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"handmatig gecontroleerd (La Gran Vía, Zona Bananera); redbus 242764 is bij Cootracar deze halte (override in gtfs-redbus), bij Expreso Sol La Gran Vía in Cundinamarca"
 CO002759,Pradera,city,,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"vereda La Pradera (Neiva), 7,7 km ten zuidwesten van Aipecito; aangemaakt via redbus-correctie"
 CO002760,Loma del Bálsamo,city,,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"plaats in Magdalena (vermoedelijk gemeente Algarrobo) aan de Ruta 45 tussen Fundación en El Copey; aangemaakt via redbus-correctie"
+CO002761,La Playa,city,,Santander,La Playa,7.2796336,-73.0299131,manual,1,,"vereda/kruising in de gemeente Charta (Santander) aan de weg Bucaramanga - Matanza; aangemaakt via redbus-correctie"
