@@ -2660,7 +2660,7 @@ CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,
 CO002665,EL ESPINO,stop,CO001251,Santander,Matanza,7.2371276,-73.0508905,manual,1,,"handmatig gecontroleerd (POI Ecoparque El Espino aan de weg Bucaramanga - Matanza, gemeente Matanza, Santander; Flota Cachirá Bucaramanga 28 min); stad gecorrigeerd (redbus-correctie, redbus: El Espino (Boy))"
 CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,0,,photon: house
 CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
-CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,,,,0,,
+CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,7.6517360,-73.1746750,manual,1,,"handmatig gecontroleerd (La Vega, Cáchira, Norte de Santander, aan de weg El Playón - Cáchira; Flota Cachirá Bucaramanga 182 min)"
 CO002669,ESTACION LAGUNA,stop,CO000671,Santander,El Playon,7.5704580,-73.2354430,manual,1,,"handmatig gecontroleerd (POI Escuela Rural Estación Laguna aan de weg El Playón - Cáchira bij Betania, gemeente El Playón, Santander; Flota Cachirá Bucaramanga 116 min); stad gecorrigeerd (redbus-correctie)"
 CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Flota Cachirá 112 km over de weg vanaf Bucaramanga, ~45 km voorbij El Playón richting Cachirá (Santander/Norte de Santander, niet Boyacá)"
 CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,5.2986204,-75.0345624,photon,0,,photon: street
