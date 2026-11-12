@@ -2552,7 +2552,7 @@ CO002554,BELALCAZAR,stop,CO000368,Cauca,Belalcazar,4.99291,-75.81248,legacy,0,,
 CO002555,El dieciocho,stop,CO002755,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,"handmatig gecontroleerd (El 18 Vía Medellín, km 18 aan de Ruta 60 Quibdó - Medellín, tussen Careperro en Puente Barbudo); Rápido Ochoa: Quibdó 30 min-2 u (tijden wisselen), El Siete 150 min; stad gecorrigeerd (redbus-correctie, was Santander)"
 CO002556,Tado,stop,CO000607,Chocó,Tado,5.2633780,-76.5621239,osm,0,,
 CO002557,BUENAVENTURA,stop,CO000516,Valle del Cauca,Buenaventura,3.8881929,-77.0738324,osm,0,,
-CO002558,Variante San Onofre,stop,CO000940,Sucre,San Onofre,9.7396934,-75.5277744,photon,0,,photon: house
+CO002558,Variante San Onofre,stop,CO000940,Sucre,San Onofre,9.7412048,-75.5204244,manual,1,,"handmatig gecontroleerd (Variante San Onofre aan de Troncal del Caribe, Sucre; Sotracor Tolú - San Onofre - El Viso; tijd San Onofre - El Viso (30 min) te kort); photon: house"
 CO002559,Caucasia,stop,CO000143,Antioquia,Caucasia,7.9877579,-75.1983745,osm,0,,
 CO002560,Coveñas conexion Medellin,stop,CO000905,Sucre,Coveñas,,,,0,,
 CO002561,Var. BUGA,stop,CO000515,Valle del Cauca,Buga,3.8929393,-76.3136663,photon,0,,photon: street
