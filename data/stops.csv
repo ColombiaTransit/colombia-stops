@@ -1618,7 +1618,7 @@ CO001619,Terminal De Ragonvalia,terminal,CO000953,Norte de Santander,Ragonvalia,
 CO001620,Terminal De Arboledas,terminal,CO000259,Norte de Santander,Arboledas,,,,0,,
 CO001621,Terminal De Cacota,terminal,CO000793,Norte de Santander,Cacota,,,,0,,
 CO001622,Terminal De Santa Sofia,terminal,CO000791,Caldas,Santa Sofia,4.5262881,-74.1194313,photon,0,,photon: poi
-CO001623,Terminal De Cachira,terminal,CO000797,Norte de Santander,Cachira,,,,0,,
+CO001623,Terminal De Cachira,terminal,CO000797,Norte de Santander,Cachira,7.7432018,-73.0478400,manual,1,,"handmatig gecontroleerd (Cáchira, Norte de Santander; Flota Cachirá Bucaramanga 236 min)"
 CO001624,Terminal De La Capilla,terminal,CO000571,Boyacá,La Capilla,,,,0,,
 CO001625,Terminal De La Fazenda,terminal,CO000322,Meta,La Fazenda,,,,0,,
 CO001626,Terminal De La Balsa,terminal,CO000358,Meta,La Balsa,,,,0,,
