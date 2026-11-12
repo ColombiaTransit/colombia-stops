@@ -1858,7 +1858,7 @@ CO001860,Terminal De Ricaurte,terminal,CO001134,Nariño,Ricaurte,1.2105535,-77.9
 CO001861,Terminal De Gualmatan,terminal,CO001045,Nariño,Gualmatan,0.9173516,-77.5684733,photon,0,,photon: street
 CO001862,Puerres (parque Principal),stop,CO001217,Nariño,Puerres,0.8855995,-77.5019248,osm,0,,
 CO001863,Terminal De Charta,terminal,CO000602,Santander,Charta,7.2815004,-72.9685250,photon,0,,photon: house
-CO001864,Terminal De Aposentos,terminal,CO000272,Boyacá,Aposentos,,,,0,,
+CO001864,Terminal De Aposentos,terminal,CO000272,Boyacá,Aposentos,5.6333298,-73.6127797,manual,1,,"handmatig gecontroleerd (Aposentos, Boyacá; Muiscas Tunja - Aposentos 35 min, krap maar mogelijk)"
 CO001865,Terminal De Carboneras,terminal,CO000426,Boyacá,Carboneras,,,,0,,
 CO001866,Terminal Sativanorte,terminal,CO000413,Boyacá,Sativanorte,6.1320107,-72.7076851,photon,0,,photon: poi
 CO001867,Oficina de Cartagena,office,CO000518,Bolívar,Cartagena,10.4004639,-75.4583308,photon,0,,photon: poi
