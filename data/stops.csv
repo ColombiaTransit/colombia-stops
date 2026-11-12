@@ -1810,7 +1810,7 @@ CO001812,Terminal de Suan,terminal,CO000297,Atlántico,Suan,10.3354007,-74.88202
 CO001813,Terminal de Tado,terminal,CO000607,Chocó,Tado,5.2681007,-76.5526253,osm,0,,
 CO001814,Terminal de Talaigua,terminal,CO000508,Bolívar,Talaigua,9.3019891,-74.5666377,legacy,0,,
 CO001815,Terminal de Tarqui,terminal,CO001059,Huila,Tarqui,,,,0,,
-CO001816,Terminal de Mariquita,terminal,CO001193,Tolima,Mariquita,,,,0,,
+CO001816,Terminal de Mariquita,terminal,CO001193,Tolima,Mariquita,5.1978575,-74.8941269,manual,1,,"handmatig gecontroleerd (Terminal Mariquita, Tolima; Flota Huila)"
 CO001817,Terminal de Mogotes,terminal,CO001166,Santander,Mogotes,6.4769711,-72.9710906,legacy,0,,
 CO001818,Terminal de Nataga,terminal,CO001073,Huila,Natagá,2.5438950,-75.8086671,manual,1,,"handmatig gecontroleerd (Natagá, 0,2 km van redbus-coördinaat)"
 CO001819,Terminal de Oiba,terminal,CO001141,Santander,Oiba,6.26511,-73.30060,legacy,0,,
