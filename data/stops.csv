@@ -1889,7 +1889,7 @@ CO001891,Terminal de Sidon,terminal,CO001130,Nariño,Sidon,,,,0,,
 CO001892,Terminal de Pizanda,terminal,CO001131,Nariño,Pizanda,,,,0,,
 CO001893,Terminal de Victoria,terminal,CO000722,Caldas,Victoria,5.3121784,-74.9125459,photon,0,,photon: street
 CO001894,Terminal de Tucurinca,terminal,CO001233,Magdalena,Tucurinca,10.6421804,-74.1626826,photon,0,,photon: street
-CO001895,Terminal de Guamachito,terminal,CO001097,Magdalena,Guamachito,10.6919280,-74.1480850,redbus,0,,
+CO001895,Terminal de Guamachito,terminal,CO001097,Magdalena,Guamachito,10.6904870,-74.1489060,manual,1,,"handmatig gecontroleerd (Entrada de Guamachito aan de Ruta 45, ten noorden van Aracataca, Magdalena; Cootracar)"
 CO001896,Terminal Morelia,terminal,CO000333,Caquetá,Morelia,,,,0,,
 CO001897,Terminal Santiago,terminal,CO001234,Putumayo,Santiago,1.1465965,-77.0069540,redbus,0,,
 CO001898,Variante Mulatos,stop,CO001221,Antioquia,Mulatos,,,,0,,
