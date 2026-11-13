@@ -2314,7 +2314,7 @@ CO002316,Terminal de Dolores,terminal,CO000978,Tolima,Dolores,3.5396715,-74.8980
 CO002317,Terminal de Cocal,terminal,CO000891,Huila,Cocal,3.1202350,-75.4922373,manual,1,,"handmatig gecontroleerd (El Cocal, weg San Luis - Aipecito, Neiva; Coomotor San Luis 15 min - El Cocal - Alto Cocal)"
 CO002318,Terminal de Colombia,terminal,CO000890,Huila,Colombia,,,,0,,
 CO002319,Terminal de Corozal,terminal,CO000904,Sucre,Corozal,9.3240446,-75.2929109,legacy,0,,
-CO002320,Terminal De Briceño,terminal,CO000382,Cundinamarca,Briceño,,,,0,,
+CO002320,Terminal De Briceño,terminal,CO000382,Cundinamarca,Briceño,4.9420350,-73.9613500,manual,1,,"handmatig gecontroleerd (Briceño, Sopó, Cundinamarca, aan de Autopista Norte; ook Parador Briceño van Cootracar: bij het Parque Jaime Duque kan een bus niet stoppen)"
 CO002321,Terminal Tuta,terminal,CO000410,Boyacá,Tuta,5.6901997,-73.2276907,photon,0,,photon: poi
 CO002322,Terminal Tutaza,terminal,CO000411,Boyacá,Tutaza,6.0319663,-72.8566363,photon,0,,photon: poi
 CO002323,Terminal Cuche,terminal,CO000412,Boyacá,Cuche,5.8038802,-72.9744631,photon,0,,photon: street
@@ -2333,7 +2333,6 @@ CO002335,Terminal de Pueblo Nuevo,terminal,CO000926,Córdoba,Pueblo Nuevo,,,,0,,
 CO002336,Terminal de Costa Rica,terminal,CO000921,Tolima,Costa Rica,,,,0,,
 CO002337,Terminal de Oporapa,terminal,CO000997,Huila,Oporapa,,,,0,,
 CO002338,Terminal de Iquira,terminal,CO000330,Huila,Iquira,,,,0,,
-CO002339,Parador Briceño,stop,CO000382,Cundinamarca,Briceño,4.9491048,-73.9637489,photon,0,,photon: poi
 CO002340,Terminal de Brisas,terminal,CO000498,Tolima,Brisas,,,,0,,
 CO002341,Terminal de Fresno,terminal,CO000941,Tolima,Fresno,,,,0,,
 CO002342,Terminal de Criollos,terminal,CO000693,Huila,Criollos,,,,0,,
