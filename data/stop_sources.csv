@@ -272,7 +272,7 @@ legacy,SanVicente,San Vicente de Chucurí (Santander),CO001698,exact,,,
 legacy,SanVicenteCAGUAN,San Vicente Del Caguán (Caquetá),CO001607,exact,,,
 legacy,SantaAna,Santa Ana (Magdalena),CO002639,new,,,
 legacy,SantaFeDeAntioquia,Santa Fe De Antioquia,CO001308,exact,,,
-legacy,SantaRosa,Santa Rosa,CO002642,new,,,
+legacy,SantaRosa,Santa Rosa,CO000594,new,,,
 legacy,SantaRosaDeOsos,Santa Rosa De Osos (Antioquia),CO001531,exact,,,
 legacy,SantaRosaDeViterbo,Santa Rosa De Viterbo (Boyacá),CO002144,exact,,,
 legacy,SantaSofía,Santa Sofía (Boyacá),CO002009,exact,,,
@@ -1483,7 +1483,7 @@ pinbus,SAN VICENTE DEL CAGUAN,Terminal de San Vicente,CO001607,legacy,,,
 pinbus,SANTA ANA,Terminal de Santa Ana,CO002639,legacy,,,
 pinbus,SANTA FE DE ANTIOQUIA,Terminal de Santa Fe De Antioquia,CO001308,legacy,,,
 pinbus,SANTA MARTA,Terminal de Santa Marta,CO001554,legacy,,,
-pinbus,SANTA ROSA,Terminal de Santa Rosa,CO002642,legacy,,,
+pinbus,SANTA ROSA,Terminal de Santa Rosa,CO002145,legacy,,,
 pinbus,SANTA ROSA DE OSOS,Terminal de Santa Rosa De Osos,CO001531,legacy,,,
 pinbus,SANTA ROSA DE VITERBO,Terminal de Santa Rosa De Viterbo,CO002144,legacy,,,
 pinbus,SANTANA.,Terminal de Santana,CO002589,legacy,,,
@@ -3170,7 +3170,7 @@ redbus,205236,Terminal De San Martin De Loba,CO001679,new,,2026-10-23,2026-10-23
 redbus,205237,Santa Catalina,CO000562,new,,2026-10-23,2026-10-23
 redbus,205238,Terminal De Santa Catalina,CO001614,new,,2026-10-23,2026-10-23
 redbus,205239,Santa Rosa Del Sur,CO000594,exact,1.0,2026-10-23,2026-10-23
-redbus,205240,Terminal De Santa Rosa,CO002150,new,,2026-10-23,2026-10-23
+redbus,205240,Terminal De Santa Rosa,CO002145,new,,2026-10-23,2026-10-23
 redbus,205241,Santa Rosa Del Sur,CO000594,new,,2026-10-23,2026-10-23
 redbus,205242,Terminal De Santa Rosa Del Sur,CO002145,new,,2026-10-23,2026-10-23
 redbus,205243,Simiti,CO000473,new,,2026-10-23,2026-10-23
