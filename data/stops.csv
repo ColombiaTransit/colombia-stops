@@ -2488,7 +2488,7 @@ CO002505,Concordia,stop,CO000122,Antioquia,Concordia,6.0457595,-75.9074199,osm,0
 CO002506,Terminal de Arauquita,terminal,CO000260,Arauca,Arauquita,7.0283508,-71.4235077,legacy,0,,
 CO002507,GUAMAL - MAGDALENA,stop,CO001094,Magdalena,Guamal,9.1456600,-74.2264400,manual,1,,"handmatig gecontroleerd (Guamal, Magdalena, aan de weg Mompox - El Banco; Expreso Brasilia)"
 CO002508,OCANA,stop,CO000961,Norte de Santander,Ocaña,8.2354064,-73.3538495,osm,0,,
-CO002509,MARIQUITA - TOLIMA,stop,CO001193,Tolima,Mariquita,5.2073995,-74.8954204,photon,0,,photon: street
+CO002509,Mariquita,stop,CO001193,Tolima,Mariquita,5.1996970,-74.8885690,manual,1,,"handmatig: halte Brasilia, geen terminal"
 CO002510,EL PASO-CESAR,stop,CO000677,Cesar,El Paso,9.6600577,-73.7669061,photon,0,,photon: street
 CO002511,Puerto Valdivia,stop,CO000218,Antioquia,Puerto Valdivia,7.2890955,-75.3940120,osm,0,,
 CO002512,Valdivia,stop,CO000116,Antioquia,Valdivia,7.1655190,-75.4386140,osm,0,,
