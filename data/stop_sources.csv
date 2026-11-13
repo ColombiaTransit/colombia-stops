@@ -107,7 +107,7 @@ legacy,ElPenol,El Peñol (Antioquia),CO001470,exact,,,
 legacy,ElRetiro,El Retiro (Antioquia),CO001472,exact,,,
 legacy,ElSantuario,El Santuario (Antioquia),CO001492,exact,,,
 legacy,ElViajano,El Viajano (Córdoba),CO002206,exact,,,
-legacy,ElViso,El Viso (Bolívar),CO002196,exact,,,
+legacy,ElViso,El Viso (Bolívar),CO002213,exact,,,
 legacy,Facatativa,Facatativa (Cundinamarca),CO001838,exact,,,
 legacy,Fonseca,Fonseca,CO002309,exact,,,
 legacy,Fontibon,Fontibon,CO001022,exact,,,
@@ -961,7 +961,7 @@ osm,node/703210707,El Peñón,CO000565,fuzzy,,2026-10-23,2026-10-23
 osm,node/703210736,Margarita,CO000478,fuzzy,,2026-10-23,2026-10-23
 osm,node/703210744,Barú,CO000351,fuzzy,,2026-10-23,2026-10-23
 osm,node/703210849,Gambote,CO000396,fuzzy,,2026-10-23,2026-10-23
-osm,node/703210852,El Viso,CO002532,fuzzy,,2026-10-23,2026-10-23
+osm,node/703210852,El Viso,CO002213,fuzzy,,2026-10-23,2026-10-23
 osm,node/703211124,Bayunca,CO000339,fuzzy,,2026-10-23,2026-10-23
 osm,node/703211274,Malagana,CO002538,fuzzy,,2026-10-23,2026-10-23
 osm,node/703213860,San Peregrino,CO000804,fuzzy,,2026-10-23,2026-10-23
@@ -1310,7 +1310,7 @@ pinbus,EL RETIRO,Terminal de El Retiro,CO001472,legacy,,,
 pinbus,EL SANTUARIO,Terminal de El Santuario,CO001492,legacy,,,
 pinbus,EL SOCORRO,Terminal de El Socorro,CO001811,legacy,,,
 pinbus,EL VIAJANO,Terminal de El Viajano,CO002206,legacy,,,
-pinbus,EL VISO,Terminal de El Viso,CO002196,legacy,,,
+pinbus,EL VISO,Terminal de El Viso,CO002213,legacy,,,
 pinbus,ESPINAL,Terminal de Espinal,CO002348,legacy,,,
 pinbus,FACATATIVA,Terminal de Facatativa,CO001838,legacy,,,
 pinbus,FLORENCIA,Terminal de Florencia,CO001827,legacy,,,
@@ -2730,7 +2730,7 @@ redbus,203114,Terminal De El Brasil,CO001484,new,,2026-10-23,2026-10-23
 redbus,203115,Terminal De El Dieciocho,CO001945,new,,2026-10-23,2026-10-23
 redbus,203116,Terminal De El Plan,CO001499,new,,2026-10-23,2026-10-23
 redbus,203117,Terminal De El Quince,CO001500,new,,2026-10-23,2026-10-23
-redbus,203118,Terminal De El Viso,CO002196,new,,2026-10-23,2026-10-23
+redbus,203118,Terminal De El Viso,CO002213,manual,,2026-10-23,2026-10-23
 redbus,203119,Terminal De Guamera,CO001748,new,,2026-10-23,2026-10-23
 redbus,203120,Terminal De La Floresta,CO001502,new,,2026-10-23,2026-10-23
 redbus,203121,Terminal De La Mansa,CO001501,new,,2026-10-23,2026-10-23
@@ -3849,7 +3849,7 @@ redbus,316285,MALAGANA,CO002538,new,,2026-10-23,2026-10-23
 redbus,316286,SAN CAYETANO,CO002540,manual,,2026-10-23,2026-10-23
 redbus,316287,SAN JUAN,CO002539,manual,,2026-10-23,2026-10-23
 redbus,316288,Terminal San Antero,CO001496,exact,1.0,2026-10-23,2026-10-23
-redbus,316289,EL VISO,CO002532,new,,2026-10-23,2026-10-23
+redbus,316289,EL VISO,CO002213,manual,,2026-10-23,2026-10-23
 redbus,316290,GAMBOTE,CO002535,new,,2026-10-23,2026-10-23
 redbus,316291,Terminal Hatonuevo,CO002684,new,,2026-10-24,2026-10-24
 redbus,316296,Terminal Corozal,CO002319,exact,1.0,2026-10-23,2026-10-23

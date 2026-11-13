@@ -2190,7 +2190,6 @@ CO002192,Terminal El Empate,terminal,CO000638,Nariño,El Empate,,,,0,,
 CO002193,Terminal El Encano,terminal,CO000642,Nariño,El Encano,,,,0,,
 CO002194,Terminal De El Molino,terminal,CO000542,Boyacá,El Molino,,,,0,,
 CO002195,Terminal De El Pino,terminal,CO000537,Boyacá,El Pino,,,,0,,
-CO002196,Terminal De El Viso,terminal,CO000581,Bolívar,El Viso,10.13455,-75.24293,legacy,0,,
 CO002197,Terminal De El Cocuy,terminal,CO000569,Boyacá,El Cocuy,6.4080173,-72.4455197,legacy,0,,
 CO002198,Terminal De Rio Claro,terminal,CO000649,Tolima,Rio Claro,3.1727180,-75.5983080,manual,1,,"plek langs de weg: brug over de Río Claro op de weg Planadas - Santa Rita (Coomotor Planadas 04:00 - Río Claro 05:20 - La Unión - Santa Rita); de plaats CO000649 (OSM 3.11,-75.66) is een ander punt"
 CO002199,Terminal de El Moral,terminal,CO000654,Huila,El Moral,,,,0,,
@@ -2207,7 +2206,7 @@ CO002209,Terminal de El Jordan,terminal,CO000666,Huila,El Jordan,,,,0,,"NIET EXP
 CO002210,El Triunfo,stop,CO000647,Cundinamarca,El Triunfo,4.5423158,-74.4730751,manual,1,,"handmatig gecontroleerd (El Triunfo, weg naar Viotá)"
 CO002211,Terminal De El Guamo,terminal,CO000564,Bolívar,El Guamo,10.0439523,-74.9953753,photon,0,,photon: street
 CO002212,Terminal El Tigre ,terminal,CO000684,Putumayo,El Tigre,,,,0,,
-CO002213,Variante El Viso,stop,CO000581,Bolívar,El Viso,10.1344940,-75.2428720,manual,1,,"handmatig gecontroleerd (Variante El Viso, Bolívar; Sotracor Variante San Onofre - El Viso - Arjona; tijd vanaf San Onofre (30 min) te kort)"
+CO002213,Variante El Viso,stop,CO000581,Bolívar,El Viso,10.1345180,-75.2428620,manual,1,,"handmatig gecontroleerd (El Viso, Bolívar, aan de Troncal; Rápido El Carmen (EL VISO), Sotracor (Variante El Viso) en Terminal De El Viso samengevoegd)"
 CO002214,Terminal De El Zulia,terminal,CO000685,Norte de Santander,El Zulia,,,,0,,
 CO002215,Terminal De Poso Hondo,terminal,CO000548,Boyacá,Poso Hondo,,,,0,,
 CO002216,Variante Los Córdobas,stop,CO000847,Córdoba,Los Córdobas,,,,0,,
@@ -2520,7 +2519,6 @@ CO002528,Arjona,stop,CO000295,Bolívar,Arjona,10.2529950,-75.3491900,manual,1,,"
 CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,10.2545260,-74.9182710,manual,1,,"handmatig gecontroleerd (Calamar, Bolívar, aan de Ruta 25; Expreso Brasilia; Barranquilla ~2 uur, redbus geeft deels 37 min)"
 CO002530,CICUCO-BOLIVAR,stop,CO000475,Bolívar,Cicuco,,,,0,,
 CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,1,,"handmatig gecontroleerd (cruce La Loma, Ruta 45); buren Cuatro Vientos (56 ritten), Cruce de Chiriguaná (91) en Bosconia passen; onmogelijke tijden naar El Burro, Aguas Claras en Planeta Rica komen uit de door elkaar gehaalde haltevolgorde van Expreso Brasilia"
-CO002532,EL VISO,stop,CO000581,Bolívar,El Viso,10.1704065,-75.2573172,osm,0,,
 CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,10.3553739,-75.4392955,photon,0,,photon: poi
 CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
 CO002535,GAMBOTE,stop,CO000295,Bolívar,Arjona,10.1638980,-75.3007440,manual,1,,"handmatig gecontroleerd (Gambote, Arjona, Bolívar, aan de Troncal bij het Canal del Dique; Rápido El Carmen)"
