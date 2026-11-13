@@ -1783,7 +1783,7 @@ CO001785,Terminal de Purace,terminal,CO000760,Cauca,Purace,2.3819568,-76.4550042
 CO001786,Terminal de Cachipay,terminal,CO000741,Cundinamarca,Cachipay,4.7302737,-74.4363501,legacy,0,,
 CO001787,Terminal de Paipa,terminal,CO000499,Boyacá,Paipa,5.78310,-73.12003,legacy,0,,
 CO001788,Terminal de Yopal,terminal,CO000763,Casanare,Yopal,5.335791,-72.3902114,legacy,0,,
-CO001789,Terminal de Piedecuesta,terminal,CO001143,Santander,Piedecuesta,6.9922854,-73.0467091,legacy,0,,
+CO001789,Terminal de Piedecuesta,terminal,CO001143,Santander,Piedecuesta,6.9922854,-73.0467091,manual,1,,"handmatig gecontroleerd (Terminal de Piedecuesta, Santander; Copetran (PIEDECUESTA) en Expreso Brasilia (PIEDECUESTA-SANTANDER))"
 CO001790,Terminal de Velez,terminal,CO001285,Santander,Velez,6.0125121,-73.6754117,legacy,0,,
 CO001791,Terminal de Yarima,terminal,CO001275,Santander,Yarima,6.8326529,-73.7117001,legacy,0,,
 CO001792,Terminal de Natagaima,terminal,CO001184,Tolima,Natagaima,3.6219534,-75.0959149,legacy,0,,
@@ -2534,7 +2534,6 @@ CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.08087
 CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,10.0824842,-75.1378644,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd
 CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1361965,-75.2648087,photon,0,,stad gecorrigeerd (redbus-correctie); photon: street
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
-CO002543,PIEDECUESTA,stop,CO001143,Santander,Piedecuesta,6.9874808,-73.0504129,osm,0,,
 CO002544,Terminal de Ramiriqui,terminal,CO000491,Boyacá,Ramiriqui,5.4011493,-73.3347983,legacy,0,,
 CO002545,T009,stop,CO000520,Boyacá,Tunja,,,,0,,
 CO002546,Terminal de Bogota Salitre,terminal,CO000574,Cundinamarca,Bogota,4.7687949,-74.0434640,osm,0,,
