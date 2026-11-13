@@ -1367,7 +1367,7 @@ CO001367,Terminal de Olaya,terminal,CO000087,Antioquia,Olaya,,,,0,,
 CO001368,Terminal de Llanadas,terminal,CO000088,Antioquia,Llanadas,,,,0,,
 CO001369,Terminal De Providencia,terminal,CO000089,Antioquia,Providencia,,,,0,,
 CO001370,Terminal de Anolaima,terminal,CO000090,Cundinamarca,Anolaima,4.7635784,-74.4629777,legacy,0,,
-CO001371,Terminal de Liborina,terminal,CO000091,Antioquia,Liborina,6.6792049,-75.8121487,legacy,0,,"Sotraurabá Calle 9 # 96-1; ook LIBORINA(2) (redbus 317010), samengevoegd"
+CO001371,Terminal de Liborina,terminal,CO000091,Antioquia,Liborina,6.6783380,-75.8113560,manual,1,,"handmatig gecontroleerd (Liborina, Antioquia, Calle 9 # 96-1; Sotraurabá, ook LIBORINA(2)); Sotraurabá Calle 9 # 96-1; ook LIBORINA(2) (redbus 317010), samengevoegd"
 CO001372,Terminal de Palmitas,terminal,CO000092,Antioquia,Palmitas,,,,0,,
 CO001373,Terminal de Caucheras,terminal,CO000095,Antioquia,Caucheras,,,,0,,
 CO001374,Terminal de Alpujarra,terminal,CO000096,Tolima,Alpujarra,3.3909291,-74.9349939,photon,0,,photon: poi
