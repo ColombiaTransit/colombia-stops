@@ -2529,7 +2529,7 @@ CO002537,Terminal de Sabanalrga,terminal,CO000290,Atlántico,Sabanalarga,10.6377
 CO002538,MALAGANA,stop,CO000505,Bolívar,Mahates,10.1408931,-75.2277441,osm,0,,
 CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,stad gecorrigeerd (redbus-correctie); photon: house
 CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,10.0824842,-75.1378644,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd
-CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1361965,-75.2648087,photon,0,,stad gecorrigeerd (redbus-correctie); photon: street
+CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1432200,-75.2773870,manual,1,,"handmatig gecontroleerd (Sincerín, Arjona, Bolívar, aan de Troncal; Rápido El Carmen); stad gecorrigeerd (redbus-correctie); photon: street"
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
 CO002544,Terminal de Ramiriqui,terminal,CO000491,Boyacá,Ramiriqui,5.4011493,-73.3347983,legacy,0,,
 CO002545,T009,stop,CO000520,Boyacá,Tunja,,,,0,,
