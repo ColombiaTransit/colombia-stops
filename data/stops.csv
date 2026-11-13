@@ -373,7 +373,7 @@ CO000372,Beteitiva,city,,Boyacá,Beteitiva,5.9108483,-72.8089216,osm,0,,
 CO000373,Betulia,city,,Santander,Betulia,6.9009558,-73.2834658,legacy,0,,
 CO000374,Belen,city,,Huila,Belen,2.2009693,-76.0482561,manual,1,,"corregimiento van La Plata aan de weg naar Puracé; redbus 203178 is bij Coomotor deze Belén (override in gtfs-redbus), bij Cootrachica Belén (Boyacá)"
 CO000375,Becerril,city,,Cesar,Becerril,9.7034543,-73.280116,legacy,0,,
-CO000376,Berlin,city,,Santander,Berlin,,,,0,,
+CO000376,Berlin,city,,Santander,Berlin,7.1866820,-72.8779710,manual,1,,"corregimiento van Tona aan de Ruta 66 (Bucaramanga - Pamplona)"
 CO000377,Pueblo Bello,city,,Cesar,Pueblo Bello,10.4119057,-73.5909603,osm,0,,
 CO000378,Cruce Berbeo,city,,Boyacá,Cruce Berbeo,,,,0,,
 CO000379,San Bernardo,city,,Santander,San Bernardo,6.4836320,-74.1782737,osm,0,,
@@ -2669,7 +2669,7 @@ CO002678,LA UNION,stop,CO001160,Nariño,La Union,1.5997906,-77.1320802,photon,0,
 CO002679,Terminal de San Juan del Cesar,terminal,CO000833,Cesar,San Juan,10.7736911,-73.0019975,photon,0,,photon: poi
 CO002680,FRESNO-TOLIMA,stop,CO000941,Tolima,Fresno,5.1561366,-75.0341613,photon,0,,photon: street
 CO002681,CISNEROS-ANTIOQUIA,stop,CO000120,Antioquia,Cisneros,,,,0,,
-CO002682,BERLIN-SANTANDER,stop,CO000376,Santander,Berlin,7.1823702,-72.8956400,photon,0,,photon: street
+CO002682,BERLIN-SANTANDER,stop,CO000376,Santander,Berlin,7.1866820,-72.8779710,manual,1,,"handmatig gecontroleerd (Berlín, Tona, Santander, langs de Ruta 66; Expreso Brasilia); photon: street"
 CO002683,AGUSTIN CODAZZI,stop,CO000822,Cesar,Codazzi,10.0346557,-73.2284515,photon,0,,photon: poi
 CO002684,Terminal Hatonuevo,terminal,CO001110,La Guajira,Hato Nuevo,11.0647936,-72.7658322,photon,0,,photon: poi
 CO002685,LA DONJUANA-NORTE DE SANTANDER,stop,CO000983,Santander,La Donjuana,7.6923995,-72.6069847,photon,0,,photon: street
