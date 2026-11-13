@@ -2547,7 +2547,7 @@ CO002566,ANAPOIMA,stop,CO000003,Cundinamarca,Anapoima,4.5493011,-74.5359119,osm,
 CO002567,Terminal Cuatrovientos,terminal,CO000835,Cesar,Cuatro Vientos,9.7396340,-73.7096250,manual,1,,"handmatig gecontroleerd (Copetran, Calle 6 Carrera 7-29 barrio la Esperanza, Cuatro Vientos, El Paso, Cesar)"
 CO002568,GIGANTE,stop,CO001015,Huila,Gigante,2.3881745,-75.5468663,osm,0,,
 CO002569,Paipa,stop,CO000499,Boyacá,Paipa,5.7812701,-73.1176532,osm,0,,
-CO002570,Terminal San Jose de Isnos,terminal,CO000973,Huila,San Jose De Isnos,1.8745821,-76.2500351,photon,0,,photon: poi
+CO002570,Terminal San Jose de Isnos,terminal,CO000973,Huila,San Jose De Isnos,1.9297420,-76.2149690,manual,1,,"handmatig gecontroleerd (San José de Isnos, Huila, Carrera 4 # 5-15 Barrio Cristo Rey; Flota La Macarena); photon: poi"
 CO002571,LA HORMIGA,stop,CO001031,Putumayo,La Hormiga,0.4251351,-76.9037138,osm,0,,
 CO002572,PUERTO UMBRIA,stop,CO001158,Putumayo,Puerto Umbria,0.8607717,-76.5802439,osm,0,,
 CO002573,Terminal el Castillo,terminal,CO000653,Meta,El Castillo,3.5643652,-73.7951988,legacy,0,,
