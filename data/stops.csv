@@ -2401,7 +2401,7 @@ CO002409,Terminal de Tolu,terminal,CO001163,Sucre,Tolú,9.5201209,-75.5789304,le
 CO002410,Terminal De Puli,terminal,CO001218,Cundinamarca,Puli,4.68073,-74.71366,legacy,0,,
 CO002411,Riohacha Conexión Barranquilla,stop,CO001080,La Guajira,Riohacha,,,,0,,
 CO002412,Variante Romelia,stop,CO001146,Risaralda,Pereira,,,,0,,
-CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,10.9523717,-74.7479432,photon,0,,photon: poi
+CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,10.9236352,-74.7989009,manual,1,,"handmatig gecontroleerd (brug Av. Murillo / Av. Circunvalar, Barranquilla; Exalpa); photon: poi"
 CO002414,Barranquilla - Simon Bolivar,stop,CO000300,Atlántico,Barranquilla,10.9441793,-74.7768802,photon,0,,photon: poi
 CO002415,Terminal Terrestre,terminal,CO001147,Sucre,Sincelejo,9.2945753,-75.3838742,osm,0,,
 CO002416,Barranquilla,stop,CO000300,Atlántico,Barranquilla,10.9938599,-74.7926118,osm,0,,
