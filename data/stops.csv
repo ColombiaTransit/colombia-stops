@@ -2512,7 +2512,6 @@ CO002514,CAMARONES-GUAJIRA,stop,CO000768,La Guajira,Camarones,11.4231910,-73.062
 CO002515,EL PLAYON-SANTANDER,stop,CO000671,Santander,El Playon,7.4669181,-73.2025457,photon,0,,photon: poi
 CO002516,Santa Rosa de Osos,stop,CO000254,Antioquia,Santa Rosa De Osos,6.6453171,-75.4614576,osm,0,,
 CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,9.3056657,-73.5138583,photon,0,,photon: street
-CO002518,RIONEGRO-SANTANDER,stop,CO001142,Santander,Rionegro,7.2480993,-73.1485181,photon,0,,photon: street
 CO002519,Oiba,stop,CO001141,Santander,Oiba,6.2641995,-73.2987804,osm,0,,
 CO002520,Terminal de La Loma,terminal,CO000836,Cesar,La Loma,9.60626,-73.61078,legacy,0,,
 CO002521,LOMA DEL BALSAMO-CESAR,stop,CO002760,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"handmatig gecontroleerd (Loma del Bálsamo, gemeente Algarrobo (Magdalena), aan de Ruta 45 tussen Fundación en El Copey; Expreso Brasilia)"
@@ -2658,7 +2657,7 @@ CO002662,LA REFORMA,stop,CO002740,Santander,La Reforma,,,,0,,"NIET EXPORTEREN: p
 CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,"handmatig gecontroleerd (La Lizama, stop bij hotel aan de weg Bucaramanga-Barrancabermeja)"
 CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,,photon: street
 CO002665,EL ESPINO,stop,CO001251,Santander,Matanza,7.2371276,-73.0508905,manual,1,,"handmatig gecontroleerd (POI Ecoparque El Espino aan de weg Bucaramanga - Matanza, gemeente Matanza, Santander; Flota Cachirá Bucaramanga 28 min); stad gecorrigeerd (redbus-correctie, redbus: El Espino (Boy))"
-CO002666,RIONEGRO,stop,CO001142,Santander,Rionegro,7.2650602,-73.1480022,manual,1,,"handmatig gecontroleerd (Rionegro, Santander, aan de Ruta 45A; Sotramagdalena Bucaramanga 30 min, El Playón 30 min); stad gecorrigeerd (redbus-correctie, redbus: Rionegro (Ant))"
+CO002666,RIONEGRO,stop,CO001142,Santander,Rionegro,7.2650602,-73.1480022,manual,1,,"handmatig gecontroleerd (Rionegro, Santander, aan de Ruta 45A; Sotramagdalena en Expreso Brasilia, plek langs de weg midden in het dorp; Sotramagdalena Bucaramanga 30 min, El Playón 30 min); stad gecorrigeerd (redbus-correctie, redbus: Rionegro (Ant))"
 CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
 CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,7.6517360,-73.1746750,manual,1,,"handmatig gecontroleerd (La Vega, Cáchira, Norte de Santander, aan de weg El Playón - Cáchira; Flota Cachirá Bucaramanga 182 min)"
 CO002669,ESTACION LAGUNA,stop,CO000671,Santander,El Playon,7.5704580,-73.2354430,manual,1,,"handmatig gecontroleerd (POI Escuela Rural Estación Laguna aan de weg El Playón - Cáchira bij Betania, gemeente El Playón, Santander; Flota Cachirá Bucaramanga 116 min); stad gecorrigeerd (redbus-correctie)"
