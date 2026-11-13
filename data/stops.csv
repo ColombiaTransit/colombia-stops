@@ -2394,7 +2394,7 @@ CO002397,Terminal De Venadillo,terminal,CO001177,Tolima,Venadillo,,,,0,,
 CO002398,Terminal De Villalobos,terminal,CO001138,Putumayo,Villalobos,1.4985538,-76.3735307,legacy,0,,
 CO002399,Terminal de Sincelejo,terminal,CO001147,Sucre,Sincelejo,9.29380225,-75.38404763,legacy,0,,
 CO002400,Terminal de Villagarzon,terminal,CO001140,Putumayo,Villagarzón,1.0302481,-76.6174992,legacy,0,,
-CO002401,Terminal Sibundoy,terminal,CO001148,Putumayo,Sibundoy,1.2008720,-76.9130653,osm,0,,
+CO002401,Terminal Sibundoy,terminal,CO001148,Putumayo,Sibundoy,1.2034072,-76.9175596,manual,1,,"handmatig gecontroleerd (Sibundoy, Putumayo, midden in het dorp aan de doorgaande weg; Cootransmayo)"
 CO002402,Terminal de Tolu Viejo,terminal,CO001152,Sucre,Tolu Viejo,9.450791,-75.4421825,legacy,0,,
 CO002403,El Totumo,stop,CO002736,Antioquia,El Totumo,8.3302175,-76.7428131,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (langs de weg Turbo - Necoclí)
 CO002404,Terminal de Planadas,terminal,CO000991,Tolima,Planadas,3.1953210,-75.6456220,manual,1,,handmatig gecontroleerd (terminal Planadas)
