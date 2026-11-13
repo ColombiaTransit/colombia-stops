@@ -2019,7 +2019,7 @@ CO002025,Terminal de Juntas De Uramita,terminal,CO000246,Antioquia,Juntas De Ura
 CO002026,Terminal De Medellín Del Ariarí,terminal,CO000317,Meta,Medellin del Ariari,,,,0,,
 CO002027,Terminal Ubate,terminal,CO001122,Cundinamarca,Ubate,5.3087880,-73.8130460,redbus,0,,
 CO002028,Terminal de Ibague,terminal,CO000514,Tolima,Ibague,4.436818,-75.235507,legacy,0,https://terminalibague.com/,
-CO002029,Terminal Ubaque,terminal,CO000907,Cundinamarca,Ubaque,4.5007607,-73.9700509,redbus,0,,
+CO002029,Terminal Ubaque,terminal,CO000907,Cundinamarca,Ubaque,4.4833760,-73.9333270,manual,1,,"handmatig gecontroleerd (Agencia Ubaque, Cundinamarca; Transoriente)"
 CO002030,Variante El Ébano,stop,CO002745,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,"benadering: variante bij Mesitas del Colegio, naam niet gevonden; Coomofu Salitre - El Ébano (in de ritten 'MESITAS') - El Triunfo 23 min - Viotá; coördinaat = Mesitas; stad gecorrigeerd (redbus-correctie, was Córdoba)"
 CO002031,Terminal De Barranco De Loba,terminal,CO000365,Bolívar,Barranco De Loba,,,,0,,
 CO002032,Terminal de El 22,terminal,CO000659,Huila,El 22,,,,0,,
