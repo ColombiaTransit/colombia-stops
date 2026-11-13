@@ -2557,7 +2557,7 @@ CO002580,Terminal Curce de Chiriguana,terminal,CO000628,Cesar,Cruce De Chiriguan
 CO002581,Rionegro - Marinilla,stop,CO000080,Antioquia,Rionegro,6.1551527,-75.3703261,photon,0,,photon: poi
 CO002582,APULO,stop,CO000263,Cundinamarca,Apulo,4.5205450,-74.5938265,osm,0,,
 CO002583,EL PORVENIR RUBIALES,stop,CO001180,Meta,Porvenir,,,,0,,
-CO002584,RICAURTE - CUNDINAMARCA,stop,CO000868,Cundinamarca,Ricaurte,4.2857153,-74.7726461,photon,0,,photon: street
+CO002584,RICAURTE - CUNDINAMARCA,stop,CO000868,Cundinamarca,Ricaurte,4.2785510,-74.7712860,manual,1,,handmatig
 CO002585,AGUA DE DIOS - CUNDINAMARCA,stop,CO000242,Cundinamarca,Agua De Dios,4.3766399,-74.6694552,legacy,0,,
 CO002586,Terminal Riosucio,terminal,CO000738,Caldas,Riosucio,5.4230954,-75.7049666,osm,0,,
 CO002587,Terminal de Soata,terminal,CO000435,Boyacá,Soata,6.33525,-72.68094,legacy,0,,
