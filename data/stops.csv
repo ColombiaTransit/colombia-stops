@@ -2278,7 +2278,7 @@ CO002286,Terminal De Simiti,terminal,CO000473,Bolívar,Simiti,7.9559619,-73.9471
 CO002287,Terminal De Tibana,terminal,CO000492,Boyacá,Tibana,,,,0,,
 CO002288,Terminal De Turbaco,terminal,CO000512,Bolívar,Turbaco,10.3391643,-75.4156883,osm,0,,
 CO002289,Terminal de Soto,terminal,CO001057,Huila,Soto,,,,0,,
-CO002290,Terminal De Turmeque,terminal,CO000395,Boyacá,Turmeque,5.3252429,-73.4884821,photon,0,,photon: house
+CO002290,Terminal De Turmeque,terminal,CO000395,Boyacá,Turmeque,5.3231437,-73.4897301,manual,1,,handmatig: straatpunt (geen echte terminal)
 CO002291,Terminal De Fosca,terminal,CO000875,Cundinamarca,Fosca,,,,0,,
 CO002292,Terminal De Cubara,terminal,CO000503,Boyacá,Cubara,,,,0,,
 CO002293,Terminal De Guayata,terminal,CO000488,Boyacá,Guayata,4.9604562,-73.5083976,photon,0,,photon: poi
