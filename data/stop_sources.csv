@@ -267,7 +267,7 @@ legacy,SanPedro,San Pedro (Sucre),CO001962,exact,,,
 legacy,SanPedroDeUraba,San Pedro De Uraba (Antioquia),CO001528,exact,,,
 legacy,SanPedroPUT,San Pedro (Putumayo),CO002015,exact,,,
 legacy,SanRafael,San Rafael (San Rafael),CO001471,exact,,,
-legacy,SanRoque,San Roque (Cesar),CO001967,exact,,,
+legacy,SanRoque,San Roque (Cesar),CO002517,exact,,,
 legacy,SanVicente,San Vicente de Chucurí (Santander),CO001698,exact,,,
 legacy,SanVicenteCAGUAN,San Vicente Del Caguán (Caquetá),CO001607,exact,,,
 legacy,SantaAna,Santa Ana (Magdalena),CO002639,new,,,
@@ -1477,7 +1477,7 @@ pinbus,SAN PABLO,Terminal de San Pablo,CO001632,legacy,,,
 pinbus,SAN PASCUAL,Terminal de San Pascual,CO001507,legacy,,,
 pinbus,SAN PEDRO,Terminal de San Pedro,CO001962,legacy,,,
 pinbus,SAN PEDRO.,Terminal de San Pedro.,CO002015,legacy,,,
-pinbus,SAN ROQUE,Terminal de San Roque,CO001967,legacy,,,
+pinbus,SAN ROQUE,Terminal de San Roque,CO002517,legacy,,,
 pinbus,SAN VICENTE DE CHUCURI,Terminal de San Vicente De Chucuri,CO001698,legacy,,,
 pinbus,SAN VICENTE DEL CAGUAN,Terminal de San Vicente,CO001607,legacy,,,
 pinbus,SANTA ANA,Terminal de Santa Ana,CO002639,legacy,,,
@@ -2599,7 +2599,7 @@ redbus,202869,San Juan,CO000843,manual,,2026-10-23,2026-10-23
 redbus,202870,Terminal de San Juan,CO002052,manual,,2026-10-23,2026-10-23
 redbus,202871,Terminal de San Luis,CO001494,new,,2026-10-23,2026-10-23
 redbus,202872,Terminal de San Martin,CO001630,new,,2026-10-23,2026-10-23
-redbus,202873,Terminal de San Roque,CO001967,new,,2026-10-23,2026-10-23
+redbus,202873,Terminal de San Roque,CO002517,new,,2026-10-23,2026-10-23
 redbus,202874,Terminal de Aguazul,CO001390,new,,2026-10-23,2026-10-23
 redbus,202883,Terminal de Anolaima,CO001370,new,,2026-10-23,2026-10-23
 redbus,202884,Terminal de Cartagenita,CO001763,new,,2026-10-23,2026-10-23
