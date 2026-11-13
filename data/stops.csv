@@ -2651,7 +2651,7 @@ CO002654,PLAYON,stop,CO000671,Santander,El Playon,7.4669181,-73.2025457,photon,0
 CO002655,SAN MARTIN,stop,CO000839,Cesar,San Martin,8.0004602,-73.5200994,photon,0,,photon: street
 CO002656,PUERTO PARRA,stop,CO001239,Santander,Puerto Parra,6.6502537,-74.0543045,photon,0,,photon: house
 CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,,,,0,,
-CO002659,LA PALESTINA,stop,CO000762,Caldas,Palestina,5.0291429,-75.6186185,photon,0,,photon: street
+CO002659,LA PALESTINA,stop,CO000797,Norte de Santander,Cachira,7.6487731,-73.2164780,manual,1,,"handmatig gecontroleerd (Flota Cachirá Los Alpes 12 min - La Palestina - Marquetalia; POI (paar huizen) aan de weg El Playón - Cáchira; vermoedelijk gemeente Cáchira, Norte de Santander); stad gecorrigeerd (redbus-correctie)"
 CO002660,MORRISON,stop,CO000819,Cesar,Morrison,8.0822642,-73.5532326,manual,1,,"handmatig gecontroleerd (Morrison, Cesar, kleine plaats aan de Ruta 45 tussen Aguachica en San Alberto, afslag Ocaña; COTAXI)"
 CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,photon: street
 CO002662,LA REFORMA,stop,CO002740,Santander,La Reforma,,,,0,,"NIET EXPORTEREN: plek niet te vinden; redbus-ID dekt twee plekken (Flota Cachirá: 64 min na Bucaramanga tussen La Playa en Charta, en 188 min tussen La Vega en El Reposo richting Cachirá)"
@@ -2662,8 +2662,8 @@ CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,
 CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
 CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,7.6517360,-73.1746750,manual,1,,"handmatig gecontroleerd (La Vega, Cáchira, Norte de Santander, aan de weg El Playón - Cáchira; Flota Cachirá Bucaramanga 182 min)"
 CO002669,ESTACION LAGUNA,stop,CO000671,Santander,El Playon,7.5704580,-73.2354430,manual,1,,"handmatig gecontroleerd (POI Escuela Rural Estación Laguna aan de weg El Playón - Cáchira bij Betania, gemeente El Playón, Santander; Flota Cachirá Bucaramanga 116 min); stad gecorrigeerd (redbus-correctie)"
-CO002670,LOS ALPES,stop,CO000169,Boyacá,Los Alpes,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Flota Cachirá 112 km over de weg vanaf Bucaramanga, ~45 km voorbij El Playón richting Cachirá (Santander/Norte de Santander, niet Boyacá)"
-CO002671,MARQUETALIA,stop,CO000732,Caldas,Marquetalia,5.2986204,-75.0345624,photon,0,,photon: street
+CO002670,LOS ALPES,stop,CO000797,Norte de Santander,Cachira,7.6435807,-73.2455302,manual,1,,"handmatig gecontroleerd (Flota Cachirá Primavera 6 min - Los Alpes - La Palestina; POI (paar huizen) aan de weg El Playón - Cáchira; vermoedelijk gemeente Cáchira, Norte de Santander); stad gecorrigeerd (redbus-correctie)"
+CO002671,MARQUETALIA,stop,CO000797,Norte de Santander,Cachira,7.6492420,-73.2089950,manual,1,,"handmatig gecontroleerd (Flota Cachirá La Palestina 6 min - Marquetalia - La Vega 30 min; POI (paar huizen) aan de weg El Playón - Cáchira; vermoedelijk gemeente Cáchira, Norte de Santander); stad gecorrigeerd (redbus-correctie)"
 CO002672,Chipata.,stop,CO000599,Santander,Chipata,6.0626181,-73.6374574,photon,0,,photon: poi
 CO002673,LAS AHUYAMAS,stop,CO002731,Bolívar,Las Ahuyamas,7.7276090,-73.9513130,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd (restaurant Las Ahuyamas langs de weg Simití - San Pablo)
 CO002674,Terminal Giron,terminal,CO001016,Santander,Giron,7.0712840,-73.1727860,manual,1,,"handmatig gecontroleerd (kleine terminal de transporte Girón, Carrera 29 # 34A-185; Copetran, Cootransmagdalena, Sotramagdalena); CO002646 (Oficina Girón) hierin opgegaan"
