@@ -2206,7 +2206,7 @@ CO002213,Variante El Viso,stop,CO000581,Bolívar,El Viso,10.1345180,-75.2428620,
 CO002214,Terminal De El Zulia,terminal,CO000685,Norte de Santander,El Zulia,,,,0,,
 CO002215,Terminal De Poso Hondo,terminal,CO000548,Boyacá,Poso Hondo,,,,0,,
 CO002216,Variante Los Córdobas,stop,CO000847,Córdoba,Los Córdobas,,,,0,,
-CO002217,Terminal De Soraca,terminal,CO000434,Boyacá,Soraca,5.5307468,-73.3452062,photon,0,,photon: poi
+CO002217,Terminal De Soraca,terminal,CO000434,Boyacá,Soraca,5.5013503,-73.3338884,manual,1,,"handmatig gecontroleerd (Soracá, Boyacá, centrum; Muiscas Tunja 15 min); photon: poi"
 CO002218,Terminal De Rosales,terminal,CO000430,Boyacá,Rosales,5.3252429,-73.4884821,photon,0,,photon: house
 CO002219,Terminal De Honduras,terminal,CO000424,Boyacá,Honduras,,,,0,,
 CO002220,Terminal De Rondon,terminal,CO000441,Boyacá,Rondon,,,,0,,
