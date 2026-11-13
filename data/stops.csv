@@ -1547,7 +1547,7 @@ CO001550,Terminal de San Juan de Arama,terminal,CO000318,Meta,San Juan De Arama,
 CO001551,Terminal De Campo De La Cruz,terminal,CO000319,Atlántico,Campo De La Cruz,,,,0,,
 CO001552,Terminal de Arauca,terminal,CO000261,Arauca,Arauca,7.0649938,-70.7338885,legacy,0,,
 CO001553,Pueblo Nuevo (Ara),stop,CO000261,Arauca,Arauca,,,,0,,
-CO001554,Terminal de Santa Marta,terminal,CO001208,Magdalena,Santa Marta,11.22166812,-74.1807121,legacy,0,https://terminaldesantamarta.com/,
+CO001554,Terminal de Santa Marta,terminal,CO001208,Magdalena,Santa Marta,11.2218690,-74.1811587,manual,1,https://terminaldesantamarta.com/,handmatig
 CO001555,Terminal De Santa Barbara,terminal,CO000357,Santander,Santa Barbara,,,,0,,
 CO001556,Oficina de Santa Marta,office,CO001208,Magdalena,Santa Marta,11.2384845,-74.2131538,manual,1,,"handmatig: kantoor Marsol, niet de terminal"
 CO001557,Terminal De La Laguna,terminal,CO001242,Santander,La Laguna,,,,0,,
