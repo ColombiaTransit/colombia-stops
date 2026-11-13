@@ -1708,7 +1708,7 @@ CO001710,Terminal De Pacho,terminal,CO000860,Cundinamarca,Pacho,5.1307713,-74.15
 CO001711,Terminal De Paime,terminal,CO000867,Cundinamarca,Paime,,,,0,,
 CO001712,Terminal De Arbelaez,terminal,CO000258,Cundinamarca,Arbelaez,4.2719490,-74.4133665,osm,0,,
 CO001713,Terminal Del Cerrito,terminal,CO000817,Santander,Cerrito,6.8438288,-72.6938452,legacy,0,,
-CO001714,Terminal De Cajica,terminal,CO000733,Cundinamarca,Cajica,4.9171929,-74.0261292,photon,0,,photon: poi
+CO001714,Terminal De Cajica,terminal,CO000733,Cundinamarca,Cajica,4.9168030,-74.0234350,manual,1,,"handmatig gecontroleerd (Estación de tren de Cajicá, Cra. 2 # 2-2, Cundinamarca; Cootracar); photon: poi"
 CO001715,Terminal Cra 6 Velez,terminal,CO001285,Santander,Velez,6.0133776,-73.6717917,photon,0,,photon: house
 CO001716,Terminal De Piojo,terminal,CO000267,Atlántico,Piojo,,,,0,,
 CO001717,Terminal De Polonuevo,terminal,CO000268,Atlántico,Polonuevo,,,,0,,
