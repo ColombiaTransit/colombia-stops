@@ -26,7 +26,7 @@ legacy,Aratoca,Aratoca (Santander),CO001516,exact,,,
 legacy,Arboletes,Arboletes (Antioquia),CO001441,exact,,,
 legacy,Arcabuco,Arcabuco (Boyacá),CO001852,exact,,,
 legacy,Arenal,Terminal de Arenal,CO001882,exact,,,
-legacy,Arjona,Arjona (Bolívar),CO001854,exact,,,
+legacy,Arjona,Arjona (Bolívar),CO002528,exact,,,
 legacy,BARBACOAS,Barbacoas (Nariño),CO001599,exact,,,
 legacy,BARICHARA,Barichara (Santander),CO000352,exact,,,
 legacy,Barbosa,Barbosa,CO001573,exact,,,
@@ -1215,7 +1215,7 @@ pinbus,ARAUQUITA,Terminal de Arauquita,CO002506,legacy,,,
 pinbus,ARBOLETES,Terminal de Arboletes,CO001441,legacy,,,
 pinbus,ARCABUCO,Terminal de Arcabuco,CO001852,legacy,,,
 pinbus,ARENAL,Terminal de Arenal,CO001882,legacy,,,
-pinbus,ARJONA,Terminal de Arjona,CO001854,legacy,,,
+pinbus,ARJONA,Terminal de Arjona,CO002528,legacy,,,
 pinbus,ARMENIA,Terminal de Armenia,CO001855,legacy,,,
 pinbus,BARBOSA,Terminal de Barbosa,CO001573,legacy,,,
 pinbus,BARRANCABERMEJA,Terminal de Barrancabermeja,CO001582,legacy,,,
@@ -2003,7 +2003,7 @@ redbus,196113,Terminal de Apartado,CO001443,new,,2026-10-23,2026-10-23
 redbus,196114,Terminal de Arboletes,CO001441,new,,2026-10-23,2026-10-23
 redbus,196115,Terminal de Arcabuco,CO001852,new,,2026-10-23,2026-10-23
 redbus,196116,Terminal de Arizona,CO001853,new,,2026-10-23,2026-10-23
-redbus,196117,Terminal de Arjona,CO001854,new,,2026-10-23,2026-10-23
+redbus,196117,Terminal de Arjona,CO002528,manual,,2026-10-23,2026-10-23
 redbus,196118,Terminal de Armenia,CO001855,new,,2026-10-23,2026-10-23
 redbus,196119,Terminal de Astrea,CO001856,new,,2026-10-23,2026-10-23
 redbus,196120,Terminal de Ataco,CO001593,new,,2026-10-23,2026-10-23
