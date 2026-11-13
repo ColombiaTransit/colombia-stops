@@ -2127,7 +2127,7 @@ CO002135,Terminal de Cuatro Vientos,terminal,CO000835,Cesar,Cuatro Vientos,9.740
 CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.6620859,legacy,0,,
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
 CO002138,Terminal Loma-Potrerillo,terminal,CO000840,Cesar,Loma-Potrerillo,,,,0,,
-CO002139,Terminal De Paz De Rio,terminal,CO000345,Boyacá,Paz De Rio,5.9858222,-72.7474221,photon,0,,photon: street
+CO002139,Parque Principal de Paz de Río,stop,CO000345,Boyacá,Paz De Rio,5.9855144,-72.7492883,manual,1,,handmatig: parque principal
 CO002140,Terminal de Sierra,terminal,CO000985,Huila,Sierra de Gramal,2.9983000,-75.0768000,redbus,0,,
 CO002141,Terminal de Puerta,terminal,CO000986,Sucre,Puerta de Hierro,9.42712,-75.24047,legacy,0,,
 CO002142,Terminal de San Juan Nepomuceno,terminal,CO000587,Bolívar,San Juan Nepomuceno,9.9536100,-75.0867000,manual,1,,"handmatig gecontroleerd (San Juan Nepomuceno, Bolívar, langs de Troncal; Expreso Brasilia en Unitransco (Terminal de San Juan), Rápido El Carmen (SAN JUAN) en Rápido Ochoa (San Juan de Nepomuceno) samengevoegd)"
