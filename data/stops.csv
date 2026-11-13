@@ -2081,7 +2081,7 @@ CO002087,Terminal de Reyes,terminal,CO001068,Huila,Reyes,,,,0,,
 CO002088,Terminal de Planas,terminal,CO000992,Meta,Planas,,,,0,,
 CO002089,Terminal de Curumani,terminal,CO000821,Cesar,Curumani,9.2003529,-73.5457373,legacy,0,,
 CO002090,Terminal de Granada,terminal,CO000998,Meta,Granada,3.5432667384490713,-73.70769788670358,legacy,0,,
-CO002091,Terminal de Villavicencio,terminal,CO001145,Meta,Villavicencio,4.1326636,-73.6049222,legacy,0,https://ttvillavo.co/,"ook Agencia Villavicencio (Rápido los Centauros, adres Terminal de Transportes Villavicencio) samengevoegd"
+CO002091,Terminal de Villavicencio,terminal,CO001145,Meta,Villavicencio,4.1323070,-73.6039540,manual,1,https://ttvillavo.co/,"handmatig gecontroleerd (Terminal de Transportes de Villavicencio, Meta; ook Agencia Villavicencio van Rápido los Centauros); ook Agencia Villavicencio (Rápido los Centauros, adres Terminal de Transportes Villavicencio) samengevoegd"
 CO002092,Terminal De Cumaral,terminal,CO000881,Meta,Cumaral,4.2694383,-73.489144,legacy,0,,
 CO002093,Terminal de Bosconia,terminal,CO000513,Cesar,Bosconia,9.9726849,-73.8860885,legacy,0,,
 CO002094,Terminal de Tello,terminal,CO001060,Huila,Tello,3.0674000,-75.1565000,redbus,0,,
