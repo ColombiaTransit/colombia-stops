@@ -2038,7 +2038,7 @@ CO002044,Terminal de Pelaya,terminal,CO000825,Cesar,Pelaya,8.6889571,-73.6631825
 CO002045,Terminal De Pueblo Bello,terminal,CO000377,Cesar,Pueblo Bello,10.4125683,-73.5912277,manual,1,,"handmatig gecontroleerd (Calle 9 # 5-58 Centro, Pueblo Bello, Cesar; Cootransnevada)"
 CO002046,Terminal de Vista Hermosa,terminal,CO001009,Meta,Vista Hermosa,3.1278830,-73.7525120,redbus,0,,
 CO002047,Terminal De Leonas,terminal,CO001125,Meta,Leonas Pueblo Nuevo,,,,0,,
-CO002048,Cruce De Chiriguana,stop,CO000628,Cesar,Cruce De Chiriguana,9.3758539,-73.5342729,photon,0,,photon: street
+CO002048,Cruce De Chiriguana,stop,CO000628,Cesar,Cruce De Chiriguana,9.3709460,-73.5328250,manual,1,,"handmatig gecontroleerd (Cruce de Chiriguaná, afslag naar Chiriguaná aan de Ruta 45, Cesar; Expreso Brasilia); photon: street"
 CO002049,Terminal de Villa De Leyva,terminal,CO000588,Boyacá,Villa De Leyva,5.6312013,-73.5257977,legacy,0,,
 CO002050,Oficina Cerro de Burgos,office,CO000386,Bolívar,Cerro de Burgos,7.9764713,-73.9007035,manual,1,,"handmatig gecontroleerd (plein Cerro de Burgos; 0,7 km van redbus-coördinaat)"
 CO002051,Terminal De San Miguel De Sema,terminal,CO000590,Boyacá,San Miguel De Sema,5.5186034,-73.7229042,osm,0,,
