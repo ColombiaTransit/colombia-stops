@@ -2283,7 +2283,7 @@ CO002291,Terminal De Fosca,terminal,CO000875,Cundinamarca,Fosca,,,,0,,
 CO002292,Terminal De Cubara,terminal,CO000503,Boyacá,Cubara,,,,0,,
 CO002293,Terminal De Guayata,terminal,CO000488,Boyacá,Guayata,4.9604562,-73.5083976,photon,0,,photon: poi
 CO002294,Terminal de Bolivia,terminal,CO000497,Huila,Bolivia,,,,0,,
-CO002295,Terminal de Mosquera,terminal,CO000894,Cundinamarca,Mosquera,4.7124701,-74.2179066,photon,0,,photon: street
+CO002295,Terminal de Mosquera,terminal,CO000894,Cundinamarca,Mosquera,4.7057650,-74.2304890,manual,1,,handmatig: straatpunt Carrera 21 # 2-79 (geen echte terminal)
 CO002296,Terminal de Guateque,terminal,CO000487,Boyacá,Guateque,5.0076267,-73.4743612,legacy,0,,
 CO002297,Terminal de Tunja,terminal,CO000520,Boyacá,Tunja,5.528721,-73.3598113,legacy,0,,
 CO002298,Terminal de Horizonte,terminal,CO001023,Huila,Horizonte,,,,0,,
