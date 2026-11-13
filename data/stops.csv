@@ -1653,7 +1653,7 @@ CO001656,Terminal De Santa Lucia,terminal,CO000306,Atlántico,Santa Lucia,,,,0,,
 CO001657,Terminal de El Tambo,terminal,CO000644,Nariño,El Tambo,1.4102061,-77.3950100,manual,1,,"handmatig gecontroleerd (agencia parque principal El Tambo, Nariño; Cootaxtambo)"
 CO001658,Terminal de El Palmar,stop,CO000602,Santander,Charta,7.2520119,-73.0473622,manual,1,,"handmatig gecontroleerd (POI Balneario El Palmar aan de weg Bucaramanga - Matanza, gemeente Charta, Santander; Flota Cachirá Bucaramanga 42 min, tussen El Espino en La Playa); stad gecorrigeerd (redbus-correctie)"
 CO001659,La Paz,stop,CO000344,Cesar,La Paz,10.3866045,-73.1710014,osm,0,,
-CO001660,Terminal de Cerro Azul,terminal,CO000321,Magdalena,Cerro Azul,10.6118850,-74.1476600,redbus,0,,
+CO001660,Terminal de Cerro Azul,terminal,CO000321,Magdalena,Cerro Azul,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Cootracar Santa Marta - Cerro Azul 150-157 min, redbus-coördinaat (Entrada de Cerro Azul, 10.6119, -74.1477) ligt aan de Troncal bij Guamachito, 13 km van het dorp; volgorde van de bestemmingen klopt niet"
 CO001661,Terminal de Santa Rosalía,terminal,CO001206,Magdalena,Santa Rosalía,10.8334354,-74.1218135,manual,1,,handmatig gecontroleerd
 CO001662,Oficina Pamplona,office,CO000962,Norte de Santander,Pamplona,,,,0,,
 CO001663,San Joaquin (san),stop,CO000811,Cauca,Santander de Quilichao,2.3966682,-76.7489288,osm,0,,
