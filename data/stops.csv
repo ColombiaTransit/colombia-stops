@@ -1543,7 +1543,7 @@ CO001546,Terminal de Maria,terminal,CO000366,Bolívar,Maria la Baja,9.9740968,-7
 CO001547,Terminal De La Carrera,terminal,CO000808,Norte de Santander,La Carrera,7.6784617,-73.0506117,photon,0,,photon: street
 CO001548,Terminal de Remolino Bajo Patia,terminal,CO000361,Nariño,Remolino Bajo Patia,,,,0,,
 CO001549,Terminal De San Jacinto Del Cauca,terminal,CO000592,Bolívar,San Jacinto Del Cauca,,,,0,,
-CO001550,Terminal de San Juan,terminal,CO000318,Meta,San Juan De Arama,3.3733208,-73.8710876,photon,0,,photon: street
+CO001550,Terminal de San Juan de Arama,terminal,CO000318,Meta,San Juan De Arama,3.3711600,-73.8752700,manual,1,,"handmatig gecontroleerd (San Juan de Arama, Meta; Flota La Macarena); photon: street"
 CO001551,Terminal De Campo De La Cruz,terminal,CO000319,Atlántico,Campo De La Cruz,,,,0,,
 CO001552,Terminal de Arauca,terminal,CO000261,Arauca,Arauca,7.0649938,-70.7338885,legacy,0,,
 CO001553,Pueblo Nuevo (Ara),stop,CO000261,Arauca,Arauca,,,,0,,
