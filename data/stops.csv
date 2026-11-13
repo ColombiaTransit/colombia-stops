@@ -738,7 +738,6 @@ CO000738,Riosucio,city,,Caldas,Riosucio,5.4209549,-75.7030623,osm,0,,
 CO000739,Cachiri,city,,Santander,Cachiri,7.4689830,-72.9898658,osm,0,,
 CO000740,Vitonco,city,,Cauca,Vitonco,2.7224252,-76.0823853,osm,0,,
 CO000741,Cachipay,city,,Cundinamarca,Cachipay,4.7302737,-74.4363501,legacy,0,,
-CO000742,Cartagenita,city,,Cundinamarca,Cartagenita,,,,0,,
 CO000743,Castilla,city,,Tolima,Castilla,3.8188,-75.0632591,legacy,0,,
 CO000744,Orocue,city,,Casanare,Orocue,4.7926277,-71.3432779,legacy,0,,
 CO000745,Remolino,city,,Casanare,Remolino,,,,0,,
@@ -1754,7 +1753,7 @@ CO001759,Terminal de Piendamo,terminal,CO000746,Cauca,Piendamo,2.6394052,-76.530
 CO001760,Terminal de Piamonte,terminal,CO000747,Cauca,Piamonte,,,,0,,
 CO001761,Terminal De Cajamarca,terminal,CO000748,Tolima,Cajamarca,4.4412605,-75.4299009,legacy,0,,
 CO001762,Terminal de Padua,terminal,CO001189,Tolima,Padua,,,,0,,
-CO001763,Terminal de Cartagenita,terminal,CO000742,Cundinamarca,Cartagenita,4.8163547,-74.3620185,photon,0,,photon: poi
+CO001763,Glorieta Cartagenita,stop,CO000325,Cundinamarca,Facatativa,4.7848110,-74.3322570,manual,1,,handmatig: op de glorieta Facatativá - Zipacón (Cartagenita)
 CO001764,Terminal de Garagoa,terminal,CO000486,Boyacá,Garagoa,5.0825788,-73.3676537,legacy,0,,
 CO001765,Terminal de Monterrey,terminal,CO000750,Casanare,Monterrey,4.8840622,-72.8934286,legacy,0,,
 CO001766,Terminal de Buenaventura,terminal,CO000516,Valle del Cauca,Buenaventura,3.8897954,-77.0742223,legacy,0,,
