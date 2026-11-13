@@ -1597,7 +1597,7 @@ CO001600,Barranquilla (La 93),stop,CO000300,Atlántico,Barranquilla,10.9938599,-
 CO001601,Terminal de Patia,terminal,CO000731,Cauca,Patia,,,,0,,
 CO001602,Terminal de Sanchez,terminal,CO001282,Nariño,Sanchez,,,,0,,
 CO001603,Parque Principal de Paispamba,stop,CO000729,Cauca,Paispamba,,,,0,,
-CO001604,Santuario de la Virgen de Parraga,stop,CO000727,Cauca,Parraga,2.2434717,-76.7739648,photon,0,,photon: poi
+CO001604,Santuario de la Virgen de Parraga,stop,CO000728,Cauca,Rosas,2.2270559,-76.7963427,manual,1,,handmatig: POI aan de Panamericana in Párraga (gemeente Rosas)
 CO001605,Oficina Varela,office,CO001257,Magdalena,Varela,10.8754750,-74.1690340,manual,1,,"handmatig gecontroleerd (Varela, Zona Bananera; Cootracar)"
 CO001606,Oficina ASOTAYRONA,office,CO001273,Magdalena,Parque Tayrona,11.2811595,-73.9147581,manual,1,,"ingang toeristische attractie (Parque Tayrona, Entrada Zaino); handmatig gecontroleerd"
 CO001607,Terminal de San Vicente,terminal,CO000338,Caquetá,San Vicente del Caguan,2.1140572,-74.7692681,legacy,0,,
