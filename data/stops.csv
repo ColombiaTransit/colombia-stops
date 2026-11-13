@@ -2653,7 +2653,7 @@ CO002684,Terminal Hatonuevo,terminal,CO001110,La Guajira,Hato Nuevo,11.0647936,-
 CO002685,La Donjuana,stop,CO000566,Norte de Santander,Bochalema,7.6880080,-72.6053700,manual,1,,handmatig: halte langs de weg Pamplona - Cúcuta in La Donjuana (Bochalema)
 CO002687,LA ESPERANZA-SANTANDER,stop,CO000714,Santander,La Esperanza,,,,0,,
 CO002689,AGUAS CLARAS-NORTE DE SANTANDE,stop,CO000244,Norte de Santander,Aguas Claras,,,,0,,"NIET EXPORTEREN: Expreso Brasilia plant hem op de Ruta 45 tussen Curumaní en Pailitas (15 min van beide), maar daar ligt geen Aguas Claras (wel Aguacatal bij Santa María); naam niet hard te maken"
-CO002690,VARIANTE VILLANUEVA-GUAJIRA,stop,CO001089,La Guajira,Villanueva,10.6020214,-72.9911446,photon,0,,photon: street
+CO002690,Villanueva,stop,CO001089,La Guajira,Villanueva,10.6063931,-72.9818843,manual,1,,handmatig: halte in de stad
 CO002691,URUMITA-CESAR,stop,CO000818,Cesar,Urumita,,,,0,,
 CO002692,DON MATIAS-ANTIOQUIA,stop,CO000215,Antioquia,Don Matias,,,,0,,
 CO002693,Facatativa,stop,CO000325,Cundinamarca,Facatativa,,,,0,,
