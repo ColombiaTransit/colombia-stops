@@ -1826,7 +1826,7 @@ CO001831,Terminal de Gamarra,terminal,CO000820,Cesar,Gamarra,8.3222575,-73.74091
 CO001832,Terminal de Garzon,terminal,CO001083,Huila,Garzon,2.19550505,-75.64149141,legacy,0,https://www.terminalgarzon.com/,
 CO001833,Terminal de Laureles,terminal,CO001070,Huila,Laureles,,,,0,,
 CO001834,Terminal de Lebrija,terminal,CO001246,Santander,Lebrija,,,,0,,
-CO001835,Terminal de Luruaco,terminal,CO000288,Atlántico,Luruaco,10.6104171,-75.1431804,legacy,0,,
+CO001835,Terminal de Luruaco,terminal,CO000288,Atlántico,Luruaco,10.6103972,-75.1432480,manual,1,,"handmatig: halte langs La Cordialidad (Cra 20 #20-33), geen echte terminal"
 CO001836,Terminal de Magangue,terminal,CO000519,Bolívar,Magangue,9.2598642,-74.7779135,legacy,0,,
 CO001837,Terminal de Maicao,terminal,CO001081,La Guajira,Maicao,11.3809489,-72.237926,legacy,0,,
 CO001838,Terminal de Facatativa,terminal,CO000325,Cundinamarca,Facatativa,4.8093311,-74.354317,legacy,0,,
@@ -2655,7 +2655,6 @@ CO002682,BERLIN-SANTANDER,stop,CO000376,Santander,Berlin,7.1866820,-72.8779710,m
 CO002683,AGUSTIN CODAZZI,stop,CO000822,Cesar,Codazzi,10.0346557,-73.2284515,photon,0,,photon: poi
 CO002684,Terminal Hatonuevo,terminal,CO001110,La Guajira,Hato Nuevo,11.0647936,-72.7658322,photon,0,,photon: poi
 CO002685,LA DONJUANA-NORTE DE SANTANDER,stop,CO000983,Santander,La Donjuana,7.6923995,-72.6069847,photon,0,,photon: street
-CO002686,LURUACO-ATLANTICO,stop,CO000288,Atlántico,Luruaco,10.6103822,-75.1437232,photon,0,,photon: house
 CO002687,LA ESPERANZA-SANTANDER,stop,CO000714,Santander,La Esperanza,,,,0,,
 CO002689,AGUAS CLARAS-NORTE DE SANTANDE,stop,CO000244,Norte de Santander,Aguas Claras,,,,0,,"NIET EXPORTEREN: Expreso Brasilia plant hem op de Ruta 45 tussen Curumaní en Pailitas (15 min van beide), maar daar ligt geen Aguas Claras (wel Aguacatal bij Santa María); naam niet hard te maken"
 CO002690,VARIANTE VILLANUEVA-GUAJIRA,stop,CO001089,La Guajira,Villanueva,10.6020214,-72.9911446,photon,0,,photon: street
