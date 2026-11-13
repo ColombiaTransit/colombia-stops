@@ -252,7 +252,7 @@ legacy,SanJacinto,San Jacinto (Bolívar),CO001635,exact,,,
 legacy,SanJeronimo,San Jerónimo (Antioquia),CO001506,exact,,,
 legacy,SanJoaquin,San Joaquin (Santander),CO001689,exact,,,
 legacy,SanJoseDeIsnos,San Jose De Isnos (Huíla),CO002147,exact,,,
-legacy,SanJuan,San Juan (Cesar),CO001966,exact,,,
+legacy,SanJuan,San Juan (Cesar),CO002052,exact,,,
 legacy,SanJuanDelCesar,San Juan del Cesar (La Guajira),CO002052,exact,,,
 legacy,SanJuanNepomuceno,San Juan Nepomuceno (Bolívar),CO002142,exact,,,
 legacy,SanLuis,San Luís (Antioquia),CO001494,exact,,,
@@ -1466,7 +1466,7 @@ pinbus,SAN JERONIMO,Terminal de San Jeronimo,CO001506,legacy,,,
 pinbus,SAN JOAQUIN,Terminal de San Joaquin,CO001689,legacy,,,
 pinbus,SAN JOSE DE ISNOS.,Terminal de San Jose De Isnos.,CO002147,legacy,,,
 pinbus,SAN JOSE DEL GUAVIARE,Terminal de San Jose Del Guaviare,CO002148,legacy,,,
-pinbus,SAN JUAN DEL CESAR,Terminal de San Juan,CO001966,legacy,,,
+pinbus,SAN JUAN DEL CESAR,Terminal de San Juan,CO002052,legacy,,,
 pinbus,SAN JUAN NEPOMU,Terminal de San Juan Nepomu,CO002142,legacy,,,
 pinbus,SAN JUAN NEPOMUCENO,Terminal de San Juan Nepomuceno,CO002142,legacy,,,
 pinbus,SAN LUIS,Terminal de San Luis,CO001494,legacy,,,
@@ -2595,8 +2595,8 @@ redbus,202865,Terminal de Mamatoco,CO001688,new,,2026-10-23,2026-10-23
 redbus,202866,Ovejas,CO000716,new,,2026-10-23,2026-10-23
 redbus,202867,Terminal de Ovejas,CO002395,new,,2026-10-23,2026-10-23
 redbus,202868,Terminal de Padua,CO001762,new,,2026-10-23,2026-10-23
-redbus,202869,San Juan,CO000833,new,,2026-10-23,2026-10-23
-redbus,202870,Terminal de San Juan,CO001966,new,,2026-10-23,2026-10-23
+redbus,202869,San Juan,CO000843,manual,,2026-10-23,2026-10-23
+redbus,202870,Terminal de San Juan,CO002052,manual,,2026-10-23,2026-10-23
 redbus,202871,Terminal de San Luis,CO001494,new,,2026-10-23,2026-10-23
 redbus,202872,Terminal de San Martin,CO001630,new,,2026-10-23,2026-10-23
 redbus,202873,Terminal de San Roque,CO001967,new,,2026-10-23,2026-10-23
@@ -3889,7 +3889,7 @@ redbus,316459,Soacha,CO002716,new,,2026-10-24,2026-10-24
 redbus,316461,Terminal Riosucio,CO002586,new,,2026-10-23,2026-10-23
 redbus,316462,Terminal Bogota Sur,CO002419,new,,2026-10-23,2026-10-23
 redbus,316463,Terminal Arauca,CO001552,exact,1.0,2026-10-23,2026-10-23
-redbus,316473,Terminal de San Juan del Cesar,CO002679,new,,2026-10-24,2026-10-24
+redbus,316473,Terminal de San Juan del Cesar,CO002052,manual,,2026-10-24,2026-10-24
 redbus,316485,Parque Principal,CO002726,new,,2026-10-24,2026-10-24
 redbus,316495,Taquilla Fuentedeoro,CO002603,new,,2026-10-23,2026-10-23
 redbus,316498,Taquilla de Granada,CO002424,new,,2026-10-23,2026-10-23
@@ -4289,7 +4289,7 @@ redbus,377160,Terminal Cuatrovientos,CO002567,new,,2026-10-23,2026-10-23
 redbus,377490,BUGA PASAJES,CO002562,new,,2026-10-23,2026-10-23
 redbus,377598,OLIVAL,CO002565,new,,2026-10-23,2026-10-23
 redbus,377938,PIEDECUESTA-SANTANDER,CO001789,manual,,2026-10-23,2026-10-23
-redbus,377942,SAN JUAN DEL CESAR - GUAJIRA,CO002526,new,,2026-10-23,2026-10-23
+redbus,377942,SAN JUAN DEL CESAR - GUAJIRA,CO002052,manual,,2026-10-23,2026-10-23
 redbus,377944,RIONEGRO-SANTANDER,CO002666,manual,,2026-10-23,2026-10-23
 redbus,377948,EL PASO-CESAR,CO002510,new,,2026-10-23,2026-10-23
 redbus,378010,GUAMAL - MAGDALENA,CO002507,new,,2026-10-23,2026-10-23
