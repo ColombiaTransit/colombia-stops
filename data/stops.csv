@@ -2658,7 +2658,7 @@ CO002662,LA REFORMA,stop,CO002740,Santander,La Reforma,,,,0,,"NIET EXPORTEREN: p
 CO002663,LIZAMA,stop,CO001017,Santander,La Lizama,7.1210179,-73.5957708,manual,1,,"handmatig gecontroleerd (La Lizama, stop bij hotel aan de weg Bucaramanga-Barrancabermeja)"
 CO002664,GAMBITA,stop,CO001116,Santander,Gambita,5.9437762,-73.3434322,photon,0,,photon: street
 CO002665,EL ESPINO,stop,CO001251,Santander,Matanza,7.2371276,-73.0508905,manual,1,,"handmatig gecontroleerd (POI Ecoparque El Espino aan de weg Bucaramanga - Matanza, gemeente Matanza, Santander; Flota Cachirá Bucaramanga 28 min); stad gecorrigeerd (redbus-correctie, redbus: El Espino (Boy))"
-CO002666,RIONEGRO,stop,CO000080,Antioquia,Rionegro,6.1559721,-75.3701034,photon,0,,photon: house
+CO002666,RIONEGRO,stop,CO001142,Santander,Rionegro,7.2650602,-73.1480022,manual,1,,"handmatig gecontroleerd (Rionegro, Santander, aan de Ruta 45A; Sotramagdalena Bucaramanga 30 min, El Playón 30 min); stad gecorrigeerd (redbus-correctie, redbus: Rionegro (Ant))"
 CO002667,Oficina Santa Rosa	,office,CO000594,Bolívar,Santa Rosa Del Sur,7.9612960,-74.0593871,photon,0,,photon: poi
 CO002668,LA VEGA,stop,CO000966,Norte de Santander,La Vega,7.6517360,-73.1746750,manual,1,,"handmatig gecontroleerd (La Vega, Cáchira, Norte de Santander, aan de weg El Playón - Cáchira; Flota Cachirá Bucaramanga 182 min)"
 CO002669,ESTACION LAGUNA,stop,CO000671,Santander,El Playon,7.5704580,-73.2354430,manual,1,,"handmatig gecontroleerd (POI Escuela Rural Estación Laguna aan de weg El Playón - Cáchira bij Betania, gemeente El Playón, Santander; Flota Cachirá Bucaramanga 116 min); stad gecorrigeerd (redbus-correctie)"
