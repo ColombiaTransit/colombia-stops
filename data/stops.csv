@@ -2161,7 +2161,7 @@ CO002163,Terminal de Tutunendo,terminal,CO000616,Chocó,Tutunendo,,,,0,,
 CO002164,Temrinal de Istmina,stop,CO000619,Chocó,Istmina,5.1547015,-76.686988,legacy,0,,
 CO002165,Terminal de Quibdo,terminal,CO000618,Chocó,Quibdo,5.6536126,-76.6469259,legacy,0,,
 CO002166,Terminal de Chinu,terminal,CO000614,Córdoba,Chinu,9.1092498,-75.4022528,legacy,0,,
-CO002167,Terminal de Choconta,terminal,CO000613,Cundinamarca,Choconta,5.1452272,-73.6854615,legacy,0,,
+CO002167,Terminal de Choconta,terminal,CO000613,Cundinamarca,Choconta,5.1468669,-73.6875278,manual,1,,"handmatig gecontroleerd (Chocontá, Cundinamarca, langs de doorgaande weg; Muiscas en Expreso Brasilia (CHOCONTA-CUNDINAMARCA))"
 CO002168,Terminal de Condoto,terminal,CO000608,Chocó,Condoto,5.0900578,-76.6524412,legacy,0,,
 CO002169,Terminal de Chapinero,terminal,CO000606,Huila,Chapinero,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Chapinero 420 min"
 CO002170,Terminal De Chaguani,terminal,CO000601,Cundinamarca,Chaguani,5.0132237,-74.470661,legacy,0,,
@@ -2635,7 +2635,6 @@ CO002641,Aeropuerto Internacional José María Córdova,airport,CO000080,Antioqu
 CO002642,Santa Rosa,city,,Bolívar,Santa Rosa,7.9628301,-74.0534049,legacy,0,,alleen in oude stopdatabase
 CO002643,Animas,stop,CO000036,Chocó,Animas,5.2814068,-76.6287762,manual,1,,"handmatig gecontroleerd (Ánimas, Unión Panamericana, Chocó; kruispunt Tadó - Quibdó; Flota Occidental)"
 CO002644,Santa Cecilia,stop,CO002738,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,"handmatig gecontroleerd (Santa Cecilia, Pueblo Rico); stad gecorrigeerd (redbus-correctie)"
-CO002645,CHOCONTA-CUNDINAMARCA,stop,CO000613,Cundinamarca,Choconta,5.1468134,-73.6899902,photon,0,,photon: street
 CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,6.4839379,-74.3901332,photon,0,,photon: street
 CO002648,SABANA DE TORRES,stop,CO000987,Santander,Sabana de Torres,7.3930906,-73.4925010,photon,0,,photon: poi
 CO002649,SAN GIL,stop,CO001020,Santander,San Gil,,,,0,,
