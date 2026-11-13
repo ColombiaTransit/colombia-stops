@@ -1549,7 +1549,7 @@ CO001552,Terminal de Arauca,terminal,CO000261,Arauca,Arauca,7.0649938,-70.733888
 CO001553,Pueblo Nuevo (Ara),stop,CO000261,Arauca,Arauca,,,,0,,
 CO001554,Terminal de Santa Marta,terminal,CO001208,Magdalena,Santa Marta,11.22166812,-74.1807121,legacy,0,https://terminaldesantamarta.com/,
 CO001555,Terminal De Santa Barbara,terminal,CO000357,Santander,Santa Barbara,,,,0,,
-CO001556,Oficina de Santa Marta,office,CO001208,Magdalena,Santa Marta,11.2245210,-74.1753574,photon,0,,photon: poi
+CO001556,Oficina de Santa Marta,office,CO001208,Magdalena,Santa Marta,11.2384845,-74.2131538,manual,1,,"handmatig: kantoor Marsol, niet de terminal"
 CO001557,Terminal De La Laguna,terminal,CO001242,Santander,La Laguna,,,,0,,
 CO001558,Terminal De San Cayetano,terminal,CO000341,Norte de Santander,San Cayetano,,,,0,,
 CO001559,Terminal De San Calixto,terminal,CO000809,Norte de Santander,San Calixto,,,,0,,
