@@ -1985,7 +1985,7 @@ CO001987,Terminal de La Julia,terminal,CO001039,Huila,La Julia,,,,0,,
 CO001988,Terminal de La Libertad,terminal,CO001018,Huila,La Libertad,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → La Libertad 405 min, bij El Limón"
 CO001989,Terminal de La Linea,terminal,CO001019,Huila,La Linea,,,,0,,
 CO001990,Terminal de La Plata,terminal,CO000994,Huila,La Plata,2.4024290,-75.8768280,manual,1,,"handmatig gecontroleerd (ingang Terminal de Transportes de La Plata, Calle 23)"
-CO001991,Terminal de La Ye,terminal,CO000924,Córdoba,La Ye,8.82091,-75.50051,legacy,0,,
+CO001991,Terminal de La Ye,terminal,CO000924,Córdoba,La Ye,8.8209540,-75.5004500,manual,1,,"handmatig gecontroleerd (La Ye, Córdoba, punt langs de weg op het kruispunt Troncal de Occidente / weg naar Montería; Sotracor en Expreso Brasilia (LA YE-CORDOBA))"
 CO001992,Terminal de La Vega,terminal,CO001109,Huila,La Vega,,,,0,,
 CO001993,Terminal de La Reforma,terminal,CO001010,Huila,La Reforma,,,,0,,
 CO001994,Terminal de Las Mercedes,terminal,CO001108,Huila,Las Mercedes,6.57368,-72.47254,legacy,0,,
@@ -2478,7 +2478,6 @@ CO002480,Pueblo Nuevo,stop,CO000926,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,
 CO002481,Guaduas,stop,CO000903,Cundinamarca,Guaduas,5.0674669,-74.5950774,osm,0,,
 CO002482,El Siete,stop,CO002754,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"handmatig gecontroleerd (bushalte corregimiento El Siete, El Carmen de Atrato, aan de weg Medellín - Quibdó; Rápido Ochoa Medellín 4 u); stad gecorrigeerd (redbus-correctie, was Santander)"
 CO002483,Sampues,stop,CO001228,Sucre,Sampues,9.1845583,-75.3802368,osm,0,,
-CO002484,LA YE-CORDOBA,stop,CO000924,Córdoba,La Ye,8.8204107,-75.5205321,photon,0,,photon: street
 CO002485,San Juan de Nepomuceno,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,photon: house
 CO002486,Mompox,stop,CO000504,Bolívar,Mompox,9.2362535,-74.4268082,photon,0,,photon: poi
 CO002487,Puerto Caicedo,stop,CO000794,Putumayo,Puerto Caicedo,0.6841941,-76.6044095,osm,0,,
