@@ -2515,7 +2515,6 @@ CO002519,Oiba,stop,CO001141,Santander,Oiba,6.2641995,-73.2987804,osm,0,,
 CO002520,Terminal de La Loma,terminal,CO000836,Cesar,La Loma,9.60626,-73.61078,legacy,0,,
 CO002521,LOMA DEL BALSAMO-CESAR,stop,CO002760,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"handmatig gecontroleerd (Loma del Bálsamo, gemeente Algarrobo (Magdalena), aan de Ruta 45 tussen Fundación en El Copey; Expreso Brasilia)"
 CO002522,Terminal de Vadoreal,terminal,CO001278,Santander,Vado Real,6.0690174,-73.4137282,manual,1,,"handmatig gecontroleerd (Copetran, Carrera 8 # 5-43, Vado Real, Suaita)"
-CO002523,PIEDECUESTA-SANTANDER,stop,CO001143,Santander,Piedecuesta,6.9847950,-73.0433387,photon,0,,photon: street
 CO002524,La Gomez,stop,CO001034,Santander,La Gomez,7.3915726,-73.5494070,osm,0,,
 CO002525,Cuatro Vientos,stop,CO000835,Cesar,Cuatro Vientos,9.7407470,-73.7089151,osm,0,,
 CO002526,SAN JUAN DEL CESAR - GUAJIRA,stop,CO000843,La Guajira,San Juan Del Cesar,10.7745473,-73.0002838,photon,0,,photon: street
