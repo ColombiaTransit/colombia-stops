@@ -1624,7 +1624,7 @@ CO001627,Terminal de San Marcos,terminal,CO001240,Sucre,San Marcos,8.65854,-75.1
 CO001628,Terminal de La Gloria,terminal,CO000652,Magdalena,La Gloria,,,,0,,
 CO001629,Terminal de Vado Real,terminal,CO001278,Santander,Vado Real,6.06903,-73.41359,legacy,0,,
 CO001630,Terminal de San Martin,terminal,CO000839,Cesar,San Martin,8.00137,-73.51249,legacy,0,,
-CO001631,Terminal de San Martin,terminal,CO001259,Meta,San Martin,3.6999826,-73.7000044,photon,0,,photon: street
+CO001631,Terminal de San Martin,terminal,CO001259,Meta,San Martin,3.6967140,-73.6988910,manual,1,,handmatig
 CO001632,Terminal de San Pablo,terminal,CO000573,Bolívar,San Pablo,7.478177,-73.9220564,legacy,0,,
 CO001633,Terminal de La Lizama,terminal,CO001017,Santander,La Lizama,,,,0,,
 CO001634,Terminal de Puerto Parra,terminal,CO001239,Santander,Puerto Parra,6.6512239,-74.0556606,legacy,0,,
