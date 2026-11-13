@@ -1434,7 +1434,7 @@ CO001435,Paradero de buses Nutibara (Medellín),stop,CO000151,Antioquia,Medellin
 CO001436,Paradero de buses Exposiciones (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
 CO001437,Oficina de Combuses S.A. San Diego (Medellín),office,CO000151,Antioquia,Medellin,,,,0,,
 CO001438,Terminal de Mutata,terminal,CO000152,Antioquia,Mutata,7.2445144,-76.4370583,legacy,0,,
-CO001439,Terminal de Necocli,terminal,CO000153,Antioquia,Necocli,8.4251184,-76.7824471,photon,0,,photon: poi
+CO001439,Terminal de Necocli,terminal,CO000153,Antioquia,Necocli,8.4244390,-76.7824330,manual,1,,"handmatig gecontroleerd (Necoclí, Antioquia, Calle 50 # 45-33; Cootransuroccidente, Gómez Hernández); photon: poi"
 CO001440,Terminal de Nutibara,terminal,CO000154,Antioquia,Nutibara,6.8047884,-76.2468808,legacy,0,,
 CO001441,Terminal de Arboletes,terminal,CO000155,Antioquia,Arboletes,8.8527041,-76.4269652,legacy,0,,
 CO001442,Variante Arboletes,stop,CO000155,Antioquia,Arboletes,,,,0,,
