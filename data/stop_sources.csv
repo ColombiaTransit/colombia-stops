@@ -377,7 +377,7 @@ legacy,Villeta,Villeta (Cundinamarca),CO002382,exact,,,
 legacy,YARIMAS,Yarima (Santander),CO001791,exact,,,
 legacy,Yarumal,Yarumal (Antioquia),CO001394,exact,,,
 legacy,Yolombo,Yolombó (Antioquia),CO001317,exact,,,
-legacy,Zapatoca,Zapatoca (Santander),CO001784,exact,,,
+legacy,Zapatoca,Zapatoca (Santander),CO002718,exact,,,
 legacy,Zetaquira,Zetaquira (Boyacá),CO002266,exact,,,
 legacy,Zipacon,Zipacon (Cundinamarca),CO002374,exact,,,
 legacy,Zipaquira,Zipaquira (Cundinamarca),CO002379,exact,,,
@@ -1531,7 +1531,7 @@ pinbus,VILLAVICENCIO,Terminal de Villavicencio,CO002091,legacy,,,
 pinbus,VILLETA,Terminal de Villeta,CO002382,legacy,,,
 pinbus,YARUMAL,Terminal de Yarumal,CO001394,legacy,,,
 pinbus,YOPAL,Terminal de Yopal,CO001788,legacy,,,
-pinbus,ZAPATOCA,Terminal de Zapatoca,CO001784,legacy,,,
+pinbus,ZAPATOCA,Terminal de Zapatoca,CO002718,legacy,,,
 pinbus,ZETAQUIRA,Terminal de Zetaquira,CO002266,legacy,,,
 redbus,15612,Terminal De Transporte Buenavista,CO002305,exact,1.0,2026-10-23,2026-10-23
 redbus,194904,Puerto Lleras,CO000936,new,,2026-10-23,2026-10-23
@@ -2403,7 +2403,7 @@ redbus,197199,Landazuri,CO001243,new,,2026-10-23,2026-10-23
 redbus,197200,Galan,CO001113,new,,2026-10-23,2026-10-23
 redbus,197201,Papayal,CO001269,new,,2026-10-23,2026-10-23
 redbus,197202,Terminal de Papayal,CO001572,new,,2026-10-23,2026-10-23
-redbus,197203,Terminal de Zapatoca,CO001784,new,,2026-10-23,2026-10-23
+redbus,197203,Terminal de Zapatoca,CO002718,new,,2026-10-23,2026-10-23
 redbus,197205,El Peñol,CO000180,new,,2026-10-23,2026-10-23
 redbus,197206,Terminal de El Peñol,CO001470,new,,2026-10-23,2026-10-23
 redbus,197207,Guatape,CO000060,new,,2026-10-23,2026-10-23
@@ -4384,4 +4384,4 @@ teletiquete,VADOREAL,VADOREAL,CO001629,legacy,,,
 teletiquete,VELEZ,VELEZ,CO001790,legacy,,,
 teletiquete,YARIMA S,YARIMA S,CO001791,legacy,,,
 teletiquete,YOPAL,YOPAL,CO001788,legacy,,,
-teletiquete,ZAPATOCA,ZAPATOCA,CO001784,legacy,,,
+teletiquete,ZAPATOCA,ZAPATOCA,CO002718,legacy,,,

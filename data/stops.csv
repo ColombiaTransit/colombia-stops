@@ -1774,7 +1774,6 @@ CO001780,Terminal de Cauchitos,terminal,CO000752,Huila,Cauchitos,3.2757400,-75.4
 CO001781,Terminal de Paratebueno,terminal,CO001262,Meta,Paratebueno,4.3763334,-73.2156332,manual,1,,handmatig gecontroleerd (stop langs de weg)
 CO001782,Terminal de Cabuyaro,terminal,CO000755,Meta,Cabuyaro,4.28851,-72.79011,legacy,0,,
 CO001783,Terminal de Manta,terminal,CO000883,Cundinamarca,Manta,,,,0,,
-CO001784,Terminal de Zapatoca,terminal,CO001276,Santander,Zapatoca,6.8145157,-73.2712463,legacy,0,,
 CO001785,Terminal de Purace,terminal,CO000760,Cauca,Purace,2.3819568,-76.4550042,photon,0,,photon: house
 CO001786,Terminal de Cachipay,terminal,CO000741,Cundinamarca,Cachipay,4.7302737,-74.4363501,legacy,0,,
 CO001787,Terminal de Paipa,terminal,CO000499,Boyacá,Paipa,5.78310,-73.12003,legacy,0,,
@@ -2684,7 +2683,7 @@ CO002714,Parque Antonio Narino,stop,CO001266,Nariño,Pasto,1.2145972,-77.2782834
 CO002715,CURUMANI,stop,CO000821,Cesar,Curumani,9.1949456,-73.5676079,photon,0,,photon: street
 CO002716,Soacha,stop,CO000900,Cundinamarca,Soacha,4.5790381,-74.2161722,photon,0,,photon: house
 CO002717,Marinilla,stop,CO000111,Antioquia,Marinilla,6.1718558,-75.3363021,photon,0,,photon: poi
-CO002718,ZAPATOCA,stop,CO001276,Santander,Zapatoca,6.8255691,-73.2683035,photon,0,,photon: street
+CO002718,Zapatoca,stop,CO001276,Santander,Zapatoca,6.8170519,-73.2697753,manual,1,,"handmatig: halte, geen terminal"
 CO002719,CHIQUINQUIRA,stop,CO000502,Boyacá,Chiquinquira,,,,0,,
 CO002720,SAN PABLO,stop,CO000573,Bolívar,San Pablo,7.4916156,-73.9378331,photon,0,,photon: street
 CO002721,Caqueza.,stop,CO000329,Cundinamarca,Caqueza,4.4221379,-73.9470204,photon,0,,photon: street
