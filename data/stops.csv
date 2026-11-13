@@ -1741,7 +1741,7 @@ CO001747,Terminal De Pachavita,terminal,CO000490,Boyacá,Pachavita,,,,0,,
 CO001748,Terminal De Guamera,terminal,CO001051,Santander,Guamera,,,,0,,
 CO001749,Terminal De Armero,terminal,CO000280,Tolima,Armero,4.9558125,-74.9100449,osm,0,,
 CO001750,Terminal De Curití,terminal,CO000848,Santander,Curití,,,,0,,
-CO001751,Terminal De Betulia,terminal,CO000373,Santander,Betulia,6.9009558,-73.2834658,legacy,0,,
+CO001751,Terminal De Betulia,terminal,CO000373,Santander,Betulia,6.9006220,-73.2837885,manual,1,,handmatig
 CO001752,Terminal De Cantagallo,terminal,CO000501,Bolívar,Cantagallo,7.378019540798634,-73.91384616411229,legacy,0,,
 CO001753,Terminal De Charala,terminal,CO000611,Santander,Charala,,,,0,,
 CO001754,Terminal De Macanal,terminal,CO000489,Boyacá,Macanal,,,,0,,
