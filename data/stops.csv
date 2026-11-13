@@ -2499,7 +2499,7 @@ CO002512,Valdivia,stop,CO000116,Antioquia,Valdivia,7.1655190,-75.4386140,osm,0,,
 CO002513,ARCABUCO,stop,CO000294,Boyacá,Arcabuco,5.7543040,-73.4364107,osm,0,,
 CO002514,CAMARONES-GUAJIRA,stop,CO000768,La Guajira,Camarones,11.4231910,-73.0628229,manual,1,,"handmatig gecontroleerd (Camarones, Riohacha, La Guajira; Expreso Brasilia, Unitransco)"
 CO002516,Santa Rosa de Osos,stop,CO000254,Antioquia,Santa Rosa De Osos,6.6453171,-75.4614576,osm,0,,
-CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,9.3056657,-73.5138583,photon,0,,photon: street
+CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,9.2876686,-73.5111754,manual,1,,handmatig: aan de Troncal
 CO002519,Oiba,stop,CO001141,Santander,Oiba,6.2641995,-73.2987804,osm,0,,
 CO002520,Terminal de La Loma,terminal,CO000836,Cesar,La Loma,9.60626,-73.61078,legacy,0,,
 CO002521,LOMA DEL BALSAMO-CESAR,stop,CO002760,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"handmatig gecontroleerd (Loma del Bálsamo, gemeente Algarrobo (Magdalena), aan de Ruta 45 tussen Fundación en El Copey; Expreso Brasilia)"
