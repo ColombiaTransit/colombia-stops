@@ -2524,7 +2524,7 @@ CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
 CO002535,GAMBOTE,stop,CO000295,Bolívar,Arjona,10.1638980,-75.3007440,manual,1,,"handmatig gecontroleerd (Gambote, Arjona, Bolívar, aan de Troncal bij het Canal del Dique; Rápido El Carmen)"
 CO002536,CARRETO,stop,CO000510,Bolívar,Carreto,10.0691320,-75.0761463,manual,1,,"handmatig gecontroleerd (Cafetería Carreto, Troncal de Occidente)"
 CO002537,Terminal de Sabanalrga,terminal,CO000290,Atlántico,Sabanalarga,10.6377907,-74.9256022,manual,1,,"handmatig gecontroleerd (kantoor Unitransco / Expreso Brasilia, Calle 27 # 22B-116, Ruta 90, Sabanalarga; Street View okt 2025)"
-CO002538,MALAGANA,stop,CO000505,Bolívar,Mahates,10.1408931,-75.2277441,osm,0,,
+CO002538,MALAGANA,stop,CO000505,Bolívar,Mahates,10.1388210,-75.2253630,manual,1,,"handmatig gecontroleerd (Malagana, Mahates, Bolívar, aan de Troncal; Rápido El Carmen)"
 CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,stad gecorrigeerd (redbus-correctie); photon: house
 CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,10.0824842,-75.1378644,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd
 CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1432200,-75.2773870,manual,1,,"handmatig gecontroleerd (Sincerín, Arjona, Bolívar, aan de Troncal; Rápido El Carmen); stad gecorrigeerd (redbus-correctie); photon: street"
