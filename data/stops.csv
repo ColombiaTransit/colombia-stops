@@ -1509,7 +1509,7 @@ CO001510,Terminal La Pintada,terminal,CO000231,Antioquia,La Pintada,5.7401055,-7
 CO001511,Terminal de El Boton,terminal,CO000232,Antioquia,El Boton,,,,0,,
 CO001512,Parque principal de Los Andes,stop,CO000233,Nariño,Los Andes,1.4932877,-77.5222413,photon,0,,photon: poi
 CO001513,Terminal Las Ahuyamas,terminal,CO000235,Boyacá,Las Ahuyamas,,,,0,,
-CO001514,Alto de Mulatos,stop,CO000236,Antioquia,Alto de Mulatos,8.1367641,-76.5504943,osm,0,,
+CO001514,Alto de Mulatos,stop,CO000236,Antioquia,Alto de Mulatos,8.1367641,-76.5504943,manual,1,,"handmatig gecontroleerd (corregimiento Alto de Mulatos, Turbo, Antioquia, aan de weg El Tres - San Pedro de Urabá; Cootransuroccidente)"
 CO001515,Parada San Adolfo (Hui),stop,CO000237,Huila,San Adolfo,,,,0,,
 CO001516,Terminal de Aratoca,terminal,CO000274,Santander,Aratoca,6.6951699,-73.0205657,legacy,0,,
 CO001517,Terminal de Saravena,terminal,CO000299,Arauca,Saravena,6.9532761,-71.8764095,legacy,0,,
