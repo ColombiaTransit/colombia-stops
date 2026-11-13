@@ -2636,7 +2636,7 @@ CO002644,Santa Cecilia,stop,CO002738,Risaralda,Santa Cecilia,5.2218858,-76.03017
 CO002647,PUERTO BERRIO,stop,CO000226,Antioquia,Puerto Berrio,6.4839379,-74.3901332,photon,0,,photon: street
 CO002648,SABANA DE TORRES,stop,CO000987,Santander,Sabana de Torres,7.3930906,-73.4925010,photon,0,,photon: poi
 CO002649,SAN GIL,stop,CO001020,Santander,San Gil,,,,0,,
-CO002650,BUCARAMANGA COLORADOS,stop,CO000517,Santander,Bucaramanga,7.1092243,-73.1145411,photon,0,,photon: poi
+CO002650,BUCARAMANGA COLORADOS,stop,CO000517,Santander,Bucaramanga,7.1267666,-73.1202126,manual,1,,"handmatig gecontroleerd (kantoortje Sotramagdalena, Colorados, noordkant Bucaramanga); photon: poi"
 CO002651,Terminal Aguachica - Urbano,terminal,CO000128,Cesar,Aguachica,8.3060026,-73.6219451,photon,0,,photon: poi
 CO002652,SAN ALBERTO,stop,CO000225,Cesar,San Alberto,7.7770509,-73.3983458,photon,0,,photon: street
 CO002653,DAGOTA,stop,CO000975,Santander,Dagota,7.1290960,-73.5692649,photon,0,,photon: street
