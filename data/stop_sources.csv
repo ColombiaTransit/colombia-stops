@@ -372,7 +372,7 @@ legacy,Vergara,Vergara (Flota Aguila - Vergara),CO002364,exact,,,
 legacy,VillaFlor,Villa Flor (Putumayo),CO001940,exact,,,
 legacy,Villagarzon,Villagarzón (Putumayo),CO002400,exact,,,
 legacy,Villalobos,Villalobos (Cauca),CO002398,exact,,,
-legacy,Villanueva,Villanueva (La Guajira),CO002373,exact,,,
+legacy,Villanueva,Villanueva (La Guajira),CO002690,exact,,,
 legacy,Villeta,Villeta (Cundinamarca),CO002382,exact,,,
 legacy,YARIMAS,Yarima (Santander),CO001791,exact,,,
 legacy,Yarumal,Yarumal (Antioquia),CO001394,exact,,,
@@ -1525,8 +1525,8 @@ pinbus,VILLA DE LEYVA,Terminal de Villa De Leyva,CO002049,legacy,,,
 pinbus,VILLA FLOR,Terminal de Villa Flor,CO001940,legacy,,,
 pinbus,VILLAGARZON,Terminal de Villagarzon,CO002400,legacy,,,
 pinbus,VILLALOBOS,Terminal de Villalobos,CO002398,legacy,,,
-pinbus,VILLANUEVA,Terminal de Villanueva,CO002373,legacy,,,
-pinbus,VILLANUEVA.,Terminal de Villanueva.,CO002373,legacy,,,
+pinbus,VILLANUEVA,Terminal de Villanueva,CO002690,legacy,,,
+pinbus,VILLANUEVA.,Terminal de Villanueva.,CO002690,legacy,,,
 pinbus,VILLAVICENCIO,Terminal de Villavicencio,CO002091,legacy,,,
 pinbus,VILLETA,Terminal de Villeta,CO002382,legacy,,,
 pinbus,YARUMAL,Terminal de Yarumal,CO001394,legacy,,,
@@ -2656,7 +2656,7 @@ redbus,202949,Terminal de Urumita,CO002081,new,,2026-10-23,2026-10-23
 redbus,202950,Terminal de Raquira,CO001757,new,,2026-10-23,2026-10-23
 redbus,202951,Terminal de La Honda,CO001482,new,,2026-10-23,2026-10-23
 redbus,202952,Terminal de Vado Real,CO001629,new,,2026-10-23,2026-10-23
-redbus,202953,Terminal de Villanueva,CO002373,new,,2026-10-23,2026-10-23
+redbus,202953,Terminal de Villanueva,CO002690,new,,2026-10-23,2026-10-23
 redbus,202956,San Diego,CO000186,new,,2026-10-23,2026-10-23
 redbus,202957,Terminal de San Diego,CO001476,new,,2026-10-23,2026-10-23
 redbus,202958,San Andres,CO000187,new,,2026-10-23,2026-10-23
