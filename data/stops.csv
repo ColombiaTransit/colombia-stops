@@ -2135,7 +2135,7 @@ CO002138,Terminal Loma-Potrerillo,terminal,CO000840,Cesar,Loma-Potrerillo,,,,0,,
 CO002139,Terminal De Paz De Rio,terminal,CO000345,Boyacá,Paz De Rio,5.9858222,-72.7474221,photon,0,,photon: street
 CO002140,Terminal de Sierra,terminal,CO000985,Huila,Sierra de Gramal,2.9983000,-75.0768000,redbus,0,,
 CO002141,Terminal de Puerta,terminal,CO000986,Sucre,Puerta de Hierro,9.42712,-75.24047,legacy,0,,
-CO002142,Terminal de San Juan,terminal,CO000587,Bolívar,San Juan Nepomuceno,9.9620618,-75.0804072,legacy,0,,
+CO002142,Terminal de San Juan,terminal,CO000587,Bolívar,San Juan Nepomuceno,9.9536100,-75.0867000,manual,1,,"handmatig gecontroleerd (San Juan Nepomuceno, Bolívar, langs de Troncal; Expreso Brasilia en Unitransco (Terminal de San Juan), Rápido El Carmen (SAN JUAN) en Rápido Ochoa (San Juan de Nepomuceno) samengevoegd)"
 CO002143,Terminal de Cienaga de oro,terminal,CO000842,Córdoba,Cienaga de oro,8.8694369,-75.618459,legacy,0,,
 CO002144,Terminal De Santa Rosa,terminal,CO000591,Boyacá,Santa Rosa De Viterbo,5.8711373,-72.9839009,legacy,0,,
 CO002145,Terminal De Santa Rosa Del Sur,terminal,CO000594,Bolívar,Santa Rosa Del Sur,,,,0,,
@@ -2475,7 +2475,6 @@ CO002480,Pueblo Nuevo,stop,CO000926,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,
 CO002481,Guaduas,stop,CO000903,Cundinamarca,Guaduas,5.0674669,-74.5950774,osm,0,,
 CO002482,El Siete,stop,CO002754,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"handmatig gecontroleerd (bushalte corregimiento El Siete, El Carmen de Atrato, aan de weg Medellín - Quibdó; Rápido Ochoa Medellín 4 u); stad gecorrigeerd (redbus-correctie, was Santander)"
 CO002483,Sampues,stop,CO001228,Sucre,Sampues,9.1845583,-75.3802368,osm,0,,
-CO002485,San Juan de Nepomuceno,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,photon: house
 CO002486,Mompox,stop,CO000504,Bolívar,Mompox,9.2362535,-74.4268082,photon,0,,photon: poi
 CO002487,Puerto Caicedo,stop,CO000794,Putumayo,Puerto Caicedo,0.6841941,-76.6044095,osm,0,,
 CO002488,El Brasil,stop,CO000200,Antioquia,El Brasil,,,,0,,"NIET EXPORTEREN: plek niet te vinden; alleen Rápido Ochoa Terminal del Norte (Medellín) → El Brasil 180 min, geen tussenhaltes"
@@ -2524,7 +2523,6 @@ CO002535,GAMBOTE,stop,CO000295,Bolívar,Arjona,10.1638980,-75.3007440,manual,1,,
 CO002536,CARRETO,stop,CO000510,Bolívar,Carreto,10.0691320,-75.0761463,manual,1,,"handmatig gecontroleerd (Cafetería Carreto, Troncal de Occidente)"
 CO002537,Terminal de Sabanalrga,terminal,CO000290,Atlántico,Sabanalarga,10.6377907,-74.9256022,manual,1,,"handmatig gecontroleerd (kantoor Unitransco / Expreso Brasilia, Calle 27 # 22B-116, Ruta 90, Sabanalarga; Street View okt 2025)"
 CO002538,MALAGANA,stop,CO000505,Bolívar,Mahates,10.1388210,-75.2253630,manual,1,,"handmatig gecontroleerd (Malagana, Mahates, Bolívar, aan de Troncal; Rápido El Carmen)"
-CO002539,SAN JUAN,stop,CO000587,Bolívar,San Juan Nepomuceno,9.9623914,-75.0808722,photon,0,,stad gecorrigeerd (redbus-correctie); photon: house
 CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,10.0824842,-75.1378644,manual,1,,stad gecorrigeerd (redbus-correctie); handmatig gecontroleerd
 CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1432200,-75.2773870,manual,1,,"handmatig gecontroleerd (Sincerín, Arjona, Bolívar, aan de Troncal; Rápido El Carmen); stad gecorrigeerd (redbus-correctie); photon: street"
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
