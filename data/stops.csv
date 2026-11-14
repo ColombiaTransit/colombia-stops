@@ -702,7 +702,7 @@ CO000701,Cruce Del Venado,city,,Casanare,Cruce Del Venado,,,,0,,
 CO000702,Cruce De Medina,city,,Meta,Cruce De Medina,,,,0,,
 CO000703,Cruce la Granja,city,,Tolima,Cruce la Granja,,,,0,,
 CO000704,Cruce las delicias,city,,Huila,Cruce las delicias,,,,0,,
-CO000705,Cruce De Puerto Parra,city,,Santander,Cruce De Puerto Parra,6.6470140,-73.9509601,manual,1,,handmatig gecontroleerd (kruising Ruta 45 / weg naar Puerto Parra)
+CO000705,Cruce De Puerto Parra,stop,CO001239,Santander,Puerto Parra,6.6469870,-73.9509490,manual,1,,handmatig gecontroleerd (kruising Ruta 45 / weg naar Puerto Parra); POI onder Puerto Parra
 CO000706,Esmeraldas,city,,Nariño,Esmeraldas,1.8656395,-77.3901158,osm,0,,
 CO000707,Escaño,city,,Tolima,Escaño,,,,0,,
 CO000708,Estrella,city,,Huila,Estrella,,,,0,,
