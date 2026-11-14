@@ -198,7 +198,7 @@ legacy,Olival,Olival (Santander),CO001904,exact,,,
 legacy,Onzaga,Onzaga (Santander),CO000939,exact,,,
 legacy,Ovejas,Ovejas (Sucre),CO002395,exact,,,
 legacy,PUEBLORRICO,Pueblorrico (Antioquia),CO001321,exact,,,
-legacy,PUERTOPARRA,Puerto Parra (Santander),CO001634,exact,,,
+legacy,PUERTOPARRA,Puerto Parra (Santander),CO002656,exact,,,
 legacy,Paez,Paez (Boyacá),CO001728,exact,,,
 legacy,Paicol,Paicol (Huila),CO001820,exact,,,
 legacy,Pailitas,Pailitas (Cesar),CO001821,exact,,,
@@ -2206,7 +2206,7 @@ redbus,196348,Terminal de Pueblo Nuevo,CO002335,new,,2026-10-23,2026-10-23
 redbus,196349,Terminal de Puerta,CO002141,new,,2026-10-23,2026-10-23
 redbus,196350,Termina de Puerto Araujo,CO001536,new,,2026-10-23,2026-10-23
 redbus,196351,Terminal de Puerto Berrio,CO001505,new,,2026-10-23,2026-10-23
-redbus,196352,Terminal de Puerto Parra,CO001634,new,,2026-10-23,2026-10-23
+redbus,196352,Terminal de Puerto Parra,CO002656,new,,2026-10-23,2026-10-23
 redbus,196353,Terminal de Puerto Salgar,CO001979,new,,2026-10-23,2026-10-23
 redbus,196355,Terminal de Puerto Valdivia,CO001497,new,,2026-10-23,2026-10-23
 redbus,196356,Terminal de Quibdo,CO002165,new,,2026-10-23,2026-10-23
@@ -4365,7 +4365,7 @@ teletiquete,PITALITO,PITALITO,CO002387,legacy,,,
 teletiquete,PUEBLORRICO,PUEBLORRICO,CO001321,legacy,,,
 teletiquete,PUERTO ASIS,PUERTO ASIS,CO002002,legacy,,,
 teletiquete,PUERTO BERRIO,PUERTO BERRIO,CO001505,legacy,,,
-teletiquete,PUERTO PARRA,PUERTO PARRA,CO001634,legacy,,,
+teletiquete,PUERTO PARRA,PUERTO PARRA,CO002656,legacy,,,
 teletiquete,PUERTO WILCHES,PUERTO WILCHES,CO001969,legacy,,,
 teletiquete,SABANA DE TORRES,SABANA DE TORRES,CO001697,legacy,,,
 teletiquete,SAN ALBERTO,SAN ALBERTO,CO001504,legacy,,,

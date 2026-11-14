@@ -1624,7 +1624,6 @@ CO001630,Terminal de San Martin,terminal,CO000839,Cesar,San Martin,8.00137,-73.5
 CO001631,Terminal de San Martin,terminal,CO001259,Meta,San Martin,3.6967140,-73.6988910,manual,1,,handmatig
 CO001632,Terminal de San Pablo,terminal,CO000573,Bolívar,San Pablo,7.478177,-73.9220564,legacy,0,,
 CO001633,Terminal de La Lizama,terminal,CO001017,Santander,La Lizama,,,,0,,
-CO001634,Terminal de Puerto Parra,terminal,CO001239,Santander,Puerto Parra,6.6512239,-74.0556606,legacy,0,,
 CO001635,Terminal de San Jacinto,terminal,CO000582,Bolívar,San Jacinto,9.8321091,-75.1180361,legacy,0,,
 CO001636,Terminal de Santo Tomas,terminal,CO000312,Atlántico,Santo Tomas,,,,0,,
 CO001637,Terminal de Pamplona,terminal,CO000962,Norte de Santander,Pamplona,7.3747583,-72.6423845,legacy,0,,
@@ -2622,7 +2621,7 @@ CO002652,SAN ALBERTO,stop,CO000225,Cesar,San Alberto,7.7770509,-73.3983458,photo
 CO002653,DAGOTA,stop,CO000975,Santander,Dagota,7.1290960,-73.5692649,photon,0,,photon: street
 CO002654,PLAYON,stop,CO000671,Santander,El Playon,7.4672960,-73.2025659,manual,1,,"handmatig gecontroleerd (El Playón, Santander, langs de Ruta 45A midden in het dorp; Sotramagdalena, Flota Cachirá en Expreso Brasilia (EL PLAYON-SANTANDER))"
 CO002655,SAN MARTIN,stop,CO000839,Cesar,San Martin,8.0004602,-73.5200994,photon,0,,photon: street
-CO002656,PUERTO PARRA,stop,CO001239,Santander,Puerto Parra,6.6502537,-74.0543045,photon,0,,photon: house
+CO002656,Puerto Parra,stop,CO001239,Santander,Puerto Parra,6.6513140,-74.0561990,manual,1,,handmatig: halte in het dorp
 CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,,,,0,,
 CO002659,LA PALESTINA,stop,CO000797,Norte de Santander,Cachira,7.6487731,-73.2164780,manual,1,,"handmatig gecontroleerd (Flota Cachirá Los Alpes 12 min - La Palestina - Marquetalia; POI (paar huizen) aan de weg El Playón - Cáchira; vermoedelijk gemeente Cáchira, Norte de Santander); stad gecorrigeerd (redbus-correctie)"
 CO002660,MORRISON,stop,CO000819,Cesar,Morrison,8.0822642,-73.5532326,manual,1,,"handmatig gecontroleerd (Morrison, Cesar, kleine plaats aan de Ruta 45 tussen Aguachica en San Alberto, afslag Ocaña; COTAXI)"
