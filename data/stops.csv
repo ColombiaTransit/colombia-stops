@@ -2569,7 +2569,7 @@ CO002604,PASTO,stop,CO001266,Nariño,Pasto,1.2140275,-77.2785096,osm,0,,
 CO002605,Terminal la Cruz,terminal,CO000696,Nariño,La Cruz,1.6007633,-76.971599,legacy,0,,
 CO002606,BARBACOAS,stop,CO000348,Nariño,Barbacoas,1.6741037,-78.1364951,osm,0,,
 CO002607,Agencia Pasto,office,CO001266,Nariño,Pasto,1.2143111,-77.2794157,photon,0,,photon: house
-CO002608,Agencia CUMBITARA,office,CO000855,Nariño,Cumbitara,,,,0,,
+CO002608,Cumbitara,stop,CO000855,Nariño,Cumbitara,1.6477073,-77.5777774,manual,1,,handmatig: halte naast de weg
 CO002609,Terminal San Jose,terminal,CO001036,Nariño,San Jose(pas),1.4745107,-77.0815341,manual,1,,"handmatig gecontroleerd (San José de Albán; Pasto 90 min, 37 km hemelsbreed)"
 CO002610,Policarpa,stop,CO001165,Nariño,Policarpa,1.6289295,-77.4583943,manual,1,,handmatig: halte langs de weg
 CO002611,Agencia Remolino BP,office,CO001263,Nariño,Remolino,1.6747720,-77.3304252,manual,1,,"handmatig gecontroleerd (El Remolino, Panamericana; Transcordillera noteert 360 min vanaf Pasto, met de auto ~2 u)"
