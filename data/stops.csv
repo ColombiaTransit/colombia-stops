@@ -1795,7 +1795,7 @@ CO001809,Terminal de Santana,terminal,CO000507,Boyacá,Santana,6.05588,-73.48116
 CO001810,Terminal de Santuario,terminal,CO001144,Risaralda,Santuario,,,,0,,
 CO001811,Terminal de Socorro,terminal,CO001194,Santander,Socorro,6.4696814,-73.2636107,legacy,0,,
 CO001812,Terminal de Suan,terminal,CO000297,Atlántico,Suan,10.3354007,-74.8820297,legacy,0,,
-CO001813,Terminal de Tado,terminal,CO000607,Chocó,Tado,5.2681007,-76.5526253,manual,1,,handmatig gecontroleerd: OSM-busstation Terminal de Transportes de Tadó
+CO001813,Tadó,stop,CO000607,Chocó,Tado,5.2681007,-76.5526253,manual,1,,handmatig gecontroleerd: OSM-busstation Terminal de Transportes de Tadó
 CO001814,Terminal de Talaigua,terminal,CO000508,Bolívar,Talaigua,9.3019891,-74.5666377,legacy,0,,
 CO001815,Terminal de Tarqui,terminal,CO001059,Huila,Tarqui,,,,0,,
 CO001816,Terminal de Mariquita,terminal,CO001193,Tolima,Mariquita,5.1978575,-74.8941269,manual,1,,"handmatig gecontroleerd (Terminal Mariquita, Tolima; Flota Huila)"
@@ -2142,11 +2142,11 @@ CO002160,Terminal De Chivor,terminal,CO000494,Boyacá,Chivor,,,,0,,
 CO002161,Terminal de Chicheria,terminal,CO000605,Tolima,Chicheria,,,,0,,
 CO002162,Terminal de Chiscas,terminal,CO000485,Boyacá,Chiscas,6.55482,-72.50028,legacy,0,,
 CO002163,Terminal de Tutunendo,terminal,CO000616,Chocó,Tutunendo,,,,0,,
-CO002164,Terminal de Istmina,terminal,CO000619,Chocó,Istmina,5.1593099,-76.6855280,manual,1,,handmatig: OSM-punt Istmina aangehouden
+CO002164,Istmina,stop,CO000619,Chocó,Istmina,5.1593099,-76.6855280,manual,1,,handmatig: OSM-punt Istmina aangehouden
 CO002165,Terminal de Quibdo,terminal,CO000618,Chocó,Quibdo,5.6536126,-76.6469259,legacy,0,,
 CO002166,Terminal de Chinu,terminal,CO000614,Córdoba,Chinu,9.1092498,-75.4022528,legacy,0,,
 CO002167,Terminal de Choconta,terminal,CO000613,Cundinamarca,Choconta,5.1468669,-73.6875278,manual,1,,"handmatig gecontroleerd (Chocontá, Cundinamarca, langs de doorgaande weg; Muiscas en Expreso Brasilia (CHOCONTA-CUNDINAMARCA))"
-CO002168,Terminal de Condoto,terminal,CO000608,Chocó,Condoto,5.0921969,-76.6513567,manual,1,,handmatig: punt van CO002451 (OSM) aangehouden
+CO002168,Condoto,stop,CO000608,Chocó,Condoto,5.0921969,-76.6513567,manual,1,,handmatig: punt van CO002451 (OSM) aangehouden
 CO002169,Terminal de Chapinero,terminal,CO000606,Huila,Chapinero,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Chapinero 420 min"
 CO002170,Terminal De Chaguani,terminal,CO000601,Cundinamarca,Chaguani,5.0132237,-74.470661,legacy,0,,
 CO002171,Taquilla Chaparral,office,CO000603,Tolima,Chaparral,,,,0,,
