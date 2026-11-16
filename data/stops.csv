@@ -2164,7 +2164,6 @@ CO002182,Terminal de Mirador,terminal,CO001071,Huila,Mirador,,,,0,,
 CO002183,Terminal de Gigante,terminal,CO001015,Huila,Gigante,2.3880782,-75.5473433,legacy,0,,
 CO002184,Terminal de Girardot,terminal,CO000888,Cundinamarca,Girardot,4.3027997,-74.8049587,legacy,0,https://www.terminalgirardot.com/,
 CO002185,Terminal de Lindosa,terminal,CO001014,Huila,Lindosa,,,,0,,
-CO002186,Terminal De Cicuco,terminal,CO000475,Bolívar,Cicuco,,,,0,,
 CO002187,Terminal de El Limon,terminal,CO000661,Huila,El Limon,,,,0,,
 CO002188,Terminal De Floresta,terminal,CO000454,Boyacá,Floresta,,,,0,,
 CO002189,Terminal de Elias,terminal,CO000634,Huila,Elias,,,,0,,
@@ -2496,7 +2495,7 @@ CO002525,Cuatro Vientos,stop,CO000835,Cesar,Cuatro Vientos,9.7407470,-73.7089151
 CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,11.2245613,-74.1642471,photon,0,,photon: street
 CO002528,Arjona,stop,CO000295,Bolívar,Arjona,10.2529950,-75.3491900,manual,1,,"handmatig gecontroleerd (Arjona, Bolívar, langs de Troncal; Rápido El Carmen, Expreso Brasilia (ARJONA-BOLIVAR), Unitransco en Sotracor (Terminal de Arjona) samengevoegd)"
 CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,10.2545260,-74.9182710,manual,1,,"handmatig gecontroleerd (Calamar, Bolívar, aan de Ruta 25; Expreso Brasilia; Barranquilla ~2 uur, redbus geeft deels 37 min)"
-CO002530,CICUCO-BOLIVAR,stop,CO000475,Bolívar,Cicuco,,,,0,,
+CO002530,Cicuco,stop,CO000475,Bolívar,Cicuco,9.2768005,-74.6426321,manual,1,,handmatig: halte langs de weg
 CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,1,,"handmatig gecontroleerd (cruce La Loma, Ruta 45); buren Cuatro Vientos (56 ritten), Cruce de Chiriguaná (91) en Bosconia passen; onmogelijke tijden naar El Burro, Aguas Claras en Planeta Rica komen uit de door elkaar gehaalde haltevolgorde van Expreso Brasilia"
 CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,10.3380880,-75.4163580,manual,1,,"handmatig gecontroleerd (Puente Turbaco langs de Troncal, Turbaco, Bolívar; Rápido El Carmen); photon: poi"
 CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
