@@ -236,7 +236,7 @@ legacy,Roldanillo,Roldanillo,CO002636,new,,,
 legacy,Rubicon,Rubicon (Antioquia),CO001377,exact,,,
 legacy,SABANADETORRES,Sabana de Torres (Santander),CO001697,exact,,,
 legacy,SANJOSEDELGUAVIARE,San José Del Guaviare (Guavuare),CO002148,exact,,,
-legacy,SabanaLarga-ATL,Sabana Larga (Atlántico),CO002637,new,,,
+legacy,SabanaLarga-ATL,Sabana Larga (Atlántico),CO000290,new,,,
 legacy,Sabanalarga,Sabanalarga (Antioquia),CO001361,exact,,,
 legacy,Sacama,Sacama,CO001700,exact,,,
 legacy,Sahagun,Sahagun (Córdoba),CO001800,exact,,,
@@ -1449,8 +1449,8 @@ pinbus,RIOHACHA,Terminal de Riohacha,CO002383,legacy,,,
 pinbus,RIONEGRO,Terminal de Rionegro,CO001362,legacy,,,
 pinbus,RIONEGRO.,Terminal de Rionegro,CO001362,legacy,,,
 pinbus,RUBICON,Terminal de Rubicon,CO001377,legacy,,,
-pinbus,SABANALARGA,Terminal de Sabanalarga,CO002637,legacy,,,
-pinbus,SABANALARGA.,Terminal de Sabana Larga,CO002637,legacy,,,
+pinbus,SABANALARGA,Terminal de Sabanalarga,CO000290,legacy,,,
+pinbus,SABANALARGA.,Terminal de Sabana Larga,CO000290,legacy,,,
 pinbus,SACAMA,Terminal de Sacama,CO001700,legacy,,,
 pinbus,SAHAGUN,Terminal de Sahagun,CO001800,legacy,,,
 pinbus,SALDAÑA,Terminal de Saldaña,CO001777,legacy,,,
@@ -2212,7 +2212,7 @@ redbus,196355,Terminal de Puerto Valdivia,CO001497,new,,2026-10-23,2026-10-23
 redbus,196356,Terminal de Quibdo,CO002165,new,,2026-10-23,2026-10-23
 redbus,196357,Terminal de Riohacha,CO002383,new,,2026-10-23,2026-10-23
 redbus,196358,Terminal de Rionegro,CO002537,new,,2026-10-23,2026-10-23
-redbus,196359,Terminal de Sabanalarga,CO001579,new,,2026-10-23,2026-10-23
+redbus,196359,Terminal de Sabanalarga,CO002537,new,,2026-10-23,2026-10-23
 redbus,196360,Terminal de Sahagun,CO001800,new,,2026-10-23,2026-10-23
 redbus,196361,Terminal de Salento,CO001801,new,,2026-10-23,2026-10-23
 redbus,196362,Terminal de Sampues,CO001808,new,,2026-10-23,2026-10-23

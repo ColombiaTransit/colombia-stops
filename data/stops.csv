@@ -1569,7 +1569,6 @@ CO001575,Terminal de Malaga,terminal,CO001255,Santander,Malaga,6.7017839,-72.732
 CO001576,Terminal de Gambita,terminal,CO001116,Santander,Gambita,5.94646,-73.34562,legacy,0,,
 CO001577,Terminal de Galan,terminal,CO001113,Santander,Galan,,,,0,,
 CO001578,Terminal de Barranquilla,terminal,CO000300,Atlántico,Barranquilla,10.909346,-74.793773,legacy,0,https://www.ttbaq.com.co/,
-CO001579,Terminal de Sabanalarga,terminal,CO000290,Atlántico,Sabanalarga,,,,0,,
 CO001580,Terminal de Ayapel,terminal,CO000320,Córdoba,Ayapel,8.3148153,-75.1355410,photon,0,,photon: poi
 CO001581,Terminal de Baranoa,terminal,CO000296,Atlántico,Baranoa,10.8052583,-74.9131033,osm,0,,
 CO001582,Terminal de Barrancabermeja,terminal,CO000354,Santander,Barrancabermeja,7.0609593,-73.8710468,legacy,0,,
@@ -2604,7 +2603,6 @@ CO002633,Loma Del Balsamo,city,,Magdalena,Loma Del Balsamo,10.2978282,-74.039081
 CO002634,Palmeras,city,,,Palmeras,,,,0,,alleen in oude stopdatabase
 CO002635,Paz Del Rio,city,,Boyacá,Paz Del Rio,5.98578,-72.74748,legacy,0,,alleen in oude stopdatabase
 CO002636,Roldanillo,city,,Valle del Cauca,Roldanillo,4.410578,-76.153915,legacy,0,,alleen in oude stopdatabase
-CO002637,Sabana Larga,city,,Atlántico,Sabana Larga,10.6372258,-74.9274252,legacy,0,,alleen in oude stopdatabase
 CO002638,San Fransisco,city,,Antioquia,San Fransisco,5.964847,-75.102389,legacy,0,,alleen in oude stopdatabase
 CO002639,Santa Ana,city,,Magdalena,Santa Ana,9.3239585,-74.5680018,legacy,0,,alleen in oude stopdatabase
 CO002640,Tienda Nueva,city,,Boyacá,Tienda Nueva,6.48095,-72.57093,legacy,0,,alleen in oude stopdatabase
