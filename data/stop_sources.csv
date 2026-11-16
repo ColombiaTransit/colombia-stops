@@ -16,7 +16,7 @@ legacy,Altamira,Altamira (Huíla),CO001384,exact,,,
 legacy,Anapoima,Anapoima,CO001292,exact,,,
 legacy,Andes,Andes (Antioquia),CO001302,exact,,,
 legacy,Angostura,Angostura,CO001301,exact,,,
-legacy,Animas,Las Ánimas (Chocó),CO002623,new,,,
+legacy,Animas,Las Ánimas (Chocó),CO000036,new,,,
 legacy,Anza,Anza (Antioquia),CO001303,exact,,,
 legacy,Apartado,Apartado (Antioquia),CO001443,exact,,,
 legacy,Apiay,Apiay (Meta),CO000286,exact,,,
@@ -1203,7 +1203,7 @@ pinbus,ALTAMIRA,Terminal de Altamira,CO001384,legacy,,,
 pinbus,ANAPOIMA,Terminal de Anapoima,CO001292,legacy,,,
 pinbus,ANDES,Terminal de Andes,CO001302,legacy,,,
 pinbus,ANGOSTURA,Terminal de Angostura,CO001301,legacy,,,
-pinbus,ANIMAS,Terminal de Animas,CO002623,legacy,,,
+pinbus,ANIMAS,Terminal de Animas,CO002643,legacy,,,
 pinbus,ANOLAIMA,Terminal de Anolaima,CO001370,legacy,,,
 pinbus,ANZA,Terminal de Anza,CO001303,legacy,,,
 pinbus,APARTADO,Terminal de Apartado,CO001443,legacy,,,
@@ -4106,7 +4106,7 @@ redbus,318983,Pereira - Tado,CO002465,new,,2026-10-23,2026-10-23
 redbus,318985,Anserma,CO002499,new,,2026-10-23,2026-10-23
 redbus,318986,Tado,CO002556,new,,2026-10-23,2026-10-23
 redbus,318996,Pereira - Istmina,CO002464,new,,2026-10-23,2026-10-23
-redbus,319000,Pereira - Animas,CO002500,manual,,2026-10-23,2026-10-23
+redbus,319000,Pereira - Animas,CO002643,manual,,2026-10-23,2026-10-23
 redbus,319020,El Quince,CO002474,new,,2026-10-23,2026-10-23
 redbus,319040,LOS ALPES,CO002670,new,,2026-10-24,2026-10-24
 redbus,319043,MAMATOCO - MAGDALENA,CO002527,new,,2026-10-23,2026-10-23
