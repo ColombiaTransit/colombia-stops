@@ -148,7 +148,7 @@ legacy,LaArgentina,La Argentina (Huíla),CO002629,new,,,
 legacy,LaCabuya,La Cabuya (Arauca),CO002630,new,,,
 legacy,LaCeja,La Ceja (Central de Transporte),CO001490,exact,,,
 legacy,LaDorada,La Dorada (Caldas),CO001638,exact,,,
-legacy,LaEsperanza,La Esperanza (Norte de Santander),CO001639,exact,,,
+legacy,LaEsperanza,La Esperanza (Norte de Santander),CO002687,exact,,,
 legacy,LaGomez,La Gomez (Santander),CO001640,exact,,,
 legacy,LaHormiga,La Hormiga (Putumayo),CO001986,exact,,,
 legacy,LaJaguaDeIbirico,La Jagua De Ibirico (Cesar),CO001685,exact,,,
@@ -1356,7 +1356,7 @@ pinbus,LA CRISTALINA,Terminal de La Cristalina,CO001960,legacy,,,
 pinbus,LA DORADA,Terminal de La Dorada,CO001638,legacy,,,
 pinbus,LA DORADA-SAN MIGUEL,Terminal de La Dorada-San Miguel (Putumayo),CO001964,legacy,,,
 pinbus,LA DORADA.,Terminal de La Dorada (Putumayo),CO001964,legacy,,,
-pinbus,LA ESPERANZA,Terminal de La Esperanza,CO001639,legacy,,,
+pinbus,LA ESPERANZA,Terminal de La Esperanza,CO002687,legacy,,,
 pinbus,LA GOMEZ,Terminal de La Gomez,CO001640,legacy,,,
 pinbus,LA HORMIGA,Terminal de La Hormiga,CO001986,legacy,,,
 pinbus,LA JAGUA DE IBIRICO,Terminal de La Jagua De Ibirico,CO001685,legacy,,,
@@ -2136,7 +2136,7 @@ redbus,196267,Terminal de La Argentina,CO001537,new,,2026-10-23,2026-10-23
 redbus,196268,Terminal de La Cañada,CO001644,new,,2026-10-23,2026-10-23
 redbus,196269,Terminal de La Donjuana,CO002685,new,,2026-10-23,2026-10-23
 redbus,196270,Terminal de La Dorada,CO001638,new,,2026-10-23,2026-10-23
-redbus,196271,Terminal de La Esperanza,CO001639,new,,2026-10-23,2026-10-23
+redbus,196271,Terminal de La Esperanza,CO002687,new,,2026-10-23,2026-10-23
 redbus,196272,Terminal de La Gomez,CO001640,new,,2026-10-23,2026-10-23
 redbus,196273,Terminal de La Granja,CO001985,new,,2026-10-23,2026-10-23
 redbus,196274,Terminal de la Hormiga,CO001986,new,,2026-10-23,2026-10-23
