@@ -2294,7 +2294,7 @@ CO002314,Terminal de Coveñas,terminal,CO000905,Sucre,Coveñas,9.400635,-75.6797
 CO002315,Terminal de Coyaima,terminal,CO000880,Tolima,Coyaima,,,,0,,
 CO002316,Terminal de Dolores,terminal,CO000978,Tolima,Dolores,3.5396715,-74.8980652,photon,0,,photon: poi
 CO002317,Terminal de Cocal,terminal,CO000891,Huila,Cocal,3.1202350,-75.4922373,manual,1,,"handmatig gecontroleerd (El Cocal, weg San Luis - Aipecito, Neiva; Coomotor San Luis 15 min - El Cocal - Alto Cocal)"
-CO002318,Terminal de Colombia,terminal,CO000890,Huila,Colombia,,,,0,,
+CO002318,Colombia (Huila),stop,CO000890,Huila,Colombia,3.3768897,-74.8041514,manual,1,,"handmatig: Coomotor, Calle 6 # 4-33 (geen terminal)"
 CO002319,Terminal de Corozal,terminal,CO000904,Sucre,Corozal,9.3240446,-75.2929109,legacy,0,,
 CO002320,Terminal De Briceño,terminal,CO000382,Cundinamarca,Briceño,4.9420350,-73.9613500,manual,1,,"handmatig gecontroleerd (Briceño, Sopó, Cundinamarca, aan de Autopista Norte; ook Parador Briceño van Cootracar: bij het Parque Jaime Duque kan een bus niet stoppen)"
 CO002321,Terminal Tuta,terminal,CO000410,Boyacá,Tuta,5.6901997,-73.2276907,photon,0,,photon: poi
