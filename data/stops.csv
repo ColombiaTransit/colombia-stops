@@ -1795,7 +1795,7 @@ CO001809,Terminal de Santana,terminal,CO000507,Boyacá,Santana,6.05588,-73.48116
 CO001810,Terminal de Santuario,terminal,CO001144,Risaralda,Santuario,,,,0,,
 CO001811,Terminal de Socorro,terminal,CO001194,Santander,Socorro,6.4696814,-73.2636107,legacy,0,,
 CO001812,Terminal de Suan,terminal,CO000297,Atlántico,Suan,10.3354007,-74.8820297,legacy,0,,
-CO001813,Terminal de Tado,terminal,CO000607,Chocó,Tado,5.2681007,-76.5526253,osm,0,,
+CO001813,Terminal de Tado,terminal,CO000607,Chocó,Tado,5.2681007,-76.5526253,manual,1,,handmatig gecontroleerd: OSM-busstation Terminal de Transportes de Tadó
 CO001814,Terminal de Talaigua,terminal,CO000508,Bolívar,Talaigua,9.3019891,-74.5666377,legacy,0,,
 CO001815,Terminal de Tarqui,terminal,CO001059,Huila,Tarqui,,,,0,,
 CO001816,Terminal de Mariquita,terminal,CO001193,Tolima,Mariquita,5.1978575,-74.8941269,manual,1,,"handmatig gecontroleerd (Terminal Mariquita, Tolima; Flota Huila)"
@@ -2437,7 +2437,6 @@ CO002461,"LA DORADA, CAL",stop,CO000798,Caldas,La Dorada,5.4457655,-74.6618458,o
 CO002462,Chinchiná,stop,CO000617,Caldas,Chinchina,4.9830232,-75.6054129,osm,0,,
 CO002463,Pereira - Quibdó,stop,CO000618,Chocó,Quibdo,,,,0,,
 CO002464,Pereira - Istmina,stop,CO000619,Chocó,Istmina,,,,0,,
-CO002465,Pereira - Tado,stop,CO000607,Chocó,Tado,,,,0,,
 CO002466,Pereira - Condoto,stop,CO000608,Chocó,Condoto,,,,0,,
 CO002467,Terminal Pereira,terminal,CO001231,Quindío,Salento,4.6410408,-75.5718492,osm,0,,
 CO002468,El Bongo,stop,CO000583,Sucre,El Bongo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Rápido Ochoa Ovejas 10 min → El Bongo → 20 min San Jacinto, maar echte rijtijd Ovejas–San Jacinto is ~48 min"
@@ -2516,7 +2515,6 @@ CO002552,ALTAMIRA,stop,CO000107,Huila,Altamira,2.0644000,-75.7874126,osm,0,,
 CO002553,ISNOS,stop,CO000973,Huila,San Jose De Isnos,1.9301058,-76.2150064,osm,0,,
 CO002554,BELALCAZAR,stop,CO000368,Cauca,Belalcazar,4.99291,-75.81248,legacy,0,,
 CO002555,El dieciocho,stop,CO002755,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,"handmatig gecontroleerd (El 18 Vía Medellín, km 18 aan de Ruta 60 Quibdó - Medellín, tussen Careperro en Puente Barbudo); Rápido Ochoa: Quibdó 30 min-2 u (tijden wisselen), El Siete 150 min; stad gecorrigeerd (redbus-correctie, was Santander)"
-CO002556,Tado,stop,CO000607,Chocó,Tado,5.2633780,-76.5621239,osm,0,,
 CO002557,BUENAVENTURA,stop,CO000516,Valle del Cauca,Buenaventura,3.8881929,-77.0738324,osm,0,,
 CO002558,Variante San Onofre,stop,CO000940,Sucre,San Onofre,9.7412048,-75.5204244,manual,1,,"handmatig gecontroleerd (Variante San Onofre aan de Troncal del Caribe, Sucre; Sotracor Tolú - San Onofre - El Viso; tijd San Onofre - El Viso (30 min) te kort); photon: house"
 CO002559,Caucasia,stop,CO000143,Antioquia,Caucasia,7.9877579,-75.1983745,osm,0,,
