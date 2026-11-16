@@ -1787,7 +1787,7 @@ CO001801,Terminal de Salento,terminal,CO001231,Quindío,Salento,4.6412993,-75.57
 CO001802,Terminal de Baraya,terminal,CO000350,Huila,Baraya,3.1517000,-75.0645000,redbus,0,,
 CO001803,Terminal de Bayunca,terminal,CO000339,Bolívar,Bayunca,,,,0,,
 CO001804,Terminal de Berlin,terminal,CO000376,Santander,Berlin,,,,0,,
-CO001805,Terminal de Bolivar,terminal,CO000496,Santander,Bolivar,,,,0,,
+CO001805,Parque Principal de Bolívar,stop,CO000496,Santander,Bolivar,5.9903068,-73.7706654,manual,1,,handmatig: parque principal (Calle 10 No. 3A-16)
 CO001806,Terminal de Bucaramanga,terminal,CO000517,Santander,Bucaramanga,7.0883000,-73.1294000,manual,1,https://terminalbucaramanga.com/,"handmatig gecontroleerd (Terminal de Transportes de Bucaramanga, Transversal Central; ook Agencia Bucaramanga van Sotramagdalena)"
 CO001807,Terminal de Bugalagrande,terminal,CO000495,Valle del Cauca,Bugalagrande,4.2120794,-76.1566085,legacy,0,,
 CO001808,Terminal de Sampues,terminal,CO001228,Sucre,Sampues,9.1860265,-75.3806077,legacy,0,,
