@@ -2360,7 +2360,7 @@ CO002379,Terminal de Zipaquira,terminal,CO000872,Cundinamarca,Zipaquira,5.02822,
 CO002380,Terminal de Praga,terminal,CO001066,Huila,Praga,3.2702800,-75.4920200,manual,1,,"handmatig gecontroleerd (dorpskern Praga, Aipe); redbus-punt lag 1 km westelijk"
 CO002381,Terminal de Versalles,terminal,CO001064,Huila,Versalles,,,,0,,
 CO002382,Terminal de Villeta,terminal,CO000889,Cundinamarca,Villeta,5.0079124,-74.4731031,legacy,0,,
-CO002383,Terminal de Riohacha,terminal,CO001080,La Guajira,Riohacha,11.5413861,-72.9113083,legacy,0,,
+CO002383,Terminal de Riohacha,terminal,CO001080,La Guajira,Riohacha,11.5413861,-72.9113083,manual,1,,handmatig gecontroleerd: legacy-punt ligt op de terminal
 CO002384,Terminal de Silvania,terminal,CO000893,Cundinamarca,Silvania,4.4028503,-74.3876569,legacy,0,,
 CO002385,Terminal de Suaza,terminal,CO001058,Huila,Suaza,1.9777602,-75.7974901,legacy,0,,
 CO002386,Terminal de Pital,terminal,CO001079,Huila,Pital,,,,0,,
@@ -2388,7 +2388,6 @@ CO002407,Terminal De Prado,terminal,CO001176,Tolima,Prado,3.750556,-74.929529,le
 CO002408,Terminal De Pradera,terminal,CO002759,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"handmatig gecontroleerd (Iglesia de La Pradera, vereda La Pradera, Neiva; Coomotor Aipecito 20-45 min - La Pradera); stad gecorrigeerd (redbus-correctie, redbus zet hem in Tolima)"
 CO002409,Terminal de Tolu,terminal,CO001163,Sucre,Tolú,9.5201209,-75.5789304,legacy,0,,
 CO002410,Terminal De Puli,terminal,CO001218,Cundinamarca,Puli,4.68073,-74.71366,legacy,0,,
-CO002411,Riohacha Conexión Barranquilla,stop,CO001080,La Guajira,Riohacha,,,,0,,
 CO002412,Variante Romelia,stop,CO001146,Risaralda,Pereira,,,,0,,
 CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,10.9236352,-74.7989009,manual,1,,"handmatig gecontroleerd (halte onder de brug Av. Murillo / Av. Circunvalar, Barranquilla; Exalpa); photon: poi"
 CO002414,Barranquilla - Simon Bolivar,stop,CO000300,Atlántico,Barranquilla,10.9441793,-74.7768802,photon,0,,photon: poi
