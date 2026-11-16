@@ -2146,7 +2146,7 @@ CO002164,Temrinal de Istmina,stop,CO000619,Chocó,Istmina,5.1547015,-76.686988,l
 CO002165,Terminal de Quibdo,terminal,CO000618,Chocó,Quibdo,5.6536126,-76.6469259,legacy,0,,
 CO002166,Terminal de Chinu,terminal,CO000614,Córdoba,Chinu,9.1092498,-75.4022528,legacy,0,,
 CO002167,Terminal de Choconta,terminal,CO000613,Cundinamarca,Choconta,5.1468669,-73.6875278,manual,1,,"handmatig gecontroleerd (Chocontá, Cundinamarca, langs de doorgaande weg; Muiscas en Expreso Brasilia (CHOCONTA-CUNDINAMARCA))"
-CO002168,Terminal de Condoto,terminal,CO000608,Chocó,Condoto,5.0900578,-76.6524412,legacy,0,,
+CO002168,Terminal de Condoto,terminal,CO000608,Chocó,Condoto,5.0921969,-76.6513567,manual,1,,handmatig: punt van CO002451 (OSM) aangehouden
 CO002169,Terminal de Chapinero,terminal,CO000606,Huila,Chapinero,,,,0,,"NIET EXPORTEREN: kleine vereda, plek niet gezocht (1-2 ritten/week); Coomotor Neiva → Chapinero 420 min"
 CO002170,Terminal De Chaguani,terminal,CO000601,Cundinamarca,Chaguani,5.0132237,-74.470661,legacy,0,,
 CO002171,Taquilla Chaparral,office,CO000603,Tolima,Chaparral,,,,0,,
@@ -2423,7 +2423,6 @@ CO002447,Carmen de Bolívar,stop,CO000393,Bolívar,El Carmen De Bolivar,9.711774
 CO002448,Ciudad Bolívar,stop,CO000230,Antioquia,Ciudad Bolivar,5.8500342,-76.0208666,osm,0,,
 CO002449,Quibdo,stop,CO000618,Chocó,Quibdo,5.6912838,-76.6531337,osm,0,,
 CO002450,Istmina,stop,CO000619,Chocó,Istmina,5.1593099,-76.6855280,osm,0,,
-CO002451,Condoto,stop,CO000608,Chocó,Condoto,5.0921969,-76.6513567,osm,0,,
 CO002452,Bolombolo,stop,CO000130,Antioquia,Bolombolo,5.9705417,-75.8372203,osm,0,,
 CO002453,Primavera,stop,CO000061,Antioquia,Primavera,6.0689730,-75.6348400,manual,1,,"POI langs de Troncal de Occidente (sector Primavera, Caldas – Antioquia), geen echt station; handmatig gecontroleerd. LET OP: redbus 316603 wordt door Flota Cachirá ook gebruikt voor een Primavera op de route Bucaramanga – Cachirá"
 CO002454,San Jerónimo,stop,CO000227,Antioquia,San Jeronimo,6.4427228,-75.7279370,osm,0,,
@@ -2437,7 +2436,6 @@ CO002461,"LA DORADA, CAL",stop,CO000798,Caldas,La Dorada,5.4457655,-74.6618458,o
 CO002462,Chinchiná,stop,CO000617,Caldas,Chinchina,4.9830232,-75.6054129,osm,0,,
 CO002463,Pereira - Quibdó,stop,CO000618,Chocó,Quibdo,,,,0,,
 CO002464,Pereira - Istmina,stop,CO000619,Chocó,Istmina,,,,0,,
-CO002466,Pereira - Condoto,stop,CO000608,Chocó,Condoto,,,,0,,
 CO002467,Terminal Pereira,terminal,CO001231,Quindío,Salento,4.6410408,-75.5718492,osm,0,,
 CO002468,El Bongo,stop,CO000583,Sucre,El Bongo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Rápido Ochoa Ovejas 10 min → El Bongo → 20 min San Jacinto, maar echte rijtijd Ovejas–San Jacinto is ~48 min"
 CO002469,Betulia,stop,CO000129,Antioquia,Betulia,6.1134294,-75.9845433,osm,0,,
