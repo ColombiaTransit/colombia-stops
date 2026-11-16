@@ -2507,7 +2507,6 @@ CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,10.0824842,-75.1378644
 CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1432200,-75.2773870,manual,1,,"handmatig gecontroleerd (Sincerín, Arjona, Bolívar, aan de Troncal; Rápido El Carmen); stad gecorrigeerd (redbus-correctie); photon: street"
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
 CO002544,Terminal de Ramiriqui,terminal,CO000491,Boyacá,Ramiriqui,5.4011493,-73.3347983,legacy,0,,
-CO002545,T009,stop,CO000520,Boyacá,Tunja,,,,0,,
 CO002546,Terminal de Bogota Salitre,terminal,CO000574,Cundinamarca,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002547,PAZ DE ARIPORO,stop,CO000316,Casanare,Paz De Ariporo,5.8815393,-71.8929380,osm,0,,
 CO002548,CARTAGO CENTRO,stop,CO000769,Valle del Cauca,Cartago,4.7479072,-75.9095997,photon,0,,photon: poi
