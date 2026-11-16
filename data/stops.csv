@@ -1524,7 +1524,7 @@ CO001530,Terminal de El Carmen,terminal,CO000252,Antioquia,El Carmen La Venta,,,
 CO001531,Terminal de Santa Rosa de Osos,terminal,CO000254,Antioquia,Santa Rosa De Osos,6.6507241,-75.4562026,legacy,0,,
 CO001532,Terminal De San José,terminal,CO000255,Antioquia,San José Del Nus,,,,0,,
 CO001533,Terminal de San Juan de Urabá,terminal,CO000256,Antioquia,San Juan De Uraba,8.7605360,-76.5280806,manual,1,,"handmatig gecontroleerd (San Juan de Urabá); ook doel van de override voor Gómez Hernández (redbus 196372, eigenlijk San Juan del Cesar); ook Variante San Juan de Urabá (Cootransuroccidente) samengevoegd"
-CO001535,Agencia parque principal La Cruz,office,CO000696,Nariño,La Cruz,,,,0,,
+CO001535,Parque Principal de La Cruz,stop,CO000696,Nariño,La Cruz,1.5996477,-76.9710235,manual,1,,handmatig: agencia aan het parque principal
 CO001536,Termina de Puerto Araujo,stop,CO000309,Santander,Puerto Araujo,6.5211915,-74.1012129,legacy,0,,
 CO001537,Terminal de La Argentina,terminal,CO002629,Huila,La Argentina,2.1964933,-75.9804084,manual,1,,"handmatig gecontroleerd (La Argentina, Huila; 0,3 km van redbus-coördinaat)"
 CO001538,Terminal De La Paila,terminal,CO001244,Valle del Cauca,La Paila,,,,0,,
