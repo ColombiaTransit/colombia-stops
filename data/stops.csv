@@ -1419,7 +1419,7 @@ CO001424,Chigorodó (Bodega),stop,CO000145,Antioquia,Chigorodo,7.6661504,-76.676
 CO001425,Terminal de Currulao,terminal,CO000146,Antioquia,Currulao,7.99657,-76.63812,legacy,0,,
 CO001426,Terminal de Dabeiba,terminal,CO000147,Antioquia,Dabeiba,7.0020939,-76.2664445,legacy,0,,
 CO001427,Terminal de Frontino,terminal,CO000148,Antioquia,Frontino,6.770829658954005,-76.13185631689674,legacy,0,,
-CO001428,Terminal de Giraldo,terminal,CO000149,Antioquia,Giraldo,,,,0,,
+CO001428,Parque Principal de Giraldo,stop,CO000149,Antioquia,Giraldo,6.6805492,-75.9532184,manual,1,,handmatig: parque principal (Carrera 11 #9A-09)
 CO001429,Terminal de Jardin,terminal,CO000150,Antioquia,Jardin,5.598114362159831,-75.82038871385376,legacy,0,,
 CO001430,Aeropuerto Internacional José María Córdova (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
 CO001431,Terminal De Medellin,terminal,CO000151,Antioquia,Medellin,6.2605058,-75.5869691,osm,0,,
