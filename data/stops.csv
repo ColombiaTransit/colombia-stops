@@ -2617,7 +2617,7 @@ CO002653,DAGOTA,stop,CO000975,Santander,Dagota,7.1290960,-73.5692649,photon,0,,p
 CO002654,PLAYON,stop,CO000671,Santander,El Playon,7.4672960,-73.2025659,manual,1,,"handmatig gecontroleerd (El Playón, Santander, langs de Ruta 45A midden in het dorp; Sotramagdalena, Flota Cachirá en Expreso Brasilia (EL PLAYON-SANTANDER))"
 CO002655,SAN MARTIN,stop,CO000839,Cesar,San Martin,8.0004602,-73.5200994,photon,0,,photon: street
 CO002656,Puerto Parra,stop,CO001239,Santander,Puerto Parra,6.6513140,-74.0561990,manual,1,,handmatig: halte in het dorp
-CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,,,,0,,
+CO002658,Oficina Yondo,office,CO000112,Antioquia,Yondo,7.0092960,-73.9098070,manual,1,,"handmatig: kantoor Sotramagdalena, Carrera 50 # 52-1 bij de rotonde"
 CO002659,LA PALESTINA,stop,CO000797,Norte de Santander,Cachira,7.6487731,-73.2164780,manual,1,,"handmatig gecontroleerd (Flota Cachirá Los Alpes 12 min - La Palestina - Marquetalia; POI (paar huizen) aan de weg El Playón - Cáchira; vermoedelijk gemeente Cáchira, Norte de Santander); stad gecorrigeerd (redbus-correctie)"
 CO002660,MORRISON,stop,CO000819,Cesar,Morrison,8.0822642,-73.5532326,manual,1,,"handmatig gecontroleerd (Morrison, Cesar, kleine plaats aan de Ruta 45 tussen Aguachica en San Alberto, afslag Ocaña; COTAXI)"
 CO002661,LA MATA,stop,CO000834,Cesar,La Mata,8.6361179,-73.6377012,photon,0,,photon: street
