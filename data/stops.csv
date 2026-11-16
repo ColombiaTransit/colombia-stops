@@ -1820,7 +1820,7 @@ CO001834,Terminal de Lebrija,terminal,CO001246,Santander,Lebrija,,,,0,,
 CO001835,Luruaco - Vía La Cordialidad,stop,CO000288,Atlántico,Luruaco,10.6103972,-75.1432480,manual,1,,"handmatig: halte langs La Cordialidad (Cra 20 #20-33), geen echte terminal"
 CO001836,Terminal de Magangue,terminal,CO000519,Bolívar,Magangue,9.2598642,-74.7779135,legacy,0,,
 CO001837,Terminal de Maicao,terminal,CO001081,La Guajira,Maicao,11.3809489,-72.237926,legacy,0,,
-CO001838,Terminal de Facatativa,terminal,CO000325,Cundinamarca,Facatativa,4.8093311,-74.354317,legacy,0,,
+CO001838,Facatativá,stop,CO000325,Cundinamarca,Facatativa,4.8087592,-74.3550986,manual,1,,"handmatig: halte langs de weg (Brasilia, Rápido Ochoa, Auto Faca, Flota Magdalena), geen terminal"
 CO001839,Terminal de Ipiales,terminal,CO000691,Nariño,Ipiales,0.8270108,-77.6316094,legacy,0,http://www.terminalipiales.gov.co/,
 CO001840,Terminal de Popayan,terminal,CO000773,Cauca,Popayan,2.4495398,-76.6107318,legacy,0,https://terminalpopayan.com/,
 CO001841,Terminal de Tulua,terminal,CO001230,Valle del Cauca,Tulua,4.0966754,-76.1804419,legacy,0,https://terminaltulua.com/,
@@ -2646,7 +2646,6 @@ CO002689,AGUAS CLARAS-NORTE DE SANTANDE,stop,CO000244,Norte de Santander,Aguas C
 CO002690,Villanueva,stop,CO001089,La Guajira,Villanueva,10.6063931,-72.9818843,manual,1,,handmatig: halte in de stad
 CO002691,URUMITA-CESAR,stop,CO000818,Cesar,Urumita,,,,0,,
 CO002692,DON MATIAS-ANTIOQUIA,stop,CO000215,Antioquia,Don Matias,,,,0,,
-CO002693,Facatativa,stop,CO000325,Cundinamarca,Facatativa,,,,0,,
 CO002694,Parque Recreativo y Zoologico Piscilago,stop,CO001128,Cundinamarca,Piscilago,4.2179945,-74.6898987,manual,1,,"ingang toeristische attractie (Piscilago), geen echte halte; handmatig gecontroleerd; stad gecorrigeerd (redbus-correctie)"
 CO002695,Terminal Ayacucho,terminal,,,,,,,0,,
 CO002696,La Victoria,stop,,,,,,,0,,
