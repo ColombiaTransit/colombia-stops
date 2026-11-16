@@ -1667,7 +1667,7 @@ CO001678,Terminal De San Pablo,terminal,CO000392,Boyacá,San Pablo De Borbur,,,,
 CO001679,Terminal De San Martin De Loba,terminal,CO000593,Bolívar,San Martin De Loba,,,,0,,
 CO001680,Terminal De Jardin,terminal,CO000988,Meta,Jardin De Las Peñas,,,,0,,
 CO001681,Terminal De San Pedro De Jagua,terminal,CO000928,Cundinamarca,San Pedro De Jagua,,,,0,,
-CO001682,Terminal De San Carlos De Guaroa,terminal,CO000813,Meta,San Carlos De Guaroa,,,,0,,
+CO001682,San Carlos de Guaroa,stop,CO000813,Meta,San Carlos De Guaroa,3.7109225,-73.2445098,manual,1,,"handmatig: halte in het centrum (Carrera 12 # 5-40), geen terminal"
 CO001683,Terminal De San Carlos,terminal,CO000813,Meta,San Carlos De Guaroa,,,,0,,
 CO001684,Terminal de El Carmen,terminal,CO000630,Santander,El Carmen De Chucuri,6.6986481,-73.5108631,legacy,0,,
 CO001685,Terminal de la Jagua,terminal,CO000596,Cesar,La Jagua De Ibirico,9.5642452,-73.3358282,legacy,0,,
