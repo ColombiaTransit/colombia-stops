@@ -1590,7 +1590,7 @@ CO001597,Madrigal,stop,CO001249,Nariño,Madrigal,1.7491327,-77.5088517,osm,0,,
 CO001598,Terminal De Matanza,terminal,CO001251,Santander,Matanza,,,,0,,
 CO001599,Terminal De Barbacoas,terminal,CO000348,Nariño,Barbacoas,1.6702606,-78.1397417,legacy,0,,
 CO001600,Barranquilla (La 93),stop,CO000300,Atlántico,Barranquilla,10.9938599,-74.7926118,osm,0,,
-CO001601,Terminal de Patia,terminal,CO000731,Cauca,Patia,,,,0,,
+CO001601,Patía,stop,CO000731,Cauca,Patia,2.0682687,-77.0544094,manual,1,,handmatig: halte langs de Panamericana in het dorp Patía
 CO001602,Terminal de Sanchez,terminal,CO001282,Nariño,Sanchez,,,,0,,
 CO001603,Parque Principal de Paispamba,stop,CO000729,Cauca,Paispamba,,,,0,,
 CO001604,Santuario de la Virgen de Parraga,stop,CO000728,Cauca,Rosas,2.2270559,-76.7963427,manual,1,,handmatig: POI aan de Panamericana in Párraga (gemeente Rosas)
