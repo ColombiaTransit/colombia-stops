@@ -661,7 +661,7 @@ CO000660,El Recreo,city,,Huila,El Recreo,2.1022361,-75.5776284,osm,0,,
 CO000661,El Limon,city,,Huila,El Limon,2.3590004,-75.9632023,osm,0,,
 CO000662,El Roble,city,,Huila,El Roble,,,,0,,
 CO000663,El Triunfo,city,,Huila,El Triunfo,,,,0,,
-CO000664,El Cedral,city,,Huila,El Cedral,2.9289012,-75.6593878,osm,0,,
+CO000664,Cedral,city,,Huila,Cedral,3.0166900,-75.0332700,manual,1,,handmatig: centro poblado Cedral (Tello); OSM-koppeling naar een andere El Cedral verwijderd
 CO000665,El Espejo,city,,Huila,El Espejo,,,,0,,
 CO000666,El Jordan,city,,Huila,El Jordan,,,,0,,
 CO000667,Villa Flor,city,,Putumayo,Villa Flor,0.7562964,-76.5861261,manual,1,,handmatig gecontroleerd (tussen La Joya en Puerto Caicedo); oude coördinaat lag op La Joya; departement Putumayo i.p.v. Casanare
@@ -791,7 +791,7 @@ CO000792,Puerto Carreño,city,,Vichada,Puerto Carreño,6.1909225,-67.4841891,osm
 CO000793,Cacota,city,,Norte de Santander,Cacota,7.2684542,-72.6419655,osm,0,,
 CO000794,Puerto Caicedo,city,,Putumayo,Puerto Caicedo,0.682611,-76.6046692,legacy,0,,
 CO000795,Torres Carraspozo,city,,Huila,Torres Carraspozo,,,,0,,
-CO000796,La Cañada,city,,Huila,La Cañada,2.7088566,-75.5796780,osm,0,,
+CO000796,Sierra de La Cañada,city,,Huila,Sierra de La Cañada,3.0155450,-75.0784490,manual,1,,handmatig: centro poblado Sierra de La Cañada (Tello); OSM-koppeling naar een andere La Cañada verwijderd
 CO000797,Cachira,city,,Norte de Santander,Cachira,7.7419001,-73.0485225,osm,0,,
 CO000798,La Dorada,city,,Caldas,La Dorada,5.4526588,-74.6645887,legacy,0,,
 CO000799,La Manuela,city,,Caldas,La Manuela,,,,0,,
@@ -1630,7 +1630,7 @@ CO001640,Terminal de La Gomez,terminal,CO001034,Santander,La Gomez,7.3880049,-73
 CO001641,Terminal de La Joya,terminal,CO002743,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,"toeristische attractie langs de weg (La Joya), handmatig gecontroleerd; stad gecorrigeerd (redbus-correctie)"
 CO001642,Terminal de La Mata,terminal,CO000834,Cesar,La Mata,8.6120335,-73.6356159,legacy,0,,
 CO001643,Terminal de las Palmas,terminal,CO001106,Huila,Las Palmas,,,,0,,
-CO001644,Terminal de La Cañada,terminal,CO000796,Huila,La Cañada,,,,0,,
+CO001644,Sierra de La Cañada,stop,CO000796,Huila,Sierra de La Cañada,3.0155450,-75.0784490,manual,1,,handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO001646,Terminal de El Banco,terminal,CO000360,Magdalena,El Banco,9.0103488,-73.974046,legacy,0,,
 CO001647,Terminal La Union,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,osm,0,,
 CO001648,Terminal De San Lorenzo,terminal,CO001200,Nariño,San Lorenzo,,,,0,,
@@ -2113,13 +2113,13 @@ CO002130,Terminal de Puerto Lopez,terminal,CO001205,Meta,Puerto Lopez,4.0838157,
 CO002131,Terminal de Puerto Rico,terminal,CO001151,Meta,Puerto Rico,2.9392823,-73.2132832,manual,1,,"handmatig gecontroleerd (Calle 12 # 2-17 Centro, Puerto Rico, Meta; Flota La Macarena)"
 CO002132,Terminal de Puerto Negro,terminal,CO000576,Bolívar,Puerto Negro,8.8519000,-74.1691000,redbus,0,,"NIET EXPORTEREN: alleen Coomotor (3 ritten), vereda bij Palermo (Huila) tussen El Recreo en Corozal, plek niet te vinden; niet Puerto Negro (Bolívar)"
 CO002133,Terminal de El Recreo,terminal,CO000660,Huila,El Recreo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva - Palermo - Aleluyas (40 min) - El Recreo - Puerto Negro - Corozal (Vía a Gaitania, Palermo), niet El Recreo bij Garzón"
-CO002134,Terminal de El Cedral,terminal,CO000664,Huila,El Cedral,,,,0,,
+CO002134,Cedral,stop,CO000664,Huila,Cedral,3.0166900,-75.0332700,manual,1,,handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO002135,Terminal de Cuatro Vientos,terminal,CO000835,Cesar,Cuatro Vientos,9.7402906,-73.7102094,legacy,0,,
 CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.6620859,legacy,0,,
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
 CO002138,Terminal Loma-Potrerillo,terminal,CO000840,Cesar,Loma-Potrerillo,,,,0,,
 CO002139,Parque Principal de Paz de Río,stop,CO000345,Boyacá,Paz De Rio,5.9855144,-72.7492883,manual,1,,handmatig: parque principal
-CO002140,Terminal de Sierra,terminal,CO000985,Huila,Sierra de Gramal,2.9983000,-75.0768000,redbus,0,,
+CO002140,Sierra del Gramal,stop,CO000985,Huila,Sierra de Gramal,2.9983000,-75.0768000,manual,1,,"handmatig gecontroleerd (redbus-punt bij Sierra del Gramal, Tello): Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral"
 CO002141,Terminal de Puerta,terminal,CO000986,Sucre,Puerta de Hierro,9.42712,-75.24047,legacy,0,,
 CO002142,Terminal de San Juan Nepomuceno,terminal,CO000587,Bolívar,San Juan Nepomuceno,9.9536100,-75.0867000,manual,1,,"handmatig gecontroleerd (San Juan Nepomuceno, Bolívar, langs de Troncal; Expreso Brasilia en Unitransco (Terminal de San Juan), Rápido El Carmen (SAN JUAN) en Rápido Ochoa (San Juan de Nepomuceno) samengevoegd)"
 CO002143,Terminal de Cienaga de oro,terminal,CO000842,Córdoba,Cienaga de oro,8.8694369,-75.618459,legacy,0,,
