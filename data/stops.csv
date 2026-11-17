@@ -2113,7 +2113,7 @@ CO002130,Terminal de Puerto Lopez,terminal,CO001205,Meta,Puerto Lopez,4.0838157,
 CO002131,Terminal de Puerto Rico,terminal,CO001151,Meta,Puerto Rico,2.9392823,-73.2132832,manual,1,,"handmatig gecontroleerd (Calle 12 # 2-17 Centro, Puerto Rico, Meta; Flota La Macarena)"
 CO002132,Terminal de Puerto Negro,terminal,CO000576,Bolívar,Puerto Negro,8.8519000,-74.1691000,redbus,0,,"NIET EXPORTEREN: alleen Coomotor (3 ritten), vereda bij Palermo (Huila) tussen El Recreo en Corozal, plek niet te vinden; niet Puerto Negro (Bolívar)"
 CO002133,Terminal de El Recreo,terminal,CO000660,Huila,El Recreo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva - Palermo - Aleluyas (40 min) - El Recreo - Puerto Negro - Corozal (Vía a Gaitania, Palermo), niet El Recreo bij Garzón"
-CO002134,Cedral,stop,CO000664,Huila,Cedral,3.0166900,-75.0332700,manual,1,,handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
+CO002134,Cedral,stop,CO000664,Huila,Cedral,3.0161300,-75.0361900,manual,1,,handmatig: eindpunt bovenop de berg; Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral; handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO002135,Terminal de Cuatro Vientos,terminal,CO000835,Cesar,Cuatro Vientos,9.7402906,-73.7102094,legacy,0,,
 CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.6620859,legacy,0,,
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
