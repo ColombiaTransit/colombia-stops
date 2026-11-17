@@ -1424,7 +1424,7 @@ CO001429,Terminal de Jardin,terminal,CO000150,Antioquia,Jardin,5.598114362159831
 CO001430,Aeropuerto Internacional José María Córdova (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
 CO001431,Terminal De Medellin,terminal,CO000151,Antioquia,Medellin,6.2605058,-75.5869691,osm,0,,
 CO001432,Terminal del Sur,terminal,CO000151,Antioquia,Medellin,6.2170466,-75.5889683,legacy,0,https://terminalesmedellin.com/,
-CO001433,Terminal del Norte,terminal,CO000151,Antioquia,Medellin,6.248233,-75.595837,legacy,0,https://terminalesmedellin.com/,
+CO001433,Terminal del Norte,terminal,CO000151,Antioquia,Medellin,6.2794430,-75.5714110,manual,1,https://terminalesmedellin.com/,handmatig gecontroleerd: Terminal de Transportes del Norte (Cra 64C # 78-580)
 CO001434,Terminal Sur Via Pereira,terminal,CO000151,Antioquia,Medellin,6.2605058,-75.5869691,osm,0,,
 CO001435,Paradero de buses Nutibara (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
 CO001436,Paradero de buses Exposiciones (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
