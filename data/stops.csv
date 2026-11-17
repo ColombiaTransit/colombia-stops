@@ -2119,7 +2119,7 @@ CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.662
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
 CO002138,Terminal Loma-Potrerillo,terminal,CO000840,Cesar,Loma-Potrerillo,,,,0,,
 CO002139,Parque Principal de Paz de Río,stop,CO000345,Boyacá,Paz De Rio,5.9855144,-72.7492883,manual,1,,handmatig: parque principal
-CO002140,Sierra del Gramal,stop,CO000985,Huila,Sierra de Gramal,2.9983000,-75.0768000,manual,1,,"handmatig gecontroleerd (redbus-punt bij Sierra del Gramal, Tello): Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral"
+CO002140,Sierra del Gramal,stop,CO000985,Huila,Sierra de Gramal,2.9982250,-75.0739300,manual,1,,"handmatig: Sierra del Gramal (Tello); Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO002141,Terminal de Puerta,terminal,CO000986,Sucre,Puerta de Hierro,9.42712,-75.24047,legacy,0,,
 CO002142,Terminal de San Juan Nepomuceno,terminal,CO000587,Bolívar,San Juan Nepomuceno,9.9536100,-75.0867000,manual,1,,"handmatig gecontroleerd (San Juan Nepomuceno, Bolívar, langs de Troncal; Expreso Brasilia en Unitransco (Terminal de San Juan), Rápido El Carmen (SAN JUAN) en Rápido Ochoa (San Juan de Nepomuceno) samengevoegd)"
 CO002143,Terminal de Cienaga de oro,terminal,CO000842,Córdoba,Cienaga de oro,8.8694369,-75.618459,legacy,0,,
