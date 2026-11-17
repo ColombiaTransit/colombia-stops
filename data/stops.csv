@@ -1355,7 +1355,7 @@ CO001359,Terminal De Granada,terminal,CO000077,Antioquia,Granada,6.14444833,-75.
 CO001360,Terminal de Cordoba,terminal,CO000078,Antioquia,Cordoba,,,,0,,
 CO001361,Terminal de Sabanalarga,terminal,CO000079,Antioquia,Sabanalarga,6.8503096,-75.8180431,legacy,0,,
 CO001362,Terminal de Rionegro,terminal,CO000080,Antioquia,Rionegro,6.1514265,-75.3728662,legacy,0,,
-CO001363,Terminal De Pato,terminal,CO000081,Antioquia,Pato,,,,0,,
+CO001363,Terminal De Pato,terminal,CO000081,Antioquia,Pato,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Mixtos Norte Neiva - El Líbano (140 min) - Pato (145) - La Urraca (150), een paar huizen langs een weg bij Tello (Huila); redbus zet hem onder Pato (Antioquia)"
 CO001364,Terminal De Aleluyas,terminal,CO000082,Huila,Aleluyas,2.9806600,-75.4880330,manual,1,,"handmatig gecontroleerd (Escuela Aleluyas, Coomotor Neiva - Palermo - Aleluyas - Corozal)"
 CO001365,Terminal de Alvarado,terminal,CO000083,Tolima,Alvarado,4.5673552,-74.9551380,manual,1,,"handmatig gecontroleerd (Alvarado, Tolima; Flota Huila Ibagué - Alvarado - Mariquita)"
 CO001366,Terminal de Sucre,terminal,CO000085,Antioquia,Sucre,,,,0,,
