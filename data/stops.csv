@@ -1744,7 +1744,7 @@ CO001756,Terminal de Pachiacaro,terminal,CO001261,Meta,Pachaquiaro,,,,0,,
 CO001757,Terminal de Raquira,terminal,CO000328,Boyacá,Raquira,5.5378298,-73.6330072,legacy,0,,
 CO001758,Terminal de Pradera,terminal,CO001212,Valle del Cauca,Pradera,,,,0,,
 CO001759,Terminal de Piendamo,terminal,CO000746,Cauca,Piendamo,2.6394052,-76.5304991,osm,0,,
-CO001760,Terminal de Piamonte,terminal,CO000747,Cauca,Piamonte,,,,0,,
+CO001760,Piamonte,stop,CO001060,Huila,Tello,3.0344302,-75.0930431,manual,1,,handmatig: halte langs de weg Tello - Sierra de La Cañada; Coomotor Mixtos Norte; redbus zet hem onder Piamonte (Cauca)
 CO001761,Terminal De Cajamarca,terminal,CO000748,Tolima,Cajamarca,4.4412605,-75.4299009,legacy,0,,
 CO001762,Terminal de Padua,terminal,CO001189,Tolima,Padua,,,,0,,
 CO001763,Glorieta Cartagenita,stop,CO000325,Cundinamarca,Facatativa,4.7848110,-74.3322570,manual,1,,handmatig: op de glorieta Facatativá - Zipacón (Cartagenita)
