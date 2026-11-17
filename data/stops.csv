@@ -2077,7 +2077,7 @@ CO002094,Terminal de Tello,terminal,CO001060,Huila,Tello,3.0674000,-75.1565000,r
 CO002095,Terminal de Melgar,terminal,CO001190,Tolima,Melgar,4.228114,-74.620895,legacy,0,https://www.terminalmelgar.com/,
 CO002096,Terminal de Mesitas,terminal,CO000892,Cundinamarca,Mesitas,4.5803716,-74.4433550,manual,1,,handmatig gecontroleerd (Mesitas del Colegio)
 CO002097,Terminal de Neiva,terminal,CO001082,Huila,Neiva,2.9175176,-75.2831209,legacy,0,https://www.elterminalneiva.com/,
-CO002098,Terminal de Pereira,terminal,CO001146,Risaralda,Pereira,4.8015987,-75.6933009,legacy,0,http://www.terminalpereira.com/ttp/,
+CO002098,Terminal de Pereira,terminal,CO001146,Risaralda,Pereira,4.8017030,-75.6930270,manual,1,http://www.terminalpereira.com/ttp/,handmatig gecontroleerd
 CO002099,Terminal de Leticia,terminal,CO002747,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,handmatig gecontroleerd (Coomotor La Plata/Belén - Puracé - Popayán); stad gecorrigeerd (redbus-correctie)
 CO002100,Terminal de Desquite,terminal,CO000932,Huila,Desquite,3.1950000,-75.0310000,manual,1,,"handmatig gecontroleerd (Desquite, ongeveer; 2,3 km van redbus-coördinaat); El Desquite: caserío/vereda in de gemeente Baraya (Huila)"
 CO002101,Terminal de Delicias,terminal,CO000931,Huila,Delicias,3.2800695,-74.9733971,manual,1,,"handmatig gecontroleerd (Delicias, kruispunt)"
@@ -2385,7 +2385,6 @@ CO002407,Terminal De Prado,terminal,CO001176,Tolima,Prado,3.750556,-74.929529,le
 CO002408,Terminal De Pradera,terminal,CO002759,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"handmatig gecontroleerd (Iglesia de La Pradera, vereda La Pradera, Neiva; Coomotor Aipecito 20-45 min - La Pradera); stad gecorrigeerd (redbus-correctie, redbus zet hem in Tolima)"
 CO002409,Terminal de Tolu,terminal,CO001163,Sucre,Tolú,9.5201209,-75.5789304,legacy,0,,
 CO002410,Terminal De Puli,terminal,CO001218,Cundinamarca,Puli,4.68073,-74.71366,legacy,0,,
-CO002412,Variante Romelia,stop,CO001146,Risaralda,Pereira,,,,0,,
 CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,10.9236352,-74.7989009,manual,1,,"handmatig gecontroleerd (halte onder de brug Av. Murillo / Av. Circunvalar, Barranquilla; Exalpa); photon: poi"
 CO002414,Barranquilla - Simon Bolivar,stop,CO000300,Atlántico,Barranquilla,10.9441793,-74.7768802,photon,0,,photon: poi
 CO002415,Terminal Terrestre,terminal,CO001147,Sucre,Sincelejo,9.2945753,-75.3838742,osm,0,,
