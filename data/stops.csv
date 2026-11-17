@@ -661,7 +661,7 @@ CO000660,El Recreo,city,,Huila,El Recreo,2.1022361,-75.5776284,osm,0,,
 CO000661,El Limon,city,,Huila,El Limon,2.3590004,-75.9632023,osm,0,,
 CO000662,El Roble,city,,Huila,El Roble,,,,0,,
 CO000663,El Triunfo,city,,Huila,El Triunfo,,,,0,,
-CO000664,Cedral,city,,Huila,Cedral,3.0166900,-75.0332700,manual,1,,handmatig: centro poblado Cedral (Tello); OSM-koppeling naar een andere El Cedral verwijderd
+CO000664,Cedral,city,,Huila,Cedral,3.0066875,-75.0428125,manual,1,,"handmatig: centro poblado Cedral (Tello), school en polideportivo; OSM-koppeling naar een andere El Cedral verwijderd; handmatig: centro poblado Cedral (Tello); OSM-koppeling naar een andere El Cedral verwijderd"
 CO000665,El Espejo,city,,Huila,El Espejo,,,,0,,
 CO000666,El Jordan,city,,Huila,El Jordan,,,,0,,
 CO000667,Villa Flor,city,,Putumayo,Villa Flor,0.7562964,-76.5861261,manual,1,,handmatig gecontroleerd (tussen La Joya en Puerto Caicedo); oude coördinaat lag op La Joya; departement Putumayo i.p.v. Casanare
@@ -2113,7 +2113,7 @@ CO002130,Terminal de Puerto Lopez,terminal,CO001205,Meta,Puerto Lopez,4.0838157,
 CO002131,Terminal de Puerto Rico,terminal,CO001151,Meta,Puerto Rico,2.9392823,-73.2132832,manual,1,,"handmatig gecontroleerd (Calle 12 # 2-17 Centro, Puerto Rico, Meta; Flota La Macarena)"
 CO002132,Terminal de Puerto Negro,terminal,CO000576,Bolívar,Puerto Negro,8.8519000,-74.1691000,redbus,0,,"NIET EXPORTEREN: alleen Coomotor (3 ritten), vereda bij Palermo (Huila) tussen El Recreo en Corozal, plek niet te vinden; niet Puerto Negro (Bolívar)"
 CO002133,Terminal de El Recreo,terminal,CO000660,Huila,El Recreo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Coomotor Neiva - Palermo - Aleluyas (40 min) - El Recreo - Puerto Negro - Corozal (Vía a Gaitania, Palermo), niet El Recreo bij Garzón"
-CO002134,Cedral,stop,CO000664,Huila,Cedral,3.0161300,-75.0361900,manual,1,,handmatig: eindpunt bovenop de berg; Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral; handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
+CO002134,Cedral,stop,CO000664,Huila,Cedral,3.0066875,-75.0428125,manual,1,,handmatig: bij de Institución Educativa Nicolás García Bahamón / Polideportivo El Cedral (2X43+M7); eindpunt Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral; handmatig: eindpunt bovenop de berg; Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral; handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO002135,Terminal de Cuatro Vientos,terminal,CO000835,Cesar,Cuatro Vientos,9.7402906,-73.7102094,legacy,0,,
 CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.6620859,legacy,0,,
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
