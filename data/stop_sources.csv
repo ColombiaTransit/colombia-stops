@@ -1136,7 +1136,6 @@ osm,node/7036830650,La Cooperativa,CO000917,fuzzy,,2026-10-23,2026-10-23
 osm,node/7052852233,Oiba,CO002519,fuzzy,,2026-10-23,2026-10-23
 osm,node/7105921786,,CO001509,fuzzy,,2026-10-23,2026-10-23
 osm,node/7117007506,El Tigre,CO000684,fuzzy,,2026-10-23,2026-10-23
-osm,node/7368220802,,CO001431,fuzzy,,2026-10-23,2026-10-23
 osm,node/7778101886,San Juan de Arama,CO000318,fuzzy,,2026-10-23,2026-10-23
 osm,node/7779166737,San Carlos de Guaroa,CO000813,fuzzy,,2026-10-23,2026-10-23
 osm,node/8109464529,Baraya,CO000350,fuzzy,,2026-10-23,2026-10-23
@@ -2435,7 +2434,7 @@ redbus,197841,Terminal de Tame,CO001518,new,,2026-10-23,2026-10-23
 redbus,197849,Terminal de Aracataca,CO001519,new,,2026-10-23,2026-10-23
 redbus,198023,Primavera,CO000061,new,,2026-10-23,2026-10-23
 redbus,198024,Terminal de Primavera,CO001343,new,,2026-10-23,2026-10-23
-redbus,200272,Terminal De Medellin,CO001431,new,,2026-10-23,2026-10-23
+redbus,200272,Terminal De Medellin,CO001433,new,,2026-10-23,2026-10-23
 redbus,200327,Cachipay,CO000741,new,,2026-10-23,2026-10-23
 redbus,200328,Cartagenita,CO000325,new,,2026-10-23,2026-10-23
 redbus,200329,La Mesa,CO000914,new,,2026-10-23,2026-10-23

@@ -1422,7 +1422,6 @@ CO001427,Terminal de Frontino,terminal,CO000148,Antioquia,Frontino,6.77082965895
 CO001428,Parque Principal de Giraldo,stop,CO000149,Antioquia,Giraldo,6.6805492,-75.9532184,manual,1,,handmatig: parque principal (Carrera 11 #9A-09)
 CO001429,Terminal de Jardin,terminal,CO000150,Antioquia,Jardin,5.598114362159831,-75.82038871385376,legacy,0,,
 CO001430,Aeropuerto Internacional José María Córdova (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
-CO001431,Terminal De Medellin,terminal,CO000151,Antioquia,Medellin,6.2605058,-75.5869691,osm,0,,
 CO001432,Terminal del Sur,terminal,CO000151,Antioquia,Medellin,6.2162470,-75.5865280,manual,1,https://terminalesmedellin.com/,handmatig gecontroleerd: Terminal de Transportes del Sur (Carrera 65 # 8B-91)
 CO001433,Terminal del Norte,terminal,CO000151,Antioquia,Medellin,6.2794430,-75.5714110,manual,1,https://terminalesmedellin.com/,handmatig gecontroleerd: Terminal de Transportes del Norte (Cra 64C # 78-580)
 CO001435,Paradero de buses Nutibara (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
