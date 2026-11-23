@@ -1,4 +1,9 @@
 stop_id,alias
+CO000211,Rio Claro
+CO000216,Albania Cerrejón
+CO000445,Cienaga
+CO000949,La Bateca
+CO001073,Nagata
 CO001362,Terminal de Transporte
 CO001370,Terminal de Transporte
 CO001385,Terminal de Transporte
@@ -41,6 +46,7 @@ CO002095,Terminal de Transporte
 CO002097,Terminal de Transporte
 CO002098,Terminal de Transporte
 CO002104,Terminal de Transporte
+CO002148,Terminal de San Jose del Guaviare
 CO002159,Terminal de Transporte
 CO002165,Terminal de Transporte
 CO002184,Terminal de Transporte
@@ -54,8 +60,7 @@ CO002348,Terminal de Transporte
 CO002354,Terminal de Transporte
 CO002383,Terminal de Transporte
 CO002387,Terminal de Transporte
+CO002414,Oficina Simon Bolivar
 CO002506,Terminal de Transporte
 CO002629,La Argenina
-CO000445,Cienaga
-CO001073,Nagata
-CO000211,Rio Claro
+CO002760,Loma Del Balsamo

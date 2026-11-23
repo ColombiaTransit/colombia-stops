@@ -61,6 +61,18 @@ def main() -> int:
         if a["stop_id"] not in by_id:
             errors.append(f"aliases: onbekende stop_id {a['stop_id']}")
 
+    # Samengevoegde stops mogen niet meer bestaan (data/merged_stops.csv: oude -> nieuwe stop_id).
+    import csv, os
+    from stopslib import DATA
+    mp = os.path.join(DATA, "merged_stops.csv")
+    if os.path.exists(mp):
+        with open(mp, newline="", encoding="utf-8") as f:
+            for m in csv.DictReader(f):
+                if m["old_stop_id"] in by_id:
+                    errors.append(f"merged_stops: {m['old_stop_id']} is samengevoegd maar bestaat nog")
+                if m["new_stop_id"] not in by_id:
+                    errors.append(f"merged_stops: {m['old_stop_id']} -> {m['new_stop_id']}, maar die bestaat niet")
+
     mapped = {r["stop_id"] for r in sources}
     orphans = [s["stop_id"] for s in stops if s["stop_id"] not in mapped and s["kind"] != "city"]
     if orphans:

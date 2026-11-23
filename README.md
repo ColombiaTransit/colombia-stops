@@ -22,8 +22,11 @@ Markeringen aan het begin van `notes`:
   coördinaat en hoort niet in een GTFS-export. Ritten houden hun andere haltes.
 
 Regels:
-- `stop_id` verandert nooit. Twee stops samenvoegen = de koppelingen van de ene naar de
-  andere zetten en de overbodige stop verwijderen.
+- `stop_id` verandert nooit. Twee stops samenvoegen gaat met `scripts/merge_stops.py`: alle
+  koppelingen (redbus, legacy, osm, pinbus …), aliassen en onderliggende haltes gaan naar de stop
+  die blijft, en `data/merged_stops.csv` legt oude → nieuwe `stop_id` vast (voor wie nog een oude
+  ID gebruikt, zoals de config van gtfs-redbus). `validate.py` controleert dat een samengevoegde
+  stop niet meer bestaat.
 - De CSV's worden gesorteerd weggeschreven, zodat een wijziging een kleine diff is.
 - Wijzigingen bij voorkeur via een pull request; de workflow *Controleren* draait dan.
 
@@ -34,6 +37,7 @@ Regels:
     python scripts/import_redbus.py redbus.db     # nieuwe redbus-locaties opnemen (herhaalbaar)
     python scripts/import_legacy.py Stops.db      # oude stopdatabase (PowerShell-project), eenmalig
     python scripts/import_pinbus.py pinbus.db     # Pinbus-steden en -opstappunten koppelen (herhaalbaar)
+    python scripts/merge_stops.py KEEP DROP --note "reden"   # dubbele stops samenvoegen (koppelingen gaan mee)
 
 Bronnen in `stop_sources`: `redbus` (station-ID), `legacy` (stop_id uit de oude
 database), `teletiquete` (plaatsnaam uit de oude koppeltabel) en `pinbus`:
@@ -60,11 +64,18 @@ anders nieuw. Opstappunt binnen die stad op naam (ook bronnamen en aliassen), op
 ('Simón Bolívar Barranquilla' = 'Barranquilla - Simon Bolivar'), of bij een generieke naam
 ('Terminal de X') de enige terminal of halte daar; anders nieuw (zonder coördinaat, `NAKIJKEN:`).
 Vliegvelden zijn bij Pinbus een "stad" en worden aan de airport-stop gekoppeld.
+Verkoopvarianten ('Salento vía Pereira', 'Terminal de Cali - vía Armenia', 'Maicao conexión
+Barranquilla') horen bij dezelfde terminal. Oude Pinbus-koppelingen op plaatsnaam tellen mee, maar
+alleen bij hetzelfde departement. Wat deze import eerder nieuw aanmaakte wordt hergebruikt (nooit
+dubbel aangemaakt) en weggehaald als de Pinbus-halte inmiddels naar een bestaande stop wijst
+(vastgelegd in `merged_stops.csv`). Eigen Pinbus-namen tellen niet als bewijs.
 Twijfelgevallen staan in `data/pinbus_review.csv` (wordt elke run opnieuw geschreven); een
 correctie zet je in `stop_sources` met method `manual`, die laat het script staan.
 
-Stand 23-11-2026 (week 23–29 nov): 472 steden en 403 opstappunten; gewogen naar deeltrajecten
-95,7% exact, 3,1% fuzzy, 1,2% nieuw; 98,2% met eigen coördinaat, 1,3% via de stad.
+Stand 23-11-2026 (week 23–29 nov): 470 steden en 404 opstappunten. Samengevoegd: Simón Bolívar
+Barranquilla (oficina + stop), Loma del Bálsamo, Terminal San José del Guaviare, Cuatro Vías
+(departement → La Guajira), Albania Cerrejón (= Albania Cerajon), La Bateca (= Labateca). Nog na te
+kijken: 2 twijfelachtige steden (Palmeras, Santa Rosa) en 45 nieuwe steden/haltes zonder coördinaat.
 
 Redbus heeft voor één terminal vaak meerdere records ('Terminal de Duitama', 'Terminal de
 Transporte Duitama'); die worden bij het importeren één stop.

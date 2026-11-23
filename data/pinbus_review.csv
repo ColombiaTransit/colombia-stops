@@ -1,89 +1,48 @@
 source_stop_id,pinbus_name,result,stop_id,note
-110:Terminal de Rionegro,Terminal de Rionegro,fuzzy,CO002666,enige halte met de plaatsnaam in Rionegro: RIONEGRO (420 deeltrajecten)
-14:Terminal de San Vicente Del Caguan,Terminal de San Vicente Del Caguan,fuzzy,CO001607,enige terminal in San Vicente del Caguan: Terminal de San Vicente (741 deeltrajecten)
-199:Terminal de Pelaya Cesar,Terminal de Pelaya Cesar,fuzzy,CO002044,enige terminal in Pelaya: Terminal de Pelaya (4900 deeltrajecten)
-212:Terminal Palmira,Terminal Palmira,fuzzy,CO001585,enige terminal in Palmira: Terminal de Palmira (1824 deeltrajecten)
-213:Terminal Quibdó,Terminal Quibdó,fuzzy,CO002165,enige terminal in Quibdo: Terminal de Quibdo (304 deeltrajecten)
-216:Terminal Istmina,Terminal Istmina,fuzzy,CO002164,enige halte met de plaatsnaam in Istmina: Istmina (189 deeltrajecten)
-222:Terminal Condoto,Terminal Condoto,fuzzy,CO002168,enige halte met de plaatsnaam in Condoto: Condoto (103 deeltrajecten)
-28:Simón Bolívar Barranquilla,Simón Bolívar Barranquilla,fuzzy,CO002414,"meerdere haltes (dubbel?): CO001567 Oficina Simon Bolivar, CO002414 Barranquilla - Simon Bolivar; gekozen CO002414 (7525 deeltrajecten)"
-332:Terminal de Orito,Terminal de Orito,fuzzy,CO002617,enige halte met de plaatsnaam in Orito: ORITO (35 deeltrajecten)
-367:Terminal de San Jose Del Guaviare,Terminal de San Jose Del Guaviare,fuzzy,CO002148,"meerdere haltes met deze naam (dubbel?): CO002148 Terminal de San Jose, CO002151 Terminal de San Jose del Guaviare; gekozen CO002148"
-383,PALMERAS (DC),fuzzy,CO002634,Pinbus zegt DC; gekoppeld aan Palmeras () op unieke naam
-413:Terminal de La Cruz,Terminal de La Cruz,fuzzy,CO002605,enige terminal in La Cruz: Terminal la Cruz (28 deeltrajecten)
-414:Terminal Ánimas,Terminal Ánimas,fuzzy,CO002643,enige halte met de plaatsnaam in Animas: Animas (91 deeltrajecten)
-422:Terminal de Villanueva,Terminal de Villanueva,fuzzy,CO002576,enige terminal in Villanueva: Terminal Villanueva (392 deeltrajecten)
-426:Terminal de Riosucio,Terminal de Riosucio,fuzzy,CO002586,enige terminal in Riosucio: Terminal Riosucio (28 deeltrajecten)
-427:Terminal de Anserma,Terminal de Anserma,fuzzy,CO002499,enige halte met de plaatsnaam in Anserma: Anserma (14 deeltrajecten)
-539:Terminal de Pacora,Terminal de Pacora,fuzzy,CO002550,enige halte met de plaatsnaam in Pacora: PACORA (35 deeltrajecten)
-564:Terminal de Giron,Terminal de Giron,fuzzy,CO002674,enige terminal in Giron: Terminal Giron (392 deeltrajecten)
-58:Terminal de Aguasclaras,Terminal de Aguasclaras,fuzzy,CO001520,enige terminal in Aguas Claras: Terminal de Aguas Claras (42 deeltrajecten)
-643:Terminal de Segovia,Terminal de Segovia,fuzzy,CO001324,enige terminal in Segovia: Terminal De Segovia (ant) (1 deeltrajecten)
-694:Terminal de San Jose De La Montaña,Terminal de San Jose De La Montaña,fuzzy,CO001542,enige terminal in San Jose De La Montaña: Terminal De San Jose (14 deeltrajecten)
-716:Terminal de La Pintada,Terminal de La Pintada,fuzzy,CO001510,enige terminal in La Pintada: Terminal La Pintada (371 deeltrajecten)
-72:Terminal de Agustin Codazzi,Terminal de Agustin Codazzi,fuzzy,CO002103,enige terminal in Codazzi: Terminal de Codazzi (2776 deeltrajecten)
-736:Terminal de El Reposo,Terminal de El Reposo,fuzzy,CO002762,halte uit de redBus-koppeling in Cachira: El Reposo (Flota Cachirá) (175 deeltrajecten)
-744:Terminal de San Jose Del Nus,Terminal de San Jose Del Nus,fuzzy,CO001532,enige terminal in San José Del Nus: Terminal De San José (49 deeltrajecten)
-841:Terminal de LA PAZ,Terminal de LA PAZ,fuzzy,CO001659,enige halte met de plaatsnaam in La Paz: La Paz (35 deeltrajecten)
-86:Terminal de Fontibon,Terminal de Fontibon,fuzzy,CO002727,enige halte met de plaatsnaam in Fontibon: FONTIBON (2027 deeltrajecten)
-99,LOMA DEL BALSAMO (MAG),fuzzy,CO002760,"meerdere steden in colombia-stops (dubbel?): CO002633 Loma Del Balsamo, CO002760 Loma del Bálsamo; gekozen CO002760"
-128,ALBANIA CERREJÓN (LAG),nieuw,CO002765,geen stad met deze naam
-128:Terminal de Albania Cerrejón,Terminal de Albania Cerrejón,nieuw,CO002787,geen halte met deze naam in Albania Cerrejón (280 deeltrajecten)
-139,CUATRO VIAS (LAG),nieuw,CO002766,meerdere kandidaten: CO002626 Cuatro Vias (Magdalena)
-139:Terminal de Cuatro Vias,Terminal de Cuatro Vias,nieuw,CO002788,geen halte met deze naam in Cuatro Vias (1848 deeltrajecten)
-177,San Juan (LAG),nieuw,CO002767,geen stad met deze naam
-192,El Cruce de la Loma (CES),nieuw,CO002768,geen stad met deze naam
-192:Terminal de La Loma Cruce,Terminal de La Loma Cruce,nieuw,CO002789,geen halte met deze naam in El Cruce de la Loma (56 deeltrajecten)
-20:Terminal de Cali - vía Armenia,Terminal de Cali - vía Armenia,nieuw,CO002790,geen halte met deze naam in Cali (35 deeltrajecten)
-213:Quibdó vía Pereira,Quibdó vía Pereira,nieuw,CO002791,geen halte met deze naam in Quibdo (7 deeltrajecten)
-216:Istmina vía Pereira,Istmina vía Pereira,nieuw,CO002792,geen halte met deze naam in Istmina (14 deeltrajecten)
-222:Condoto vía Pereira,Condoto vía Pereira,nieuw,CO002793,geen halte met deze naam in Condoto (14 deeltrajecten)
-230:Salento vía Pereira,Salento vía Pereira,nieuw,CO002794,geen halte met deze naam in Salento (21 deeltrajecten)
-232:Tadó vía Pereira,Tadó vía Pereira,nieuw,CO002795,geen halte met deze naam in Tado (21 deeltrajecten)
-237,PUERTO CONCORDIA (MET),nieuw,CO002769,geen stad met deze naam
-273:Terminal de Horizontes,Terminal de Horizontes,nieuw,CO002796,geen halte met deze naam in Horizontes (5 deeltrajecten)
-283,LA MERCED (ANT),nieuw,CO002770,geen stad met deze naam
-28:Barranquilla - EDS Santa Maria,Barranquilla - EDS Santa Maria,nieuw,CO002797,geen halte met deze naam in Barranquilla (224 deeltrajecten)
-290,LOMA DEL MEDIO (ANT),nieuw,CO002771,geen stad met deze naam
-290:Terminal de Loma Del Medio,Terminal de Loma Del Medio,nieuw,CO002800,geen halte met deze naam in Loma Del Medio (5 deeltrajecten)
-299:Variante Necocli,Variante Necocli,nieuw,CO002801,geen halte met deze naam in Necocli (174 deeltrajecten)
-29:Cartagena - Marbella,Cartagena - Marbella,nieuw,CO002798,geen halte met deze naam in Cartagena (441 deeltrajecten)
-29:Terminal Cartagena V. al mar,Terminal Cartagena V. al mar,nieuw,CO002799,geen halte met deze naam in Cartagena (168 deeltrajecten)
-34:Bucaramanga Calle 31,Bucaramanga Calle 31,nieuw,CO002802,geen halte met deze naam in Bucaramanga (521 deeltrajecten)
-414:Ánimas vía Pereira,Ánimas vía Pereira,nieuw,CO002803,geen halte met deze naam in Animas (21 deeltrajecten)
-42:Terminal de Aguachica Conexion,Terminal de Aguachica Conexion,nieuw,CO002804,geen halte met deze naam in Aguachica (35 deeltrajecten)
-433:Terminal de Onzaga,Terminal de Onzaga,nieuw,CO002805,geen halte met deze naam in Onzaga (35 deeltrajecten)
-445,SANTA ROSA (BOL),nieuw,CO002772,"meerdere kandidaten: CO001155 Santa Rosa (Caldas), CO001156 Santa Rosa (Risaralda), CO001199 Santa Rosa (Nariño)"
-455,LA BATECA (NSA),nieuw,CO002773,geen stad met deze naam
-45:Maicao conexión Barranquilla,Maicao conexión Barranquilla,nieuw,CO002806,geen halte met deze naam in Maicao (35 deeltrajecten)
-472,RESTREPO (MET),nieuw,CO002774,geen stad met deze naam
-472:Terminal de Restrepo,Terminal de Restrepo,nieuw,CO002807,geen halte met deze naam in Restrepo (63 deeltrajecten)
-504:Terminal de Ricaurte,Terminal de Ricaurte,nieuw,CO002809,geen halte met deze naam in Ricaurte (91 deeltrajecten)
-50:Barrancabermeja (La 28),Barrancabermeja (La 28),nieuw,CO002808,geen halte met deze naam in Barrancabermeja (42 deeltrajecten)
-536:Terminal de Aguadas,Terminal de Aguadas,nieuw,CO002810,geen halte met deze naam in Aguadas (49 deeltrajecten)
-556,BELALCAZAR (CAL),nieuw,CO002775,meerdere kandidaten: CO000368 Belalcazar (Cauca)
-573,LAS MERCEDES (BOY),nieuw,CO002776,meerdere kandidaten: CO001108 Las Mercedes (Huila)
-579,TRINIDAD (CAS),nieuw,CO002777,geen stad met deze naam
-599,CRUCE CACHIPAY (CUN),nieuw,CO002778,geen stad met deze naam
-599:Terminal de Cruce Cachipay,Terminal de Cruce Cachipay,nieuw,CO002811,geen halte met deze naam in Cruce Cachipay (63 deeltrajecten)
-602,MADRID (CUN),nieuw,CO002779,geen stad met deze naam
-602:Terminal de Madrid,Terminal de Madrid,nieuw,CO002812,geen halte met deze naam in Madrid (14 deeltrajecten)
-65:Variante Buga,Variante Buga,nieuw,CO002813,geen halte met deze naam in Buga (571 deeltrajecten)
-674,CALIMA (VAC),nieuw,CO002780,geen stad met deze naam
-676,ICONONZO (TOL),nieuw,CO002781,geen stad met deze naam
-700,SAMANA (CAL),nieuw,CO002782,geen stad met deze naam
-700:Terminal de Samana,Terminal de Samana,nieuw,CO002814,geen halte met deze naam in Samana (7 deeltrajecten)
-711,VILLARRICA (TOL),nieuw,CO002783,geen stad met deze naam
-721,EL PORVENIR RUBIALES (MET),nieuw,CO002784,geen stad met deze naam
-721:Terminal de El Porvenir Rubiales,Terminal de El Porvenir Rubiales,nieuw,CO002815,geen halte met deze naam in El Porvenir Rubiales (14 deeltrajecten)
-759:Terminal de Piscilago,Terminal de Piscilago,nieuw,CO002816,geen halte met deze naam in Piscilago (91 deeltrajecten)
-824,VIANI (CUN),nieuw,CO002785,geen stad met deze naam
-824:Terminal de Viani,Terminal de Viani,nieuw,CO002817,geen halte met deze naam in Viani (42 deeltrajecten)
-828,San Juan de Rioseco (CUN),nieuw,CO002786,geen stad met deze naam
-828:Terminal de San Juan de Rioseco,Terminal de San Juan de Rioseco,nieuw,CO002818,geen halte met deze naam in San Juan de Rioseco (21 deeltrajecten)
-90:Terminal de Kilometro 23,Terminal de Kilometro 23,nieuw,CO002819,geen halte met deze naam in Kilometro 23 (931 deeltrajecten)
-97,LISAMA SANTANDER (SAN),nieuw,CO002764,geen stad met deze naam
-97:Terminal de Lisama Santander,Terminal de Lisama Santander,nieuw,CO002820,geen halte met deze naam in Lisama Santander (532 deeltrajecten)
-98:Terminal de Loma De Potrerillo,Terminal de Loma De Potrerillo,nieuw,CO002821,geen halte met deze naam in Loma De Potrerillo (1610 deeltrajecten)
-99:Terminal de Loma Del Balsamo,Terminal de Loma Del Balsamo,nieuw,CO002822,geen halte met deze naam in Loma del Bálsamo (623 deeltrajecten)
-203,,onbekend,,Pinbus-ID zonder naam (niet in stedenlijst of directory)
+383,PALMERAS (DC),fuzzy,CO002634,via oude Pinbus-koppeling op naam: Palmeras
+445,SANTA ROSA (BOL),fuzzy,CO000594,via oude Pinbus-koppeling op naam: Terminal de Santa Rosa del Sur
+139:Terminal de Cuatro Vias,Terminal de Cuatro Vias,nieuw,CO002788,"eerder nieuw aangemaakt in Cuatro Vias, nog geen bestaande halte gevonden (1848 deeltrajecten)"
+177,San Juan (LAG),nieuw,CO002767,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+192,El Cruce de la Loma (CES),nieuw,CO002768,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+192:Terminal de La Loma Cruce,Terminal de La Loma Cruce,nieuw,CO002789,"eerder nieuw aangemaakt in El Cruce de la Loma, nog geen bestaande halte gevonden (56 deeltrajecten)"
+237,PUERTO CONCORDIA (MET),nieuw,CO002769,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+273:Terminal de Horizontes,Terminal de Horizontes,nieuw,CO002796,"eerder nieuw aangemaakt in Horizontes, nog geen bestaande halte gevonden (5 deeltrajecten)"
+283,LA MERCED (ANT),nieuw,CO002770,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+28:Barranquilla - EDS Santa Maria,Barranquilla - EDS Santa Maria,nieuw,CO002797,"eerder nieuw aangemaakt in Barranquilla, nog geen bestaande halte gevonden (224 deeltrajecten)"
+290,LOMA DEL MEDIO (ANT),nieuw,CO002771,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+290:Terminal de Loma Del Medio,Terminal de Loma Del Medio,nieuw,CO002800,"eerder nieuw aangemaakt in Loma Del Medio, nog geen bestaande halte gevonden (5 deeltrajecten)"
+299:Variante Necocli,Variante Necocli,nieuw,CO002801,"eerder nieuw aangemaakt in Necocli, nog geen bestaande halte gevonden (174 deeltrajecten)"
+29:Cartagena - Marbella,Cartagena - Marbella,nieuw,CO002798,"eerder nieuw aangemaakt in Cartagena, nog geen bestaande halte gevonden (441 deeltrajecten)"
+29:Terminal Cartagena V. al mar,Terminal Cartagena V. al mar,nieuw,CO002799,"eerder nieuw aangemaakt in Cartagena, nog geen bestaande halte gevonden (168 deeltrajecten)"
+34:Bucaramanga Calle 31,Bucaramanga Calle 31,nieuw,CO002802,"eerder nieuw aangemaakt in Bucaramanga, nog geen bestaande halte gevonden (521 deeltrajecten)"
+433:Terminal de Onzaga,Terminal de Onzaga,nieuw,CO002805,"eerder nieuw aangemaakt in Onzaga, nog geen bestaande halte gevonden (35 deeltrajecten)"
+472,RESTREPO (MET),nieuw,CO002774,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+472:Terminal de Restrepo,Terminal de Restrepo,nieuw,CO002807,"eerder nieuw aangemaakt in Restrepo, nog geen bestaande halte gevonden (63 deeltrajecten)"
+504:Terminal de Ricaurte,Terminal de Ricaurte,nieuw,CO002809,"eerder nieuw aangemaakt in Ricaurte, nog geen bestaande halte gevonden (91 deeltrajecten)"
+50:Barrancabermeja (La 28),Barrancabermeja (La 28),nieuw,CO002808,"eerder nieuw aangemaakt in Barrancabermeja, nog geen bestaande halte gevonden (42 deeltrajecten)"
+536:Terminal de Aguadas,Terminal de Aguadas,nieuw,CO002810,"eerder nieuw aangemaakt in Aguadas, nog geen bestaande halte gevonden (49 deeltrajecten)"
+556,BELALCAZAR (CAL),nieuw,CO002775,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+573,LAS MERCEDES (BOY),nieuw,CO002776,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+579,TRINIDAD (CAS),nieuw,CO002777,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+599,CRUCE CACHIPAY (CUN),nieuw,CO002778,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+599:Terminal de Cruce Cachipay,Terminal de Cruce Cachipay,nieuw,CO002811,"eerder nieuw aangemaakt in Cruce Cachipay, nog geen bestaande halte gevonden (63 deeltrajecten)"
+602,MADRID (CUN),nieuw,CO002779,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+602:Terminal de Madrid,Terminal de Madrid,nieuw,CO002812,"eerder nieuw aangemaakt in Madrid, nog geen bestaande halte gevonden (14 deeltrajecten)"
+65:Variante Buga,Variante Buga,nieuw,CO002813,"eerder nieuw aangemaakt in Buga, nog geen bestaande halte gevonden (571 deeltrajecten)"
+674,CALIMA (VAC),nieuw,CO002780,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+676,ICONONZO (TOL),nieuw,CO002781,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+700,SAMANA (CAL),nieuw,CO002782,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+700:Terminal de Samana,Terminal de Samana,nieuw,CO002814,"eerder nieuw aangemaakt in Samana, nog geen bestaande halte gevonden (7 deeltrajecten)"
+711,VILLARRICA (TOL),nieuw,CO002783,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+721,EL PORVENIR RUBIALES (MET),nieuw,CO002784,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+721:Terminal de El Porvenir Rubiales,Terminal de El Porvenir Rubiales,nieuw,CO002815,"eerder nieuw aangemaakt in El Porvenir Rubiales, nog geen bestaande halte gevonden (14 deeltrajecten)"
+759:Terminal de Piscilago,Terminal de Piscilago,nieuw,CO002816,"eerder nieuw aangemaakt in Piscilago, nog geen bestaande halte gevonden (91 deeltrajecten)"
+824,VIANI (CUN),nieuw,CO002785,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+824:Terminal de Viani,Terminal de Viani,nieuw,CO002817,"eerder nieuw aangemaakt in Viani, nog geen bestaande halte gevonden (42 deeltrajecten)"
+828,San Juan de Rioseco (CUN),nieuw,CO002786,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+828:Terminal de San Juan de Rioseco,Terminal de San Juan de Rioseco,nieuw,CO002818,"eerder nieuw aangemaakt in San Juan de Rioseco, nog geen bestaande halte gevonden (21 deeltrajecten)"
+90:Terminal de Kilometro 23,Terminal de Kilometro 23,nieuw,CO002819,"eerder nieuw aangemaakt in Kilometro 23, nog geen bestaande halte gevonden (931 deeltrajecten)"
+97,LISAMA SANTANDER (SAN),nieuw,CO002764,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
+97:Terminal de Lisama Santander,Terminal de Lisama Santander,nieuw,CO002820,"eerder nieuw aangemaakt in Lisama Santander, nog geen bestaande halte gevonden (532 deeltrajecten)"
+98:Terminal de Loma De Potrerillo,Terminal de Loma De Potrerillo,nieuw,CO002821,"eerder nieuw aangemaakt in Loma De Potrerillo, nog geen bestaande halte gevonden (1610 deeltrajecten)"
+99:Terminal de Loma Del Balsamo,Terminal de Loma Del Balsamo,nieuw,CO002822,"eerder nieuw aangemaakt in Loma del Bálsamo, nog geen bestaande halte gevonden (623 deeltrajecten)"

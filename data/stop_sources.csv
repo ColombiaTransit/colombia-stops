@@ -164,7 +164,7 @@ legacy,LasMercedes,Las Mercedes (Boyacá),CO001994,exact,,,
 legacy,Lejanias,Lejanias (Meta),CO002041,exact,,,
 legacy,Liborina,Liborina (Antioquia),CO001371,exact,,,
 legacy,LomaDePotrerillo,Loma De Potrerillo (Cesar),CO002632,new,,,
-legacy,LomaDelBalsamo,Loma Del Balsamo (Magdalena),CO002633,new,,,
+legacy,LomaDelBalsamo,Loma Del Balsamo (Magdalena),CO002760,new,,,
 legacy,Lorica,Lorica (Terminal de Transporte),CO002238,exact,,,
 legacy,LosPatios,Los Patios (Norte de Santander),CO001668,exact,,,
 legacy,LosPinos,Los Pinos (Boyacá),CO002243,exact,,,
@@ -280,7 +280,7 @@ legacy,Santana,Santana (Putumayo),CO002589,exact,,,
 legacy,SantanaBOY,Santana (Boyacá),CO001809,exact,,,
 legacy,Silvania,Silvania (Cundinamarca),CO002384,exact,,,
 legacy,Simiti,Simiti,CO002286,exact,,,
-legacy,SimonBolivar,Barranquilla (Terminal de Simon Bolivar Barranquilla),CO001567,exact,,,
+legacy,SimonBolivar,Barranquilla (Terminal de Simon Bolivar Barranquilla),CO002414,exact,,,
 legacy,Sincelejo,Sincelejo (Terminal de Transportes),CO002399,exact,,,
 legacy,Soacha,Soacha,CO002306,exact,,,
 legacy,Soata,Soata (Boyacá),CO002587,exact,,,
@@ -1204,7 +1204,7 @@ pinbus,108:Terminal de Puerto Boyaca,Terminal de Puerto Boyaca,CO002254,exact,1.
 pinbus,10:Terminal de Puerto Asis,Terminal de Puerto Asis,CO002002,exact,1.0,2026-11-23,2026-11-23
 pinbus,11,ESPINAL,CO000710,exact,1.0,2026-11-23,2026-11-23
 pinbus,110,RIONEGRO,CO001142,exact,1.0,2026-11-23,2026-11-23
-pinbus,110:Terminal de Rionegro,Terminal de Rionegro,CO002666,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,110:Terminal de Rionegro,Terminal de Rionegro,CO002666,manual,1.0,2026-11-23,2026-11-23
 pinbus,111,SABANALARGA,CO000290,exact,1.0,2026-11-23,2026-11-23
 pinbus,111:Terminal de Sabanalarga,Terminal de Sabanalarga,CO002537,exact,1.0,2026-11-23,2026-11-23
 pinbus,112,SAHAGUN,CO000902,exact,1.0,2026-11-23,2026-11-23
@@ -1238,8 +1238,8 @@ pinbus,125,CAUCASIA,CO000143,exact,1.0,2026-11-23,2026-11-23
 pinbus,125:Terminal de Caucasia,Terminal de Caucasia,CO001421,exact,1.0,2026-11-23,2026-11-23
 pinbus,127,EL VIAJANO,CO000676,exact,1.0,2026-11-23,2026-11-23
 pinbus,127:Terminal de El Viajano,Terminal de El Viajano,CO002206,exact,1.0,2026-11-23,2026-11-23
-pinbus,128,ALBANIA CERREJÓN,CO002765,new,,2026-11-23,2026-11-23
-pinbus,128:Terminal de Albania Cerrejón,Terminal de Albania Cerrejón,CO002787,new,,2026-11-23,2026-11-23
+pinbus,128,ALBANIA CERREJÓN,CO000216,manual,,2026-11-23,2026-11-23
+pinbus,128:Terminal de Albania Cerrejón,Terminal de Albania Cerrejón,CO001456,manual,1.0,2026-11-23,2026-11-23
 pinbus,129,ARJONA,CO000295,exact,1.0,2026-11-23,2026-11-23
 pinbus,129:Terminal de Arjona,Terminal de Arjona,CO002528,exact,1.0,2026-11-23,2026-11-23
 pinbus,12:Terminal de Honda,Terminal de Honda,CO002312,exact,1.0,2026-11-23,2026-11-23
@@ -1254,7 +1254,7 @@ pinbus,136,CARRETO,CO000510,exact,1.0,2026-11-23,2026-11-23
 pinbus,136:Terminal de Carreto,Terminal de Carreto,CO001850,exact,1.0,2026-11-23,2026-11-23
 pinbus,137,CHIMICHAGUA,CO000612,exact,1.0,2026-11-23,2026-11-23
 pinbus,137:Terminal de Chimichagua,Terminal de Chimichagua,CO002105,exact,1.0,2026-11-23,2026-11-23
-pinbus,139,CUATRO VIAS,CO002766,new,,2026-11-23,2026-11-23
+pinbus,139,CUATRO VIAS,CO002626,manual,,2026-11-23,2026-11-23
 pinbus,139:Terminal de Cuatro Vias,Terminal de Cuatro Vias,CO002788,new,,2026-11-23,2026-11-23
 pinbus,13:Terminal de Ibague,Terminal de Ibague,CO002028,exact,1.0,2026-11-23,2026-11-23
 pinbus,14,SAN VICENTE DEL CAGUAN,CO000338,exact,1.0,2026-11-23,2026-11-23
@@ -1274,7 +1274,7 @@ pinbus,148,MOMPOX,CO000504,exact,1.0,2026-11-23,2026-11-23
 pinbus,148:Terminal de Mompox,Terminal de Mompox,CO002234,exact,1.0,2026-11-23,2026-11-23
 pinbus,149,PALOMINO,CO001093,exact,1.0,2026-11-23,2026-11-23
 pinbus,149:Terminal de Palomino,Terminal de Palomino,CO001823,exact,1.0,2026-11-23,2026-11-23
-pinbus,14:Terminal de San Vicente Del Caguan,Terminal de San Vicente Del Caguan,CO001607,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,14:Terminal de San Vicente Del Caguan,Terminal de San Vicente Del Caguan,CO001607,manual,1.0,2026-11-23,2026-11-23
 pinbus,15,BOGOTA,CO000574,exact,1.0,2026-11-23,2026-11-23
 pinbus,151,PONEDERA,CO000291,exact,1.0,2026-11-23,2026-11-23
 pinbus,151:Terminal de Ponedera,Terminal de Ponedera,CO001798,exact,1.0,2026-11-23,2026-11-23
@@ -1332,7 +1332,7 @@ pinbus,194:Terminal de Los Patios,Terminal de Los Patios,CO001668,exact,1.0,2026
 pinbus,196,JARDIN,CO000150,exact,1.0,2026-11-23,2026-11-23
 pinbus,196:Terminal de Jardin,Terminal de Jardin,CO001429,exact,1.0,2026-11-23,2026-11-23
 pinbus,199,PELAYA - CESAR,CO000825,exact,1.0,2026-11-23,2026-11-23
-pinbus,199:Terminal de Pelaya Cesar,Terminal de Pelaya Cesar,CO002044,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,199:Terminal de Pelaya Cesar,Terminal de Pelaya Cesar,CO002044,manual,1.0,2026-11-23,2026-11-23
 pinbus,1:Terminal Sur vía Pereira,Terminal Sur vía Pereira,CO001432,exact,1.0,2026-11-23,2026-11-23
 pinbus,1:Terminal del Norte,Terminal del Norte,CO001433,exact,1.0,2026-11-23,2026-11-23
 pinbus,1:Terminal del Sur,Terminal del Sur,CO001432,exact,1.0,2026-11-23,2026-11-23
@@ -1344,6 +1344,8 @@ pinbus,201,SABANALARGA,CO000079,exact,1.0,2026-11-23,2026-11-23
 pinbus,201:Terminal de Sabanalarga,Terminal de Sabanalarga,CO001361,exact,1.0,2026-11-23,2026-11-23
 pinbus,202,SAN JACINTO,CO000582,exact,1.0,2026-11-23,2026-11-23
 pinbus,202:Terminal de San Jacinto,Terminal de San Jacinto,CO001635,exact,1.0,2026-11-23,2026-11-23
+pinbus,203,"San Juan Nepomuceno (Pinbus-ID 203 zonder naam; terminalnaam ""Terminal de San Juan Nepomu"")",CO000587,manual,1.0,2026-11-23,2026-11-23
+pinbus,203:Terminal de San Juan Nepomu,Terminal de San Juan Nepomu,CO002142,manual,1.0,2026-11-23,2026-11-23
 pinbus,205,SOCORRO,CO001194,exact,1.0,2026-11-23,2026-11-23
 pinbus,205:Terminal de Socorro,Terminal de Socorro,CO001811,exact,1.0,2026-11-23,2026-11-23
 pinbus,207,GIRARDOT,CO000888,exact,1.0,2026-11-23,2026-11-23
@@ -1353,7 +1355,7 @@ pinbus,208:Terminal de Granada,Terminal de Granada,CO002090,exact,1.0,2026-11-23
 pinbus,209,MANIZALES,CO000770,exact,1.0,2026-11-23,2026-11-23
 pinbus,209:Terminal de Manizales,Terminal de Manizales,CO001587,exact,1.0,2026-11-23,2026-11-23
 pinbus,20:Terminal de Cali,Terminal de Cali,CO001591,exact,1.0,2026-11-23,2026-11-23
-pinbus,20:Terminal de Cali - vía Armenia,Terminal de Cali - vía Armenia,CO002790,new,,2026-11-23,2026-11-23
+pinbus,20:Terminal de Cali - vía Armenia,Terminal de Cali - vía Armenia,CO001591,exact,0.9,2026-11-23,2026-11-23
 pinbus,20:Terminal de Cali - vía Popayán,Terminal de Cali - vía Popayán,CO002417,exact,0.9,2026-11-23,2026-11-23
 pinbus,21,TULUA,CO001230,exact,1.0,2026-11-23,2026-11-23
 pinbus,210,PASTO,CO001266,exact,1.0,2026-11-23,2026-11-23
@@ -1361,17 +1363,17 @@ pinbus,210:Terminal de Pasto,Terminal de Pasto,CO001571,exact,1.0,2026-11-23,202
 pinbus,211,VILLAVICENCIO,CO001145,exact,1.0,2026-11-23,2026-11-23
 pinbus,211:Terminal de Villavicencio,Terminal de Villavicencio,CO002091,exact,1.0,2026-11-23,2026-11-23
 pinbus,212,PALMIRA,CO001272,exact,1.0,2026-11-23,2026-11-23
-pinbus,212:Terminal Palmira,Terminal Palmira,CO001585,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,212:Terminal Palmira,Terminal Palmira,CO001585,manual,1.0,2026-11-23,2026-11-23
 pinbus,213,QUIBDÓ,CO000618,exact,1.0,2026-11-23,2026-11-23
-pinbus,213:Quibdó vía Pereira,Quibdó vía Pereira,CO002791,new,,2026-11-23,2026-11-23
-pinbus,213:Terminal Quibdó,Terminal Quibdó,CO002165,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,213:Quibdó vía Pereira,Quibdó vía Pereira,CO002165,exact,0.9,2026-11-23,2026-11-23
+pinbus,213:Terminal Quibdó,Terminal Quibdó,CO002165,manual,1.0,2026-11-23,2026-11-23
 pinbus,214,CIUDAD BOLIVAR,CO000230,exact,1.0,2026-11-23,2026-11-23
 pinbus,214:Terminal de Ciudad Bolivar,Terminal de Ciudad Bolivar,CO001509,exact,1.0,2026-11-23,2026-11-23
 pinbus,215,URRAO,CO000139,exact,1.0,2026-11-23,2026-11-23
 pinbus,215:Terminal de Urrao,Terminal de Urrao,CO001417,exact,1.0,2026-11-23,2026-11-23
 pinbus,216,ISTMINA,CO000619,exact,1.0,2026-11-23,2026-11-23
-pinbus,216:Istmina vía Pereira,Istmina vía Pereira,CO002792,new,,2026-11-23,2026-11-23
-pinbus,216:Terminal Istmina,Terminal Istmina,CO002164,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,216:Istmina vía Pereira,Istmina vía Pereira,CO002164,exact,0.9,2026-11-23,2026-11-23
+pinbus,216:Terminal Istmina,Terminal Istmina,CO002164,manual,1.0,2026-11-23,2026-11-23
 pinbus,217,GIRALDO,CO000149,exact,1.0,2026-11-23,2026-11-23
 pinbus,217:Terminal de Giraldo,Terminal de Giraldo,CO001428,exact,1.0,2026-11-23,2026-11-23
 pinbus,219,CAICEDO,CO000131,exact,1.0,2026-11-23,2026-11-23
@@ -1381,8 +1383,8 @@ pinbus,220,BETANIA,CO000159,exact,1.0,2026-11-23,2026-11-23
 pinbus,221,ANDES,CO000019,exact,1.0,2026-11-23,2026-11-23
 pinbus,221:Terminal de Andes,Terminal de Andes,CO001302,exact,1.0,2026-11-23,2026-11-23
 pinbus,222,CONDOTO,CO000608,exact,1.0,2026-11-23,2026-11-23
-pinbus,222:Condoto vía Pereira,Condoto vía Pereira,CO002793,new,,2026-11-23,2026-11-23
-pinbus,222:Terminal Condoto,Terminal Condoto,CO002168,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,222:Condoto vía Pereira,Condoto vía Pereira,CO002168,exact,0.9,2026-11-23,2026-11-23
+pinbus,222:Terminal Condoto,Terminal Condoto,CO002168,manual,1.0,2026-11-23,2026-11-23
 pinbus,223,SAN MARCOS,CO001240,exact,1.0,2026-11-23,2026-11-23
 pinbus,223:Terminal de San Marcos,Terminal de San Marcos,CO001627,exact,1.0,2026-11-23,2026-11-23
 pinbus,224,ARBOLETES,CO000155,exact,1.0,2026-11-23,2026-11-23
@@ -1397,10 +1399,10 @@ pinbus,227:Terminal de Chinchina,Terminal de Chinchina,CO001843,exact,1.0,2026-1
 pinbus,22:Terminal de Popayan,Terminal de Popayan,CO001840,exact,1.0,2026-11-23,2026-11-23
 pinbus,23,LA PLATA,CO000994,exact,1.0,2026-11-23,2026-11-23
 pinbus,230,SALENTO,CO001231,exact,1.0,2026-11-23,2026-11-23
-pinbus,230:Salento vía Pereira,Salento vía Pereira,CO002794,new,,2026-11-23,2026-11-23
+pinbus,230:Salento vía Pereira,Salento vía Pereira,CO002467,exact,0.9,2026-11-23,2026-11-23
 pinbus,230:Terminal Salento,Terminal Salento,CO002467,exact,1.0,2026-11-23,2026-11-23
 pinbus,232,TADO,CO000607,exact,1.0,2026-11-23,2026-11-23
-pinbus,232:Tadó vía Pereira,Tadó vía Pereira,CO002795,new,,2026-11-23,2026-11-23
+pinbus,232:Tadó vía Pereira,Tadó vía Pereira,CO001813,exact,0.9,2026-11-23,2026-11-23
 pinbus,232:Terminal de Tadó,Terminal de Tadó,CO001813,exact,1.0,2026-11-23,2026-11-23
 pinbus,234,ALGECIRAS,CO000105,exact,1.0,2026-11-23,2026-11-23
 pinbus,234:Terminal de Algeciras,Terminal de Algeciras,CO001382,exact,1.0,2026-11-23,2026-11-23
@@ -1481,7 +1483,7 @@ pinbus,283,LA MERCED,CO002770,new,,2026-11-23,2026-11-23
 pinbus,286,EL JUNCO,CO000193,exact,1.0,2026-11-23,2026-11-23
 pinbus,286:Terminal de El Junco,Terminal de El Junco,CO002494,exact,1.0,2026-11-23,2026-11-23
 pinbus,28:Barranquilla - EDS Santa Maria,Barranquilla - EDS Santa Maria,CO002797,new,,2026-11-23,2026-11-23
-pinbus,28:Simón Bolívar Barranquilla,Simón Bolívar Barranquilla,CO002414,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,28:Simón Bolívar Barranquilla,Simón Bolívar Barranquilla,CO002414,manual,0.8,2026-11-23,2026-11-23
 pinbus,28:Terminal de Barranquilla,Terminal de Barranquilla,CO001578,exact,1.0,2026-11-23,2026-11-23
 pinbus,29,CARTAGENA,CO000518,exact,1.0,2026-11-23,2026-11-23
 pinbus,290,LOMA DEL MEDIO,CO002771,new,,2026-11-23,2026-11-23
@@ -1566,7 +1568,7 @@ pinbus,33,PAMPLONA,CO000962,exact,1.0,2026-11-23,2026-11-23
 pinbus,330,GUAMO,CO001092,exact,1.0,2026-11-23,2026-11-23
 pinbus,330:Terminal de Guamo,Terminal de Guamo,CO002388,exact,1.0,2026-11-23,2026-11-23
 pinbus,332,ORITO,CO001210,exact,1.0,2026-11-23,2026-11-23
-pinbus,332:Terminal de Orito,Terminal de Orito,CO002617,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,332:Terminal de Orito,Terminal de Orito,CO002617,manual,1.0,2026-11-23,2026-11-23
 pinbus,333,EL PAUJIL,CO002732,exact,1.0,2026-11-23,2026-11-23
 pinbus,333:Terminal de El Paujil,Terminal de El Paujil,CO001776,exact,1.0,2026-11-23,2026-11-23
 pinbus,334,SALDAÑA,CO001186,exact,1.0,2026-11-23,2026-11-23
@@ -1587,7 +1589,7 @@ pinbus,364:Terminal de El Espino,Terminal de El Espino,CO002200,exact,1.0,2026-1
 pinbus,366,PUERTO GAITAN,CO001121,exact,1.0,2026-11-23,2026-11-23
 pinbus,366:Terminal de Puerto Gaitan,Terminal de Puerto Gaitan,CO001975,exact,1.0,2026-11-23,2026-11-23
 pinbus,367,SAN JOSE DEL GUAVIARE,CO000989,exact,1.0,2026-11-23,2026-11-23
-pinbus,367:Terminal de San Jose Del Guaviare,Terminal de San Jose Del Guaviare,CO002148,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,367:Terminal de San Jose Del Guaviare,Terminal de San Jose Del Guaviare,CO002148,manual,0.8,2026-11-23,2026-11-23
 pinbus,368,ACACIAS,CO000007,exact,1.0,2026-11-23,2026-11-23
 pinbus,368:Terminal de Acacias,Terminal de Acacias,CO001293,exact,1.0,2026-11-23,2026-11-23
 pinbus,37,PUERTO BERRIO,CO000226,exact,1.0,2026-11-23,2026-11-23
@@ -1642,14 +1644,14 @@ pinbus,410:Terminal de Guamal,Terminal de Guamal,CO002084,exact,1.0,2026-11-23,2
 pinbus,412,TAME,CO000289,exact,1.0,2026-11-23,2026-11-23
 pinbus,412:Terminal de Tame,Terminal de Tame,CO001518,exact,1.0,2026-11-23,2026-11-23
 pinbus,413,LA CRUZ,CO000696,exact,1.0,2026-11-23,2026-11-23
-pinbus,413:Terminal de La Cruz,Terminal de La Cruz,CO002605,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,413:Terminal de La Cruz,Terminal de La Cruz,CO002605,manual,1.0,2026-11-23,2026-11-23
 pinbus,414,ANIMAS,CO000036,exact,1.0,2026-11-23,2026-11-23
-pinbus,414:Terminal Ánimas,Terminal Ánimas,CO002643,fuzzy,0.8,2026-11-23,2026-11-23
-pinbus,414:Ánimas vía Pereira,Ánimas vía Pereira,CO002803,new,,2026-11-23,2026-11-23
+pinbus,414:Terminal Ánimas,Terminal Ánimas,CO002643,manual,1.0,2026-11-23,2026-11-23
+pinbus,414:Ánimas vía Pereira,Ánimas vía Pereira,CO002643,exact,0.9,2026-11-23,2026-11-23
 pinbus,41:Terminal de Sogamoso,Terminal de Sogamoso,CO002237,exact,1.0,2026-11-23,2026-11-23
 pinbus,42,AGUACHICA,CO000128,exact,1.0,2026-11-23,2026-11-23
 pinbus,422,VILLANUEVA,CO000754,exact,1.0,2026-11-23,2026-11-23
-pinbus,422:Terminal de Villanueva,Terminal de Villanueva,CO002576,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,422:Terminal de Villanueva,Terminal de Villanueva,CO002576,manual,1.0,2026-11-23,2026-11-23
 pinbus,423,PUERTO RICO,CO001151,exact,1.0,2026-11-23,2026-11-23
 pinbus,423:Terminal de Puerto Rico,Terminal de Puerto Rico,CO002131,exact,1.0,2026-11-23,2026-11-23
 pinbus,424,CONCORDIA,CO000122,exact,1.0,2026-11-23,2026-11-23
@@ -1657,13 +1659,13 @@ pinbus,424:Terminal de Concordia,Terminal de Concordia,CO001399,exact,1.0,2026-1
 pinbus,425,SANTANA,CO000507,exact,1.0,2026-11-23,2026-11-23
 pinbus,425:Terminal de Santana,Terminal de Santana,CO001809,exact,1.0,2026-11-23,2026-11-23
 pinbus,426,RIOSUCIO,CO000738,exact,1.0,2026-11-23,2026-11-23
-pinbus,426:Terminal de Riosucio,Terminal de Riosucio,CO002586,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,426:Terminal de Riosucio,Terminal de Riosucio,CO002586,manual,1.0,2026-11-23,2026-11-23
 pinbus,427,ANSERMA,CO000025,exact,1.0,2026-11-23,2026-11-23
-pinbus,427:Terminal de Anserma,Terminal de Anserma,CO002499,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,427:Terminal de Anserma,Terminal de Anserma,CO002499,manual,1.0,2026-11-23,2026-11-23
 pinbus,429,GAMARRA,CO000820,exact,1.0,2026-11-23,2026-11-23
 pinbus,429:Terminal de Gamarra,Terminal de Gamarra,CO001831,exact,1.0,2026-11-23,2026-11-23
 pinbus,42:Terminal de Aguachica,Terminal de Aguachica,CO001406,exact,1.0,2026-11-23,2026-11-23
-pinbus,42:Terminal de Aguachica Conexion,Terminal de Aguachica Conexion,CO002804,new,,2026-11-23,2026-11-23
+pinbus,42:Terminal de Aguachica Conexion,Terminal de Aguachica Conexion,CO001406,exact,0.9,2026-11-23,2026-11-23
 pinbus,43,VALLEDUPAR,CO000827,exact,1.0,2026-11-23,2026-11-23
 pinbus,430,CHAPARRAL,CO000603,exact,1.0,2026-11-23,2026-11-23
 pinbus,431,MOGOTES,CO001166,exact,1.0,2026-11-23,2026-11-23
@@ -1690,7 +1692,7 @@ pinbus,441:Terminal de Agua De Dios,Terminal de Agua De Dios,CO002585,exact,1.0,
 pinbus,442,PLANADAS,CO000991,exact,1.0,2026-11-23,2026-11-23
 pinbus,443,SAN ANTONIO,CO000171,exact,1.0,2026-11-23,2026-11-23
 pinbus,444,ATACO,CO000282,exact,1.0,2026-11-23,2026-11-23
-pinbus,445,SANTA ROSA,CO002772,new,,2026-11-23,2026-11-23
+pinbus,445,SANTA ROSA,CO000594,fuzzy,0.8,2026-11-23,2026-11-23
 pinbus,446,SAN PABLO,CO000573,exact,1.0,2026-11-23,2026-11-23
 pinbus,446:Terminal de San Pablo,Terminal de San Pablo,CO001632,exact,1.0,2026-11-23,2026-11-23
 pinbus,447,CHITA,CO000466,exact,1.0,2026-11-23,2026-11-23
@@ -1703,12 +1705,12 @@ pinbus,450:Terminal de Angostura,Terminal de Angostura,CO001301,exact,1.0,2026-1
 pinbus,451,CUCUTILLA,CO000919,exact,1.0,2026-11-23,2026-11-23
 pinbus,452,TOLEDO,CO000959,exact,1.0,2026-11-23,2026-11-23
 pinbus,454,CHINACOTA,CO000626,exact,1.0,2026-11-23,2026-11-23
-pinbus,455,LA BATECA,CO002773,new,,2026-11-23,2026-11-23
+pinbus,455,LA BATECA,CO000949,manual,,2026-11-23,2026-11-23
 pinbus,456,BOCHALEMA,CO000566,exact,1.0,2026-11-23,2026-11-23
 pinbus,457,HERRAN,CO000948,exact,1.0,2026-11-23,2026-11-23
 pinbus,458,RAGONVALIA,CO000953,exact,1.0,2026-11-23,2026-11-23
 pinbus,459,VERGARA,CO000859,exact,1.0,2026-11-23,2026-11-23
-pinbus,45:Maicao conexión Barranquilla,Maicao conexión Barranquilla,CO002806,new,,2026-11-23,2026-11-23
+pinbus,45:Maicao conexión Barranquilla,Maicao conexión Barranquilla,CO001837,exact,0.9,2026-11-23,2026-11-23
 pinbus,45:Terminal de Maicao,Terminal de Maicao,CO001837,exact,1.0,2026-11-23,2026-11-23
 pinbus,46,RIOHACHA,CO001080,exact,1.0,2026-11-23,2026-11-23
 pinbus,460,LA MESA,CO000914,exact,1.0,2026-11-23,2026-11-23
@@ -1803,7 +1805,7 @@ pinbus,536:Terminal de Aguadas,Terminal de Aguadas,CO002810,new,,2026-11-23,2026
 pinbus,538,VICTORIA,CO000722,exact,1.0,2026-11-23,2026-11-23
 pinbus,538:Terminal de Victoria,Terminal de Victoria,CO001893,exact,1.0,2026-11-23,2026-11-23
 pinbus,539,PACORA,CO000780,exact,1.0,2026-11-23,2026-11-23
-pinbus,539:Terminal de Pacora,Terminal de Pacora,CO002550,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,539:Terminal de Pacora,Terminal de Pacora,CO002550,manual,1.0,2026-11-23,2026-11-23
 pinbus,53:Terminal de Plato,Terminal de Plato,CO001797,exact,1.0,2026-11-23,2026-11-23
 pinbus,54,ZAPATOCA,CO001276,exact,1.0,2026-11-23,2026-11-23
 pinbus,542,FORTUL,CO000271,exact,1.0,2026-11-23,2026-11-23
@@ -1824,7 +1826,7 @@ pinbus,562:Terminal de Cachipay,Terminal de Cachipay,CO001786,exact,1.0,2026-11-
 pinbus,563,ANOLAIMA,CO000090,exact,1.0,2026-11-23,2026-11-23
 pinbus,563:Terminal de Anolaima,Terminal de Anolaima,CO001370,exact,1.0,2026-11-23,2026-11-23
 pinbus,564,GIRON,CO001016,exact,1.0,2026-11-23,2026-11-23
-pinbus,564:Terminal de Giron,Terminal de Giron,CO002674,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,564:Terminal de Giron,Terminal de Giron,CO002674,manual,1.0,2026-11-23,2026-11-23
 pinbus,565,PURIFICACION,CO001175,exact,1.0,2026-11-23,2026-11-23
 pinbus,565:Terminal de Purificacion,Terminal de Purificacion,CO002406,exact,1.0,2026-11-23,2026-11-23
 pinbus,566,PRADO,CO001176,exact,1.0,2026-11-23,2026-11-23
@@ -1851,7 +1853,7 @@ pinbus,588,VADO REAL,CO001278,exact,1.0,2026-11-23,2026-11-23
 pinbus,588:Terminal de Vado Real,Terminal de Vado Real,CO001629,exact,1.0,2026-11-23,2026-11-23
 pinbus,589,VELEZ,CO001285,exact,1.0,2026-11-23,2026-11-23
 pinbus,589:Terminal de Velez,Terminal de Velez,CO001790,exact,1.0,2026-11-23,2026-11-23
-pinbus,58:Terminal de Aguasclaras,Terminal de Aguasclaras,CO001520,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,58:Terminal de Aguasclaras,Terminal de Aguasclaras,CO001520,manual,1.0,2026-11-23,2026-11-23
 pinbus,59,ALBAN,CO000101,exact,1.0,2026-11-23,2026-11-23
 pinbus,590,BOLIVAR,CO000496,exact,1.0,2026-11-23,2026-11-23
 pinbus,591,MONIQUIRA,CO000500,exact,1.0,2026-11-23,2026-11-23
@@ -1891,7 +1893,7 @@ pinbus,63,BERLIN,CO000376,exact,1.0,2026-11-23,2026-11-23
 pinbus,64,BOSCONIA,CO000513,exact,1.0,2026-11-23,2026-11-23
 pinbus,640,FRESNO,CO000941,exact,1.0,2026-11-23,2026-11-23
 pinbus,643,SEGOVIA,CO000042,exact,1.0,2026-11-23,2026-11-23
-pinbus,643:Terminal de Segovia,Terminal de Segovia,CO001324,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,643:Terminal de Segovia,Terminal de Segovia,CO001324,manual,1.0,2026-11-23,2026-11-23
 pinbus,647,MONTELIBANO,CO000897,exact,1.0,2026-11-23,2026-11-23
 pinbus,647:Terminal de Montelibano,Terminal de Montelibano,CO002233,exact,1.0,2026-11-23,2026-11-23
 pinbus,64:Terminal de Bosconia,Terminal de Bosconia,CO002093,exact,1.0,2026-11-23,2026-11-23
@@ -1913,7 +1915,7 @@ pinbus,687:Terminal de Ayapel,Terminal de Ayapel,CO001580,exact,1.0,2026-11-23,2
 pinbus,68:Terminal de Choconta,Terminal de Choconta,CO002167,exact,1.0,2026-11-23,2026-11-23
 pinbus,69,CIENAGA DE ORO,CO000842,exact,1.0,2026-11-23,2026-11-23
 pinbus,694,SAN JOSE DE LA MONTAÑA,CO000257,exact,1.0,2026-11-23,2026-11-23
-pinbus,694:Terminal de San Jose De La Montaña,Terminal de San Jose De La Montaña,CO001542,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,694:Terminal de San Jose De La Montaña,Terminal de San Jose De La Montaña,CO001542,manual,1.0,2026-11-23,2026-11-23
 pinbus,695,SAN PEDRO DE URABA,CO000249,exact,1.0,2026-11-23,2026-11-23
 pinbus,697,BARANOA,CO000296,exact,1.0,2026-11-23,2026-11-23
 pinbus,697:Terminal de Baranoa,Terminal de Baranoa,CO001581,exact,1.0,2026-11-23,2026-11-23
@@ -1928,7 +1930,7 @@ pinbus,70:Terminal de Cienaga,Terminal de Cienaga,CO001844,exact,1.0,2026-11-23,
 pinbus,71,CISNEROS,CO000120,exact,1.0,2026-11-23,2026-11-23
 pinbus,711,VILLARRICA,CO002783,new,,2026-11-23,2026-11-23
 pinbus,716,LA PINTADA,CO000231,exact,1.0,2026-11-23,2026-11-23
-pinbus,716:Terminal de La Pintada,Terminal de La Pintada,CO001510,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,716:Terminal de La Pintada,Terminal de La Pintada,CO001510,manual,1.0,2026-11-23,2026-11-23
 pinbus,717,YONDO,CO000112,exact,1.0,2026-11-23,2026-11-23
 pinbus,717:Terminal de Yondo,Terminal de Yondo,CO002658,exact,1.0,2026-11-23,2026-11-23
 pinbus,719,BELALCAZAR,CO000368,exact,1.0,2026-11-23,2026-11-23
@@ -1940,7 +1942,7 @@ pinbus,721,EL PORVENIR RUBIALES,CO002784,new,,2026-11-23,2026-11-23
 pinbus,721:Terminal de El Porvenir Rubiales,Terminal de El Porvenir Rubiales,CO002815,new,,2026-11-23,2026-11-23
 pinbus,727,SANTA ROSA DEL SUR,CO000594,exact,1.0,2026-11-23,2026-11-23
 pinbus,727:Terminal de Santa Rosa Del Sur,Terminal de Santa Rosa Del Sur,CO002145,exact,1.0,2026-11-23,2026-11-23
-pinbus,72:Terminal de Agustin Codazzi,Terminal de Agustin Codazzi,CO002103,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,72:Terminal de Agustin Codazzi,Terminal de Agustin Codazzi,CO002103,manual,1.0,2026-11-23,2026-11-23
 pinbus,73,COROZAL,CO000904,exact,1.0,2026-11-23,2026-11-23
 pinbus,730,OLIVAL,CO000990,exact,1.0,2026-11-23,2026-11-23
 pinbus,730:Terminal de Olival,Terminal de Olival,CO001904,exact,1.0,2026-11-23,2026-11-23
@@ -1949,13 +1951,13 @@ pinbus,732,LANDAZURI,CO001243,exact,1.0,2026-11-23,2026-11-23
 pinbus,733,SAN JUAN DE URABA,CO000256,exact,1.0,2026-11-23,2026-11-23
 pinbus,733:Terminal de San Juan De Uraba,Terminal de San Juan De Uraba,CO001533,exact,1.0,2026-11-23,2026-11-23
 pinbus,736,EL REPOSO,CO000797,exact,1.0,2026-11-23,2026-11-23
-pinbus,736:Terminal de El Reposo,Terminal de El Reposo,CO002762,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,736:Terminal de El Reposo,Terminal de El Reposo,CO002762,manual,1.0,2026-11-23,2026-11-23
 pinbus,737,ZIPAQUIRA,CO000872,exact,1.0,2026-11-23,2026-11-23
 pinbus,737:Terminal de Zipaquira,Terminal de Zipaquira,CO002379,exact,1.0,2026-11-23,2026-11-23
 pinbus,73:Terminal de Corozal,Terminal de Corozal,CO002319,exact,1.0,2026-11-23,2026-11-23
 pinbus,74,COVENAS,CO000905,exact,1.0,2026-11-23,2026-11-23
 pinbus,744,SAN JOSE DEL NUS,CO000255,exact,1.0,2026-11-23,2026-11-23
-pinbus,744:Terminal de San Jose Del Nus,Terminal de San Jose Del Nus,CO001532,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,744:Terminal de San Jose Del Nus,Terminal de San Jose Del Nus,CO001532,manual,1.0,2026-11-23,2026-11-23
 pinbus,74:Terminal de Covenas,Terminal de Covenas,CO002314,exact,1.0,2026-11-23,2026-11-23
 pinbus,75,CRUCE DE CHIRIGUANA,CO000628,exact,1.0,2026-11-23,2026-11-23
 pinbus,754,PUEBLO NUEVO,CO000926,exact,1.0,2026-11-23,2026-11-23
@@ -2024,11 +2026,11 @@ pinbus,83:Terminal de El Playon,Terminal de El Playon,CO001998,exact,1.0,2026-11
 pinbus,840,Cicuco,CO000475,exact,1.0,2026-11-23,2026-11-23
 pinbus,840:Terminal de Cicuco,Terminal de Cicuco,CO002530,exact,1.0,2026-11-23,2026-11-23
 pinbus,841,LA PAZ,CO000344,exact,1.0,2026-11-23,2026-11-23
-pinbus,841:Terminal de LA PAZ,Terminal de LA PAZ,CO001659,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,841:Terminal de LA PAZ,Terminal de LA PAZ,CO001659,manual,1.0,2026-11-23,2026-11-23
 pinbus,85,FACATATIVA,CO000325,exact,1.0,2026-11-23,2026-11-23
 pinbus,85:Terminal de Facatativa,Terminal de Facatativa,CO001838,exact,1.0,2026-11-23,2026-11-23
 pinbus,86,FONTIBON,CO001022,exact,1.0,2026-11-23,2026-11-23
-pinbus,86:Terminal de Fontibon,Terminal de Fontibon,CO002727,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,86:Terminal de Fontibon,Terminal de Fontibon,CO002727,manual,1.0,2026-11-23,2026-11-23
 pinbus,87,FUNDACION,CO001091,exact,1.0,2026-11-23,2026-11-23
 pinbus,87:Terminal de Fundacion,Terminal de Fundacion,CO001828,exact,1.0,2026-11-23,2026-11-23
 pinbus,88,GUADUAS,CO000903,exact,1.0,2026-11-23,2026-11-23
@@ -2054,7 +2056,7 @@ pinbus,97,LISAMA SANTANDER,CO002764,new,,2026-11-23,2026-11-23
 pinbus,97:Terminal de Lisama Santander,Terminal de Lisama Santander,CO002820,new,,2026-11-23,2026-11-23
 pinbus,98,LOMA DE POTRERILLO,CO002632,exact,1.0,2026-11-23,2026-11-23
 pinbus,98:Terminal de Loma De Potrerillo,Terminal de Loma De Potrerillo,CO002821,new,,2026-11-23,2026-11-23
-pinbus,99,LOMA DEL BALSAMO,CO002760,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,99,LOMA DEL BALSAMO,CO002760,manual,0.8,2026-11-23,2026-11-23
 pinbus,99:Terminal de Loma Del Balsamo,Terminal de Loma Del Balsamo,CO002822,new,,2026-11-23,2026-11-23
 pinbus,9:Terminal de Mocoa,Terminal de Mocoa,CO002307,exact,1.0,2026-11-23,2026-11-23
 pinbus,ABRIAQUI,Terminal de Abriaqui,CO001294,legacy,,,
@@ -2242,7 +2244,7 @@ pinbus,LAS MERCEDES,Terminal de Las Mercedes,CO001994,legacy,,,
 pinbus,LEJANIAS,Terminal de Lejanias,CO002041,legacy,,,
 pinbus,LIBORINA,Terminal de Liborina,CO001371,legacy,,,
 pinbus,LOMA DE POTRERILLO,Terminal de Loma De Potrerillo,CO002632,legacy,,,
-pinbus,LOMA DEL BALSAMO,Terminal de Loma Del Balsamo,CO002633,legacy,,,
+pinbus,LOMA DEL BALSAMO,Terminal de Loma Del Balsamo,CO002760,legacy,,,
 pinbus,LORICA,Terminal de Lorica,CO002238,legacy,,,
 pinbus,LOS PATIOS,Terminal de Los Patios,CO001668,legacy,,,
 pinbus,LOS PINOS,Terminal de Los Pinos,CO002243,legacy,,,
@@ -2361,7 +2363,7 @@ pinbus,SANTANA.,Terminal de Santana,CO002589,legacy,,,
 pinbus,SARAVENA,Terminal de Saravena,CO001517,legacy,,,
 pinbus,SILVANIA,Terminal de Silvania,CO002384,legacy,,,
 pinbus,SIMITI,Terminal de Simiti,CO002286,legacy,,,
-pinbus,SIMON BOLIVAR BARRANQUILLA,Terminal de Simon Bolivar Barranquilla,CO001567,legacy,,,
+pinbus,SIMON BOLIVAR BARRANQUILLA,Terminal de Simon Bolivar Barranquilla,CO002414,legacy,,,
 pinbus,SINCELEJO,Terminal de Sincelejo,CO002399,legacy,,,
 pinbus,SOACHA,Terminal de Soacha,CO002306,legacy,,,
 pinbus,SOATA,Terminal de Soata,CO002587,legacy,,,
@@ -3766,7 +3768,7 @@ redbus,203762,Carmen De Apicala,CO000314,new,,2026-10-23,2026-10-23
 redbus,203763,Terminal De Carmen De Apicala,CO001665,new,,2026-10-23,2026-10-23
 redbus,203764,Apulo,CO000263,new,,2026-10-23,2026-10-23
 redbus,203765,Terminal De Apulo,CO001744,new,,2026-10-23,2026-10-23
-redbus,203769,Oficina Simon Bolivar,CO001567,new,,2026-10-23,2026-10-23
+redbus,203769,Oficina Simon Bolivar,CO002414,new,,2026-10-23,2026-10-23
 redbus,203794,Terminal De Medellín Del Ariarí,CO002026,new,,2026-10-23,2026-10-23
 redbus,203802,Terminal De San Carlos De Guaroa,CO001682,new,,2026-10-23,2026-10-23
 redbus,204072,Lejanias,CO001021,new,,2026-10-23,2026-10-23
@@ -5099,7 +5101,7 @@ redbus,323054,Chigorodó (Bodega),CO001424,new,,2026-10-23,2026-10-23
 redbus,323055,El Totumo,CO002403,manual,,2026-10-23,2026-10-23
 redbus,323087,San Adolfo,CO000237,new,,2026-10-23,2026-10-23
 redbus,323088,Parada San Adolfo (Hui),CO001515,new,,2026-10-23,2026-10-23
-redbus,323637,Terminal de San Jose del Guaviare,CO002151,new,,2026-10-23,2026-10-23
+redbus,323637,Terminal de San Jose del Guaviare,CO002148,new,,2026-10-23,2026-10-23
 redbus,323897,Parque Tayrona,CO001273,new,,2026-10-23,2026-10-23
 redbus,323903,Oficina ASOTAYRONA,CO001606,new,,2026-10-23,2026-10-23
 redbus,324012,Siachoque,CO000526,new,,2026-10-23,2026-10-23

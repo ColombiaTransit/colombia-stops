@@ -1,0 +1,18 @@
+old_stop_id,new_stop_id,old_name,date,note
+CO001567,CO002414,Oficina Simon Bolivar,2026-11-23,Simón Bolívar Barranquilla: oficina (oude coördinaat = stadspunt) en stop (Photon) zijn dezelfde plek
+CO002151,CO002148,Terminal de San Jose del Guaviare,2026-11-23,Terminal van San José del Guaviare dubbel (twee redBus-ID's)
+CO002633,CO002760,Loma Del Balsamo,2026-11-23,Loma del Bálsamo dubbel (oude stopdatabase en handmatig)
+CO002765,CO000216,Albania Cerrejón,2026-11-23,"Albania Cerrejón (Pinbus) = Albania Cerajon (redBus, tikfout)"
+CO002766,CO002626,Cuatro Vias,2026-11-23,"Cuatro Vías: nieuw uit Pinbus, bestond al (oude Pinbus-koppeling)"
+CO002772,CO000594,Santa Rosa,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002773,CO000949,La Bateca,2026-11-23,La Bateca (Pinbus) = Labateca
+CO002787,CO001456,Terminal de Albania Cerrejón,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002790,CO001591,Terminal de Cali - vía Armenia,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002791,CO002165,Quibdó vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002792,CO002164,Istmina vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002793,CO002168,Condoto vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002794,CO002467,Salento vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002795,CO001813,Tadó vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002803,CO002643,Ánimas vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002804,CO001406,Terminal de Aguachica Conexion,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002806,CO001837,Maicao conexión Barranquilla,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"

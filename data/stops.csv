@@ -1554,7 +1554,6 @@ CO001563,Terminal De Candelaria,terminal,CO000264,Atlántico,Candelaria,,,,0,,
 CO001564,Terminal De Galapa,terminal,CO000265,Atlántico,Galapa,10.9117065,-74.8800566,osm,0,,
 CO001565,Terminal de malambo,terminal,CO000285,Atlántico,Malambo,,,,0,,
 CO001566,Terminal De Manati,terminal,CO000266,Atlántico,Manati,,,,0,,
-CO001567,Oficina Simon Bolivar,office,CO000300,Atlántico,Barranquilla,10.9450144,-74.7763193,legacy,0,,
 CO001568,Terminal De Sabanagrande,terminal,CO000283,Atlántico,Sabanagrande,,,,0,,
 CO001569,Terminal De Carpintero,terminal,CO000751,Santander,Carpintero,,,,0,,
 CO001570,Terminal de Tauramena,terminal,CO000753,Casanare,Tauramena,5.0188996,-72.7506349,photon,0,,photon: house
@@ -2127,7 +2126,6 @@ CO002146,Terminal De V. Rosario,terminal,CO000972,Norte de Santander,Villa Del R
 CO002147,Terminal de San Jose,terminal,CO000973,Huila,San Jose De Isnos,1.9297283,-76.214573,legacy,0,,
 CO002148,Terminal de San Jose,terminal,CO000989,Guaviare,San Jose del Guaviare,2.569331,-72.643097,legacy,0,,
 CO002149,Exp. Puerto Lleras La Mesa,stop,CO000938,Cundinamarca,Puerto Lleras - La Mesa,,,,0,,
-CO002151,Terminal de San Jose del Guaviare,terminal,CO000989,Guaviare,San Jose del Guaviare,,,,0,,
 CO002152,Terminal De Chasques,terminal,CO000427,Boyacá,Chasques,,,,0,,
 CO002153,Terminal De Chivata,terminal,CO000468,Boyacá,Chivata,,,,0,,
 CO002154,Terminal De Chiquiza,terminal,CO000452,Boyacá,Chiquiza,,,,0,,
@@ -2573,14 +2571,13 @@ CO002621,Aeropuerto,airport,CO000692,Arauca,Cravo Norte,6.31184,-70.21297,legacy
 CO002622,Agustin Codazzi,city,,Cesar,Agustin Codazzi,10.04148,-73.23748,legacy,0,,alleen in oude stopdatabase
 CO002624,Campohermoso,city,,Boyacá,Campohermoso,5.0306483,-73.1039997,legacy,0,,alleen in oude stopdatabase
 CO002625,Cruce Restrepo,city,,Meta,Cruce Restrepo,4.2589513,-73.5601409,legacy,0,,alleen in oude stopdatabase
-CO002626,Cuatro Vias,city,,Magdalena,Cuatro Vias,11.41457,-72.40637,legacy,0,,alleen in oude stopdatabase
+CO002626,Cuatro Vias,city,,La Guajira,Cuatro Vias,11.41457,-72.40637,legacy,0,,alleen in oude stopdatabase departement was Magdalena; coördinaat en Pinbus (LAG) zeggen La Guajira
 CO002627,Horizontes,city,,Antioquia,Horizontes,6.5987231994971225,-75.73928547811971,legacy,0,,alleen in oude stopdatabase
 CO002628,Kilometro 23,city,,Santander,Kilometro 23,6.963136,-73.7017913,legacy,0,,alleen in oude stopdatabase
 CO002629,La Argentina,city,,Huila,La Argentina,2.1969957,-75.980436,legacy,1,,ook redbus 'La Argenina' (195210)
 CO002630,La Cabuya,city,,Arauca,La Cabuya,6.12761,-72.02202,legacy,0,,alleen in oude stopdatabase
 CO002631,La Tebaida,city,,Quindío,La Tebaida,4.453982,-75.789646,legacy,0,,alleen in oude stopdatabase
 CO002632,Loma De Potrerillo,city,,Cesar,Loma De Potrerillo,9.6205907,-73.5911071,legacy,0,,alleen in oude stopdatabase
-CO002633,Loma Del Balsamo,city,,Magdalena,Loma Del Balsamo,10.2978282,-74.039081,legacy,0,,alleen in oude stopdatabase
 CO002634,Palmeras,city,,,Palmeras,,,,0,,alleen in oude stopdatabase
 CO002635,Paz Del Rio,city,,Boyacá,Paz Del Rio,5.98578,-72.74748,legacy,0,,alleen in oude stopdatabase
 CO002636,Roldanillo,city,,Valle del Cauca,Roldanillo,4.410578,-76.153915,legacy,0,,alleen in oude stopdatabase
@@ -2700,15 +2697,11 @@ CO002761,Primavera (Flota Cachirá),stop,CO000671,Santander,El Playon,7.6292024,
 CO002762,El Reposo (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,,,,0,,"NIET EXPORTEREN: plek niet gezocht; Flota Cachirá La Vega 9 min - El Reposo - Villanueva - Cáchira (weg El Playón - Cáchira, Norte de Santander); redbus noemt hem El Reposo (Ant) en koppelde hem aan El Reposo in Urabá"
 CO002763,Villanueva (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,7.6952762,-73.0844002,manual,1,,"handmatig gecontroleerd (kruispunt met een paar huizen aan de weg El Playón - Cáchira, zonder plaatsnaam in Google/OSM; Flota Cachirá 12 min vóór Cáchira); redbus 316848 is bij Flota Cachirá deze halte (override in gtfs-redbus), bij Morichal Villanueva (Casanare)"
 CO002764,Lisama Santander,city,,Santander,Lisama Santander,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002765,Albania Cerrejón,city,,La Guajira,Albania Cerrejón,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002766,Cuatro Vias,city,,La Guajira,Cuatro Vias,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002767,San Juan,city,,La Guajira,San Juan,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002768,El Cruce de la Loma,city,,Cesar,El Cruce De La Loma,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002769,Puerto Concordia,city,,Meta,Puerto Concordia,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002770,La Merced,city,,Antioquia,La Merced,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002771,Loma Del Medio,city,,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002772,Santa Rosa,city,,Bolívar,Santa Rosa,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002773,La Bateca,city,,Norte de Santander,La Bateca,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002774,Restrepo,city,,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002775,Belalcazar,city,,Caldas,Belalcazar,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002776,Las Mercedes,city,,Boyacá,Las Mercedes,,,,0,,NAKIJKEN: nieuw uit Pinbus
@@ -2722,15 +2715,8 @@ CO002783,Villarrica,city,,Tolima,Villarrica,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002784,El Porvenir Rubiales,city,,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002785,Viani,city,,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002787,Terminal de Albania Cerrejón,terminal,CO002765,La Guajira,Albania Cerrejón,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002788,Terminal de Cuatro Vias,terminal,CO002766,La Guajira,Cuatro Vias,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002789,Terminal de La Loma Cruce,terminal,CO002768,Cesar,El Cruce de la Loma,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002790,Terminal de Cali - vía Armenia,terminal,CO000787,Valle del Cauca,Cali,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002791,Quibdó vía Pereira,stop,CO000618,Chocó,Quibdo,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002792,Istmina vía Pereira,stop,CO000619,Chocó,Istmina,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002793,Condoto vía Pereira,stop,CO000608,Chocó,Condoto,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002794,Salento vía Pereira,stop,CO001231,Quindío,Salento,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002795,Tadó vía Pereira,stop,CO000607,Chocó,Tado,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Horizontes,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,,,,0,,NAKIJKEN: nieuw uit Pinbus
@@ -2738,10 +2724,7 @@ CO002799,Terminal Cartagena V. al mar,terminal,CO000518,Bolívar,Cartagena,,,,0,
 CO002800,Terminal de Loma Del Medio,terminal,CO002771,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002801,Variante Necocli,stop,CO000153,Antioquia,Necocli,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002803,Ánimas vía Pereira,stop,CO000036,Chocó,Animas,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002804,Terminal de Aguachica Conexion,terminal,CO000128,Cesar,Aguachica,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002806,Maicao conexión Barranquilla,stop,CO001081,La Guajira,Maicao,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002807,Terminal de Restrepo,terminal,CO002774,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002808,Barrancabermeja (La 28),stop,CO000354,Santander,Barrancabermeja,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002809,Terminal de Ricaurte,terminal,CO000868,Cundinamarca,Ricaurte,,,,0,,NAKIJKEN: nieuw uit Pinbus

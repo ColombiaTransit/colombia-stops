@@ -32,6 +32,7 @@ from __future__ import annotations
 import argparse
 import csv
 import os
+import re
 import sqlite3
 from collections import Counter, defaultdict
 from datetime import date
@@ -48,6 +49,15 @@ def stop_kind(name: str) -> str:
     if n.startswith(("aeropuerto", "aerop")):
         return "airport"
     return "stop"
+
+
+VARIANT_RE = re.compile(r"\s*[-–]?\s*(v[ií]a\s+\S+|conexi[oó]n(\s+\S+)?)\s*$", re.IGNORECASE)
+
+
+def strip_variant(name: str) -> str:
+    """'Salento vía Pereira' -> 'Salento', 'Terminal de Cali - vía Armenia' -> 'Terminal de Cali',
+    'Maicao conexión Barranquilla' -> 'Maicao': verkoopvarianten van dezelfde terminal."""
+    return VARIANT_RE.sub("", name).strip()
 
 
 def best(cands: list[dict], n_sources) -> dict:
@@ -80,14 +90,22 @@ def main() -> None:
     existing = {(r["source"], r["source_stop_id"]): r for r in sources}
     src_by_stop = defaultdict(set)
     for r in sources:
-        src_by_stop[r["stop_id"]].add(r["source_name"])
+        if r["source"] != SOURCE or r["method"] == "legacy":   # nieuwe Pinbus-rijen niet als bewijs (kringredenering)
+            src_by_stop[r["stop_id"]].add(r["source_name"])
     for a in aliases:
         src_by_stop[a["stop_id"]].add(a["alias"])
+    # Stops die deze import zelf eerder aanmaakte (alleen een Pinbus-koppeling): geen kandidaat bij het
+    # zoeken, anders vindt een Pinbus-naam zichzelf; wel hergebruiken als er niets beters is.
+    only_pinbus = defaultdict(set)
+    for r in sources:
+        only_pinbus[r["stop_id"]].add(r["source"])
+    pinbus_made = {s["stop_id"] for s in stops
+           if s["notes"].startswith("NAKIJKEN: nieuw uit Pinbus") and only_pinbus[s["stop_id"]] <= {SOURCE}}
     children = defaultdict(list)
     for s in stops:
-        if s["parent_id"]:
+        if s["parent_id"] and s["stop_id"] not in pinbus_made:
             children[s["parent_id"]].append(s)
-    cities_cs = [s for s in stops if s["kind"] == "city"]
+    cities_cs = [s for s in stops if s["kind"] == "city" and s["stop_id"] not in pinbus_made]
     city_by_name_dep = defaultdict(list)
     city_by_name = defaultdict(list)
     for s in cities_cs:
@@ -101,6 +119,11 @@ def main() -> None:
 
     review = []
     stats = Counter()
+
+    def reuse(src_id):
+        """Bestaande (niet-oude) koppeling naar een bestaande stop: hergebruiken i.p.v. opnieuw aanmaken."""
+        r = existing.get((SOURCE, src_id))
+        return r["stop_id"] if r and r["method"] != "legacy" and r["stop_id"] in by_id else None
 
     def link(src_id, name, stop_id, method, conf):
         key = (SOURCE, src_id)
@@ -132,6 +155,9 @@ def main() -> None:
                 if by_id[redbus[rid]]["kind"] != "city":
                     via_redbus_stop[pid] = redbus[rid]
     n_src = Counter(r["stop_id"] for r in sources)
+    # oude Pinbus-koppelingen op plaatsnaam (method 'legacy'): naam -> stop
+    legacy = {norm(r["source_stop_id"]): r["stop_id"] for r in sources
+              if r["source"] == SOURCE and r["method"] == "legacy" and r["stop_id"] in by_id}
     airports = [s for s in stops if s["kind"] == "airport"]
     # namen uit de routedirectory voor ID's die niet in de stedenlijst staan (bv. 192, 203)
     if "landing_routes" in has:
@@ -144,12 +170,12 @@ def main() -> None:
     city_map = {}
     for pid in sorted(used, key=lambda x: int(x) if x.isdigit() else 0):
         name, code = pcities.get(pid, (None, ""))
+        if (SOURCE, pid) in existing and existing[(SOURCE, pid)]["method"] == "manual":
+            city_map[pid] = existing[(SOURCE, pid)]["stop_id"]
+            continue
         if not name:
             review.append({"source_stop_id": pid, "pinbus_name": "", "result": "onbekend",
                            "stop_id": "", "note": "Pinbus-ID zonder naam (niet in stedenlijst of directory)"})
-            continue
-        if (SOURCE, pid) in existing and existing[(SOURCE, pid)]["method"] == "manual":
-            city_map[pid] = existing[(SOURCE, pid)]["stop_id"]
             continue
         dep = DEPARTMENTS.get(code, "")
         dc_bogus = code == "DC" and norm(name) not in DC_PLACES
@@ -184,6 +210,18 @@ def main() -> None:
                            "stop_id": b["stop_id"], "note": "meerdere steden in colombia-stops (dubbel?): "
                            + ", ".join(f"{c['stop_id']} {c['name']}" for c in cands) + f"; gekozen {b['stop_id']}"})
             continue
+        lg = legacy.get(norm(name)) or legacy.get(base)
+        if lg:
+            t = by_id[lg]
+            tcity = t if t["kind"] == "city" else by_id.get(t["parent_id"])
+            if tcity and (tcity["department"] == dep or dc_bogus or not dep):
+                city_map[pid] = link(pid, name, tcity["stop_id"], "fuzzy", "0.8")
+                review.append({"source_stop_id": pid, "pinbus_name": f"{name} ({code})", "result": "fuzzy",
+                               "stop_id": tcity["stop_id"], "note": f"via oude Pinbus-koppeling op naam: {t['name']}"})
+                if t["kind"] != "city":
+                    via_redbus_stop[pid] = t["stop_id"]
+                stats["stad via oude Pinbus-naam"] += 1
+                continue
         anyd = city_by_name.get(norm(name)) or city_by_name.get(base) or []
         if dc_bogus and len(anyd) == 1:
             city_map[pid] = link(pid, name, anyd[0]["stop_id"], "fuzzy", "0.8")
@@ -191,6 +229,15 @@ def main() -> None:
             review.append({"source_stop_id": pid, "pinbus_name": f"{name} ({code})", "result": "fuzzy",
                            "stop_id": anyd[0]["stop_id"], "note": f"Pinbus zegt DC; gekoppeld aan "
                            f"{anyd[0]['name']} ({anyd[0]['department']}) op unieke naam"})
+            continue
+        prev = reuse(pid)
+        if prev:
+            city_map[pid] = link(pid, name, prev, existing[(SOURCE, pid)]["method"] if prev not in pinbus_made
+                                 else "new", existing[(SOURCE, pid)]["confidence"])
+            stats["stad eerder gekoppeld"] += 1
+            if prev in pinbus_made:
+                review.append({"source_stop_id": pid, "pinbus_name": f"{name} ({code})", "result": "nieuw",
+                               "stop_id": prev, "note": "eerder nieuw aangemaakt, nog geen bestaande stad gevonden"})
             continue
         s = {"stop_id": new_id(), "name": name.strip().title() if name.isupper() else name.strip(), "kind": "city",
              "parent_id": "", "department": "" if dc_bogus else dep, "municipality": name.strip().title(),
@@ -278,6 +325,32 @@ def main() -> None:
                 continue
         core = []
         multi = exact or core
+        base_name = strip_variant(tname)
+        if base_name and base_name != tname:
+            # verkoopvariant ('Salento vía Pereira'): zelfde halte als de naam zonder de variant,
+            # of de hoofdterminal van de plaats
+            nb = norm(base_name)
+            cand = [k for k in kids if any(norm(x) == nb for x in names_of[k["stop_id"]])]
+            if not cand and not words_without(base_name, city["name"], pname):
+                cand = ([by_id[via_redbus_stop[pid]]] if pid in via_redbus_stop else
+                        [k for k in kids if k["kind"] == "terminal"] or
+                        [k for k in kids if any(not words_without(x, city["name"], pname) for x in names_of[k["stop_id"]])])
+            if cand:
+                b = best(cand, lambda x: n_src[x])
+                link(src_id, tname, b["stop_id"], "exact", "0.9")
+                stats["halte verkoopvariant"] += 1
+                continue
+        prev = reuse(src_id)
+        if prev and (prev in pinbus_made or by_id[prev]["parent_id"] == city["stop_id"]):
+            link(src_id, tname, prev, "new" if prev in pinbus_made else existing[(SOURCE, src_id)]["method"],
+                 existing[(SOURCE, src_id)]["confidence"])
+            if prev in pinbus_made:
+                by_id[prev]["parent_id"] = city["stop_id"]
+                stats["halte nieuw (eerder)"] += 1
+                review.append({"source_stop_id": src_id, "pinbus_name": tname, "result": "nieuw", "stop_id": prev,
+                               "note": f"eerder nieuw aangemaakt in {city['name']}, nog geen bestaande halte "
+                               f"gevonden ({n} deeltrajecten)"})
+            continue
         s = {"stop_id": new_id(), "name": tname.strip(), "kind": stop_kind(tname), "parent_id": city["stop_id"],
              "department": city["department"], "municipality": city["name"], "lat": "", "lon": "",
              "coord_source": "", "verified": "0", "url": "", "notes": "NAKIJKEN: nieuw uit Pinbus"}
@@ -289,6 +362,29 @@ def main() -> None:
         review.append({"source_stop_id": src_id, "pinbus_name": tname, "result": "nieuw", "stop_id": s["stop_id"],
                        "note": (("meerdere kandidaten: " + ", ".join(f"{k['stop_id']} {k['name']}" for k in multi))
                                 if multi else f"geen halte met deze naam in {city['name']}") + f" ({n} deeltrajecten)"})
+
+    # Stops die eerder door deze import zijn aangemaakt en nu geen koppeling meer hebben (de Pinbus-
+    # halte wijst nu naar een bestaande stop): verwijderen en vastleggen in merged_stops.csv.
+    linked = {r["stop_id"] for r in sources}
+    has_children = {x["parent_id"] for x in stops}
+    orphans = [x for x in stops if x["stop_id"] not in linked and x["stop_id"] not in has_children
+               and x["notes"].startswith("NAKIJKEN: nieuw uit Pinbus")]
+    if orphans:
+        from merge_stops import MERGED, MERGED_COLS, read_merged
+        merged = read_merged()
+        old_src = {r["stop_id"]: r["source_stop_id"] for r in read("stop_sources") if r["source"] == SOURCE}
+        now = {r["source_stop_id"]: r["stop_id"] for r in sources if r["source"] == SOURCE}
+        for o in orphans:
+            new = now.get(old_src.get(o["stop_id"], ""), "")
+            merged.append({"old_stop_id": o["stop_id"], "new_stop_id": new, "old_name": o["name"],
+                           "date": today, "note": "nieuw uit Pinbus, bleek te bestaan"})
+            stats["opgeruimd"] += 1
+        stops = [x for x in stops if x not in orphans]
+        with open(MERGED, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=MERGED_COLS, lineterminator="\n")
+            w.writeheader()
+            for m in sorted(merged, key=lambda m: m["old_stop_id"]):
+                w.writerow({c: m.get(c, "") for c in MERGED_COLS})
 
     write("stops", stops)
     write("stop_sources", sources)
