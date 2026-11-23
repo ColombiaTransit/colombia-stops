@@ -2712,7 +2712,7 @@ CO002800,Terminal de Loma Del Medio,terminal,CO002771,Antioquia,Loma Del Medio,,
 CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,7.1268938,-73.1199417,manual,1,,"nieuw uit Pinbus; OSM node/6944280185 'Sotra Magdalena' (kantoor Sotramagdalena in het centrum; alleen Sotramagdalena gebruikt dit punt); bevestigd met Street View (feb 2022): kantoor/encomiendas Sotramagdalena, Cl. 28 #25-08, bord met Simití, San Pablo, Pto Wilches, B/manga"
 CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002807,Restrepo - Cruce,stop,CO002774,Meta,Restrepo,4.2589513,-73.5601409,legacy,0,,halte langs de doorgaande weg Yopal-Villavicencio (Ruta 65) bij de afslag naar Restrepo; punt uit legacy 'Cruce Restrepo'; Transportes Morichal (Pinbus 'Terminal de Restrepo')
-CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,5.613363,-75.4573539,manual,0,,nieuw uit Pinbus; vertrekpunt bij het centrale park van Aguadas (geen terminal); Empresa Arauca; punt gekozen door gebruiker
 CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,4.7405801,-74.2645748,osm,0,,nieuw uit Pinbus; coördinaat OSM way/963223579
 CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,3.8934,-76.3120,manual,0,,"nieuw uit Pinbus; halte langs de weg: klaverblad Ruta 25 (Troncal de Occidente) x Ruta 40, ~600 m zuid van de terminal (samen met gebruiker gekozen)"
 CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus

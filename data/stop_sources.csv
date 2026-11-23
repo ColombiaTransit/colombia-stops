@@ -1817,7 +1817,7 @@ pinbus,532,TAMESIS,CO000044,exact,1.0,2026-11-23,2026-11-23
 pinbus,534,CHIQUINQUIRA,CO000502,exact,1.0,2026-11-23,2026-11-23
 pinbus,534:Terminal de Chiquinquira,Terminal de Chiquinquira,CO002159,exact,1.0,2026-11-23,2026-11-23
 pinbus,536,AGUADAS,CO000023,exact,1.0,2026-11-23,2026-11-23
-pinbus,536:Terminal de Aguadas,Terminal de Aguadas,CO002810,new,,2026-11-23,2026-11-23
+pinbus,536:Terminal de Aguadas,Terminal de Aguadas,CO002810,manual,1.0,2026-11-23,2026-11-23
 pinbus,538,VICTORIA,CO000722,exact,1.0,2026-11-23,2026-11-23
 pinbus,538:Terminal de Victoria,Terminal de Victoria,CO001893,exact,1.0,2026-11-23,2026-11-23
 pinbus,539,PACORA,CO000780,exact,1.0,2026-11-23,2026-11-23
