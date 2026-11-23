@@ -1327,7 +1327,7 @@ pinbus,170,IPIALES,CO000691,exact,1.0,2026-11-23,2026-11-23
 pinbus,170:Terminal de Ipiales,Terminal de Ipiales,CO001839,exact,1.0,2026-11-23,2026-11-23
 pinbus,174,MARINILLA,CO000111,exact,1.0,2026-11-23,2026-11-23
 pinbus,174:Terminal de Marinilla,Terminal de Marinilla,CO001388,exact,1.0,2026-11-23,2026-11-23
-pinbus,177,San Juan,CO002767,new,,2026-11-23,2026-11-23
+pinbus,177,San Juan,CO000843,manual,1.0,2026-11-23,2026-11-23
 pinbus,178,SAN LUIS,CO000214,exact,1.0,2026-11-23,2026-11-23
 pinbus,179,URUMITA,CO000818,exact,1.0,2026-11-23,2026-11-23
 pinbus,179:Terminal de Urumita,Terminal de Urumita,CO002081,exact,1.0,2026-11-23,2026-11-23
