@@ -1689,7 +1689,7 @@ pinbus,431:Terminal de Mogotes,Terminal de Mogotes,CO001817,exact,1.0,2026-11-23
 pinbus,432,SAN JOAQUIN,CO001030,exact,1.0,2026-11-23,2026-11-23
 pinbus,432:Terminal de San Joaquin,Terminal de San Joaquin,CO001689,exact,1.0,2026-11-23,2026-11-23
 pinbus,433,ONZAGA,CO000939,exact,1.0,2026-11-23,2026-11-23
-pinbus,433:Terminal de Onzaga,Terminal de Onzaga,CO002805,new,,2026-11-23,2026-11-23
+pinbus,433:Terminal de Onzaga,Terminal de Onzaga,CO002805,manual,1.0,2026-11-23,2026-11-23
 pinbus,434,GUATAPE,CO000060,exact,1.0,2026-11-23,2026-11-23
 pinbus,434:Terminal de Guatape,Terminal de Guatape,CO001342,exact,1.0,2026-11-23,2026-11-23
 pinbus,435,SAN RAFAEL,CO000181,exact,1.0,2026-11-23,2026-11-23
