@@ -21,6 +21,28 @@ FILES = {
 KINDS = {"city", "terminal", "stop", "office", "airport"}   # city = plaats (groepering), geen echte halte
 METHODS = {"exact", "fuzzy", "manual", "import", "new", "legacy"}
 COORD_SOURCES = {"", "manual", "osm", "redbus", "legacy", "photon"}
+# Departementen volgens ISO 3166-2:CO (code -> naam zoals in stops.csv). Bogotá is een eigen
+# Distrito Capital (CO-DC), geen deel van Cundinamarca. Pinbus gebruikt deze codes ('COR (Todas)').
+DEPARTMENTS = {
+    "AMA": "Amazonas", "ANT": "Antioquia", "ARA": "Arauca", "ATL": "Atlántico", "BOL": "Bolívar",
+    "BOY": "Boyacá", "CAL": "Caldas", "CAQ": "Caquetá", "CAS": "Casanare", "CAU": "Cauca", "CES": "Cesar",
+    "CHO": "Chocó", "COR": "Córdoba", "CUN": "Cundinamarca", "DC": "Bogotá D.C.", "GUA": "Guainía",
+    "GUV": "Guaviare", "HUI": "Huila", "LAG": "La Guajira", "MAG": "Magdalena", "MET": "Meta",
+    "NAR": "Nariño", "NSA": "Norte de Santander", "PUT": "Putumayo", "QUI": "Quindío", "RIS": "Risaralda",
+    "SAP": "San Andrés y Providencia", "SAN": "Santander", "SUC": "Sucre", "TOL": "Tolima",
+    "VAC": "Valle del Cauca", "VAU": "Vaupés", "VID": "Vichada",
+}
+# Plaatsen binnen het Distrito Capital (departement 'Bogotá D.C.').
+DC_PLACES = {"bogota", "bogota d c", "fontibon", "yomasa", "usme", "suba", "bosa", "kennedy", "engativa", "usaquen"}
+
+
+def canonical_department(dept: str, place: str = "") -> str:
+    """Bogotá en zijn localidades horen bij 'Bogotá D.C.', niet bij Cundinamarca (zoals redBus doet)."""
+    if norm(place) in DC_PLACES:
+        return DEPARTMENTS["DC"]
+    return dept
+
+
 # ruime grenzen van Colombia (incl. San Andrés)
 BBOX = (-82.0, -4.3, -66.8, 13.6)   # lon_min, lat_min, lon_max, lat_max
 

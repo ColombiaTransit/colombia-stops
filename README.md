@@ -33,10 +33,38 @@ Regels:
     python scripts/build.py                       # dist/stops.sqlite, dist/stops.geojson, dist/map.html
     python scripts/import_redbus.py redbus.db     # nieuwe redbus-locaties opnemen (herhaalbaar)
     python scripts/import_legacy.py Stops.db      # oude stopdatabase (PowerShell-project), eenmalig
+    python scripts/import_pinbus.py pinbus.db     # Pinbus-steden en -opstappunten koppelen (herhaalbaar)
 
 Bronnen in `stop_sources`: `redbus` (station-ID), `legacy` (stop_id uit de oude
-database), `pinbus` en `teletiquete` (plaatsnaam zoals die bron hem gebruikt, uit de oude
-koppeltabel).
+database), `teletiquete` (plaatsnaam uit de oude koppeltabel) en `pinbus`:
+- Pinbus-stad-ID (bv. `44` = Montería) en `<stad-ID>:<opstappunt>` (bv. `44:Terminal de Monteria`),
+  uit [gtfs-pinbus](https://github.com/mvanlaar/gtfs-pinbus); Pinbus geeft opstappunten alleen als
+  naam, zonder eigen ID;
+- de oudere rijen met een plaatsnaam als ID (`ABRIAQUI`, method `legacy`) komen uit de oude
+  koppeltabel en botsen daar niet mee.
+
+## Departementen
+
+`department` volgt ISO 3166-2:CO (`DEPARTMENTS` in `scripts/stopslib.py`, gecontroleerd door
+`validate.py`). **Bogotá is een eigen Distrito Capital (`DC`, "Bogotá D.C.")**, niet Cundinamarca;
+dat geldt ook voor Fontibón en Yomasa. RedBus zet Bogotá onder Cundinamarca;
+`import_redbus.py` corrigeert dat (`canonical_department`).
+
+Pinbus gebruikt dezelfde ISO-codes ('COR (Todas)'), maar zet `DC` ook bij veel plaatsen buiten
+Bogotá (Aguazul, Leticia, Jamundí, Piendamó…): `DC` telt daar niet als departement.
+
+## Pinbus (`import_pinbus.py`)
+
+Stad via de redBus-koppeling (tabel `city_map` in pinbus.db), anders op naam + departement,
+anders nieuw. Opstappunt binnen die stad op naam (ook bronnamen en aliassen), op eigen woorden
+('Simón Bolívar Barranquilla' = 'Barranquilla - Simon Bolivar'), of bij een generieke naam
+('Terminal de X') de enige terminal of halte daar; anders nieuw (zonder coördinaat, `NAKIJKEN:`).
+Vliegvelden zijn bij Pinbus een "stad" en worden aan de airport-stop gekoppeld.
+Twijfelgevallen staan in `data/pinbus_review.csv` (wordt elke run opnieuw geschreven); een
+correctie zet je in `stop_sources` met method `manual`, die laat het script staan.
+
+Stand 23-11-2026 (week 23–29 nov): 472 steden en 403 opstappunten; gewogen naar deeltrajecten
+95,7% exact, 3,1% fuzzy, 1,2% nieuw; 98,2% met eigen coördinaat, 1,3% via de stad.
 
 Redbus heeft voor één terminal vaak meerdere records ('Terminal de Duitama', 'Terminal de
 Transporte Duitama'); die worden bij het importeren één stop.

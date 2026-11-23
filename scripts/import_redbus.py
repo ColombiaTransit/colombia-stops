@@ -19,7 +19,7 @@ import sqlite3
 import csv
 import os
 
-from stopslib import DATA, distance_km, next_id, norm, read, terminal_key, write
+from stopslib import canonical_department, DATA, distance_km, next_id, norm, read, terminal_key, write
 
 SOURCE = "redbus"
 OFFICE_WORDS = ("agencia", "oficina", "taquilla", "punto de venta")
@@ -92,7 +92,7 @@ def main() -> None:
             continue
         if used is not None and not is_city and sid not in used:
             continue
-        dept = depts.get(rb["department_id"], "")
+        dept = canonical_department(depts.get(rb["department_id"], ""), name if is_city else "")
         if is_city:
             key = (norm(name), dept)
             if key in city_index:

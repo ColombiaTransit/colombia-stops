@@ -7,7 +7,7 @@ from __future__ import annotations
 import sys
 from collections import Counter
 
-from stopslib import BBOX, COORD_SOURCES, KINDS, METHODS, read
+from stopslib import BBOX, COORD_SOURCES, DEPARTMENTS, KINDS, METHODS, read
 
 
 def main() -> int:
@@ -45,6 +45,8 @@ def main() -> int:
                 errors.append(f"{sid}: coord_source ontbreekt bij coördinaat")
         if s["coord_source"] not in COORD_SOURCES:
             errors.append(f"{sid}: onbekende coord_source {s['coord_source']!r}")
+        if s["department"] and s["department"] not in DEPARTMENTS.values():
+            errors.append(f"{sid}: onbekend departement {s['department']!r} (zie DEPARTMENTS in stopslib, ISO 3166-2:CO)")
         if s["verified"] not in ("", "0", "1"):
             errors.append(f"{sid}: verified moet 0, 1 of leeg zijn")
 

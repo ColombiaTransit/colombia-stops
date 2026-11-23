@@ -33,7 +33,7 @@ PLACE_KINDS = set(RANK)
 def dept_key(name: str) -> str:
     n = norm(name)
     if n.startswith("bogota"):
-        return "cundinamarca"          # redbus zet Bogotá onder Cundinamarca
+        return "cundinamarca"          # Bogotá D.C. ligt midden in Cundinamarca; OSM en bronnen verschillen
     if "san andres" in n:
         return "san andres"
     return n

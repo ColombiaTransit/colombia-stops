@@ -200,7 +200,7 @@ CO000198,La Honda,city,,Antioquia,La Honda,6.7802722,-75.8276703,osm,0,,
 CO000199,Santo Domingo,city,,Antioquia,Santo Domingo,6.4712210,-75.1643724,osm,0,,
 CO000200,El Brasil,city,,Antioquia,El Brasil,,,,0,,
 CO000201,Cruce Aipe,city,,Huila,Cruce Aipe,,,,0,,
-CO000202,Alto Cocal,city,,Huila,Alto Cocal,3.1418690,-75.5162041,manual,1,,"vereda Alto Cocal aan de weg San Luis - Aipecito (Neiva)"
+CO000202,Alto Cocal,city,,Huila,Alto Cocal,3.1418690,-75.5162041,manual,1,,vereda Alto Cocal aan de weg San Luis - Aipecito (Neiva)
 CO000203,Esmeralda Alta,city,,Tolima,Esmeralda Alta,,,,0,,
 CO000204,Alto Roblar,city,,Huila,Alto Roblar,,,,0,,
 CO000205,La Quiebra,city,,Antioquia,La Quiebra,,,,0,,
@@ -373,7 +373,7 @@ CO000372,Beteitiva,city,,Boyacá,Beteitiva,5.9108483,-72.8089216,osm,0,,
 CO000373,Betulia,city,,Santander,Betulia,6.9009558,-73.2834658,legacy,0,,
 CO000374,Belen,city,,Huila,Belen,2.2009693,-76.0482561,manual,1,,"corregimiento van La Plata aan de weg naar Puracé; redbus 203178 is bij Coomotor deze Belén (override in gtfs-redbus), bij Cootrachica Belén (Boyacá)"
 CO000375,Becerril,city,,Cesar,Becerril,9.7034543,-73.280116,legacy,0,,
-CO000376,Berlin,city,,Santander,Berlin,7.1866820,-72.8779710,manual,1,,"corregimiento van Tona aan de Ruta 66 (Bucaramanga - Pamplona)"
+CO000376,Berlin,city,,Santander,Berlin,7.1866820,-72.8779710,manual,1,,corregimiento van Tona aan de Ruta 66 (Bucaramanga - Pamplona)
 CO000377,Pueblo Bello,city,,Cesar,Pueblo Bello,10.4119057,-73.5909603,osm,0,,
 CO000378,Cruce Berbeo,city,,Boyacá,Cruce Berbeo,,,,0,,
 CO000379,San Bernardo,city,,Santander,San Bernardo,6.4836320,-74.1782737,osm,0,,
@@ -571,7 +571,7 @@ CO000570,El Espino,city,,Boyacá,El Espino,6.4825869,-72.496081,legacy,0,,
 CO000571,La Capilla,city,,Boyacá,La Capilla,5.0957919,-73.4446854,osm,0,,
 CO000572,Santa Maria,city,,Boyacá,Santa Maria,4.8613796,-73.2618803,osm,0,,
 CO000573,San Pablo,city,,Bolívar,San Pablo,7.478177,-73.9220564,legacy,0,,
-CO000574,Bogota,city,,Cundinamarca,Bogota,4.7706348,-74.0430029,legacy,0,,
+CO000574,Bogota,city,,Bogotá D.C.,Bogota,4.7706348,-74.0430029,legacy,0,,
 CO000575,Buena vista,city,,Huila,Buena vista,,,,0,,
 CO000576,Puerto Negro,city,,Bolívar,Puerto Negro,8.8514818,-74.1701333,osm,0,,
 CO000577,Puerto Serviez,city,,Boyacá,Puerto Serviez,6.2212573,-74.5640535,osm,0,,
@@ -747,7 +747,7 @@ CO000748,Cajamarca,city,,Tolima,Cajamarca,4.4412605,-75.4299009,legacy,0,,
 CO000749,Calamar,city,,Guaviare,Calamar,1.9607924,-72.6548396,osm,0,,
 CO000750,Monterrey,city,,Casanare,Monterrey,4.8840622,-72.8934286,legacy,0,,
 CO000751,Carpintero,city,,Santander,Carpintero,8.1075274,-73.8045836,osm,0,,
-CO000752,Cauchitos,city,,Huila,Cauchitos,3.2757400,-75.4003700,manual,1,,"langs de weg Aipe - Praga (Aipe)"
+CO000752,Cauchitos,city,,Huila,Cauchitos,3.2757400,-75.4003700,manual,1,,langs de weg Aipe - Praga (Aipe)
 CO000753,Tauramena,city,,Casanare,Tauramena,5.0134140,-72.7507084,osm,0,,
 CO000754,Villanueva,city,,Casanare,Villanueva,4.6147866,-72.9253833,osm,0,,
 CO000755,Cabuyaro,city,,Meta,Cabuyaro,4.28851,-72.79011,legacy,0,,
@@ -872,7 +872,7 @@ CO000874,Cuestesita,city,,La Guajira,Cuestesita,,,,0,,
 CO000875,Fosca,city,,Cundinamarca,Fosca,4.3389335,-73.9385092,osm,0,,
 CO000876,Macheta,city,,Cundinamarca,Macheta,5.0805754,-73.6087079,legacy,0,,
 CO000877,Cumaribo,city,,Vichada,Cumaribo,4.4471495,-69.7975845,osm,0,,
-CO000878,Yomasa,city,,Cundinamarca,Yomasa,,,,0,,
+CO000878,Yomasa,city,,Bogotá D.C.,Yomasa,,,,0,,
 CO000879,Gutierrez,city,,Cundinamarca,Gutierrez,4.2545658,-74.0031684,osm,0,,
 CO000880,Coyaima,city,,Tolima,Coyaima,3.7993906,-75.1945858,osm,0,,
 CO000881,Cumaral,city,,Meta,Cumaral,4.2694383,-73.489144,legacy,0,,
@@ -885,7 +885,7 @@ CO000887,Monteria,city,,Córdoba,Monteria,8.7483364,-75.8676178,legacy,0,,
 CO000888,Girardot,city,,Cundinamarca,Girardot,4.3027997,-74.8049587,legacy,0,,
 CO000889,Villeta,city,,Cundinamarca,Villeta,5.0079124,-74.4731031,legacy,0,,
 CO000890,Colombia,city,,Huila,Colombia,3.3758991,-74.8019303,osm,0,,
-CO000891,Cocal,city,,Huila,Cocal,3.1202350,-75.4922373,manual,1,,"vereda El Cocal aan de weg San Luis - Aipecito (Neiva)"
+CO000891,Cocal,city,,Huila,Cocal,3.1202350,-75.4922373,manual,1,,vereda El Cocal aan de weg San Luis - Aipecito (Neiva)
 CO000892,Mesitas,city,,Cundinamarca,Mesitas,4.5803716,-74.4433550,manual,1,,Mesitas del Colegio (El Colegio); OSM-koppeling wees naar een andere Mesitas in oost-Cundinamarca (116 km verderop)
 CO000893,Silvania,city,,Cundinamarca,Silvania,4.4028503,-74.3876569,legacy,0,,
 CO000894,Mosquera,city,,Cundinamarca,Mosquera,4.7002001,-74.2385058,osm,0,,
@@ -928,7 +928,7 @@ CO000930,Delgaditas,city,,Tolima,Delgaditas,5.0987430,-75.2362233,osm,0,,
 CO000931,Delicias,city,,Huila,Delicias,3.2800695,-74.9733971,manual,1,,
 CO000932,Desquite,city,,Huila,Desquite,3.1950000,-75.0310000,manual,1,,El Desquite: caserío/vereda in de gemeente Baraya (Huila)
 CO000933,Iles,city,,Nariño,Iles,0.9698295,-77.5201636,osm,0,,
-CO000934,Llanitos,city,,Huila,Llanitos,3.2840280,-75.2667030,manual,1,,"langs de weg Aipe - Praga (Aipe)"
+CO000934,Llanitos,city,,Huila,Llanitos,3.2840280,-75.2667030,manual,1,,langs de weg Aipe - Praga (Aipe)
 CO000935,La Llanada,city,,Santander,La Llanada,6.5607618,-73.2337155,osm,0,,
 CO000936,Puerto Lleras,city,,Meta,Puerto Lleras,3.2697276,-73.3756016,osm,0,,
 CO000937,La Llana,city,,Norte de Santander,La Llana,8.3685338,-72.6056556,osm,0,,
@@ -996,7 +996,7 @@ CO000999,Sub Granada,city,,Meta,Sub Granada,,,,0,,
 CO001000,La Gran Via,city,,Cundinamarca,La Gran Via,4.6508922,-74.4144584,osm,0,,
 CO001001,Tunja Grande,city,,Nariño,Tunja Grande,1.3561387,-77.3128429,osm,0,,
 CO001002,Potrero Grande,city,,Huila,Potrero Grande,,,,0,,
-CO001003,La Granja,city,,Tolima,La Granja,3.1972070,-75.6131800,manual,1,,"langs de weg Planadas - Santa Rita"
+CO001003,La Granja,city,,Tolima,La Granja,3.1972070,-75.6131800,manual,1,,langs de weg Planadas - Santa Rita
 CO001004,Nueva Granada,city,,Magdalena,Nueva Granada,9.8018198,-74.3923786,osm,0,,
 CO001005,Valle De San Jose,city,,Santander,Valle De San Jose,6.4480153,-73.1443007,osm,0,,
 CO001006,Valle de San Juan,city,,Tolima,Valle de San Juan,4.2003577,-75.1180693,osm,0,,
@@ -1015,7 +1015,7 @@ CO001018,La Libertad,city,,Huila,La Libertad,,,,0,,
 CO001019,La Linea,city,,Huila,La Linea,2.3392969,-75.8563342,osm,0,,
 CO001020,San Gil,city,,Santander,San Gil,6.55446,-73.14883,legacy,0,,
 CO001021,Lejanias,city,,Meta,Lejanias,3.52749,-74.02312,legacy,0,,
-CO001022,Fontibon,city,,Cundinamarca,Fontibon,4.680045,-74.1548805,legacy,0,,
+CO001022,Fontibon,city,,Bogotá D.C.,Fontibon,4.680045,-74.1548805,legacy,0,,
 CO001023,Horizonte,city,,Huila,Horizonte,,,,0,,
 CO001024,Hotel,city,,Huila,Hotel,,,,0,,
 CO001025,Fortalecillas,city,,Huila,Fortalecillas,3.0375473,-75.2506844,osm,0,,
@@ -1438,7 +1438,7 @@ CO001445,Terminal de Bello,terminal,CO000158,Antioquia,Bello,,,,0,,
 CO001446,Terminal de Betania,terminal,CO000159,Antioquia,Betania,,,,0,,
 CO001447,Terminal de Buritica,terminal,CO000160,Antioquia,Buritica,6.71970,-75.90690,legacy,0,,
 CO001448,Terminal de Cañasgordas,terminal,CO000161,Antioquia,Cañasgordas,6.7498592,-76.0253457,legacy,0,,
-CO001449,Agencia Transoriente,office,CO000574,Cundinamarca,Bogota,4.5979150,-74.0854560,manual,1,,"handmatig gecontroleerd (Transoriente 'Para Choachí', Calle 6 # 15-28, Bogotá; in OSM als busstation)"
+CO001449,Agencia Transoriente,office,CO000574,Bogotá D.C.,Bogota,4.5979150,-74.0854560,manual,1,,"handmatig gecontroleerd (Transoriente 'Para Choachí', Calle 6 # 15-28, Bogotá; in OSM als busstation)"
 CO001450,Variante Zapata,stop,CO000162,Antioquia,Zapata,,,,0,,
 CO001451,Variante Uveros,stop,CO000163,Antioquia,Uveros,,,,0,,
 CO001452,Variante Damaquiel,stop,CO000164,Antioquia,Damaquiel,,,,0,,
@@ -1869,7 +1869,7 @@ CO001886,Guachucal,stop,CO001041,Nariño,Guachucal,0.9573434,-77.7333581,osm,0,,
 CO001887,Consaca Parque principal,stop,CO000851,Nariño,Consaca,,,,0,,
 CO001888,Terminal El Rincon,terminal,CO001133,Nariño,Rincon,,,,0,,
 CO001889,Terminal de Esmeraldas,terminal,CO000706,Nariño,Esmeraldas,,,,0,,
-CO001890,Terminal de Rosario,terminal,CO002749,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"handmatig gecontroleerd (centrum El Rosario; Transcordillera Pasto - El Rosario 180 min - Policarpa); stad gecorrigeerd (redbus-correctie)"
+CO001890,Terminal de Rosario,terminal,CO002749,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,handmatig gecontroleerd (centrum El Rosario; Transcordillera Pasto - El Rosario 180 min - Policarpa); stad gecorrigeerd (redbus-correctie)
 CO001891,Terminal de Sidon,terminal,CO001130,Nariño,Sidon,,,,0,,
 CO001892,Terminal de Pizanda,terminal,CO001131,Nariño,Pizanda,,,,0,,
 CO001893,Terminal de Victoria,terminal,CO000722,Caldas,Victoria,5.3121784,-74.9125459,photon,0,,photon: street
@@ -2010,10 +2010,10 @@ CO002029,Terminal Ubaque,terminal,CO000907,Cundinamarca,Ubaque,4.4833760,-73.933
 CO002030,Variante El Ébano,stop,CO002745,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,"benadering: variante bij Mesitas del Colegio, naam niet gevonden; Coomofu Salitre - El Ébano (in de ritten 'MESITAS') - El Triunfo 23 min - Viotá; coördinaat = Mesitas; stad gecorrigeerd (redbus-correctie, was Córdoba)"
 CO002031,Terminal De Barranco De Loba,terminal,CO000365,Bolívar,Barranco De Loba,,,,0,,
 CO002032,Terminal de El 22,terminal,CO000659,Huila,El 22,,,,0,,
-CO002033,Terminal del Sur,terminal,CO000574,Cundinamarca,Bogota,4.5965297,-74.1764209,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-sur,
-CO002034,Terminal Satelite Norte,terminal,CO000574,Cundinamarca,Bogota,4.7706348,-74.0430029,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-norte,
-CO002035,Terminal Salitre,terminal,CO000574,Cundinamarca,Bogota,4.6531459,-74.1154237,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-salitre,
-CO002036,Terminal Transoriente,terminal,CO000574,Cundinamarca,Bogota,4.7687949,-74.0434640,osm,0,,
+CO002033,Terminal del Sur,terminal,CO000574,Bogotá D.C.,Bogota,4.5965297,-74.1764209,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-sur,
+CO002034,Terminal Satelite Norte,terminal,CO000574,Bogotá D.C.,Bogota,4.7706348,-74.0430029,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-norte,
+CO002035,Terminal Salitre,terminal,CO000574,Bogotá D.C.,Bogota,4.6531459,-74.1154237,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-salitre,
+CO002036,Terminal Transoriente,terminal,CO000574,Bogotá D.C.,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002037,Terminal De Cruce Del Venado,terminal,CO000701,Casanare,Cruce Del Venado,,,,0,,
 CO002038,Terminal De El Carmen,terminal,CO000687,Huila,El Carmen De Oporapa,,,,0,,
 CO002039,Terminal de El Carmen de Bolivar,terminal,CO000393,Bolívar,El Carmen De Bolivar,9.7105384,-75.1119681,legacy,0,,
@@ -2117,7 +2117,7 @@ CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.662
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
 CO002138,Terminal Loma-Potrerillo,terminal,CO000840,Cesar,Loma-Potrerillo,,,,0,,
 CO002139,Parque Principal de Paz de Río,stop,CO000345,Boyacá,Paz De Rio,5.9855144,-72.7492883,manual,1,,handmatig: parque principal
-CO002140,Sierra del Gramal,stop,CO000985,Huila,Sierra de Gramal,2.9982250,-75.0739300,manual,1,,"handmatig: Sierra del Gramal (Tello); Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral"
+CO002140,Sierra del Gramal,stop,CO000985,Huila,Sierra de Gramal,2.9982250,-75.0739300,manual,1,,handmatig: Sierra del Gramal (Tello); Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO002141,Terminal de Puerta,terminal,CO000986,Sucre,Puerta de Hierro,9.42712,-75.24047,legacy,0,,
 CO002142,Terminal de San Juan Nepomuceno,terminal,CO000587,Bolívar,San Juan Nepomuceno,9.9536100,-75.0867000,manual,1,,"handmatig gecontroleerd (San Juan Nepomuceno, Bolívar, langs de Troncal; Expreso Brasilia en Unitransco (Terminal de San Juan), Rápido El Carmen (SAN JUAN) en Rápido Ochoa (San Juan de Nepomuceno) samengevoegd)"
 CO002143,Terminal de Cienaga de oro,terminal,CO000842,Córdoba,Cienaga de oro,8.8694369,-75.618459,legacy,0,,
@@ -2345,7 +2345,7 @@ CO002368,Terminal De Tocaima,terminal,CO000886,Cundinamarca,Tocaima,4.45679,-74.
 CO002369,Terminal De Cumaribo,terminal,CO000877,Vichada,Cumaribo,,,,0,,
 CO002370,Terminal de Timana,terminal,CO001062,Huila,Timana,1.974732,-75.933105,legacy,0,,
 CO002371,Terminal de Ucrania,terminal,CO001063,Huila,Ucrania,,,,0,,
-CO002372,Terminal De Yomasa,terminal,CO000878,Cundinamarca,Yomasa,,,,0,,
+CO002372,Terminal De Yomasa,terminal,CO000878,Bogotá D.C.,Yomasa,,,,0,,
 CO002374,Terminal de Zipacon,terminal,CO000871,Cundinamarca,Zipacon,4.7594374,-74.380165,legacy,0,,
 CO002375,Terminal de Zuluaga,terminal,CO001065,Huila,Zuluaga,2.252498322875107,-75.52806348279537,legacy,0,,
 CO002376,Terminal de Pinares,terminal,CO001078,Huila,Pinares,,,,0,,
@@ -2389,7 +2389,7 @@ CO002415,Terminal Terrestre,terminal,CO001147,Sucre,Sincelejo,9.2945753,-75.3838
 CO002416,Barranquilla,stop,CO000300,Atlántico,Barranquilla,10.9938599,-74.7926118,osm,0,,
 CO002417,CALI VIA POPAYAN,stop,CO000787,Valle del Cauca,Cali,,,,0,,
 CO002418,"ARMENIA, QUI",stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
-CO002419,Terminal Bogota Sur,terminal,CO000574,Cundinamarca,Bogota,4.7687949,-74.0434640,osm,0,,
+CO002419,Terminal Bogota Sur,terminal,CO000574,Bogotá D.C.,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002420,ARMENIA,stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
 CO002421,Term. VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4443578,-73.2430164,photon,0,,photon: poi
 CO002422,VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4651733,-73.2529512,osm,0,,
@@ -2439,7 +2439,7 @@ CO002473,San Jacinto,stop,CO000582,Bolívar,San Jacinto,9.8296174,-75.1218628,os
 CO002474,El Quince,stop,CO002756,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,"handmatig gecontroleerd (km 15 aan de Ruta 60 vanaf El Carmen de Atrato, tussen El Siete en El 18); Rápido Ochoa: Medellín 6 u, El Siete 2 u; stad gecorrigeerd (redbus-correctie)"
 CO002475,Manglar,stop,CO000125,Antioquia,Manglar,6.6940954,-75.9498596,osm,0,,
 CO002476,La floresta,stop,CO000223,Antioquia,La Floresta,6.6353915,-74.8625112,osm,0,,
-CO002477,Tutunendo,stop,CO000616,Chocó,Tutunendo,5.7440680,-76.5416730,manual,1,,"handmatig gecontroleerd (Tutunendo aan de Ruta 60 Quibdó - Medellín)"
+CO002477,Tutunendo,stop,CO000616,Chocó,Tutunendo,5.7440680,-76.5416730,manual,1,,handmatig gecontroleerd (Tutunendo aan de Ruta 60 Quibdó - Medellín)
 CO002478,Pinguro,stop,CO000127,Antioquia,Pinguro,6.6742076,-75.9016512,osm,0,,
 CO002479,San José del Nus,stop,CO000255,Antioquia,San José Del Nus,6.4963666,-74.8308372,osm,0,,
 CO002480,Pueblo Nuevo,stop,CO000926,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,osm,0,,
@@ -2496,7 +2496,7 @@ CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,10.0824842,-75.1378644
 CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1432200,-75.2773870,manual,1,,"handmatig gecontroleerd (Sincerín, Arjona, Bolívar, aan de Troncal; Rápido El Carmen); stad gecorrigeerd (redbus-correctie); photon: street"
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
 CO002544,Terminal de Ramiriqui,terminal,CO000491,Boyacá,Ramiriqui,5.4011493,-73.3347983,legacy,0,,
-CO002546,Terminal de Bogota Salitre,terminal,CO000574,Cundinamarca,Bogota,4.7687949,-74.0434640,osm,0,,
+CO002546,Terminal de Bogota Salitre,terminal,CO000574,Bogotá D.C.,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002547,PAZ DE ARIPORO,stop,CO000316,Casanare,Paz De Ariporo,5.8815393,-71.8929380,osm,0,,
 CO002548,CARTAGO CENTRO,stop,CO000769,Valle del Cauca,Cartago,4.7479072,-75.9095997,photon,0,,photon: poi
 CO002549,Terminal de Garzan,terminal,CO001083,Huila,Garzon,2.1956397,-75.6419752,osm,0,,
@@ -2538,9 +2538,9 @@ CO002586,Terminal Riosucio,terminal,CO000738,Caldas,Riosucio,5.4230954,-75.70496
 CO002587,Terminal de Soata,terminal,CO000435,Boyacá,Soata,6.33525,-72.68094,legacy,0,,
 CO002588,LA GRAN VIA,stop,CO001000,Cundinamarca,La Gran Via,4.6508922,-74.4144584,osm,0,,
 CO002589,SANTANA,stop,CO001222,Putumayo,Santana,0.5979579,-76.5692108,legacy,0,,
-CO002590,BOGOTA D.C.,stop,CO000574,Cundinamarca,Bogota,4.6533817,-74.0836331,osm,0,,
+CO002590,BOGOTA D.C.,stop,CO000574,Bogotá D.C.,Bogota,4.6533817,-74.0836331,osm,0,,
 CO002591,SOTAQUIRA,stop,CO000414,Boyacá,Sotaquira,5.7654530,-73.2478186,osm,0,,
-CO002592,Calle 72 con Carrera 13 (Porciúncula),stop,CO000574,Cundinamarca,Bogota,4.6587939,-74.0586994,manual,1,,"handmatig: paradero Transportadora el Triunfo (La Calera/Guasca) op Calle 72 bij Carrera 13, Porciúncula; geen kantoor"
+CO002592,Calle 72 con Carrera 13 (Porciúncula),stop,CO000574,Bogotá D.C.,Bogota,4.6587939,-74.0586994,manual,1,,"handmatig: paradero Transportadora el Triunfo (La Calera/Guasca) op Calle 72 bij Carrera 13, Porciúncula; geen kantoor"
 CO002593,Agencia Calera,office,CO000725,Cundinamarca,Calera,4.7204380,-73.9676080,manual,1,,"handmatig gecontroleerd (Calle 8 # 2A-17, La Calera; Transportadora el Triunfo)"
 CO002594,Terminal Guasca,terminal,CO000853,Cundinamarca,Guasca,4.8689936,-73.8751931,osm,0,,
 CO002595,Maicao,stop,CO001081,La Guajira,Maicao,11.3773054,-72.2387633,osm,0,,
@@ -2561,7 +2561,7 @@ CO002609,Terminal San Jose,terminal,CO001036,Nariño,San Jose(pas),1.4745107,-77
 CO002610,Policarpa,stop,CO001165,Nariño,Policarpa,1.6289295,-77.4583943,manual,1,,handmatig: halte langs de weg
 CO002611,Agencia Remolino BP,office,CO001263,Nariño,Remolino,1.6747720,-77.3304252,manual,1,,"handmatig gecontroleerd (El Remolino, Panamericana; Transcordillera noteert 360 min vanaf Pasto, met de auto ~2 u)"
 CO002612,Agencia Santa Rosa,office,CO001199,Nariño,Santa Rosa,1.6128563,-77.0607087,photon,0,,photon: street
-CO002613,Agencia Rosario,office,CO002749,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"handmatig gecontroleerd (centrum El Rosario; Transcordillera Pasto - El Rosario 180 min - Policarpa); stad gecorrigeerd (redbus-correctie)"
+CO002613,Agencia Rosario,office,CO002749,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,handmatig gecontroleerd (centrum El Rosario; Transcordillera Pasto - El Rosario 180 min - Policarpa); stad gecorrigeerd (redbus-correctie)
 CO002614,Agencia Esmeraldas,office,CO000706,Nariño,Esmeraldas,,,,0,,
 CO002615,Agencia Pisanda,office,CO001132,Nariño,Pisanda,,,,0,,
 CO002616,Agencia Rincon,office,CO001133,Nariño,Rincon,,,,0,,NIET EXPORTEREN: plek niet te vinden; Transcordillera Agencia Pasto → Rincón 240 min
@@ -2664,38 +2664,97 @@ CO002723,Av. Bolognesi,stop,,,,,,,0,,
 CO002724,Terminal La Union - Pasto,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,photon,0,,photon: poi
 CO002725,SAMANIEGO,stop,CO001264,Nariño,Samaniego,,,,0,,
 CO002726,Parque Principal,stop,CO000775,Nariño,Carlosama,0.8635021,-77.7270001,manual,1,,handmatig gecontroleerd (parque principal Carlosama)
-CO002727,FONTIBON,stop,CO001022,Cundinamarca,Fontibon,4.6798670,-74.1547780,manual,1,,"handmatig gecontroleerd (Fontibón, Bogotá; Expreso Brasilia)"
+CO002727,FONTIBON,stop,CO001022,Bogotá D.C.,Fontibon,4.6798670,-74.1547780,manual,1,,"handmatig gecontroleerd (Fontibón, Bogotá; Expreso Brasilia)"
 CO002728,Sincerín,city,,Bolívar,Sincerín,,,,0,,aangemaakt via redbus-correctie
 CO002729,San Cayetano,city,,Bolívar,San Cayetano,,,,0,,aangemaakt via redbus-correctie
 CO002730,Sevilla,city,,Magdalena,Sevilla,,,,0,,aangemaakt via redbus-correctie
 CO002731,Las Ahuyamas,city,,Bolívar,Las Ahuyamas,,,,0,,aangemaakt via redbus-correctie
 CO002732,El Paujil,city,,Caquetá,El Paujil,,,,0,,aangemaakt via redbus-correctie
 CO002733,Gallego,city,,Huila,Gallego,,,,0,,aangemaakt via redbus-correctie
-CO002735,Escaño,city,,Huila,Escaño,3.3057890,-75.4977790,manual,1,,"langs de weg Praga - La Ceja (Aipe); aangemaakt via redbus-correctie"
+CO002735,Escaño,city,,Huila,Escaño,3.3057890,-75.4977790,manual,1,,langs de weg Praga - La Ceja (Aipe); aangemaakt via redbus-correctie
 CO002736,El Totumo,city,,Antioquia,El Totumo,,,,0,,aangemaakt via redbus-correctie
 CO002737,Sisga,city,,Cundinamarca,Sisga,5.0908916,-73.7164187,manual,0,,aangemaakt via redbus-correctie
 CO002738,Santa Cecilia,city,,Risaralda,Santa Cecilia,5.2218858,-76.0301770,manual,1,,corregimiento van Pueblo Rico; aangemaakt via redbus-correctie
 CO002739,Montebello,city,,Huila,Montebello,3.2571008,-75.0743322,manual,1,,"vereda bij Baraya, tussen Delicias en El Desquite; aangemaakt via redbus-correctie"
 CO002740,La Reforma,city,,Santander,La Reforma,,,,0,,aangemaakt via redbus-correctie
-CO002741,El Paso,city,,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,"Puente El Paso over de Cauca (Santa Fe de Antioquia - San Jerónimo); aangemaakt via redbus-correctie"
+CO002741,El Paso,city,,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,Puente El Paso over de Cauca (Santa Fe de Antioquia - San Jerónimo); aangemaakt via redbus-correctie
 CO002742,San Pedro,city,,Putumayo,San Pedro,0.6344079,-76.5820754,manual,1,,tussen Puerto Caicedo en Santana; aangemaakt via redbus-correctie
 CO002743,La Joya,city,,Putumayo,La Joya,0.7885381,-76.5745871,manual,1,,aangemaakt via redbus-correctie
-CO002745,El Ébano,city,,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,"benadering (Mesitas del Colegio); aangemaakt via redbus-correctie"
+CO002745,El Ébano,city,,Cundinamarca,El Ébano,4.5803716,-74.4433550,manual,1,,benadering (Mesitas del Colegio); aangemaakt via redbus-correctie
 CO002746,Oficina Sotramagdalena Puerto Wilches,office,CO001153,Santander,Puerto Wilches,7.3462506,-73.9043492,manual,1,,"handmatig gecontroleerd (Calle 4, Sotramagdalena-busje op Street View); redbus noemt het punt 'Oficina Puerto Wilches' maar hangt het onder 'Yuto (Cho)'"
-CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,"bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie"
+CO002747,Santa Leticia,city,,Cauca,Santa Leticia,2.2388865,-76.1702744,manual,1,,bergdorp in Puracé aan de weg La Plata - Popayán; aangemaakt via redbus-correctie
 CO002748,Corozal,city,,Huila,Corozal,2.9893440,-75.5112610,manual,1,,"vereda van Palermo aan de Vía a Gaitania (Coomotor Neiva - Palermo - Aipecito); redbus 196177 is bij Coomotor deze Corozal (override in gtfs-redbus), bij Expreso Brasilia Corozal (Sucre)"
 CO002749,El Rosario,city,,Nariño,El Rosario,1.7442039,-77.3344078,manual,1,,"gemeente El Rosario, noordelijk van El Remolino (Panamericana); redbus noemt het Rosario (nar); aangemaakt via redbus-correctie"
-CO002750,La Union,city,,Tolima,La Union,3.2021779,-75.5738361,manual,1,,"vereda aan de weg Planadas - Santa Rita (Coomotor-lijn Planadas - Aipe - Neiva); niet La Unión (Nariño)"
+CO002750,La Union,city,,Tolima,La Union,3.2021779,-75.5738361,manual,1,,vereda aan de weg Planadas - Santa Rita (Coomotor-lijn Planadas - Aipe - Neiva); niet La Unión (Nariño)
 CO002751,Terminal De La Union,terminal,CO002750,Tolima,La Union,3.2021779,-75.5738361,manual,1,,"handmatig gecontroleerd (weg Planadas - Santa Rita, op de klim na de Río Claro; Coomotor Río Claro 30 min - La Unión - Santa Rita 30 min); redbus 203212, los van CO001961 (La Unión, Nariño)"
-CO002752,Primavera,city,,Huila,Primavera,3.2564210,-75.5512910,manual,1,,"benadering langs de weg Santa Rita - Praga (Aipe); aangemaakt via redbus-correctie"
-CO002753,Tambo,city,,Huila,Tambo,3.3186700,-75.3259300,manual,1,,"langs de weg Aipe - Praga (Aipe); aangemaakt via redbus-correctie"
-CO002754,El Siete,city,,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,"corregimiento van El Carmen de Atrato; aangemaakt via redbus-correctie"
-CO002755,El Dieciocho,city,,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,"km 18 aan de Ruta 60 (Quibdó - El Carmen de Atrato); aangemaakt via redbus-correctie"
-CO002756,El Quince,city,,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,"km 15 aan de Ruta 60 (El Carmen de Atrato - Quibdó); aangemaakt via redbus-correctie"
+CO002752,Primavera,city,,Huila,Primavera,3.2564210,-75.5512910,manual,1,,benadering langs de weg Santa Rita - Praga (Aipe); aangemaakt via redbus-correctie
+CO002753,Tambo,city,,Huila,Tambo,3.3186700,-75.3259300,manual,1,,langs de weg Aipe - Praga (Aipe); aangemaakt via redbus-correctie
+CO002754,El Siete,city,,Chocó,El Siete,5.8681117,-76.1482880,manual,1,,corregimiento van El Carmen de Atrato; aangemaakt via redbus-correctie
+CO002755,El Dieciocho,city,,Chocó,El Dieciocho,5.7237880,-76.3679440,manual,1,,km 18 aan de Ruta 60 (Quibdó - El Carmen de Atrato); aangemaakt via redbus-correctie
+CO002756,El Quince,city,,Chocó,El Quince,5.7268200,-76.3027180,manual,1,,km 15 aan de Ruta 60 (El Carmen de Atrato - Quibdó); aangemaakt via redbus-correctie
 CO002757,La Gran Vía,city,,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"corregimiento in de Zona Bananera, tussen Sevilla en Varela"
 CO002758,Terminal De La Gran Via (Cootracar),terminal,CO002757,Magdalena,La Gran Vía,10.8525114,-74.1383471,manual,1,,"handmatig gecontroleerd (La Gran Vía, Zona Bananera); redbus 242764 is bij Cootracar deze halte (override in gtfs-redbus), bij Expreso Sol La Gran Vía in Cundinamarca"
 CO002759,Pradera,city,,Huila,Pradera,3.0912404,-75.6009194,manual,1,,"vereda La Pradera (Neiva), 7,7 km ten zuidwesten van Aipecito; aangemaakt via redbus-correctie"
-CO002760,Loma del Bálsamo,city,,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"plaats in de gemeente Algarrobo (Magdalena) aan de Ruta 45 tussen Fundación en El Copey; aangemaakt via redbus-correctie"
+CO002760,Loma del Bálsamo,city,,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,plaats in de gemeente Algarrobo (Magdalena) aan de Ruta 45 tussen Fundación en El Copey; aangemaakt via redbus-correctie
 CO002761,Primavera (Flota Cachirá),stop,CO000671,Santander,El Playon,7.6292024,-73.2492724,manual,1,,"handmatig gecontroleerd (POI Tienda Primavera aan de weg El Playón - Cáchira, gemeente El Playón, Santander); redbus 316603 is bij Flota Cachirá deze halte (override in gtfs-redbus), bij Expreso Brasilia Primavera (Caldas, Antioquia)"
 CO002762,El Reposo (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,,,,0,,"NIET EXPORTEREN: plek niet gezocht; Flota Cachirá La Vega 9 min - El Reposo - Villanueva - Cáchira (weg El Playón - Cáchira, Norte de Santander); redbus noemt hem El Reposo (Ant) en koppelde hem aan El Reposo in Urabá"
 CO002763,Villanueva (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,7.6952762,-73.0844002,manual,1,,"handmatig gecontroleerd (kruispunt met een paar huizen aan de weg El Playón - Cáchira, zonder plaatsnaam in Google/OSM; Flota Cachirá 12 min vóór Cáchira); redbus 316848 is bij Flota Cachirá deze halte (override in gtfs-redbus), bij Morichal Villanueva (Casanare)"
+CO002764,Lisama Santander,city,,Santander,Lisama Santander,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002765,Albania Cerrejón,city,,La Guajira,Albania Cerrejón,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002766,Cuatro Vias,city,,La Guajira,Cuatro Vias,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002767,San Juan,city,,La Guajira,San Juan,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002768,El Cruce de la Loma,city,,Cesar,El Cruce De La Loma,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002769,Puerto Concordia,city,,Meta,Puerto Concordia,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002770,La Merced,city,,Antioquia,La Merced,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002771,Loma Del Medio,city,,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002772,Santa Rosa,city,,Bolívar,Santa Rosa,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002773,La Bateca,city,,Norte de Santander,La Bateca,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002774,Restrepo,city,,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002775,Belalcazar,city,,Caldas,Belalcazar,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002776,Las Mercedes,city,,Boyacá,Las Mercedes,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002777,Trinidad,city,,Casanare,Trinidad,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002778,Cruce Cachipay,city,,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002779,Madrid,city,,Cundinamarca,Madrid,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002780,Calima,city,,Valle del Cauca,Calima,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002781,Icononzo,city,,Tolima,Icononzo,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002782,Samana,city,,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002783,Villarrica,city,,Tolima,Villarrica,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002784,El Porvenir Rubiales,city,,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002785,Viani,city,,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002787,Terminal de Albania Cerrejón,terminal,CO002765,La Guajira,Albania Cerrejón,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002788,Terminal de Cuatro Vias,terminal,CO002766,La Guajira,Cuatro Vias,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002789,Terminal de La Loma Cruce,terminal,CO002768,Cesar,El Cruce de la Loma,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002790,Terminal de Cali - vía Armenia,terminal,CO000787,Valle del Cauca,Cali,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002791,Quibdó vía Pereira,stop,CO000618,Chocó,Quibdo,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002792,Istmina vía Pereira,stop,CO000619,Chocó,Istmina,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002793,Condoto vía Pereira,stop,CO000608,Chocó,Condoto,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002794,Salento vía Pereira,stop,CO001231,Quindío,Salento,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002795,Tadó vía Pereira,stop,CO000607,Chocó,Tado,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Horizontes,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002799,Terminal Cartagena V. al mar,terminal,CO000518,Bolívar,Cartagena,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002800,Terminal de Loma Del Medio,terminal,CO002771,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002801,Variante Necocli,stop,CO000153,Antioquia,Necocli,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002803,Ánimas vía Pereira,stop,CO000036,Chocó,Animas,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002804,Terminal de Aguachica Conexion,terminal,CO000128,Cesar,Aguachica,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002806,Maicao conexión Barranquilla,stop,CO001081,La Guajira,Maicao,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002807,Terminal de Restrepo,terminal,CO002774,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002808,Barrancabermeja (La 28),stop,CO000354,Santander,Barrancabermeja,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002809,Terminal de Ricaurte,terminal,CO000868,Cundinamarca,Ricaurte,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002811,Terminal de Cruce Cachipay,terminal,CO002778,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002815,Terminal de El Porvenir Rubiales,terminal,CO002784,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002816,Terminal de Piscilago,terminal,CO001135,Tolima,Piscilago,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002819,Terminal de Kilometro 23,terminal,CO002628,Santander,Kilometro 23,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002820,Terminal de Lisama Santander,terminal,CO002764,Santander,Lisama Santander,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002821,Terminal de Loma De Potrerillo,terminal,CO002632,Cesar,Loma De Potrerillo,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002822,Terminal de Loma Del Balsamo,terminal,CO002760,Magdalena,Loma del Bálsamo,,,,0,,NAKIJKEN: nieuw uit Pinbus
