@@ -42,8 +42,8 @@ def merge(keep: str, drops: list[str], note: str = "") -> None:
         if d not in by_id or d == keep:
             sys.exit(f"onbekende of gelijke stop {d}")
         s = by_id[d]
-        if s["kind"] == "city" and k["kind"] != "city":
-            sys.exit(f"{d} is een city, {keep} niet: eerst de haltes omhangen")
+        if s["kind"] == "city" and k["kind"] != "city" and any(x["parent_id"] == d for x in stops):
+            sys.exit(f"{d} is een city met haltes, {keep} niet: eerst de haltes omhangen")
         for r in sources:
             if r["stop_id"] == d:
                 r["stop_id"] = keep
