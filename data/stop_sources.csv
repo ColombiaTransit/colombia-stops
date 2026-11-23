@@ -1940,7 +1940,7 @@ pinbus,6:Terminal de Neiva,Terminal de Neiva,CO002097,exact,1.0,2026-11-23,2026-
 pinbus,7,PITALITO,CO001084,exact,1.0,2026-11-23,2026-11-23
 pinbus,70,CIENAGA,CO000823,exact,1.0,2026-11-23,2026-11-23
 pinbus,700,SAMANA,CO002782,exact,1.0,2026-11-23,2026-11-23
-pinbus,700:Terminal de Samana,Terminal de Samana,CO002814,new,,2026-11-23,2026-11-23
+pinbus,700:Terminal de Samana,Terminal de Samana,CO002814,manual,1.0,2026-11-23,2026-11-23
 pinbus,709,SANTO DOMINGO,CO000199,exact,1.0,2026-11-23,2026-11-23
 pinbus,70:Terminal de Cienaga,Terminal de Cienaga,CO001844,exact,1.0,2026-11-23,2026-11-23
 pinbus,71,CISNEROS,CO000120,exact,1.0,2026-11-23,2026-11-23
