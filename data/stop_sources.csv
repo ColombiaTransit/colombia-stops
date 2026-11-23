@@ -1496,7 +1496,7 @@ pinbus,276:Terminal de La Honda,Terminal de La Honda,CO001482,exact,1.0,2026-11-
 pinbus,28,BARRANQUILLA,CO000300,exact,1.0,2026-11-23,2026-11-23
 pinbus,280,LLANADAS,CO000088,exact,1.0,2026-11-23,2026-11-23
 pinbus,280:Terminal de Llanadas,Terminal de Llanadas,CO001368,exact,1.0,2026-11-23,2026-11-23
-pinbus,283,LA MERCED,CO002770,new,,2026-11-23,2026-11-23
+pinbus,283,LA MERCED,CO002770,manual,1.0,2026-11-23,2026-11-23
 pinbus,286,EL JUNCO,CO000193,exact,1.0,2026-11-23,2026-11-23
 pinbus,286:Terminal de El Junco,Terminal de El Junco,CO002494,exact,1.0,2026-11-23,2026-11-23
 pinbus,28:Barranquilla - EDS Santa Maria,Barranquilla - EDS Santa Maria,CO002797,exact,1.0,2026-11-23,2026-11-23
