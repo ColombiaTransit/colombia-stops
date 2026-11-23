@@ -2563,7 +2563,7 @@ CO002621,Aeropuerto,airport,CO000692,Arauca,Cravo Norte,6.31184,-70.21297,legacy
 CO002622,Agustin Codazzi,city,,Cesar,Agustin Codazzi,10.04148,-73.23748,legacy,0,,alleen in oude stopdatabase
 CO002624,Campohermoso,city,,Boyacá,Campohermoso,5.0306483,-73.1039997,legacy,0,,alleen in oude stopdatabase
 CO002626,Cuatro Vias,city,,La Guajira,Cuatro Vias,11.41457,-72.40637,legacy,0,,alleen in oude stopdatabase departement was Magdalena; coördinaat en Pinbus (LAG) zeggen La Guajira
-CO002627,Horizontes,city,,Antioquia,Horizontes,6.5987231994971225,-75.73928547811971,legacy,0,,alleen in oude stopdatabase
+CO002627,Horizontes,city,,Antioquia,Sopetrán,6.5987231994971225,-75.73928547811971,legacy,0,,corregimiento Horizontes van Sopetrán (Antioquia); OSM village node/703179452 ligt ernaast
 CO002628,Kilometro 23,city,,Santander,Barrancabermeja,6.8628000,-73.7636000,osm,0,,"= Campo 23 (Caserío Campo 23, Barrancabermeja), kruising Ruta del Sol (45) x Troncal del Magdalena naar Barrancabermeja; OSM node/599032510 (hamlet Campo 23); legacy-coördinaat 6.963136,-73.7017913 was fout (12 km noordelijker)"
 CO002629,La Argentina,city,,Huila,La Argentina,2.1969957,-75.980436,legacy,1,,ook redbus 'La Argenina' (195210)
 CO002630,La Cabuya,city,,Arauca,La Cabuya,6.12761,-72.02202,legacy,0,,alleen in oude stopdatabase
@@ -2703,7 +2703,7 @@ CO002784,El Porvenir (Rubiales),city,,Meta,Puerto Gaitán,4.7360556,-71.4000123,
 CO002785,Viani,city,,Cundinamarca,Viani,4.8742600,-74.5624055,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168485
 CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,4.8455155,-74.6225366,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168496
 CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,11.4145104,-72.4065032,osm,0,,nieuw uit Pinbus; coördinaat OSM way/1249344873
-CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Horizontes,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Sopetrán,6.5982925,-75.7397195,osm,0,,"centrum van het corregimiento Horizontes (Sopetrán), geen terminal; Sotraurabá vanuit Medellín; OSM node/703179452"
 CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,11.03854,-74.82751,manual,0,,"nieuw uit Pinbus; EDS Terpel Santa María del Mar (Santa María Del Mar S.A.S.), Vía a La Playa 1121, Las Flores, bij Vía 40/Circunvalar/Rotonda de Las Flores; OSM way/1260693161; Street View okt 2024: Terpel met bord Las Flores en stoppende bussen; alleen Unitransco Línea Mar (via Vía al Mar naar Cartagena - Marbella)"
 CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,10.43413,-75.53883,manual,0,,"nieuw uit Pinbus; servicepunt Unitransco, Carrera 2 No. 44-124, Marbella (bron: Unitransco op Facebook, Línea Mar via de Vía al Mar naar Barranquilla); coördinaat geschat op ~124 m langs Carrera 2 vanaf de Calle 44 (OSM-wegen), nog te controleren met Street View; busjes van MarSol (10.43357,-75.54105) en Berlinastur (10.43466,-75.53616) staan vlakbij"
 CO002800,Loma del Medio,stop,CO002771,Antioquia,Buriticá,6.7485003,-75.9120401,manual,0,,halte langs de weg Buriticá - Tabacal bij de heuvel Loma del Medio; Sotraurabá; punt gekozen door gebruiker

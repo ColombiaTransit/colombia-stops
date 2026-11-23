@@ -900,6 +900,7 @@ osm,node/703179366,Cativo,CO000119,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179367,Sucre,CO000085,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179368,Llanadas,CO000088,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179369,Olaya,CO000087,fuzzy,,2026-10-23,2026-10-23
+osm,node/703179452,Horizontes,CO002627,manual,0.9,,
 osm,node/703179470,Belmira,CO000064,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179488,Copacabana,CO000072,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179520,Girardota,CO000048,fuzzy,,2026-10-23,2026-10-23
@@ -1486,8 +1487,8 @@ pinbus,271,PARQUE TAMARINDOS,CO000195,exact,1.0,2026-11-23,2026-11-23
 pinbus,271:Terminal de Parque Tamarindos,Terminal de Parque Tamarindos,CO001480,exact,1.0,2026-11-23,2026-11-23
 pinbus,272,San Diego,CO000186,exact,1.0,2026-11-23,2026-11-23
 pinbus,272:Terminal de San Diego,Terminal de San Diego,CO001476,exact,1.0,2026-11-23,2026-11-23
-pinbus,273,HORIZONTES,CO002627,exact,1.0,2026-11-23,2026-11-23
-pinbus,273:Terminal de Horizontes,Terminal de Horizontes,CO002796,new,,2026-11-23,2026-11-23
+pinbus,273,HORIZONTES,CO002627,manual,1.0,2026-11-23,2026-11-23
+pinbus,273:Terminal de Horizontes,Terminal de Horizontes,CO002796,manual,1.0,2026-11-23,2026-11-23
 pinbus,274,PIÑONES,CO000093,exact,1.0,2026-11-23,2026-11-23
 pinbus,275,EL CARMEN DE VIBORAL,CO000250,exact,1.0,2026-11-23,2026-11-23
 pinbus,276,LA HONDA,CO000198,exact,1.0,2026-11-23,2026-11-23
