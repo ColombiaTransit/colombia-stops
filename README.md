@@ -72,10 +72,10 @@ dubbel aangemaakt) en weggehaald als de Pinbus-halte inmiddels naar een bestaand
 Twijfelgevallen staan in `data/pinbus_review.csv` (wordt elke run opnieuw geschreven); een
 correctie zet je in `stop_sources` met method `manual`, die laat het script staan.
 
-Stand 23-11-2026 (week 23–29 nov): 470 steden en 404 opstappunten. Samengevoegd: Simón Bolívar
-Barranquilla (oficina + stop), Loma del Bálsamo, Terminal San José del Guaviare, Cuatro Vías
-(departement → La Guajira), Albania Cerrejón (= Albania Cerajon), La Bateca (= Labateca). Nog na te
-kijken: 2 twijfelachtige steden (Palmeras, Santa Rosa) en 45 nieuwe steden/haltes zonder coördinaat.
+Stand 23-11-2026 (week 23–29 nov), na handmatige controle van alle twijfelgevallen: de review-lijst
+is leeg; gewogen naar deeltrajecten heeft 99,4% van de Pinbus-opstappunten een eigen coördinaat en
+0,6% die van de stad. 43 stops samengevoegd (zie `merged_stops.csv`); La Merced (ANT) en Las
+Mercedes (BOY) bewust zonder locatie (veredas zonder ritten).
 
 Redbus heeft voor één terminal vaak meerdere records ('Terminal de Duitama', 'Terminal de
 Transporte Duitama'); die worden bij het importeren één stop.
