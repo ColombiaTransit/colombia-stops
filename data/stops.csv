@@ -1120,14 +1120,13 @@ CO001124,Peralonso,city,,Meta,Peralonso,4.0941944,-73.3473673,osm,0,,
 CO001125,Leonas Pueblo Nuevo,city,,Meta,Leonas Pueblo Nuevo,,,,0,,
 CO001126,La Virginia,city,,Risaralda,La Virginia,4.8995993,-75.8825661,osm,0,,
 CO001127,Santa Rita,city,,Vichada,Santa Rita,4.8654252,-68.3662301,osm,0,,
-CO001128,Piscilago,city,,Cundinamarca,Piscilago,4.2179945,-74.6898987,manual,1,,
+CO001128,Piscilago,city,,Tolima,Melgar,4.2117426,-74.6795091,manual,1,,Piscilago op de grens Cundinamarca/Tolima; ingang aan de Girardot-Melgar ligt in Melgar (Tolima); samengevoegd met Piscilago (Tolima)
 CO001129,Piñal,city,,Cundinamarca,Piñal,,,,0,,
 CO001130,Sidon,city,,Nariño,Sidon,1.8185444,-77.6282599,osm,0,,
 CO001131,Pizanda,city,,Nariño,Pizanda,,,,0,,
 CO001132,Pisanda,city,,Nariño,Pisanda,1.6493376,-77.5012494,osm,0,,
 CO001133,Rincon,city,,Nariño,Rincon,,,,0,,
 CO001134,Ricaurte,city,,Nariño,Ricaurte,1.2132490,-77.9945007,osm,0,,
-CO001135,Piscilago,city,,Tolima,Piscilago,,,,0,,
 CO001136,Rioblanco,city,,Tolima,Rioblanco,3.5310723,-75.6452086,osm,0,,
 CO001137,Palmarito,city,,Vichada,Palmarito,4.6451823,-69.1050208,osm,0,,
 CO001138,Villalobos,city,,Putumayo,Villalobos,1.4985538,-76.3735307,legacy,0,,
@@ -2624,7 +2623,7 @@ CO002689,AGUAS CLARAS-NORTE DE SANTANDE,stop,CO000244,Norte de Santander,Aguas C
 CO002690,Villanueva,stop,CO001089,La Guajira,Villanueva,10.6063931,-72.9818843,manual,1,,handmatig: halte in de stad
 CO002691,URUMITA-CESAR,stop,CO000818,Cesar,Urumita,,,,0,,
 CO002692,DON MATIAS-ANTIOQUIA,stop,CO000215,Antioquia,Don Matias,,,,0,,
-CO002694,Parque Recreativo y Zoologico Piscilago,stop,CO001128,Cundinamarca,Piscilago,4.2179945,-74.6898987,manual,1,,"ingang toeristische attractie (Piscilago), geen echte halte; handmatig gecontroleerd; stad gecorrigeerd (redbus-correctie)"
+CO002694,Parque Recreativo y Zoologico Piscilago,stop,CO001128,Tolima,Melgar,4.2117426,-74.6795091,manual,1,,"ingang Parque Piscilago aan de weg Girardot-Melgar (Melgar, Tolima), bussen stoppen voor de poort (Street View apr 2025, gebruiker); stond op 4.2179945,-74.6898987; park ligt op de grens Cundinamarca/Tolima"
 CO002695,Terminal Ayacucho,terminal,,,,,,,0,,
 CO002696,La Victoria,stop,,,,,,,0,,
 CO002697,San Luis,stop,,,,,,,0,,
@@ -2716,14 +2715,12 @@ CO002800,Terminal de Loma Del Medio,terminal,CO002771,Antioquia,Loma Del Medio,,
 CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,7.1268938,-73.1199417,manual,1,,"nieuw uit Pinbus; OSM node/6944280185 'Sotra Magdalena' (kantoor Sotramagdalena in het centrum; alleen Sotramagdalena gebruikt dit punt); bevestigd met Street View (feb 2022): kantoor/encomiendas Sotramagdalena, Cl. 28 #25-08, bord met Simití, San Pablo, Pto Wilches, B/manga"
 CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002807,Terminal de Restrepo,terminal,CO002774,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002809,Terminal de Ricaurte,terminal,CO000868,Cundinamarca,Ricaurte,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002811,Terminal de Cruce Cachipay,terminal,CO002778,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,4.7405801,-74.2645748,osm,0,,nieuw uit Pinbus; coördinaat OSM way/963223579
 CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,3.8934,-76.3120,manual,0,,"nieuw uit Pinbus; halte langs de weg: klaverblad Ruta 25 (Troncal de Occidente) x Ruta 40, ~600 m zuid van de terminal (samen met gebruiker gekozen)"
 CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002815,Terminal de El Porvenir Rubiales,terminal,CO002784,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002816,Terminal de Piscilago,terminal,CO001135,Tolima,Piscilago,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002819,Kilómetro 23 (Campo 23),stop,CO002628,Santander,Barrancabermeja,6.86306,-73.76356,manual,1,,"halte langs de Ruta del Sol bij Campo 23, gebruikt door meerdere vervoerders (Expreso Brasilia; Street View jul 2025 toont ook Coochoferes); Google Maps: 'Barrancabermeja Kilometro Veintitres Expreso Brasilia Agency' (V67P+6H); bevestigd door gebruiker"

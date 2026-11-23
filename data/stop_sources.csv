@@ -1780,7 +1780,7 @@ pinbus,5,GIGANTE,CO001015,exact,1.0,2026-11-23,2026-11-23
 pinbus,50,BARRANCABERMEJA,CO000354,exact,1.0,2026-11-23,2026-11-23
 pinbus,503,APIAY,CO000286,exact,1.0,2026-11-23,2026-11-23
 pinbus,504,RICAURTE,CO000868,exact,1.0,2026-11-23,2026-11-23
-pinbus,504:Terminal de Ricaurte,Terminal de Ricaurte,CO002809,new,,2026-11-23,2026-11-23
+pinbus,504:Terminal de Ricaurte,Terminal de Ricaurte,CO002584,manual,1.0,2026-11-23,2026-11-23
 pinbus,505,PUERTO LLERAS,CO000936,exact,1.0,2026-11-23,2026-11-23
 pinbus,505:Terminal de Puerto Lleras,Terminal de Puerto Lleras,CO002129,exact,1.0,2026-11-23,2026-11-23
 pinbus,506,MAPIRIPAN,CO001253,exact,1.0,2026-11-23,2026-11-23
@@ -1984,8 +1984,8 @@ pinbus,756,ARJONA,CO000275,exact,1.0,2026-11-23,2026-11-23
 pinbus,756:Terminal de Arjona,Terminal de Arjona,CO001769,exact,1.0,2026-11-23,2026-11-23
 pinbus,757,SAN JUAN DEL CESAR,CO000843,exact,1.0,2026-11-23,2026-11-23
 pinbus,757:Terminal de San Juan Del Cesar,Terminal de San Juan Del Cesar,CO002052,exact,1.0,2026-11-23,2026-11-23
-pinbus,759,PISCILAGO,CO001135,exact,1.0,2026-11-23,2026-11-23
-pinbus,759:Terminal de Piscilago,Terminal de Piscilago,CO002816,new,,2026-11-23,2026-11-23
+pinbus,759,PISCILAGO,CO001128,manual,1.0,2026-11-23,2026-11-23
+pinbus,759:Terminal de Piscilago,Terminal de Piscilago,CO002694,manual,1.0,2026-11-23,2026-11-23
 pinbus,75:Terminal de Cruce De Chiriguana,Terminal de Cruce De Chiriguana,CO002580,exact,1.0,2026-11-23,2026-11-23
 pinbus,76,CUATRO VIENTOS,CO000835,exact,1.0,2026-11-23,2026-11-23
 pinbus,760,MARQUETALIA,CO000732,exact,1.0,2026-11-23,2026-11-23
@@ -4226,7 +4226,7 @@ redbus,219785,Rosal,CO000737,new,,2026-10-23,2026-10-23
 redbus,219793,Carmen De Bolivar,CO000540,new,,2026-10-23,2026-10-23
 redbus,219794,Carmen De Nazareth,CO000346,new,,2026-10-23,2026-10-23
 redbus,219811,Ricaurte,CO000868,new,,2026-10-23,2026-10-23
-redbus,219812,Piscilago,CO001135,new,,2026-10-23,2026-10-23
+redbus,219812,Piscilago,CO001128,new,,2026-10-23,2026-10-23
 redbus,219813,Agua De Dios,CO000242,new,,2026-10-23,2026-10-23
 redbus,220210,Terminal De Olival,CO001904,new,,2026-10-23,2026-10-23
 redbus,220305,Agencia Neiva,CO000034,new,,2026-10-23,2026-10-23
