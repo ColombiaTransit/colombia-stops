@@ -1442,7 +1442,7 @@ CO001449,Agencia Transoriente,office,CO000574,Bogotá D.C.,Bogota,4.5979150,-74.
 CO001450,Variante Zapata,stop,CO000162,Antioquia,Zapata,,,,0,,
 CO001451,Variante Uveros,stop,CO000163,Antioquia,Uveros,,,,0,,
 CO001452,Variante Damaquiel,stop,CO000164,Antioquia,Damaquiel,,,,0,,
-CO001453,Barrancabermeja - Carrera 22,stop,CO000354,Santander,Barrancabermeja,7.0544960,-73.8558326,manual,1,,handmatig: halte Sotramagdalena langs de weg (Cra 22 # 44-21)
+CO001453,Barrancabermeja - (La 28),stop,CO000354,Santander,Barrancabermeja,7.05576,-73.85008,manual,0,,"kantoor/terminal Sotramagdalena 'La 28', Carrera 28 # 44-21 (bronnen: sotramagdalena.co, redBus); verplaatst van 7.0544960,-73.8558326 (stond op Carrera 22, verkeerd); coördinaat geschat ~21 m van Calle 44 langs Carrera 28; Street View jul 2025 op dit punt: Carrera 28 (Ruta 66) met agentschap Expreso Brasilia, Sotramagdalena niet in beeld"
 CO001455,Ábrego,stop,CO000024,Norte de Santander,Abrego,8.0851662,-73.2219682,manual,1,,"handmatig: halte Copetran langs de weg in het dorp, geen terminal"
 CO001456,Terminal de Albania,terminal,CO000216,La Guajira,Albania Cerajon,11.1644414,-72.5902202,legacy,0,,
 CO001457,Terminal San Agustin,terminal,CO000209,Huila,San Agustin,1.8815512,-76.2710306,legacy,0,,
@@ -2718,15 +2718,12 @@ CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,4.8455155,-7
 CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,11.4145104,-72.4065032,osm,0,,nieuw uit Pinbus; coördinaat OSM way/1249344873
 CO002789,Terminal de La Loma Cruce,terminal,CO002768,Cesar,El Cruce de la Loma,9.6066326,-73.6106346,osm,0,,nieuw uit Pinbus; coördinaat OSM way/440529677
 CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Horizontes,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,11.03854,-74.82751,manual,0,,"nieuw uit Pinbus; EDS Terpel Santa María del Mar (Santa María Del Mar S.A.S.), Vía a La Playa 1121, Las Flores, bij Vía 40/Circunvalar/Rotonda de Las Flores; OSM way/1260693161; Street View okt 2024: Terpel met bord Las Flores en stoppende bussen; alleen Unitransco Línea Mar (via Vía al Mar naar Cartagena - Marbella)"
 CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,10.43413,-75.53883,manual,0,,"nieuw uit Pinbus; servicepunt Unitransco, Carrera 2 No. 44-124, Marbella (bron: Unitransco op Facebook, Línea Mar via de Vía al Mar naar Barranquilla); coördinaat geschat op ~124 m langs Carrera 2 vanaf de Calle 44 (OSM-wegen), nog te controleren met Street View; busjes van MarSol (10.43357,-75.54105) en Berlinastur (10.43466,-75.53616) staan vlakbij"
-CO002799,Terminal Cartagena V. al mar,terminal,CO000518,Bolívar,Cartagena,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002800,Terminal de Loma Del Medio,terminal,CO002771,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002801,Variante Necocli,stop,CO000153,Antioquia,Necocli,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,7.1268938,-73.1199417,manual,1,,"nieuw uit Pinbus; OSM node/6944280185 'Sotra Magdalena' (kantoor Sotramagdalena in het centrum; alleen Sotramagdalena gebruikt dit punt); bevestigd met Street View (feb 2022): kantoor/encomiendas Sotramagdalena, Cl. 28 #25-08, bord met Simití, San Pablo, Pto Wilches, B/manga"
 CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002807,Terminal de Restrepo,terminal,CO002774,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002808,Barrancabermeja (La 28),stop,CO000354,Santander,Barrancabermeja,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002809,Terminal de Ricaurte,terminal,CO000868,Cundinamarca,Ricaurte,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002811,Terminal de Cruce Cachipay,terminal,CO002778,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus

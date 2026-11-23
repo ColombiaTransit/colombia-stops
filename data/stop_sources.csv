@@ -1497,7 +1497,7 @@ pinbus,280:Terminal de Llanadas,Terminal de Llanadas,CO001368,exact,1.0,2026-11-
 pinbus,283,LA MERCED,CO002770,new,,2026-11-23,2026-11-23
 pinbus,286,EL JUNCO,CO000193,exact,1.0,2026-11-23,2026-11-23
 pinbus,286:Terminal de El Junco,Terminal de El Junco,CO002494,exact,1.0,2026-11-23,2026-11-23
-pinbus,28:Barranquilla - EDS Santa Maria,Barranquilla - EDS Santa Maria,CO002797,new,,2026-11-23,2026-11-23
+pinbus,28:Barranquilla - EDS Santa Maria,Barranquilla - EDS Santa Maria,CO002797,exact,1.0,2026-11-23,2026-11-23
 pinbus,28:Simón Bolívar Barranquilla,Simón Bolívar Barranquilla,CO002414,manual,0.8,2026-11-23,2026-11-23
 pinbus,28:Terminal de Barranquilla,Terminal de Barranquilla,CO001578,exact,1.0,2026-11-23,2026-11-23
 pinbus,29,CARTAGENA,CO000518,exact,1.0,2026-11-23,2026-11-23
@@ -1516,9 +1516,9 @@ pinbus,298,BURITICA,CO000160,exact,1.0,2026-11-23,2026-11-23
 pinbus,298:Terminal de Buritica,Terminal de Buritica,CO001447,exact,1.0,2026-11-23,2026-11-23
 pinbus,299,NECOCLI,CO000153,exact,1.0,2026-11-23,2026-11-23
 pinbus,299:Terminal de Necocli,Terminal de Necocli,CO001439,exact,1.0,2026-11-23,2026-11-23
-pinbus,299:Variante Necocli,Variante Necocli,CO002801,new,,2026-11-23,2026-11-23
-pinbus,29:Cartagena - Marbella,Cartagena - Marbella,CO002798,new,,2026-11-23,2026-11-23
-pinbus,29:Terminal Cartagena V. al mar,Terminal Cartagena V. al mar,CO002799,new,,2026-11-23,2026-11-23
+pinbus,299:Variante Necocli,Variante Necocli,CO001439,manual,1.0,2026-11-23,2026-11-23
+pinbus,29:Cartagena - Marbella,Cartagena - Marbella,CO002798,exact,1.0,2026-11-23,2026-11-23
+pinbus,29:Terminal Cartagena V. al mar,Terminal Cartagena V. al mar,CO001796,manual,1.0,2026-11-23,2026-11-23
 pinbus,29:Terminal de Cartagena,Terminal de Cartagena,CO001796,exact,1.0,2026-11-23,2026-11-23
 pinbus,2:Terminal de La Dorada,Terminal de La Dorada,CO001638,exact,1.0,2026-11-23,2026-11-23
 pinbus,3,FLORENCIA,CO000332,exact,1.0,2026-11-23,2026-11-23
@@ -1592,7 +1592,7 @@ pinbus,338,VILLAGARZON,CO001140,exact,1.0,2026-11-23,2026-11-23
 pinbus,338:Terminal de Villagarzon,Terminal de Villagarzon,CO002400,exact,1.0,2026-11-23,2026-11-23
 pinbus,33:Terminal de Pamplona,Terminal de Pamplona,CO001637,exact,1.0,2026-11-23,2026-11-23
 pinbus,34,BUCARAMANGA,CO000517,exact,1.0,2026-11-23,2026-11-23
-pinbus,34:Bucaramanga Calle 31,Bucaramanga Calle 31,CO002802,new,,2026-11-23,2026-11-23
+pinbus,34:Bucaramanga Calle 31,Bucaramanga Calle 31,CO002802,exact,1.0,2026-11-23,2026-11-23
 pinbus,34:Bucaramanga Centro,Bucaramanga Centro,CO001857,exact,1.0,2026-11-23,2026-11-23
 pinbus,34:Terminal de Bucaramanga,Terminal de Bucaramanga,CO001806,exact,1.0,2026-11-23,2026-11-23
 pinbus,362,AGUAZUL,CO000113,exact,1.0,2026-11-23,2026-11-23
@@ -1786,7 +1786,7 @@ pinbus,506,MAPIRIPAN,CO001253,exact,1.0,2026-11-23,2026-11-23
 pinbus,507,SAN JUAN DE ARAMA,CO000318,exact,1.0,2026-11-23,2026-11-23
 pinbus,507:Terminal de San Juan De Arama,Terminal de San Juan De Arama,CO001550,exact,1.0,2026-11-23,2026-11-23
 pinbus,508,LA URIBE,CO001213,exact,1.0,2026-11-23,2026-11-23
-pinbus,50:Barrancabermeja (La 28),Barrancabermeja (La 28),CO002808,new,,2026-11-23,2026-11-23
+pinbus,50:Barrancabermeja (La 28),Barrancabermeja (La 28),CO001453,manual,1.0,2026-11-23,2026-11-23
 pinbus,50:Terminal de Barrancabermeja,Terminal de Barrancabermeja,CO001582,exact,1.0,2026-11-23,2026-11-23
 pinbus,51,CIMITARRA,CO000828,exact,1.0,2026-11-23,2026-11-23
 pinbus,510,MESITAS DEL COLEGIO,CO000892,exact,1.0,2026-11-23,2026-11-23
@@ -1917,7 +1917,7 @@ pinbus,652,ALEJANDRIA,CO000005,exact,1.0,2026-11-23,2026-11-23
 pinbus,659,SAN CARLOS,CO000173,exact,1.0,2026-11-23,2026-11-23
 pinbus,659:Terminal de San Carlos,Terminal de San Carlos,CO001463,exact,1.0,2026-11-23,2026-11-23
 pinbus,65:Terminal de Buga,Terminal de Buga,CO001794,exact,1.0,2026-11-23,2026-11-23
-pinbus,65:Variante Buga,Variante Buga,CO002813,new,,2026-11-23,2026-11-23
+pinbus,65:Variante Buga,Variante Buga,CO002813,exact,1.0,2026-11-23,2026-11-23
 pinbus,66,CERETE,CO000824,exact,1.0,2026-11-23,2026-11-23
 pinbus,66:Terminal de Cerete,Terminal de Cerete,CO002104,exact,1.0,2026-11-23,2026-11-23
 pinbus,67,CHINU,CO000614,exact,1.0,2026-11-23,2026-11-23
