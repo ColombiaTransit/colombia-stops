@@ -1000,7 +1000,7 @@ CO001004,Nueva Granada,city,,Magdalena,Nueva Granada,9.8018198,-74.3923786,osm,0
 CO001005,Valle De San Jose,city,,Santander,Valle De San Jose,6.4480153,-73.1443007,osm,0,,
 CO001006,Valle de San Juan,city,,Tolima,Valle de San Juan,4.2003577,-75.1180693,osm,0,,
 CO001007,San Juan de Villalobos,city,,Bolívar,San Juan de Villalobos,,,,0,,
-CO001008,Vda. Palmeras,city,,Meta,Vda. Palmeras,,,,0,,
+CO001008,La Palmera (Vda. Palmeras),city,,Meta,Vda. Palmeras,3.9166721,-73.2375930,osm,0,,"La Palmera (Meta), ~2 u van Villavicencio; redBus 'Vda. Palmeras' (Taxmeta), Pinbus/legacy 'Palmeras'; OSM node/703475733; keuze gebruiker"
 CO001009,Vista Hermosa,city,,Meta,Vista Hermosa,3.1251468,-73.7528531,osm,0,,
 CO001010,La Reforma,city,,Huila,La Reforma,,,,0,,
 CO001011,Mojarra Refugio La Roca,city,,Santander,Mojarra Refugio La Roca,,,,0,,
@@ -1988,7 +1988,7 @@ CO002013,Terminal de Puerto Remolino,terminal,CO001232,Nariño,Puerto Remolino,,
 CO002014,Terminal Río Frío,terminal,CO000942,Magdalena,Río Frío,10.9057319,-74.1737043,manual,1,,handmatig gecontroleerd
 CO002015,Terminal San Pedro,terminal,CO001241,Putumayo,San Pedro,0.6332348,-76.5822875,legacy,0,,
 CO002016,Puente Internacional de San Miguel,stop,CO001150,Putumayo,San Miguel,,,,0,,
-CO002017,Oficina Palmeras,office,CO001008,Meta,Vda. Palmeras,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Taxmeta-tijden onderling tegenstrijdig (2 u van Villavicencio, 1 u naar Puerto Gaitán, 30 min naar Granada/El Castillo)"
+CO002017,La Palmera - parque,stop,CO001008,Meta,Vda. Palmeras,3.9169214,-73.2374061,manual,0,,"centrale park van La Palmera; redBus 'Oficina Palmeras' (Taxmeta, 120 min van Villavicencio); te klein dorp voor een echt kantoor, dus het park (gebruiker)"
 CO002018,Variante San Pelayo,stop,CO000927,Córdoba,San Pelayo,8.9560200,-75.8348300,manual,1,,handmatig
 CO002019,Terminal de Piedra Sentada,terminal,CO000789,Cauca,Piedra Sentada,2.1707243,-76.8978588,manual,1,,"handmatig gecontroleerd (Piedra Sentada, 0,3 km van redbus-coördinaat)"
 CO002020,Terminal El Estrecho,terminal,CO000645,Cauca,El Estrecho,1.9620990,-77.1217474,photon,0,,photon: poi
@@ -2568,7 +2568,6 @@ CO002628,Kilometro 23,city,,Santander,Barrancabermeja,6.8628000,-73.7636000,osm,
 CO002629,La Argentina,city,,Huila,La Argentina,2.1969957,-75.980436,legacy,1,,ook redbus 'La Argenina' (195210)
 CO002630,La Cabuya,city,,Arauca,La Cabuya,6.12761,-72.02202,legacy,0,,alleen in oude stopdatabase
 CO002631,La Tebaida,city,,Quindío,La Tebaida,4.453982,-75.789646,legacy,0,,alleen in oude stopdatabase
-CO002634,Palmeras,city,,,Palmeras,,,,0,,alleen in oude stopdatabase
 CO002635,Paz Del Rio,city,,Boyacá,Paz Del Rio,5.98578,-72.74748,legacy,0,,alleen in oude stopdatabase
 CO002636,Roldanillo,city,,Valle del Cauca,Roldanillo,4.410578,-76.153915,legacy,0,,alleen in oude stopdatabase
 CO002638,San Fransisco,city,,Antioquia,San Fransisco,5.964847,-75.102389,legacy,0,,alleen in oude stopdatabase

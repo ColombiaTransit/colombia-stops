@@ -203,7 +203,7 @@ legacy,Paez,Paez (Boyacá),CO001728,exact,,,
 legacy,Paicol,Paicol (Huila),CO001820,exact,,,
 legacy,Pailitas,Pailitas (Cesar),CO001821,exact,,,
 legacy,Paipa,Paipa (Boyacá),CO001787,exact,,,
-legacy,Palmeras,Palmeras,CO002634,new,,,
+legacy,Palmeras,Palmeras,CO001008,new,,,
 legacy,Palomino,Palomino (La Guajira),CO001823,exact,,,
 legacy,Panqueba,Panqueba (Boyacá),CO001730,exact,,,
 legacy,Paujil,Paujil (Caquetá),CO001776,exact,,,
@@ -1092,6 +1092,7 @@ osm,node/703475006,Surimena,CO001235,fuzzy,,2026-10-23,2026-10-23
 osm,node/703475098,Altamira,CO000075,fuzzy,,2026-10-23,2026-10-23
 osm,node/703475340,Pipiral,CO001139,fuzzy,,2026-10-23,2026-10-23
 osm,node/703475425,Dinamarca,CO000977,fuzzy,,2026-10-23,2026-10-23
+osm,node/703475733,La Palmera,CO001008,manual,0.9,,
 osm,node/703475830,La Dorada,CO000981,fuzzy,,2026-10-23,2026-10-23
 osm,node/703475948,Pompeya,CO001183,fuzzy,,2026-10-23,2026-10-23
 osm,node/703476078,Peralonso,CO001124,fuzzy,,2026-10-23,2026-10-23
@@ -1625,7 +1626,7 @@ pinbus,380,MESETAS,CO001260,exact,1.0,2026-11-23,2026-11-23
 pinbus,380:Terminal de Mesetas,Terminal de Mesetas,CO002053,exact,1.0,2026-11-23,2026-11-23
 pinbus,382,MONTERREY,CO000750,exact,1.0,2026-11-23,2026-11-23
 pinbus,382:Terminal de Monterrey,Terminal de Monterrey,CO001765,exact,1.0,2026-11-23,2026-11-23
-pinbus,383,PALMERAS,CO002634,fuzzy,0.8,2026-11-23,2026-11-23
+pinbus,383,PALMERAS,CO001008,manual,1.0,2026-11-23,2026-11-23
 pinbus,385,PUERTO LOPEZ,CO001205,exact,1.0,2026-11-23,2026-11-23
 pinbus,385:Terminal de Puerto Lopez,Terminal de Puerto Lopez,CO002130,exact,1.0,2026-11-23,2026-11-23
 pinbus,386,SAN CARLOS DE GUAROA,CO000813,exact,1.0,2026-11-23,2026-11-23
@@ -2301,7 +2302,7 @@ pinbus,PAEZ,Terminal de Paez,CO001728,legacy,,,
 pinbus,PAICOL,Terminal de Paicol,CO001820,legacy,,,
 pinbus,PAILITAS,Terminal de Pailitas,CO001821,legacy,,,
 pinbus,PAIPA,Terminal de Paipa,CO001787,legacy,,,
-pinbus,PALMERAS,Terminal de Palmeras,CO002634,legacy,,,
+pinbus,PALMERAS,Terminal de Palmeras,CO002017,legacy,,,
 pinbus,PALMIRA,Terminal de Palmira,CO001585,legacy,,,
 pinbus,PALOMINO,Terminal de Palomino,CO001823,legacy,,,
 pinbus,PAMPLONA,Terminal de Pamplona,CO001637,legacy,,,
