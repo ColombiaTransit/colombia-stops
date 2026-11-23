@@ -2073,7 +2073,7 @@ pinbus,97:Terminal de Lisama Santander,Terminal de Lisama Santander,CO002663,man
 pinbus,98,LOMA DE POTRERILLO,CO000836,manual,1.0,2026-11-23,2026-11-23
 pinbus,98:Terminal de Loma De Potrerillo,Terminal de Loma De Potrerillo,CO002531,manual,1.0,2026-11-23,2026-11-23
 pinbus,99,LOMA DEL BALSAMO,CO002760,manual,0.8,2026-11-23,2026-11-23
-pinbus,99:Terminal de Loma Del Balsamo,Terminal de Loma Del Balsamo,CO002822,new,,2026-11-23,2026-11-23
+pinbus,99:Terminal de Loma Del Balsamo,Terminal de Loma Del Balsamo,CO002521,manual,1.0,2026-11-23,2026-11-23
 pinbus,9:Terminal de Mocoa,Terminal de Mocoa,CO002307,exact,1.0,2026-11-23,2026-11-23
 pinbus,ABRIAQUI,Terminal de Abriaqui,CO001294,legacy,,,
 pinbus,ACACIAS,Terminal de Acacias,CO001293,legacy,,,
@@ -2260,7 +2260,7 @@ pinbus,LAS MERCEDES,Terminal de Las Mercedes,CO001994,legacy,,,
 pinbus,LEJANIAS,Terminal de Lejanias,CO002041,legacy,,,
 pinbus,LIBORINA,Terminal de Liborina,CO001371,legacy,,,
 pinbus,LOMA DE POTRERILLO,Terminal de Loma De Potrerillo,CO000836,legacy,,,
-pinbus,LOMA DEL BALSAMO,Terminal de Loma Del Balsamo,CO002760,legacy,,,
+pinbus,LOMA DEL BALSAMO,Terminal de Loma Del Balsamo,CO002521,legacy,,,
 pinbus,LORICA,Terminal de Lorica,CO002238,legacy,,,
 pinbus,LOS PATIOS,Terminal de Los Patios,CO001668,legacy,,,
 pinbus,LOS PINOS,Terminal de Los Pinos,CO002243,legacy,,,
