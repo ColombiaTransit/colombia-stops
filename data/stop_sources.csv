@@ -1886,8 +1886,8 @@ pinbus,597,MOSQUERA,CO000894,exact,1.0,2026-11-23,2026-11-23
 pinbus,597:Terminal de Mosquera,Terminal de Mosquera,CO002295,exact,1.0,2026-11-23,2026-11-23
 pinbus,598,LA GRAN VíA,CO001000,exact,1.0,2026-11-23,2026-11-23
 pinbus,598:Terminal de La Gran Vía,Terminal de La Gran Vía,CO001906,exact,1.0,2026-11-23,2026-11-23
-pinbus,599,CRUCE CACHIPAY,CO002778,new,,2026-11-23,2026-11-23
-pinbus,599:Terminal de Cruce Cachipay,Terminal de Cruce Cachipay,CO002811,new,,2026-11-23,2026-11-23
+pinbus,599,CRUCE CACHIPAY,CO000741,manual,1.0,2026-11-23,2026-11-23
+pinbus,599:Terminal de Cruce Cachipay,Terminal de Cruce Cachipay,CO001786,manual,1.0,2026-11-23,2026-11-23
 pinbus,59:Terminal de Alban,Terminal de Alban,CO001379,exact,1.0,2026-11-23,2026-11-23
 pinbus,5:Terminal de Gigante,Terminal de Gigante,CO002183,exact,1.0,2026-11-23,2026-11-23
 pinbus,6,NEIVA,CO001082,exact,1.0,2026-11-23,2026-11-23

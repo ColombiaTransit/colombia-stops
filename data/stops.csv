@@ -2697,7 +2697,6 @@ CO002774,Restrepo,city,,Meta,Restrepo,4.2597265,-73.5654839,osm,0,,nieuw uit Pin
 CO002775,Belalcazar,city,,Caldas,Belalcazar,4.9947180,-75.8122627,osm,0,,nieuw uit Pinbus; coördinaat OSM node/611180443
 CO002776,Las Mercedes,city,,Boyacá,Las Mercedes,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002777,Trinidad,city,,Casanare,Trinidad,5.4068042,-71.6623713,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168993
-CO002778,Cruce Cachipay,city,,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002779,Madrid,city,,Cundinamarca,Madrid,4.7367260,-74.2654685,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168608
 CO002780,Calima,city,,Valle del Cauca,Calima,3.9318186,-76.4842408,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168247
 CO002781,Icononzo,city,,Tolima,Icononzo,4.1776149,-74.5330517,osm,0,,nieuw uit Pinbus; coördinaat OSM node/5371407678
@@ -2715,7 +2714,6 @@ CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,7.1268938,-73.
 CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002807,Terminal de Restrepo,terminal,CO002774,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002811,Terminal de Cruce Cachipay,terminal,CO002778,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,4.7405801,-74.2645748,osm,0,,nieuw uit Pinbus; coördinaat OSM way/963223579
 CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,3.8934,-76.3120,manual,0,,"nieuw uit Pinbus; halte langs de weg: klaverblad Ruta 25 (Troncal de Occidente) x Ruta 40, ~600 m zuid van de terminal (samen met gebruiker gekozen)"
 CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
