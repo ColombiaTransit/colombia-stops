@@ -1083,7 +1083,6 @@ osm,node/703471826,Tucurinca,CO001233,fuzzy,,2026-10-23,2026-10-23
 osm,node/703471977,Varela,CO001257,fuzzy,,2026-10-23,2026-10-23
 osm,node/703471984,Santa Rosalia,CO001206,fuzzy,,2026-10-23,2026-10-23
 osm,node/703472318,Mamatoco,CO001247,fuzzy,,2026-10-23,2026-10-23
-osm,node/703473756,Porvenir,CO001180,fuzzy,,2026-10-23,2026-10-23
 osm,node/703474025,Campo Hermoso,CO000788,fuzzy,,2026-10-23,2026-10-23
 osm,node/703474320,Medellín del Ariari,CO000317,fuzzy,,2026-10-23,2026-10-23
 osm,node/703474432,Humadea,CO001049,fuzzy,,2026-10-23,2026-10-23
@@ -1099,6 +1098,7 @@ osm,node/703476099,Pachaquiaro,CO001261,fuzzy,,2026-10-23,2026-10-23
 osm,node/703476148,Veracruz,CO001123,fuzzy,,2026-10-23,2026-10-23
 osm,node/703476779,La Balsa,CO000358,fuzzy,,2026-10-23,2026-10-23
 osm,node/703477230,Puerto Guadalupe,CO001098,fuzzy,,2026-10-23,2026-10-23
+osm,node/703477273,El Porvenir,CO002784,manual,0.9,,
 osm,node/703479311,Santa Ines,CO000690,fuzzy,,2026-10-23,2026-10-23
 osm,node/703480123,Tunja Grande,CO001001,fuzzy,,2026-10-23,2026-10-23
 osm,node/703480137,Matituy,CO001252,fuzzy,,2026-10-23,2026-10-23
@@ -1954,8 +1954,8 @@ pinbus,719:Terminal de Belalcazar,Terminal de Belalcazar,CO002554,exact,1.0,2026
 pinbus,71:Terminal de Cisneros,Terminal de Cisneros,CO001397,exact,1.0,2026-11-23,2026-11-23
 pinbus,72,AGUSTIN CODAZZI,CO000822,exact,1.0,2026-11-23,2026-11-23
 pinbus,720,PUERTO CARREÑO,CO000792,exact,1.0,2026-11-23,2026-11-23
-pinbus,721,EL PORVENIR RUBIALES,CO002784,new,,2026-11-23,2026-11-23
-pinbus,721:Terminal de El Porvenir Rubiales,Terminal de El Porvenir Rubiales,CO002815,new,,2026-11-23,2026-11-23
+pinbus,721,EL PORVENIR RUBIALES,CO002784,manual,1.0,2026-11-23,2026-11-23
+pinbus,721:Terminal de El Porvenir Rubiales,Terminal de El Porvenir Rubiales,CO002583,manual,1.0,2026-11-23,2026-11-23
 pinbus,727,SANTA ROSA DEL SUR,CO000594,exact,1.0,2026-11-23,2026-11-23
 pinbus,727:Terminal de Santa Rosa Del Sur,Terminal de Santa Rosa Del Sur,CO002145,exact,1.0,2026-11-23,2026-11-23
 pinbus,72:Terminal de Agustin Codazzi,Terminal de Agustin Codazzi,CO002103,manual,1.0,2026-11-23,2026-11-23
@@ -3817,8 +3817,8 @@ redbus,204103,Macheta,CO000876,new,,2026-10-23,2026-10-23
 redbus,204104,Terminal De Macheta,CO001738,new,,2026-10-23,2026-10-23
 redbus,204105,Orocue,CO000744,new,,2026-10-23,2026-10-23
 redbus,204106,Terminal De Orocue,CO001739,new,,2026-10-23,2026-10-23
-redbus,204108,Porvenir,CO001180,new,,2026-10-23,2026-10-23
-redbus,204109,Terminal De Porvenir,CO002065,new,,2026-10-23,2026-10-23
+redbus,204108,Porvenir,CO002784,new,,2026-10-23,2026-10-23
+redbus,204109,Terminal De Porvenir,CO002583,new,,2026-10-23,2026-10-23
 redbus,204110,Puerto Carreño,CO000792,new,,2026-10-23,2026-10-23
 redbus,204111,Terminal De Puerto Carreño,CO001928,new,,2026-10-23,2026-10-23
 redbus,204112,La Uribe,CO001214,new,,2026-10-23,2026-10-23

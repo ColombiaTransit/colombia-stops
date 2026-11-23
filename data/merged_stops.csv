@@ -2,8 +2,10 @@ old_stop_id,new_stop_id,old_name,date,note
 CO000840,CO000836,Loma-Potrerillo,2026-11-23,"zelfde plaats als La Loma (El Paso, Cesar) aan de Ruta 45 (gebruiker)"
 CO001128,CO002694,Piscilago,2026-11-23,Piscilago is geen stad maar een POI (waterpark); stadkoppelingen naar de ingang (gebruiker)
 CO001135,CO002694,Piscilago,2026-11-23,"Piscilago Tolima = Piscilago Cundinamarca; park op de grens, ingang in Melgar (Tolima) (gebruiker)"
+CO001180,CO002784,Porvenir,2026-11-23,"redBus 'Porvenir (Meta)' (204108) is El Porvenir (Rubiales), niet het Porvenir bij Lejanías (gebruiker)"
 CO001567,CO002414,Oficina Simon Bolivar,2026-11-23,Simón Bolívar Barranquilla: oficina (oude coördinaat = stadspunt) en stop (Photon) zijn dezelfde plek
 CO001633,CO002663,Terminal de La Lizama,2026-11-23,Terminal de La Lizama (Sotramagdalena) = halte La Lizama (gebruiker)
+CO002065,CO002583,Terminal De Porvenir,2026-11-23,redBus Terminal De Porvenir (Meta) = El Porvenir (Rubiales) (gebruiker)
 CO002138,CO002531,Terminal Loma-Potrerillo,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
 CO002151,CO002148,Terminal de San Jose del Guaviare,2026-11-23,Terminal van San José del Guaviare dubbel (twee redBus-ID's)
 CO002520,CO002531,Terminal de La Loma,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
@@ -33,6 +35,7 @@ CO002806,CO001837,Maicao conexión Barranquilla,2026-11-23,"nieuw uit Pinbus, bl
 CO002808,CO001453,Barrancabermeja (La 28),2026-11-23,"Pinbus 'Barrancabermeja (La 28)' = kantoor/terminal Sotramagdalena, Carrera 28 # 44-21 (gebruiker)"
 CO002809,CO002584,Terminal de Ricaurte,2026-11-23,Pinbus Terminal de Ricaurte (Cooveracruz) = halte Ricaurte (gebruiker)
 CO002811,CO001786,Terminal de Cruce Cachipay,2026-11-23,Cruce Cachipay (Expreso del Sol) = Terminal de Cachipay (gebruiker)
+CO002815,CO002583,Terminal de El Porvenir Rubiales,2026-11-23,Pinbus Terminal de El Porvenir Rubiales = El Porvenir (Rubiales) (gebruiker)
 CO002816,CO002694,Terminal de Piscilago,2026-11-23,Pinbus Terminal de Piscilago (Cooveracruz) = ingang Piscilago aan Girardot-Melgar (gebruiker)
 CO002820,CO002663,Terminal de Lisama Santander,2026-11-23,Terminal de Lisama Santander (Brasilia) = halte La Lizama (gebruiker)
 CO002821,CO002531,Terminal de Loma De Potrerillo,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)

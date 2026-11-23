@@ -8,5 +8,3 @@ source_stop_id,pinbus_name,result,stop_id,note
 290:Terminal de Loma Del Medio,Terminal de Loma Del Medio,nieuw,CO002800,"eerder nieuw aangemaakt in Loma Del Medio, nog geen bestaande halte gevonden (5 deeltrajecten)"
 573,LAS MERCEDES (BOY),nieuw,CO002776,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
 700:Terminal de Samana,Terminal de Samana,nieuw,CO002814,"eerder nieuw aangemaakt in Samana, nog geen bestaande halte gevonden (7 deeltrajecten)"
-721,EL PORVENIR RUBIALES (MET),nieuw,CO002784,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
-721:Terminal de El Porvenir Rubiales,Terminal de El Porvenir Rubiales,nieuw,CO002815,"eerder nieuw aangemaakt in El Porvenir Rubiales, nog geen bestaande halte gevonden (14 deeltrajecten)"

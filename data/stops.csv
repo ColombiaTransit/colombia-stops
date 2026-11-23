@@ -1170,7 +1170,6 @@ CO001176,Prado,city,,Tolima,Prado,3.750556,-74.929529,legacy,0,,
 CO001177,Venadillo,city,,Tolima,Venadillo,4.7190884,-74.9296690,osm,0,,
 CO001178,Lérida,city,,Tolima,Lérida,4.8609666,-74.9109405,osm,0,,
 CO001179,Pradera,city,,Tolima,Pradera,4.3736105,-75.4686471,osm,0,,
-CO001180,Porvenir,city,,Meta,Porvenir,3.4765235,-73.8762405,osm,0,,
 CO001181,Petaqueros,city,,Tolima,Petaqueros,5.1394692,-75.1284676,osm,0,,
 CO001182,Tobasias,city,,Meta,Tobasias,,,,0,,
 CO001183,Pompeya,city,,Meta,Pompeya,4.0682137,-73.4075893,osm,0,,
@@ -2037,7 +2036,6 @@ CO002061,Terminal De Cerinza,terminal,CO000465,Boyacá,Cerinza,5.9542675,-72.954
 CO002062,Terminal De Regidor,terminal,CO000472,Bolívar,Regidor,,,,0,,
 CO002063,Terminal De Montecarlo,terminal,CO001174,Meta,Montecarlo,,,,0,,
 CO002064,Terminal De Tenza,terminal,CO000480,Boyacá,Tenza,,,,0,,
-CO002065,Terminal De Porvenir,terminal,CO001180,Meta,Porvenir,,,,0,,
 CO002066,Terminal De Veracruz,terminal,CO001123,Meta,Veracruz,,,,0,,
 CO002067,Terminal De Petaqueros,terminal,CO001181,Tolima,Petaqueros,,,,0,,
 CO002068,Terminal de Tesalia,terminal,CO001061,Huila,Tesalia,2.4869905,-75.7307262,legacy,0,,
@@ -2523,7 +2521,7 @@ CO002579,Raquira,stop,CO000328,Boyacá,Raquira,5.5380119,-73.6322224,osm,0,,
 CO002580,Terminal Curce de Chiriguana,terminal,CO000628,Cesar,Cruce De Chiriguana,9.3709116,-73.5328373,legacy,0,,
 CO002581,Rionegro - Marinilla,stop,CO000080,Antioquia,Rionegro,6.1551527,-75.3703261,photon,0,,photon: poi
 CO002582,APULO,stop,CO000263,Cundinamarca,Apulo,4.5205450,-74.5938265,osm,0,,
-CO002583,EL PORVENIR RUBIALES,stop,CO001180,Meta,Porvenir,,,,0,,
+CO002583,El Porvenir Rubiales,stop,CO002784,Meta,Puerto Gaitán,4.7360556,-71.4000123,manual,0,,"eindpunt Flota La Macarena (redBus/Pinbus 'EL PORVENIR RUBIALES'); op het punt van de plaats; El Porvenir (Puerto Gaitán, Meta), caserío aan de rivier de Meta, aan het eind van de weg Puerto Gaitán - Campo Rubiales - El Porvenir; Flota La Macarena 'El Porvenir (Rubiales)', ~12 u vanaf Bogotá"
 CO002584,RICAURTE - CUNDINAMARCA,stop,CO000868,Cundinamarca,Ricaurte,4.2785510,-74.7712860,manual,1,,handmatig
 CO002585,AGUA DE DIOS - CUNDINAMARCA,stop,CO000242,Cundinamarca,Agua De Dios,4.3766399,-74.6694552,legacy,0,,
 CO002586,Terminal Riosucio,terminal,CO000738,Caldas,Riosucio,5.4230954,-75.7049666,osm,0,,
@@ -2701,7 +2699,7 @@ CO002780,Calima,city,,Valle del Cauca,Calima,3.9318186,-76.4842408,osm,0,,nieuw 
 CO002781,Icononzo,city,,Tolima,Icononzo,4.1776149,-74.5330517,osm,0,,nieuw uit Pinbus; coördinaat OSM node/5371407678
 CO002782,Samana,city,,Caldas,Samana,5.4127804,-74.9920310,osm,0,,nieuw uit Pinbus; coördinaat OSM node/443824106
 CO002783,Villarrica,city,,Tolima,Villarrica,3.9354843,-74.6002686,osm,0,,nieuw uit Pinbus; coördinaat OSM node/6883854835
-CO002784,El Porvenir Rubiales,city,,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002784,El Porvenir (Rubiales),city,,Meta,Puerto Gaitán,4.7360556,-71.4000123,osm,0,,"El Porvenir (Puerto Gaitán, Meta), caserío aan de rivier de Meta, aan het eind van de weg Puerto Gaitán - Campo Rubiales - El Porvenir; Flota La Macarena 'El Porvenir (Rubiales)', ~12 u vanaf Bogotá; OSM node/703477273"
 CO002785,Viani,city,,Cundinamarca,Viani,4.8742600,-74.5624055,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168485
 CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,4.8455155,-74.6225366,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168496
 CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,11.4145104,-72.4065032,osm,0,,nieuw uit Pinbus; coördinaat OSM way/1249344873
@@ -2716,7 +2714,6 @@ CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,5.613363,-75.45735
 CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,4.7405801,-74.2645748,osm,0,,nieuw uit Pinbus; coördinaat OSM way/963223579
 CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,3.8934,-76.3120,manual,0,,"nieuw uit Pinbus; halte langs de weg: klaverblad Ruta 25 (Troncal de Occidente) x Ruta 40, ~600 m zuid van de terminal (samen met gebruiker gekozen)"
 CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002815,Terminal de El Porvenir Rubiales,terminal,CO002784,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,4.874624,-74.562484,manual,0,,nieuw uit Pinbus; centrale plein van Vianí aan de doorgaande weg (geen terminal); Flota Águila; punt gekozen door gebruiker
 CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,4.845458,-74.622204,manual,1,,nieuw uit Pinbus; vertrekpunt Flota Águila aan de Cra. 6 bij het centrum (Street View jan 2025: bus van Flota Águila staat er); punt gekozen door gebruiker
 CO002819,Kilómetro 23 (Campo 23),stop,CO002628,Santander,Barrancabermeja,6.86306,-73.76356,manual,1,,"halte langs de Ruta del Sol bij Campo 23, gebruikt door meerdere vervoerders (Expreso Brasilia; Street View jul 2025 toont ook Coochoferes); Google Maps: 'Barrancabermeja Kilometro Veintitres Expreso Brasilia Agency' (V67P+6H); bevestigd door gebruiker"
