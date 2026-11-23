@@ -4,6 +4,4 @@ source_stop_id,pinbus_name,result,stop_id,note
 177,San Juan (LAG),nieuw,CO002767,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
 273:Terminal de Horizontes,Terminal de Horizontes,nieuw,CO002796,"eerder nieuw aangemaakt in Horizontes, nog geen bestaande halte gevonden (5 deeltrajecten)"
 283,LA MERCED (ANT),nieuw,CO002770,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
-290,LOMA DEL MEDIO (ANT),nieuw,CO002771,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
-290:Terminal de Loma Del Medio,Terminal de Loma Del Medio,nieuw,CO002800,"eerder nieuw aangemaakt in Loma Del Medio, nog geen bestaande halte gevonden (5 deeltrajecten)"
 573,LAS MERCEDES (BOY),nieuw,CO002776,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"

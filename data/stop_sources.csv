@@ -1502,8 +1502,8 @@ pinbus,28:Barranquilla - EDS Santa Maria,Barranquilla - EDS Santa Maria,CO002797
 pinbus,28:Simón Bolívar Barranquilla,Simón Bolívar Barranquilla,CO002414,manual,0.8,2026-11-23,2026-11-23
 pinbus,28:Terminal de Barranquilla,Terminal de Barranquilla,CO001578,exact,1.0,2026-11-23,2026-11-23
 pinbus,29,CARTAGENA,CO000518,exact,1.0,2026-11-23,2026-11-23
-pinbus,290,LOMA DEL MEDIO,CO002771,new,,2026-11-23,2026-11-23
-pinbus,290:Terminal de Loma Del Medio,Terminal de Loma Del Medio,CO002800,new,,2026-11-23,2026-11-23
+pinbus,290,LOMA DEL MEDIO,CO002771,manual,1.0,2026-11-23,2026-11-23
+pinbus,290:Terminal de Loma Del Medio,Terminal de Loma Del Medio,CO002800,manual,1.0,2026-11-23,2026-11-23
 pinbus,292,JUNTAS DE URAMITA,CO000246,exact,1.0,2026-11-23,2026-11-23
 pinbus,292:Terminal de Juntas De Uramita,Terminal de Juntas De Uramita,CO002025,exact,1.0,2026-11-23,2026-11-23
 pinbus,293,SUCRE,CO000085,exact,1.0,2026-11-23,2026-11-23

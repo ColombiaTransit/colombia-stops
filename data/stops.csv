@@ -2689,7 +2689,7 @@ CO002763,Villanueva (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,7.
 CO002767,San Juan,city,,La Guajira,San Juan,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002769,Puerto Concordia,city,,Meta,Puerto Concordia,2.6236384,-72.7585944,osm,0,,nieuw uit Pinbus; coördinaat OSM node/338267742
 CO002770,La Merced,city,,Antioquia,La Merced,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002771,Loma Del Medio,city,,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002771,Loma Del Medio,city,,Antioquia,Buriticá,6.7485003,-75.9120401,manual,0,,"Loma del Medio (Buriticá, Antioquia), heuvel langs de weg Buriticá - Tabacal; punt gekozen door gebruiker"
 CO002774,Restrepo,city,,Meta,Restrepo,4.2597265,-73.5654839,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168707
 CO002775,Belalcazar,city,,Caldas,Belalcazar,4.9947180,-75.8122627,osm,0,,nieuw uit Pinbus; coördinaat OSM node/611180443
 CO002776,Las Mercedes,city,,Boyacá,Las Mercedes,,,,0,,NAKIJKEN: nieuw uit Pinbus
@@ -2706,7 +2706,7 @@ CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,11.414
 CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Horizontes,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,11.03854,-74.82751,manual,0,,"nieuw uit Pinbus; EDS Terpel Santa María del Mar (Santa María Del Mar S.A.S.), Vía a La Playa 1121, Las Flores, bij Vía 40/Circunvalar/Rotonda de Las Flores; OSM way/1260693161; Street View okt 2024: Terpel met bord Las Flores en stoppende bussen; alleen Unitransco Línea Mar (via Vía al Mar naar Cartagena - Marbella)"
 CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,10.43413,-75.53883,manual,0,,"nieuw uit Pinbus; servicepunt Unitransco, Carrera 2 No. 44-124, Marbella (bron: Unitransco op Facebook, Línea Mar via de Vía al Mar naar Barranquilla); coördinaat geschat op ~124 m langs Carrera 2 vanaf de Calle 44 (OSM-wegen), nog te controleren met Street View; busjes van MarSol (10.43357,-75.54105) en Berlinastur (10.43466,-75.53616) staan vlakbij"
-CO002800,Terminal de Loma Del Medio,terminal,CO002771,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002800,Loma del Medio,stop,CO002771,Antioquia,Buriticá,6.7485003,-75.9120401,manual,0,,halte langs de weg Buriticá - Tabacal bij de heuvel Loma del Medio; Sotraurabá; punt gekozen door gebruiker
 CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,7.1268938,-73.1199417,manual,1,,"nieuw uit Pinbus; OSM node/6944280185 'Sotra Magdalena' (kantoor Sotramagdalena in het centrum; alleen Sotramagdalena gebruikt dit punt); bevestigd met Street View (feb 2022): kantoor/encomiendas Sotramagdalena, Cl. 28 #25-08, bord met Simití, San Pablo, Pto Wilches, B/manga"
 CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,6.3440641,-72.8172255,manual,1,,nieuw uit Pinbus; vertrekpunt Concorde aan het plein van Onzaga bij de kerk (Street View sep 2025: bus van Concorde staat er); punt gekozen door gebruiker
 CO002807,Restrepo - Cruce,stop,CO002774,Meta,Restrepo,4.2589513,-73.5601409,legacy,0,,halte langs de doorgaande weg Yopal-Villavicencio (Ruta 65) bij de afslag naar Restrepo; punt uit legacy 'Cruce Restrepo'; Transportes Morichal (Pinbus 'Terminal de Restrepo')
