@@ -7,7 +7,6 @@ source_stop_id,pinbus_name,result,stop_id,note
 290,LOMA DEL MEDIO (ANT),nieuw,CO002771,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
 290:Terminal de Loma Del Medio,Terminal de Loma Del Medio,nieuw,CO002800,"eerder nieuw aangemaakt in Loma Del Medio, nog geen bestaande halte gevonden (5 deeltrajecten)"
 433:Terminal de Onzaga,Terminal de Onzaga,nieuw,CO002805,"eerder nieuw aangemaakt in Onzaga, nog geen bestaande halte gevonden (35 deeltrajecten)"
-472:Terminal de Restrepo,Terminal de Restrepo,nieuw,CO002807,"eerder nieuw aangemaakt in Restrepo, nog geen bestaande halte gevonden (63 deeltrajecten)"
 536:Terminal de Aguadas,Terminal de Aguadas,nieuw,CO002810,"eerder nieuw aangemaakt in Aguadas, nog geen bestaande halte gevonden (49 deeltrajecten)"
 573,LAS MERCEDES (BOY),nieuw,CO002776,"eerder nieuw aangemaakt, nog geen bestaande stad gevonden"
 700:Terminal de Samana,Terminal de Samana,nieuw,CO002814,"eerder nieuw aangemaakt in Samana, nog geen bestaande halte gevonden (7 deeltrajecten)"

@@ -2564,7 +2564,6 @@ CO002620,Aeropuerto Cali,airport,CO000787,Valle del Cauca,Cali,3.5343360,-76.391
 CO002621,Aeropuerto,airport,CO000692,Arauca,Cravo Norte,6.31184,-70.21297,legacy,0,,uit oude stopdatabase
 CO002622,Agustin Codazzi,city,,Cesar,Agustin Codazzi,10.04148,-73.23748,legacy,0,,alleen in oude stopdatabase
 CO002624,Campohermoso,city,,Boyacá,Campohermoso,5.0306483,-73.1039997,legacy,0,,alleen in oude stopdatabase
-CO002625,Cruce Restrepo,city,,Meta,Cruce Restrepo,4.2589513,-73.5601409,legacy,0,,alleen in oude stopdatabase
 CO002626,Cuatro Vias,city,,La Guajira,Cuatro Vias,11.41457,-72.40637,legacy,0,,alleen in oude stopdatabase departement was Magdalena; coördinaat en Pinbus (LAG) zeggen La Guajira
 CO002627,Horizontes,city,,Antioquia,Horizontes,6.5987231994971225,-75.73928547811971,legacy,0,,alleen in oude stopdatabase
 CO002628,Kilometro 23,city,,Santander,Barrancabermeja,6.8628000,-73.7636000,osm,0,,"= Campo 23 (Caserío Campo 23, Barrancabermeja), kruising Ruta del Sol (45) x Troncal del Magdalena naar Barrancabermeja; OSM node/599032510 (hamlet Campo 23); legacy-coördinaat 6.963136,-73.7017913 was fout (12 km noordelijker)"
@@ -2712,7 +2711,7 @@ CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,10.43413,-75.5388
 CO002800,Terminal de Loma Del Medio,terminal,CO002771,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002802,Bucaramanga Calle 31,stop,CO000517,Santander,Bucaramanga,7.1268938,-73.1199417,manual,1,,"nieuw uit Pinbus; OSM node/6944280185 'Sotra Magdalena' (kantoor Sotramagdalena in het centrum; alleen Sotramagdalena gebruikt dit punt); bevestigd met Street View (feb 2022): kantoor/encomiendas Sotramagdalena, Cl. 28 #25-08, bord met Simití, San Pablo, Pto Wilches, B/manga"
 CO002805,Terminal de Onzaga,terminal,CO000939,Santander,Onzaga,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002807,Terminal de Restrepo,terminal,CO002774,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002807,Restrepo - Cruce,stop,CO002774,Meta,Restrepo,4.2589513,-73.5601409,legacy,0,,halte langs de doorgaande weg Yopal-Villavicencio (Ruta 65) bij de afslag naar Restrepo; punt uit legacy 'Cruce Restrepo'; Transportes Morichal (Pinbus 'Terminal de Restrepo')
 CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,4.7405801,-74.2645748,osm,0,,nieuw uit Pinbus; coördinaat OSM way/963223579
 CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,3.8934,-76.3120,manual,0,,"nieuw uit Pinbus; halte langs de weg: klaverblad Ruta 25 (Troncal de Occidente) x Ruta 40, ~600 m zuid van de terminal (samen met gebruiker gekozen)"

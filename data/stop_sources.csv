@@ -83,7 +83,7 @@ legacy,Condoto,Condoto (Chocó),CO002168,exact,,,
 legacy,Corozal,Corozal (Sucre),CO002319,exact,,,
 legacy,Covenas,Covenas (Terminal de Transporte),CO002314,exact,,,
 legacy,CruceDeChiriguana,Cruce De Chiriguana (Cesar),CO002580,exact,,,
-legacy,CruceRestrepo,Cruce Restrepo (Meta),CO002625,new,,,
+legacy,CruceRestrepo,Cruce Restrepo (Meta),CO002807,new,,,
 legacy,CuatroVias,Cuatro Vias (Magdalena),CO002626,new,,,
 legacy,CuatroVientos,Cuatro Vientos (Cesar),CO002135,exact,,,
 legacy,Cumaral,Cumaral (Meta),CO002092,exact,,,
@@ -1752,8 +1752,8 @@ pinbus,46:Terminal de Riohacha,Terminal de Riohacha,CO002383,exact,1.0,2026-11-2
 pinbus,47,EL BANCO,CO000360,exact,1.0,2026-11-23,2026-11-23
 pinbus,471,BECERRIL,CO000375,exact,1.0,2026-11-23,2026-11-23
 pinbus,471:Terminal de Becerril,Terminal de Becerril,CO002043,exact,1.0,2026-11-23,2026-11-23
-pinbus,472,RESTREPO,CO002774,exact,1.0,2026-11-23,2026-11-23
-pinbus,472:Terminal de Restrepo,Terminal de Restrepo,CO002807,new,,2026-11-23,2026-11-23
+pinbus,472,RESTREPO,CO002774,manual,1.0,2026-11-23,2026-11-23
+pinbus,472:Terminal de Restrepo,Terminal de Restrepo,CO002807,manual,1.0,2026-11-23,2026-11-23
 pinbus,473,EL VENADO,CO000646,exact,1.0,2026-11-23,2026-11-23
 pinbus,473:Terminal de El Venado,Terminal de El Venado,CO002601,exact,1.0,2026-11-23,2026-11-23
 pinbus,475,CERRITO,CO000817,exact,1.0,2026-11-23,2026-11-23
@@ -2171,7 +2171,7 @@ pinbus,COVENAS,Terminal de Covenas,CO002314,legacy,,,
 pinbus,CRAVO NORTE,Terminal de Cravo Norte,CO002621,legacy,,,
 pinbus,CRUCE AIPE,Terminal de Cruce Aipe,CO001387,legacy,,,
 pinbus,CRUCE DE CHIRIGUANA,Terminal de Cruce De Chiriguana,CO002580,legacy,,,
-pinbus,CRUCE RESTREPO,Terminal de Cruce Restrepo,CO002625,legacy,,,
+pinbus,CRUCE RESTREPO,Terminal de Cruce Restrepo,CO002807,legacy,,,
 pinbus,CUATRO VIAS,Terminal de Cuatro Vias,CO002626,legacy,,,
 pinbus,CUATRO VIENTOS,Terminal de Cuatro Vientos,CO002135,legacy,,,
 pinbus,CUCUTA,Terminal de Cucuta,CO001976,legacy,,,
