@@ -1,12 +1,20 @@
 old_stop_id,new_stop_id,old_name,date,note
+CO000840,CO000836,Loma-Potrerillo,2026-11-23,"zelfde plaats als La Loma (El Paso, Cesar) aan de Ruta 45 (gebruiker)"
 CO001567,CO002414,Oficina Simon Bolivar,2026-11-23,Simón Bolívar Barranquilla: oficina (oude coördinaat = stadspunt) en stop (Photon) zijn dezelfde plek
+CO001633,CO002663,Terminal de La Lizama,2026-11-23,Terminal de La Lizama (Sotramagdalena) = halte La Lizama (gebruiker)
+CO002138,CO002531,Terminal Loma-Potrerillo,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
 CO002151,CO002148,Terminal de San Jose del Guaviare,2026-11-23,Terminal van San José del Guaviare dubbel (twee redBus-ID's)
+CO002520,CO002531,Terminal de La Loma,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
+CO002632,CO000836,Loma De Potrerillo,2026-11-23,"zelfde plaats als La Loma (El Paso, Cesar) aan de Ruta 45 (gebruiker)"
 CO002633,CO002760,Loma Del Balsamo,2026-11-23,Loma del Bálsamo dubbel (oude stopdatabase en handmatig)
+CO002764,CO001017,Lisama Santander,2026-11-23,"Pinbus 97 'LISAMA SANTANDER' = La Lizama, kruising Ruta del Sol x weg Bucaramanga-Barrancabermeja (gebruiker)"
 CO002765,CO000216,Albania Cerrejón,2026-11-23,"Albania Cerrejón (Pinbus) = Albania Cerajon (redBus, tikfout)"
 CO002766,CO002626,Cuatro Vias,2026-11-23,"Cuatro Vías: nieuw uit Pinbus, bestond al (oude Pinbus-koppeling)"
+CO002768,CO000836,El Cruce de la Loma,2026-11-23,"zelfde plaats als La Loma (El Paso, Cesar) aan de Ruta 45 (gebruiker)"
 CO002772,CO000594,Santa Rosa,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
 CO002773,CO000949,La Bateca,2026-11-23,La Bateca (Pinbus) = Labateca
 CO002787,CO001456,Terminal de Albania Cerrejón,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
+CO002789,CO002531,Terminal de La Loma Cruce,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
 CO002790,CO001591,Terminal de Cali - vía Armenia,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
 CO002791,CO002165,Quibdó vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
 CO002792,CO002164,Istmina vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
@@ -19,3 +27,5 @@ CO002803,CO002643,Ánimas vía Pereira,2026-11-23,"nieuw uit Pinbus, bleek te be
 CO002804,CO001406,Terminal de Aguachica Conexion,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
 CO002806,CO001837,Maicao conexión Barranquilla,2026-11-23,"nieuw uit Pinbus, bleek te bestaan"
 CO002808,CO001453,Barrancabermeja (La 28),2026-11-23,"Pinbus 'Barrancabermeja (La 28)' = kantoor/terminal Sotramagdalena, Carrera 28 # 44-21 (gebruiker)"
+CO002820,CO002663,Terminal de Lisama Santander,2026-11-23,Terminal de Lisama Santander (Brasilia) = halte La Lizama (gebruiker)
+CO002821,CO002531,Terminal de Loma De Potrerillo,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)

@@ -834,7 +834,6 @@ CO000836,La Loma,city,,Cesar,La Loma,9.60626,-73.61078,legacy,0,,
 CO000837,San Diego,city,,Cesar,San Diego,10.3326328,-73.1796691,osm,0,,
 CO000838,San Roque,city,,Cesar,San Roque,9.2910871,-73.5111305,legacy,0,,
 CO000839,San Martin,city,,Cesar,San Martin,8.00137,-73.51249,legacy,0,,
-CO000840,Loma-Potrerillo,city,,Cesar,Loma-Potrerillo,,,,0,,
 CO000841,La Mina del Cerrejon,city,,Cesar,La Mina del Cerrejon,,,,0,,
 CO000842,Cienaga de oro,city,,Córdoba,Cienaga de oro,8.8694369,-75.618459,legacy,0,,
 CO000843,San Juan Del Cesar,city,,La Guajira,San Juan Del Cesar,10.77445,-73.00062,legacy,0,,
@@ -1618,7 +1617,6 @@ CO001629,Terminal de Vado Real,terminal,CO001278,Santander,Vado Real,6.06903,-73
 CO001630,Terminal de San Martin,terminal,CO000839,Cesar,San Martin,8.00137,-73.51249,legacy,0,,
 CO001631,Terminal de San Martin,terminal,CO001259,Meta,San Martin,3.6967140,-73.6988910,manual,1,,handmatig
 CO001632,Terminal de San Pablo,terminal,CO000573,Bolívar,San Pablo,7.478177,-73.9220564,legacy,0,,
-CO001633,Terminal de La Lizama,terminal,CO001017,Santander,La Lizama,,,,0,,
 CO001635,Terminal de San Jacinto,terminal,CO000582,Bolívar,San Jacinto,9.8321091,-75.1180361,legacy,0,,
 CO001636,Terminal de Santo Tomas,terminal,CO000312,Atlántico,Santo Tomas,,,,0,,
 CO001637,Terminal de Pamplona,terminal,CO000962,Norte de Santander,Pamplona,7.3747583,-72.6423845,legacy,0,,
@@ -2114,7 +2112,6 @@ CO002134,Cedral,stop,CO000664,Huila,Cedral,3.0066875,-75.0428125,manual,1,,handm
 CO002135,Terminal de Cuatro Vientos,terminal,CO000835,Cesar,Cuatro Vientos,9.7402906,-73.7102094,legacy,0,,
 CO002136,Terminal de El Burro,terminal,CO000580,Cesar,El Burro,8.8754689,-73.6620859,legacy,0,,
 CO002137,Terminal de El Copey,terminal,CO000670,Cesar,El Copey,10.1508714,-73.9536374,legacy,0,,
-CO002138,Terminal Loma-Potrerillo,terminal,CO000840,Cesar,Loma-Potrerillo,,,,0,,
 CO002139,Parque Principal de Paz de Río,stop,CO000345,Boyacá,Paz De Rio,5.9855144,-72.7492883,manual,1,,handmatig: parque principal
 CO002140,Sierra del Gramal,stop,CO000985,Huila,Sierra de Gramal,2.9982250,-75.0739300,manual,1,,handmatig: Sierra del Gramal (Tello); Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO002141,Terminal de Puerta,terminal,CO000986,Sucre,Puerta de Hierro,9.42712,-75.24047,legacy,0,,
@@ -2474,7 +2471,6 @@ CO002514,CAMARONES-GUAJIRA,stop,CO000768,La Guajira,Camarones,11.4231910,-73.062
 CO002516,Santa Rosa de Osos,stop,CO000254,Antioquia,Santa Rosa De Osos,6.6453171,-75.4614576,osm,0,,
 CO002517,SAN ROQUE-CESAR,stop,CO000838,Cesar,San Roque,9.2876686,-73.5111754,manual,1,,handmatig: aan de Troncal
 CO002519,Oiba,stop,CO001141,Santander,Oiba,6.2641995,-73.2987804,osm,0,,
-CO002520,Terminal de La Loma,terminal,CO000836,Cesar,La Loma,9.60626,-73.61078,legacy,0,,
 CO002521,LOMA DEL BALSAMO-CESAR,stop,CO002760,Magdalena,Loma del Bálsamo,10.2979700,-74.0391400,manual,1,,"handmatig gecontroleerd (Loma del Bálsamo, gemeente Algarrobo (Magdalena), aan de Ruta 45 tussen Fundación en El Copey; Expreso Brasilia)"
 CO002522,Terminal de Vadoreal,terminal,CO001278,Santander,Vado Real,6.0690174,-73.4137282,manual,1,,"handmatig gecontroleerd (Copetran, Carrera 8 # 5-43, Vado Real, Suaita)"
 CO002524,La Gomez,stop,CO001034,Santander,La Gomez,7.3915726,-73.5494070,osm,0,,
@@ -2483,7 +2479,7 @@ CO002527,MAMATOCO - MAGDALENA,stop,CO001247,Magdalena,Mamatoco,11.2245613,-74.16
 CO002528,Arjona,stop,CO000295,Bolívar,Arjona,10.2529950,-75.3491900,manual,1,,"handmatig gecontroleerd (Arjona, Bolívar, langs de Troncal; Rápido El Carmen, Expreso Brasilia (ARJONA-BOLIVAR), Unitransco en Sotracor (Terminal de Arjona) samengevoegd)"
 CO002529,CALAMAR-BOLIVAR,stop,CO000483,Bolívar,Calamar,10.2545260,-74.9182710,manual,1,,"handmatig gecontroleerd (Calamar, Bolívar, aan de Ruta 25; Expreso Brasilia; Barranquilla ~2 uur, redbus geeft deels 37 min)"
 CO002530,Cicuco,stop,CO000475,Bolívar,Cicuco,9.2768005,-74.6426321,manual,1,,handmatig: halte langs de weg
-CO002531,LOMA-CRUCE,stop,CO000840,Cesar,Loma-Potrerillo,9.6122598,-73.6177454,manual,1,,"handmatig gecontroleerd (cruce La Loma, Ruta 45); buren Cuatro Vientos (56 ritten), Cruce de Chiriguaná (91) en Bosconia passen; onmogelijke tijden naar El Burro, Aguas Claras en Planeta Rica komen uit de door elkaar gehaalde haltevolgorde van Expreso Brasilia"
+CO002531,La Loma - Cruce (Ruta 45),stop,CO000836,Cesar,Loma-Potrerillo,9.60803,-73.61283,manual,0,,"halte langs de weg bij La Loma (El Paso, Cesar) op de Ruta 45; samengevoegd: LOMA-CRUCE (redBus, stond op 9.6122598,-73.6177454), Terminal de La Loma, Terminal La Loma Cruce (Copetran), Terminal Loma-Potrerillo, Terminal de Loma De Potrerillo (Brasilia); punt gekozen door gebruiker"
 CO002533,PUENTE TURBACO,stop,CO000512,Bolívar,Turbaco,10.3380880,-75.4163580,manual,1,,"handmatig gecontroleerd (Puente Turbaco langs de Troncal, Turbaco, Bolívar; Rápido El Carmen); photon: poi"
 CO002534,Cerete,stop,CO000824,Córdoba,Cerete,8.8852282,-75.7922421,osm,0,,
 CO002535,GAMBOTE,stop,CO000295,Bolívar,Arjona,10.1638980,-75.3007440,manual,1,,"handmatig gecontroleerd (Gambote, Arjona, Bolívar, aan de Troncal bij het Canal del Dique; Rápido El Carmen)"
@@ -2577,7 +2573,6 @@ CO002628,Kilometro 23,city,,Santander,Kilometro 23,6.963136,-73.7017913,legacy,0
 CO002629,La Argentina,city,,Huila,La Argentina,2.1969957,-75.980436,legacy,1,,ook redbus 'La Argenina' (195210)
 CO002630,La Cabuya,city,,Arauca,La Cabuya,6.12761,-72.02202,legacy,0,,alleen in oude stopdatabase
 CO002631,La Tebaida,city,,Quindío,La Tebaida,4.453982,-75.789646,legacy,0,,alleen in oude stopdatabase
-CO002632,Loma De Potrerillo,city,,Cesar,Loma De Potrerillo,9.6205907,-73.5911071,legacy,0,,alleen in oude stopdatabase
 CO002634,Palmeras,city,,,Palmeras,,,,0,,alleen in oude stopdatabase
 CO002635,Paz Del Rio,city,,Boyacá,Paz Del Rio,5.98578,-72.74748,legacy,0,,alleen in oude stopdatabase
 CO002636,Roldanillo,city,,Valle del Cauca,Roldanillo,4.410578,-76.153915,legacy,0,,alleen in oude stopdatabase
@@ -2696,9 +2691,7 @@ CO002760,Loma del Bálsamo,city,,Magdalena,Loma del Bálsamo,10.2979700,-74.0391
 CO002761,Primavera (Flota Cachirá),stop,CO000671,Santander,El Playon,7.6292024,-73.2492724,manual,1,,"handmatig gecontroleerd (POI Tienda Primavera aan de weg El Playón - Cáchira, gemeente El Playón, Santander); redbus 316603 is bij Flota Cachirá deze halte (override in gtfs-redbus), bij Expreso Brasilia Primavera (Caldas, Antioquia)"
 CO002762,El Reposo (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,,,,0,,"NIET EXPORTEREN: plek niet gezocht; Flota Cachirá La Vega 9 min - El Reposo - Villanueva - Cáchira (weg El Playón - Cáchira, Norte de Santander); redbus noemt hem El Reposo (Ant) en koppelde hem aan El Reposo in Urabá"
 CO002763,Villanueva (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,7.6952762,-73.0844002,manual,1,,"handmatig gecontroleerd (kruispunt met een paar huizen aan de weg El Playón - Cáchira, zonder plaatsnaam in Google/OSM; Flota Cachirá 12 min vóór Cáchira); redbus 316848 is bij Flota Cachirá deze halte (override in gtfs-redbus), bij Morichal Villanueva (Casanare)"
-CO002764,Lisama Santander,city,,Santander,Lisama Santander,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002767,San Juan,city,,La Guajira,San Juan,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002768,El Cruce de la Loma,city,,Cesar,El Cruce De La Loma,9.6080348,-73.6128312,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703272028
 CO002769,Puerto Concordia,city,,Meta,Puerto Concordia,2.6236384,-72.7585944,osm,0,,nieuw uit Pinbus; coördinaat OSM node/338267742
 CO002770,La Merced,city,,Antioquia,La Merced,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002771,Loma Del Medio,city,,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
@@ -2716,7 +2709,6 @@ CO002784,El Porvenir Rubiales,city,,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: ni
 CO002785,Viani,city,,Cundinamarca,Viani,4.8742600,-74.5624055,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168485
 CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,4.8455155,-74.6225366,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168496
 CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,11.4145104,-72.4065032,osm,0,,nieuw uit Pinbus; coördinaat OSM way/1249344873
-CO002789,Terminal de La Loma Cruce,terminal,CO002768,Cesar,El Cruce de la Loma,9.6066326,-73.6106346,osm,0,,nieuw uit Pinbus; coördinaat OSM way/440529677
 CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Horizontes,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,11.03854,-74.82751,manual,0,,"nieuw uit Pinbus; EDS Terpel Santa María del Mar (Santa María Del Mar S.A.S.), Vía a La Playa 1121, Las Flores, bij Vía 40/Circunvalar/Rotonda de Las Flores; OSM way/1260693161; Street View okt 2024: Terpel met bord Las Flores en stoppende bussen; alleen Unitransco Línea Mar (via Vía al Mar naar Cartagena - Marbella)"
 CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,10.43413,-75.53883,manual,0,,"nieuw uit Pinbus; servicepunt Unitransco, Carrera 2 No. 44-124, Marbella (bron: Unitransco op Facebook, Línea Mar via de Vía al Mar naar Barranquilla); coördinaat geschat op ~124 m langs Carrera 2 vanaf de Calle 44 (OSM-wegen), nog te controleren met Street View; busjes van MarSol (10.43357,-75.54105) en Berlinastur (10.43466,-75.53616) staan vlakbij"
@@ -2735,6 +2727,4 @@ CO002816,Terminal de Piscilago,terminal,CO001135,Tolima,Piscilago,,,,0,,NAKIJKEN
 CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002819,Terminal de Kilometro 23,terminal,CO002628,Santander,Kilometro 23,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002820,Terminal de Lisama Santander,terminal,CO002764,Santander,Lisama Santander,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002821,Terminal de Loma De Potrerillo,terminal,CO002632,Cesar,Loma De Potrerillo,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002822,Terminal de Loma Del Balsamo,terminal,CO002760,Magdalena,Loma del Bálsamo,,,,0,,NAKIJKEN: nieuw uit Pinbus

@@ -152,7 +152,7 @@ legacy,LaEsperanza,La Esperanza (Norte de Santander),CO002687,exact,,,
 legacy,LaGomez,La Gomez (Santander),CO001640,exact,,,
 legacy,LaHormiga,La Hormiga (Putumayo),CO001986,exact,,,
 legacy,LaJaguaDeIbirico,La Jagua De Ibirico (Cesar),CO001685,exact,,,
-legacy,LaLoma,La Loma (Cesar),CO002520,exact,,,
+legacy,LaLoma,La Loma (Cesar),CO002531,exact,,,
 legacy,LaMata,La Mata (Cesar),CO001642,exact,,,
 legacy,LaMesa,La Mesa,CO001968,exact,,,
 legacy,LaTebaida,La Tebaida,CO002631,new,,,
@@ -163,7 +163,7 @@ legacy,LasJuntas,Las Juntas (Cundinamarca),CO001942,exact,,,
 legacy,LasMercedes,Las Mercedes (Boyacá),CO001994,exact,,,
 legacy,Lejanias,Lejanias (Meta),CO002041,exact,,,
 legacy,Liborina,Liborina (Antioquia),CO001371,exact,,,
-legacy,LomaDePotrerillo,Loma De Potrerillo (Cesar),CO002632,new,,,
+legacy,LomaDePotrerillo,Loma De Potrerillo (Cesar),CO000836,new,,,
 legacy,LomaDelBalsamo,Loma Del Balsamo (Magdalena),CO002760,new,,,
 legacy,Lorica,Lorica (Terminal de Transporte),CO002238,exact,,,
 legacy,LosPatios,Los Patios (Norte de Santander),CO001668,exact,,,
@@ -1026,7 +1026,7 @@ osm,node/703258604,Animas,CO000036,fuzzy,,2026-10-23,2026-10-23
 osm,node/703259064,Playa De Oro,CO000629,fuzzy,,2026-10-23,2026-10-23
 osm,node/703259718,Tutunendo,CO000616,fuzzy,,2026-10-23,2026-10-23
 osm,node/703271620,Arjona,CO000275,fuzzy,,2026-10-23,2026-10-23
-osm,node/703272028,El Cruce de la Loma,CO002768,manual,0.9,,
+osm,node/703272028,El Cruce de la Loma,CO000836,manual,0.9,,
 osm,node/703272059,Cuatro Vientos,CO002525,fuzzy,,2026-10-23,2026-10-23
 osm,node/703272869,Aguas Blancas,CO000206,fuzzy,,2026-10-23,2026-10-23
 osm,node/703273173,La Paz,CO000344,fuzzy,,2026-10-23,2026-10-23
@@ -1191,7 +1191,7 @@ osm,way/1539240554,Terminal de Transporte La Unión,CO001469,fuzzy,,2026-10-23,2
 osm,way/258340209,Terminal de Transportes de Garzón,CO002549,fuzzy,,2026-10-23,2026-10-23
 osm,way/404996039,Portal de Soledad,CO001737,fuzzy,,2026-10-23,2026-10-23
 osm,way/42744277,Terminal,CO002258,fuzzy,,2026-10-23,2026-10-23
-osm,way/440529677,Terminal de La Loma Cruce,CO002789,manual,0.9,,
+osm,way/440529677,Terminal de La Loma Cruce,CO002531,manual,0.9,,
 osm,way/546124166,,CO001355,fuzzy,,2026-10-23,2026-10-23
 osm,way/620519379,,CO002051,fuzzy,,2026-10-23,2026-10-23
 osm,way/668526430,Terminal Salento,CO002467,fuzzy,,2026-10-23,2026-10-23
@@ -1337,11 +1337,11 @@ pinbus,182,CHIRIGUANA,CO000615,exact,1.0,2026-11-23,2026-11-23
 pinbus,182:Terminal de Chiriguana,Terminal de Chiriguana,CO002102,exact,1.0,2026-11-23,2026-11-23
 pinbus,18:Terminal de Pereira,Terminal de Pereira,CO002098,exact,1.0,2026-11-23,2026-11-23
 pinbus,18:Variante Romelia,Variante Romelia,CO002098,exact,1.0,2026-11-23,2026-11-23
-pinbus,191,LA LOMA,CO000836,exact,1.0,2026-11-23,2026-11-23
-pinbus,191:La Loma Cesar,La Loma Cesar,CO002520,exact,1.0,2026-11-23,2026-11-23
-pinbus,191:Terminal de La Loma,Terminal de La Loma,CO002520,exact,1.0,2026-11-23,2026-11-23
-pinbus,192,El Cruce de la Loma,CO002768,exact,1.0,2026-11-23,2026-11-23
-pinbus,192:Terminal de La Loma Cruce,Terminal de La Loma Cruce,CO002789,exact,1.0,2026-11-23,2026-11-23
+pinbus,191,LA LOMA,CO000836,manual,1.0,2026-11-23,2026-11-23
+pinbus,191:La Loma Cesar,La Loma Cesar,CO002531,manual,1.0,2026-11-23,2026-11-23
+pinbus,191:Terminal de La Loma,Terminal de La Loma,CO002531,manual,1.0,2026-11-23,2026-11-23
+pinbus,192,El Cruce de la Loma,CO000836,manual,1.0,2026-11-23,2026-11-23
+pinbus,192:Terminal de La Loma Cruce,Terminal de La Loma Cruce,CO002531,manual,1.0,2026-11-23,2026-11-23
 pinbus,194,LOS PATIOS,CO000970,exact,1.0,2026-11-23,2026-11-23
 pinbus,194:Terminal de Los Patios,Terminal de Los Patios,CO001668,exact,1.0,2026-11-23,2026-11-23
 pinbus,196,JARDIN,CO000150,exact,1.0,2026-11-23,2026-11-23
@@ -2003,8 +2003,8 @@ pinbus,77:Terminal de Curumani,Terminal de Curumani,CO002089,exact,1.0,2026-11-2
 pinbus,78,DAGOTA,CO000975,exact,1.0,2026-11-23,2026-11-23
 pinbus,78:Terminal de Dagota,Terminal de Dagota,CO001590,exact,1.0,2026-11-23,2026-11-23
 pinbus,79,EL BURRO,CO000580,exact,1.0,2026-11-23,2026-11-23
-pinbus,796,La Lizama,CO001017,exact,1.0,2026-11-23,2026-11-23
-pinbus,796:Terminal de La Lizama,Terminal de La Lizama,CO001633,exact,1.0,2026-11-23,2026-11-23
+pinbus,796,La Lizama,CO001017,manual,1.0,2026-11-23,2026-11-23
+pinbus,796:Terminal de La Lizama,Terminal de La Lizama,CO002663,manual,1.0,2026-11-23,2026-11-23
 pinbus,797,MORALES,CO000470,exact,1.0,2026-11-23,2026-11-23
 pinbus,797:Terminal MORALES,Terminal MORALES,CO002230,exact,1.0,2026-11-23,2026-11-23
 pinbus,799,Caracoli,CO000069,exact,1.0,2026-11-23,2026-11-23
@@ -2067,10 +2067,10 @@ pinbus,95,LA MATA,CO000834,exact,1.0,2026-11-23,2026-11-23
 pinbus,95:Terminal de La Mata,Terminal de La Mata,CO001642,exact,1.0,2026-11-23,2026-11-23
 pinbus,96,LA YE,CO000924,exact,1.0,2026-11-23,2026-11-23
 pinbus,96:Terminal de La Ye,Terminal de La Ye,CO001991,exact,1.0,2026-11-23,2026-11-23
-pinbus,97,LISAMA SANTANDER,CO002764,new,,2026-11-23,2026-11-23
-pinbus,97:Terminal de Lisama Santander,Terminal de Lisama Santander,CO002820,new,,2026-11-23,2026-11-23
-pinbus,98,LOMA DE POTRERILLO,CO002632,exact,1.0,2026-11-23,2026-11-23
-pinbus,98:Terminal de Loma De Potrerillo,Terminal de Loma De Potrerillo,CO002821,new,,2026-11-23,2026-11-23
+pinbus,97,LISAMA SANTANDER,CO001017,manual,1.0,2026-11-23,2026-11-23
+pinbus,97:Terminal de Lisama Santander,Terminal de Lisama Santander,CO002663,manual,1.0,2026-11-23,2026-11-23
+pinbus,98,LOMA DE POTRERILLO,CO000836,manual,1.0,2026-11-23,2026-11-23
+pinbus,98:Terminal de Loma De Potrerillo,Terminal de Loma De Potrerillo,CO002531,manual,1.0,2026-11-23,2026-11-23
 pinbus,99,LOMA DEL BALSAMO,CO002760,manual,0.8,2026-11-23,2026-11-23
 pinbus,99:Terminal de Loma Del Balsamo,Terminal de Loma Del Balsamo,CO002822,new,,2026-11-23,2026-11-23
 pinbus,9:Terminal de Mocoa,Terminal de Mocoa,CO002307,exact,1.0,2026-11-23,2026-11-23
@@ -2248,7 +2248,7 @@ pinbus,LA ESPERANZA,Terminal de La Esperanza,CO002687,legacy,,,
 pinbus,LA GOMEZ,Terminal de La Gomez,CO001640,legacy,,,
 pinbus,LA HORMIGA,Terminal de La Hormiga,CO001986,legacy,,,
 pinbus,LA JAGUA DE IBIRICO,Terminal de La Jagua De Ibirico,CO001685,legacy,,,
-pinbus,LA LOMA,Terminal de La Loma,CO002520,legacy,,,
+pinbus,LA LOMA,Terminal de La Loma,CO002531,legacy,,,
 pinbus,LA MATA,Terminal de La Mata,CO001642,legacy,,,
 pinbus,LA MESA,Terminal de La Mesa,CO001968,legacy,,,
 pinbus,LA PLATA,Terminal de La Plata,CO001990,legacy,,,
@@ -2258,7 +2258,7 @@ pinbus,LAS JUNTAS,Terminal de Las Juntas,CO001942,legacy,,,
 pinbus,LAS MERCEDES,Terminal de Las Mercedes,CO001994,legacy,,,
 pinbus,LEJANIAS,Terminal de Lejanias,CO002041,legacy,,,
 pinbus,LIBORINA,Terminal de Liborina,CO001371,legacy,,,
-pinbus,LOMA DE POTRERILLO,Terminal de Loma De Potrerillo,CO002632,legacy,,,
+pinbus,LOMA DE POTRERILLO,Terminal de Loma De Potrerillo,CO000836,legacy,,,
 pinbus,LOMA DEL BALSAMO,Terminal de Loma Del Balsamo,CO002760,legacy,,,
 pinbus,LORICA,Terminal de Lorica,CO002238,legacy,,,
 pinbus,LOS PATIOS,Terminal de Los Patios,CO001668,legacy,,,
@@ -3413,7 +3413,7 @@ redbus,202760,Terminal de Esmeralda Alta,CO001486,new,,2026-10-23,2026-10-23
 redbus,202761,Terminal de Esmeralda Baja,CO001971,new,,2026-10-23,2026-10-23
 redbus,202762,Terminal de Horizonte,CO002298,new,,2026-10-23,2026-10-23
 redbus,202763,Terminal de Hotel,CO002299,new,,2026-10-23,2026-10-23
-redbus,202767,Terminal de La Lizama,CO001633,new,,2026-10-23,2026-10-23
+redbus,202767,Terminal de La Lizama,CO002663,new,,2026-10-23,2026-10-23
 redbus,202768,Terminal de La Lupa,CO001972,new,,2026-10-23,2026-10-23
 redbus,202770,Terminal de Puerto Rico,CO002131,new,,2026-10-23,2026-10-23
 redbus,202774,Terminal de La Urraca,CO001973,new,,2026-10-23,2026-10-23
@@ -5090,8 +5090,8 @@ redbus,321067,Rovira,CO001162,new,,2026-10-23,2026-10-23
 redbus,321068,Terminal Rovira (Tol),CO002327,new,,2026-10-23,2026-10-23
 redbus,321069,Murillo,CO001197,new,,2026-10-23,2026-10-23
 redbus,321070,Terminal Murillo (Tol),CO002394,new,,2026-10-23,2026-10-23
-redbus,321508,Loma-Potrerillo,CO000840,new,,2026-10-23,2026-10-23
-redbus,321509,Terminal Loma-Potrerillo,CO002138,new,,2026-10-23,2026-10-23
+redbus,321508,Loma-Potrerillo,CO000836,new,,2026-10-23,2026-10-23
+redbus,321509,Terminal Loma-Potrerillo,CO002531,new,,2026-10-23,2026-10-23
 redbus,321510,Mendihuaca,CO001258,new,,2026-10-23,2026-10-23
 redbus,321511,Terminal Mendihuaca,CO001905,new,,2026-10-23,2026-10-23
 redbus,321529,Agencia Barrancabermeja,CO001453,new,,2026-10-23,2026-10-23
@@ -5172,7 +5172,7 @@ redbus,376614,Terminal de Transportes Pitalito,CO002387,exact,1.0,2026-10-23,202
 redbus,376753,Caucasia,CO001421,new,,2026-10-23,2026-10-23
 redbus,377075,BELEN,CO002722,new,,2026-10-24,2026-10-24
 redbus,377132,PIEDECUESTA,CO001789,manual,,2026-10-23,2026-10-23
-redbus,377139,Terminal de La Loma,CO002520,new,,2026-10-23,2026-10-23
+redbus,377139,Terminal de La Loma,CO002531,new,,2026-10-23,2026-10-23
 redbus,377160,Terminal Cuatrovientos,CO002567,new,,2026-10-23,2026-10-23
 redbus,377490,BUGA PASAJES,CO002562,new,,2026-10-23,2026-10-23
 redbus,377598,OLIVAL,CO002565,new,,2026-10-23,2026-10-23
