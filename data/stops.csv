@@ -2698,25 +2698,25 @@ CO002762,El Reposo (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,,,,
 CO002763,Villanueva (Flota Cachirá),stop,CO000797,Norte de Santander,Cachira,7.6952762,-73.0844002,manual,1,,"handmatig gecontroleerd (kruispunt met een paar huizen aan de weg El Playón - Cáchira, zonder plaatsnaam in Google/OSM; Flota Cachirá 12 min vóór Cáchira); redbus 316848 is bij Flota Cachirá deze halte (override in gtfs-redbus), bij Morichal Villanueva (Casanare)"
 CO002764,Lisama Santander,city,,Santander,Lisama Santander,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002767,San Juan,city,,La Guajira,San Juan,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002768,El Cruce de la Loma,city,,Cesar,El Cruce De La Loma,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002769,Puerto Concordia,city,,Meta,Puerto Concordia,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002768,El Cruce de la Loma,city,,Cesar,El Cruce De La Loma,9.6080348,-73.6128312,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703272028
+CO002769,Puerto Concordia,city,,Meta,Puerto Concordia,2.6236384,-72.7585944,osm,0,,nieuw uit Pinbus; coördinaat OSM node/338267742
 CO002770,La Merced,city,,Antioquia,La Merced,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002771,Loma Del Medio,city,,Antioquia,Loma Del Medio,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002774,Restrepo,city,,Meta,Restrepo,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002775,Belalcazar,city,,Caldas,Belalcazar,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002774,Restrepo,city,,Meta,Restrepo,4.2597265,-73.5654839,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168707
+CO002775,Belalcazar,city,,Caldas,Belalcazar,4.9947180,-75.8122627,osm,0,,nieuw uit Pinbus; coördinaat OSM node/611180443
 CO002776,Las Mercedes,city,,Boyacá,Las Mercedes,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002777,Trinidad,city,,Casanare,Trinidad,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002777,Trinidad,city,,Casanare,Trinidad,5.4068042,-71.6623713,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168993
 CO002778,Cruce Cachipay,city,,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002779,Madrid,city,,Cundinamarca,Madrid,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002780,Calima,city,,Valle del Cauca,Calima,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002781,Icononzo,city,,Tolima,Icononzo,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002782,Samana,city,,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002783,Villarrica,city,,Tolima,Villarrica,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002779,Madrid,city,,Cundinamarca,Madrid,4.7367260,-74.2654685,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168608
+CO002780,Calima,city,,Valle del Cauca,Calima,3.9318186,-76.4842408,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168247
+CO002781,Icononzo,city,,Tolima,Icononzo,4.1776149,-74.5330517,osm,0,,nieuw uit Pinbus; coördinaat OSM node/5371407678
+CO002782,Samana,city,,Caldas,Samana,5.4127804,-74.9920310,osm,0,,nieuw uit Pinbus; coördinaat OSM node/443824106
+CO002783,Villarrica,city,,Tolima,Villarrica,3.9354843,-74.6002686,osm,0,,nieuw uit Pinbus; coördinaat OSM node/6883854835
 CO002784,El Porvenir Rubiales,city,,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002785,Viani,city,,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002789,Terminal de La Loma Cruce,terminal,CO002768,Cesar,El Cruce de la Loma,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002785,Viani,city,,Cundinamarca,Viani,4.8742600,-74.5624055,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168485
+CO002786,San Juan de Rioseco,city,,Cundinamarca,San Juan De Rioseco,4.8455155,-74.6225366,osm,0,,nieuw uit Pinbus; coördinaat OSM node/703168496
+CO002788,Terminal de Cuatro Vias,terminal,CO002626,La Guajira,Cuatro Vias,11.4145104,-72.4065032,osm,0,,nieuw uit Pinbus; coördinaat OSM way/1249344873
+CO002789,Terminal de La Loma Cruce,terminal,CO002768,Cesar,El Cruce de la Loma,9.6066326,-73.6106346,osm,0,,nieuw uit Pinbus; coördinaat OSM way/440529677
 CO002796,Terminal de Horizontes,terminal,CO002627,Antioquia,Horizontes,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002797,Barranquilla - EDS Santa Maria,stop,CO000300,Atlántico,Barranquilla,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002798,Cartagena - Marbella,stop,CO000518,Bolívar,Cartagena,,,,0,,NAKIJKEN: nieuw uit Pinbus
@@ -2730,7 +2730,7 @@ CO002808,Barrancabermeja (La 28),stop,CO000354,Santander,Barrancabermeja,,,,0,,N
 CO002809,Terminal de Ricaurte,terminal,CO000868,Cundinamarca,Ricaurte,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002810,Terminal de Aguadas,terminal,CO000023,Caldas,Aguadas,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002811,Terminal de Cruce Cachipay,terminal,CO002778,Cundinamarca,Cruce Cachipay,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,4.7405801,-74.2645748,osm,0,,nieuw uit Pinbus; coördinaat OSM way/963223579
 CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002815,Terminal de El Porvenir Rubiales,terminal,CO002784,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus

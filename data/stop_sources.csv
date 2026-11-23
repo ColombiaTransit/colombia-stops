@@ -468,6 +468,7 @@ osm,node/332591490,Cáqueza,CO000329,fuzzy,,2026-10-23,2026-10-23
 osm,node/336774720,San Jose del Nus,CO000255,fuzzy,,2026-10-23,2026-10-23
 osm,node/336898163,San Luis,CO001207,fuzzy,,2026-10-23,2026-10-23
 osm,node/336918330,Rosas,CO000728,fuzzy,,2026-10-23,2026-10-23
+osm,node/338267742,Puerto Concordia,CO002769,manual,0.9,,
 osm,node/338607680,Villa del Rosario,CO000972,fuzzy,,2026-10-23,2026-10-23
 osm,node/339990106,Corozal,CO002445,fuzzy,,2026-10-23,2026-10-23
 osm,node/3425115310,El Palo,CO000682,fuzzy,,2026-10-23,2026-10-23
@@ -523,6 +524,7 @@ osm,node/443806481,Ituango,CO000053,fuzzy,,2026-10-23,2026-10-23
 osm,node/443814800,Quibdó,CO000618,fuzzy,,2026-10-23,2026-10-23
 osm,node/443817586,Abejorral,CO000004,fuzzy,,2026-10-23,2026-10-23
 osm,node/443818369,Sonsón,CO000043,fuzzy,,2026-10-23,2026-10-23
+osm,node/443824106,Samana,CO002782,manual,0.9,,
 osm,node/4519609338,Autoboy,CO002232,fuzzy,,2026-10-23,2026-10-23
 osm,node/4551697155,Campamento,CO000068,fuzzy,,2026-10-23,2026-10-23
 osm,node/4576039605,Cootransdipaz,CO001981,fuzzy,,2026-10-23,2026-10-23
@@ -556,6 +558,7 @@ osm,node/5177691997,Gámeza,CO000456,fuzzy,,2026-10-23,2026-10-23
 osm,node/528520110,Samacá,CO000444,fuzzy,,2026-10-23,2026-10-23
 osm,node/533700778,Salamina,CO000764,fuzzy,,2026-10-23,2026-10-23
 osm,node/536971730,Puerto Colombia,CO000305,fuzzy,,2026-10-23,2026-10-23
+osm,node/5371407678,Icononzo,CO002781,manual,0.9,,
 osm,node/5399542329,Barranquilla,CO001600,fuzzy,,2026-10-23,2026-10-23
 osm,node/544362085,Berbeo,CO000371,fuzzy,,2026-10-23,2026-10-23
 osm,node/5443718803,Terminal de Transportes de Tadó,CO001813,fuzzy,,2026-10-23,2026-10-23
@@ -594,6 +597,7 @@ osm,node/6056204490,Tibaná,CO000492,fuzzy,,2026-10-23,2026-10-23
 osm,node/606299442,Santágueda,CO000783,fuzzy,,2026-10-23,2026-10-23
 osm,node/6086769710,Dosquebradas,CO000980,fuzzy,,2026-10-23,2026-10-23
 osm,node/611171812,Norcasia,CO000779,fuzzy,,2026-10-23,2026-10-23
+osm,node/611180443,Belalcazar,CO002775,manual,0.9,,
 osm,node/611180447,Risaralda,CO000782,fuzzy,,2026-10-23,2026-10-23
 osm,node/6115578027,,CO001354,fuzzy,,2026-10-23,2026-10-23
 osm,node/6141180690,Santa Rosa de Cabal,CO000814,fuzzy,,2026-10-23,2026-10-23
@@ -619,6 +623,7 @@ osm,node/6693846013,Pital,CO001079,fuzzy,,2026-10-23,2026-10-23
 osm,node/6699732229,Santa Rita,CO001105,fuzzy,,2026-10-23,2026-10-23
 osm,node/671806634,Bogotá,CO002590,fuzzy,,2026-10-23,2026-10-23
 osm,node/6791442776,Moniquirá,CO000500,fuzzy,,2026-10-23,2026-10-23
+osm,node/6883854835,Villarrica,CO002783,manual,0.9,,
 osm,node/701653004,Nariño,CO000058,fuzzy,,2026-10-23,2026-10-23
 osm,node/703166719,Florencia,CO002551,fuzzy,,2026-10-23,2026-10-23
 osm,node/703167832,Guachucal,CO001041,fuzzy,,2026-10-23,2026-10-23
@@ -668,6 +673,7 @@ osm,node/703168194,Íquira,CO000330,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168196,Teruel,CO001286,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168216,Pradera,CO001212,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168221,Buenaventura,CO002557,fuzzy,,2026-10-23,2026-10-23
+osm,node/703168247,Calima,CO002780,manual,0.9,,
 osm,node/703168261,Obando,CO000523,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168278,Yutó,CO000624,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168299,Tadó,CO000607,fuzzy,,2026-10-23,2026-10-23
@@ -684,6 +690,8 @@ osm,node/703168441,La Virginia,CO001126,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168452,Apulo,CO002582,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168465,Tocaima,CO002574,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168475,Ricaurte,CO000868,fuzzy,,2026-10-23,2026-10-23
+osm,node/703168485,Viani,CO002785,manual,0.9,,
+osm,node/703168496,San Juan de Rioseco,CO002786,manual,0.9,,
 osm,node/703168558,Puerto Salgar,CO000922,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168562,Arbeláez,CO000258,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168571,Anapoima,CO002566,fuzzy,,2026-10-23,2026-10-23
@@ -693,9 +701,11 @@ osm,node/703168575,Gutiérrez,CO000879,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168576,Fosca,CO000875,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168577,Quetame,CO000863,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168599,Fómeque,CO000862,fuzzy,,2026-10-23,2026-10-23
+osm,node/703168608,Madrid,CO002779,manual,0.9,,
 osm,node/703168627,Funza,CO000896,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168682,Sopó,CO000856,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168686,Guasca,CO000853,fuzzy,,2026-10-23,2026-10-23
+osm,node/703168707,Restrepo,CO002774,manual,0.9,,
 osm,node/703168716,Gachetá,CO000861,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168723,Santa María,CO000572,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168730,Chivor,CO000494,fuzzy,,2026-10-23,2026-10-23
@@ -741,6 +751,7 @@ osm,node/703168973,Tota,CO000421,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168974,Pajarito,CO000407,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168987,Aquitania,CO000273,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168989,Pesca,CO000438,fuzzy,,2026-10-23,2026-10-23
+osm,node/703168993,Trinidad,CO002777,manual,0.9,,
 osm,node/703168998,Cumaribo,CO000877,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169002,Murindó,CO000057,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169028,Pauna,CO000409,fuzzy,,2026-10-23,2026-10-23
@@ -1015,6 +1026,7 @@ osm,node/703258604,Animas,CO000036,fuzzy,,2026-10-23,2026-10-23
 osm,node/703259064,Playa De Oro,CO000629,fuzzy,,2026-10-23,2026-10-23
 osm,node/703259718,Tutunendo,CO000616,fuzzy,,2026-10-23,2026-10-23
 osm,node/703271620,Arjona,CO000275,fuzzy,,2026-10-23,2026-10-23
+osm,node/703272028,El Cruce de la Loma,CO002768,manual,0.9,,
 osm,node/703272059,Cuatro Vientos,CO002525,fuzzy,,2026-10-23,2026-10-23
 osm,node/703272869,Aguas Blancas,CO000206,fuzzy,,2026-10-23,2026-10-23
 osm,node/703273173,La Paz,CO000344,fuzzy,,2026-10-23,2026-10-23
@@ -1167,6 +1179,7 @@ osm,relation/13841598,Terminal,CO002036,fuzzy,,2026-10-23,2026-10-23
 osm,way/1094006736,Estación de buses Expreso Girardota s.a.,CO001330,fuzzy,,2026-10-23,2026-10-23
 osm,way/1097161571,Centro de Acopio de Transporte,CO001409,fuzzy,,2026-10-23,2026-10-23
 osm,way/1097372331,Terminal,CO001332,fuzzy,,2026-10-23,2026-10-23
+osm,way/1249344873,Terminal de Cuatro Vias,CO002788,manual,0.9,,
 osm,way/1275153718,Terminal de buses sabaneta,CO001323,fuzzy,,2026-10-23,2026-10-23
 osm,way/1319885176,Terminal de Transportes de Bucaramanga,CO001870,fuzzy,,2026-10-23,2026-10-23
 osm,way/1390819250,Terminal de Transporte,CO001594,fuzzy,,2026-10-23,2026-10-23
@@ -1178,11 +1191,13 @@ osm,way/1539240554,Terminal de Transporte La Unión,CO001469,fuzzy,,2026-10-23,2
 osm,way/258340209,Terminal de Transportes de Garzón,CO002549,fuzzy,,2026-10-23,2026-10-23
 osm,way/404996039,Portal de Soledad,CO001737,fuzzy,,2026-10-23,2026-10-23
 osm,way/42744277,Terminal,CO002258,fuzzy,,2026-10-23,2026-10-23
+osm,way/440529677,Terminal de La Loma Cruce,CO002789,manual,0.9,,
 osm,way/546124166,,CO001355,fuzzy,,2026-10-23,2026-10-23
 osm,way/620519379,,CO002051,fuzzy,,2026-10-23,2026-10-23
 osm,way/668526430,Terminal Salento,CO002467,fuzzy,,2026-10-23,2026-10-23
 osm,way/798953439,Terminal de Transporte,CO001665,fuzzy,,2026-10-23,2026-10-23
 osm,way/933105007,Nevada - Cootragal,CO001564,fuzzy,,2026-10-23,2026-10-23
+osm,way/963223579,Terminal de Madrid,CO002812,manual,0.9,,
 pinbus,1,MEDELLIN,CO000151,exact,1.0,2026-11-23,2026-11-23
 pinbus,10,PUERTO ASIS,CO000313,exact,1.0,2026-11-23,2026-11-23
 pinbus,100,LURUACO,CO000288,exact,1.0,2026-11-23,2026-11-23
@@ -1255,7 +1270,7 @@ pinbus,136:Terminal de Carreto,Terminal de Carreto,CO001850,exact,1.0,2026-11-23
 pinbus,137,CHIMICHAGUA,CO000612,exact,1.0,2026-11-23,2026-11-23
 pinbus,137:Terminal de Chimichagua,Terminal de Chimichagua,CO002105,exact,1.0,2026-11-23,2026-11-23
 pinbus,139,CUATRO VIAS,CO002626,manual,,2026-11-23,2026-11-23
-pinbus,139:Terminal de Cuatro Vias,Terminal de Cuatro Vias,CO002788,new,,2026-11-23,2026-11-23
+pinbus,139:Terminal de Cuatro Vias,Terminal de Cuatro Vias,CO002788,exact,1.0,2026-11-23,2026-11-23
 pinbus,13:Terminal de Ibague,Terminal de Ibague,CO002028,exact,1.0,2026-11-23,2026-11-23
 pinbus,14,SAN VICENTE DEL CAGUAN,CO000338,exact,1.0,2026-11-23,2026-11-23
 pinbus,140,DON MATIAS,CO000215,exact,1.0,2026-11-23,2026-11-23
@@ -1325,8 +1340,8 @@ pinbus,18:Variante Romelia,Variante Romelia,CO002098,exact,1.0,2026-11-23,2026-1
 pinbus,191,LA LOMA,CO000836,exact,1.0,2026-11-23,2026-11-23
 pinbus,191:La Loma Cesar,La Loma Cesar,CO002520,exact,1.0,2026-11-23,2026-11-23
 pinbus,191:Terminal de La Loma,Terminal de La Loma,CO002520,exact,1.0,2026-11-23,2026-11-23
-pinbus,192,El Cruce de la Loma,CO002768,new,,2026-11-23,2026-11-23
-pinbus,192:Terminal de La Loma Cruce,Terminal de La Loma Cruce,CO002789,new,,2026-11-23,2026-11-23
+pinbus,192,El Cruce de la Loma,CO002768,exact,1.0,2026-11-23,2026-11-23
+pinbus,192:Terminal de La Loma Cruce,Terminal de La Loma Cruce,CO002789,exact,1.0,2026-11-23,2026-11-23
 pinbus,194,LOS PATIOS,CO000970,exact,1.0,2026-11-23,2026-11-23
 pinbus,194:Terminal de Los Patios,Terminal de Los Patios,CO001668,exact,1.0,2026-11-23,2026-11-23
 pinbus,196,JARDIN,CO000150,exact,1.0,2026-11-23,2026-11-23
@@ -1407,7 +1422,7 @@ pinbus,232:Terminal de Tadó,Terminal de Tadó,CO001813,exact,1.0,2026-11-23,202
 pinbus,234,ALGECIRAS,CO000105,exact,1.0,2026-11-23,2026-11-23
 pinbus,234:Terminal de Algeciras,Terminal de Algeciras,CO001382,exact,1.0,2026-11-23,2026-11-23
 pinbus,235,AMAGA,CO000002,exact,1.0,2026-11-23,2026-11-23
-pinbus,237,PUERTO CONCORDIA,CO002769,new,,2026-11-23,2026-11-23
+pinbus,237,PUERTO CONCORDIA,CO002769,exact,1.0,2026-11-23,2026-11-23
 pinbus,238,EL PASO,CO000677,exact,1.0,2026-11-23,2026-11-23
 pinbus,238:Terminal de El Paso,Terminal de El Paso,CO001997,exact,1.0,2026-11-23,2026-11-23
 pinbus,239,HISPANIA,CO000124,exact,1.0,2026-11-23,2026-11-23
@@ -1736,7 +1751,7 @@ pinbus,46:Terminal de Riohacha,Terminal de Riohacha,CO002383,exact,1.0,2026-11-2
 pinbus,47,EL BANCO,CO000360,exact,1.0,2026-11-23,2026-11-23
 pinbus,471,BECERRIL,CO000375,exact,1.0,2026-11-23,2026-11-23
 pinbus,471:Terminal de Becerril,Terminal de Becerril,CO002043,exact,1.0,2026-11-23,2026-11-23
-pinbus,472,RESTREPO,CO002774,new,,2026-11-23,2026-11-23
+pinbus,472,RESTREPO,CO002774,exact,1.0,2026-11-23,2026-11-23
 pinbus,472:Terminal de Restrepo,Terminal de Restrepo,CO002807,new,,2026-11-23,2026-11-23
 pinbus,473,EL VENADO,CO000646,exact,1.0,2026-11-23,2026-11-23
 pinbus,473:Terminal de El Venado,Terminal de El Venado,CO002601,exact,1.0,2026-11-23,2026-11-23
@@ -1814,7 +1829,7 @@ pinbus,548:Terminal de San Jose De Isnos,Terminal de San Jose De Isnos,CO002147,
 pinbus,54:Terminal de Zapatoca,Terminal de Zapatoca,CO002718,exact,1.0,2026-11-23,2026-11-23
 pinbus,55,SINCELEJO,CO001147,exact,1.0,2026-11-23,2026-11-23
 pinbus,553,SALADOBLANCO,CO001043,exact,1.0,2026-11-23,2026-11-23
-pinbus,556,BELALCAZAR,CO002775,new,,2026-11-23,2026-11-23
+pinbus,556,BELALCAZAR,CO002775,exact,1.0,2026-11-23,2026-11-23
 pinbus,558,AEROPUERTO CALI,CO000787,exact,0.9,2026-11-23,2026-11-23
 pinbus,558:Terminal de Aeropuerto Cali,Terminal de Aeropuerto Cali,CO002620,exact,1.0,2026-11-23,2026-11-23
 pinbus,55:Terminal de Sincelejo,Terminal de Sincelejo,CO002399,exact,1.0,2026-11-23,2026-11-23
@@ -1842,7 +1857,7 @@ pinbus,576,ARAUQUITA,CO000260,exact,1.0,2026-11-23,2026-11-23
 pinbus,577,OROCUE,CO000744,exact,1.0,2026-11-23,2026-11-23
 pinbus,578,PAZ DE ARIPORO,CO000316,exact,1.0,2026-11-23,2026-11-23
 pinbus,578:Terminal de Paz De Ariporo,Terminal de Paz De Ariporo,CO001543,exact,1.0,2026-11-23,2026-11-23
-pinbus,579,TRINIDAD,CO002777,new,,2026-11-23,2026-11-23
+pinbus,579,TRINIDAD,CO002777,exact,1.0,2026-11-23,2026-11-23
 pinbus,58,AGUASCLARAS,CO000244,exact,1.0,2026-11-23,2026-11-23
 pinbus,580,NUNCHIA,CO000723,exact,1.0,2026-11-23,2026-11-23
 pinbus,581,TAMARA,CO000724,exact,1.0,2026-11-23,2026-11-23
@@ -1880,8 +1895,8 @@ pinbus,600,ZIPACON,CO000871,exact,1.0,2026-11-23,2026-11-23
 pinbus,600:Terminal de Zipacon,Terminal de Zipacon,CO002374,exact,1.0,2026-11-23,2026-11-23
 pinbus,601,CARTAGENITA,CO000325,exact,1.0,2026-11-23,2026-11-23
 pinbus,601:Terminal de Cartagenita,Terminal de Cartagenita,CO001763,exact,1.0,2026-11-23,2026-11-23
-pinbus,602,MADRID,CO002779,new,,2026-11-23,2026-11-23
-pinbus,602:Terminal de Madrid,Terminal de Madrid,CO002812,new,,2026-11-23,2026-11-23
+pinbus,602,MADRID,CO002779,exact,1.0,2026-11-23,2026-11-23
+pinbus,602:Terminal de Madrid,Terminal de Madrid,CO002812,exact,1.0,2026-11-23,2026-11-23
 pinbus,608,TURBACO,CO000512,exact,1.0,2026-11-23,2026-11-23
 pinbus,608:Terminal de Turbaco,Terminal de Turbaco,CO002288,exact,1.0,2026-11-23,2026-11-23
 pinbus,60:Terminal de Aracataca,Terminal de Aracataca,CO001519,exact,1.0,2026-11-23,2026-11-23
@@ -1906,8 +1921,8 @@ pinbus,65:Variante Buga,Variante Buga,CO002813,new,,2026-11-23,2026-11-23
 pinbus,66,CERETE,CO000824,exact,1.0,2026-11-23,2026-11-23
 pinbus,66:Terminal de Cerete,Terminal de Cerete,CO002104,exact,1.0,2026-11-23,2026-11-23
 pinbus,67,CHINU,CO000614,exact,1.0,2026-11-23,2026-11-23
-pinbus,674,CALIMA,CO002780,new,,2026-11-23,2026-11-23
-pinbus,676,ICONONZO,CO002781,new,,2026-11-23,2026-11-23
+pinbus,674,CALIMA,CO002780,exact,1.0,2026-11-23,2026-11-23
+pinbus,676,ICONONZO,CO002781,exact,1.0,2026-11-23,2026-11-23
 pinbus,67:Terminal de Chinu,Terminal de Chinu,CO002166,exact,1.0,2026-11-23,2026-11-23
 pinbus,68,CHOCONTA,CO000613,exact,1.0,2026-11-23,2026-11-23
 pinbus,687,AYAPEL,CO000320,exact,1.0,2026-11-23,2026-11-23
@@ -1923,12 +1938,12 @@ pinbus,69:Terminal de Cienaga De Oro,Terminal de Cienaga De Oro,CO002143,exact,1
 pinbus,6:Terminal de Neiva,Terminal de Neiva,CO002097,exact,1.0,2026-11-23,2026-11-23
 pinbus,7,PITALITO,CO001084,exact,1.0,2026-11-23,2026-11-23
 pinbus,70,CIENAGA,CO000823,exact,1.0,2026-11-23,2026-11-23
-pinbus,700,SAMANA,CO002782,new,,2026-11-23,2026-11-23
+pinbus,700,SAMANA,CO002782,exact,1.0,2026-11-23,2026-11-23
 pinbus,700:Terminal de Samana,Terminal de Samana,CO002814,new,,2026-11-23,2026-11-23
 pinbus,709,SANTO DOMINGO,CO000199,exact,1.0,2026-11-23,2026-11-23
 pinbus,70:Terminal de Cienaga,Terminal de Cienaga,CO001844,exact,1.0,2026-11-23,2026-11-23
 pinbus,71,CISNEROS,CO000120,exact,1.0,2026-11-23,2026-11-23
-pinbus,711,VILLARRICA,CO002783,new,,2026-11-23,2026-11-23
+pinbus,711,VILLARRICA,CO002783,exact,1.0,2026-11-23,2026-11-23
 pinbus,716,LA PINTADA,CO000231,exact,1.0,2026-11-23,2026-11-23
 pinbus,716:Terminal de La Pintada,Terminal de La Pintada,CO001510,manual,1.0,2026-11-23,2026-11-23
 pinbus,717,YONDO,CO000112,exact,1.0,2026-11-23,2026-11-23
@@ -2012,9 +2027,9 @@ pinbus,814,Baraya,CO000350,exact,1.0,2026-11-23,2026-11-23
 pinbus,814:Terminal de Baraya,Terminal de Baraya,CO001802,exact,1.0,2026-11-23,2026-11-23
 pinbus,81:Terminal de El Copey,Terminal de El Copey,CO002137,exact,1.0,2026-11-23,2026-11-23
 pinbus,82,EL DIFICIL,CO000672,exact,1.0,2026-11-23,2026-11-23
-pinbus,824,VIANI,CO002785,new,,2026-11-23,2026-11-23
+pinbus,824,VIANI,CO002785,exact,1.0,2026-11-23,2026-11-23
 pinbus,824:Terminal de Viani,Terminal de Viani,CO002817,new,,2026-11-23,2026-11-23
-pinbus,828,San Juan de Rioseco,CO002786,new,,2026-11-23,2026-11-23
+pinbus,828,San Juan de Rioseco,CO002786,exact,1.0,2026-11-23,2026-11-23
 pinbus,828:Terminal de San Juan de Rioseco,Terminal de San Juan de Rioseco,CO002818,new,,2026-11-23,2026-11-23
 pinbus,829,Lerida,CO001178,exact,1.0,2026-11-23,2026-11-23
 pinbus,829:Terminal de Lerida,Terminal de Lerida,CO002070,exact,1.0,2026-11-23,2026-11-23
