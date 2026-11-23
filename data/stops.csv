@@ -2569,7 +2569,7 @@ CO002624,Campohermoso,city,,Boyacá,Campohermoso,5.0306483,-73.1039997,legacy,0,
 CO002625,Cruce Restrepo,city,,Meta,Cruce Restrepo,4.2589513,-73.5601409,legacy,0,,alleen in oude stopdatabase
 CO002626,Cuatro Vias,city,,La Guajira,Cuatro Vias,11.41457,-72.40637,legacy,0,,alleen in oude stopdatabase departement was Magdalena; coördinaat en Pinbus (LAG) zeggen La Guajira
 CO002627,Horizontes,city,,Antioquia,Horizontes,6.5987231994971225,-75.73928547811971,legacy,0,,alleen in oude stopdatabase
-CO002628,Kilometro 23,city,,Santander,Kilometro 23,6.963136,-73.7017913,legacy,0,,alleen in oude stopdatabase
+CO002628,Kilometro 23,city,,Santander,Barrancabermeja,6.8628000,-73.7636000,osm,0,,"= Campo 23 (Caserío Campo 23, Barrancabermeja), kruising Ruta del Sol (45) x Troncal del Magdalena naar Barrancabermeja; OSM node/599032510 (hamlet Campo 23); legacy-coördinaat 6.963136,-73.7017913 was fout (12 km noordelijker)"
 CO002629,La Argentina,city,,Huila,La Argentina,2.1969957,-75.980436,legacy,1,,ook redbus 'La Argenina' (195210)
 CO002630,La Cabuya,city,,Arauca,La Cabuya,6.12761,-72.02202,legacy,0,,alleen in oude stopdatabase
 CO002631,La Tebaida,city,,Quindío,La Tebaida,4.453982,-75.789646,legacy,0,,alleen in oude stopdatabase
@@ -2726,5 +2726,5 @@ CO002815,Terminal de El Porvenir Rubiales,terminal,CO002784,Meta,El Porvenir Rub
 CO002816,Terminal de Piscilago,terminal,CO001135,Tolima,Piscilago,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002819,Terminal de Kilometro 23,terminal,CO002628,Santander,Kilometro 23,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002819,Kilómetro 23 - Expreso Brasilia,stop,CO002628,Santander,Barrancabermeja,6.86306,-73.76356,manual,1,,"halte langs de Ruta del Sol bij Campo 23: 'Barrancabermeja Kilometro Veintitres Expreso Brasilia Agency' (Google Maps, pluscode V67P+6H); bevestigd door gebruiker"
 CO002822,Terminal de Loma Del Balsamo,terminal,CO002760,Magdalena,Loma del Bálsamo,,,,0,,NAKIJKEN: nieuw uit Pinbus

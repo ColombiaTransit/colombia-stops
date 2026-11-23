@@ -139,7 +139,7 @@ legacy,Jardin,Jardin (Antioquia),CO001429,exact,,,
 legacy,Jerico,Jerico (Boyacá),CO002057,exact,,,
 legacy,JericoA,Jericó (Antioquia),CO001336,exact,,,
 legacy,JuntasDeUramita,Juntas De Uramita (Antioquia),CO002025,exact,,,
-legacy,Kilometro23,Kilometro 23 (Santander),CO002628,new,,,
+legacy,Kilometro23,Kilometro 23 (Santander),CO002819,new,,,
 legacy,LACRUZ,La Cruz (Nariño),CO002605,exact,,,
 legacy,LANDAZURI,Landázuri (Santander),CO001574,exact,,,
 legacy,LAUNION,La Unión (Nariño),CO001961,exact,,,
@@ -588,6 +588,7 @@ osm,node/588130495,Palestina,CO000762,fuzzy,,2026-10-23,2026-10-23
 osm,node/590217622,Convención,CO000918,fuzzy,,2026-10-23,2026-10-23
 osm,node/590217626,El Tarra,CO000639,fuzzy,,2026-10-23,2026-10-23
 osm,node/5936694285,Puerto Nuevo,CO001215,fuzzy,,2026-10-23,2026-10-23
+osm,node/599032510,Campo 23,CO002628,manual,0.9,,
 osm,node/602778803,Cicuco,CO000475,fuzzy,,2026-10-23,2026-10-23
 osm,node/603107047,San José de la Montaña,CO000257,fuzzy,,2026-10-23,2026-10-23
 osm,node/603110586,Yalí,CO000030,fuzzy,,2026-10-23,2026-10-23
@@ -2054,8 +2055,8 @@ pinbus,89,JUAN ARIAS,CO000310,exact,1.0,2026-11-23,2026-11-23
 pinbus,89:Terminal de Juan Arias,Terminal de Juan Arias,CO002001,exact,1.0,2026-11-23,2026-11-23
 pinbus,8:Terminal de Timana,Terminal de Timana,CO002370,exact,1.0,2026-11-23,2026-11-23
 pinbus,9,MOCOA,CO001192,exact,1.0,2026-11-23,2026-11-23
-pinbus,90,KILOMETRO 23,CO002628,exact,1.0,2026-11-23,2026-11-23
-pinbus,90:Terminal de Kilometro 23,Terminal de Kilometro 23,CO002819,new,,2026-11-23,2026-11-23
+pinbus,90,KILOMETRO 23,CO002628,manual,1.0,2026-11-23,2026-11-23
+pinbus,90:Terminal de Kilometro 23,Terminal de Kilometro 23,CO002819,manual,1.0,2026-11-23,2026-11-23
 pinbus,91,LA DONJUANA,CO000566,exact,1.0,2026-11-23,2026-11-23
 pinbus,92,LA ESPERANZA,CO000714,exact,1.0,2026-11-23,2026-11-23
 pinbus,92:Terminal de La Esperanza,Terminal de La Esperanza,CO002687,exact,1.0,2026-11-23,2026-11-23
@@ -2235,7 +2236,7 @@ pinbus,ISTMINA,Terminal de Istmina,CO002164,legacy,,,
 pinbus,JARDIN,Terminal de Jardin,CO001429,legacy,,,
 pinbus,JERICO,Terminal de Jerico,CO002057,legacy,,,
 pinbus,JUNTAS DE URAMITA,Terminal de Juntas De Uramita,CO002025,legacy,,,
-pinbus,KILOMETRO 23,Terminal de Kilometro 23,CO002628,legacy,,,
+pinbus,KILOMETRO 23,Terminal de Kilometro 23,CO002819,legacy,,,
 pinbus,LA APARTADA,Terminal de La Apartada,CO001304,legacy,,,
 pinbus,LA ARGENTINA,Terminal de La Argentina,CO002629,legacy,,,
 pinbus,LA CABUYA,Terminal de La Cabuya,CO002630,legacy,,,
