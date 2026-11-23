@@ -2029,9 +2029,9 @@ pinbus,814:Terminal de Baraya,Terminal de Baraya,CO001802,exact,1.0,2026-11-23,2
 pinbus,81:Terminal de El Copey,Terminal de El Copey,CO002137,exact,1.0,2026-11-23,2026-11-23
 pinbus,82,EL DIFICIL,CO000672,exact,1.0,2026-11-23,2026-11-23
 pinbus,824,VIANI,CO002785,exact,1.0,2026-11-23,2026-11-23
-pinbus,824:Terminal de Viani,Terminal de Viani,CO002817,new,,2026-11-23,2026-11-23
+pinbus,824:Terminal de Viani,Terminal de Viani,CO002817,manual,1.0,2026-11-23,2026-11-23
 pinbus,828,San Juan de Rioseco,CO002786,exact,1.0,2026-11-23,2026-11-23
-pinbus,828:Terminal de San Juan de Rioseco,Terminal de San Juan de Rioseco,CO002818,new,,2026-11-23,2026-11-23
+pinbus,828:Terminal de San Juan de Rioseco,Terminal de San Juan de Rioseco,CO002818,manual,1.0,2026-11-23,2026-11-23
 pinbus,829,Lerida,CO001178,exact,1.0,2026-11-23,2026-11-23
 pinbus,829:Terminal de Lerida,Terminal de Lerida,CO002070,exact,1.0,2026-11-23,2026-11-23
 pinbus,82:Terminal de El Dificil,Terminal de El Dificil,CO002006,exact,1.0,2026-11-23,2026-11-23

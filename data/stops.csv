@@ -2717,6 +2717,6 @@ CO002812,Terminal de Madrid,terminal,CO002779,Cundinamarca,Madrid,4.7405801,-74.
 CO002813,Variante Buga,stop,CO000515,Valle del Cauca,Buga,3.8934,-76.3120,manual,0,,"nieuw uit Pinbus; halte langs de weg: klaverblad Ruta 25 (Troncal de Occidente) x Ruta 40, ~600 m zuid van de terminal (samen met gebruiker gekozen)"
 CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,,,,0,,NAKIJKEN: nieuw uit Pinbus
 CO002815,Terminal de El Porvenir Rubiales,terminal,CO002784,Meta,El Porvenir Rubiales,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,,,,0,,NAKIJKEN: nieuw uit Pinbus
-CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,,,,0,,NAKIJKEN: nieuw uit Pinbus
+CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,4.874624,-74.562484,manual,0,,nieuw uit Pinbus; centrale plein van Vianí aan de doorgaande weg (geen terminal); Flota Águila; punt gekozen door gebruiker
+CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,4.845458,-74.622204,manual,1,,nieuw uit Pinbus; vertrekpunt Flota Águila aan de Cra. 6 bij het centrum (Street View jan 2025: bus van Flota Águila staat er); punt gekozen door gebruiker
 CO002819,Kilómetro 23 (Campo 23),stop,CO002628,Santander,Barrancabermeja,6.86306,-73.76356,manual,1,,"halte langs de Ruta del Sol bij Campo 23, gebruikt door meerdere vervoerders (Expreso Brasilia; Street View jul 2025 toont ook Coochoferes); Google Maps: 'Barrancabermeja Kilometro Veintitres Expreso Brasilia Agency' (V67P+6H); bevestigd door gebruiker"
