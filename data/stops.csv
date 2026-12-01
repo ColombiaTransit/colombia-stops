@@ -2747,3 +2747,24 @@ CO002872,Berlinas La 93 (Barranquilla),office,CO000300,Atlántico,Barranquilla,1
 CO002873,Berlinastur El Rodadero (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2023799,-74.2258828,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/5410533562"
 CO002874,Berlinas La 18 (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2361524,-74.1970146,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/674857770; NAKIJKEN: aangenomen dat dit de oficina ""La 18"" is"
 CO002875,Berlinastur Mamatoco (Santa Marta),office,CO001247,Magdalena,Mamatoco,11.2238484,-74.1645523,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/6448570985"
+CO002850,Almaguer,city,,Cauca,Almaguer,1.9142744,-76.8548514,osm,0,,cabecera municipal; OSM node/459561078; destino Coomotoristas del Cauca
+CO002851,Santa Rosa (Cauca),city,,Cauca,Santa Rosa,1.7018257,-76.5725868,osm,0,,cabecera municipal; OSM node/703168119; destino Coomotoristas del Cauca
+CO002852,La Vega (Cauca),city,,Cauca,La Vega,2.0013635,-76.7772716,osm,0,,cabecera municipal; OSM node/703168115; destino Coomotoristas del Cauca
+CO002853,Suárez,city,,Cauca,Suárez,2.9543543,-76.6948801,osm,0,,cabecera municipal; OSM node/430200853; destino Coomotoristas del Cauca
+CO002854,Morales (Cauca),city,,Cauca,Morales,2.7561063,-76.6298453,osm,0,,cabecera municipal; OSM node/430208094; destino Coomotoristas del Cauca
+CO002855,Jambaló,city,,Cauca,Jambaló,2.7776822,-76.3243788,osm,0,,cabecera municipal; OSM node/703168146; destino Coomotoristas del Cauca
+CO002856,Silvia,city,,Cauca,Silvia,2.6115436,-76.3784240,osm,0,,cabecera municipal; OSM node/703168156; destino Coomotoristas del Cauca
+CO002857,Corinto,city,,Cauca,Corinto,3.1733723,-76.2600266,osm,0,,cabecera municipal; OSM node/703168217; destino Coomotoristas del Cauca
+CO002858,Miranda,city,,Cauca,Miranda,3.2511475,-76.2291572,osm,0,,cabecera municipal; OSM node/703168212; destino Coomotoristas del Cauca
+CO002859,Guachené,city,,Cauca,Guachené,3.1323331,-76.3916018,osm,0,,cabecera municipal; OSM node/703238168; destino Coomotoristas del Cauca
+CO002860,Puerto Tejada,city,,Cauca,Puerto Tejada,3.2288972,-76.4192267,osm,0,,cabecera municipal; OSM node/703168209; destino Coomotoristas del Cauca
+CO002861,Caloto,city,,Cauca,Caloto,3.0336985,-76.4085199,osm,0,,cabecera municipal; OSM node/703168206; destino Coomotoristas del Cauca
+CO002862,Buenos Aires (Cauca),city,,Cauca,Buenos Aires,3.0165467,-76.6406849,osm,0,,cabecera municipal; OSM node/703168213; destino Coomotoristas del Cauca
+CO002863,Argelia (Cauca),city,,Cauca,Argelia,2.2568076,-77.2494094,osm,0,,cabecera municipal; OSM node/8109615260; destino Coomotoristas del Cauca
+CO002864,San Sebastián (Cauca),city,,Cauca,San Sebastián,1.8386665,-76.7697662,osm,0,,cabecera municipal; OSM node/459566338; destino Coomotoristas del Cauca
+CO002865,El Plateado,stop,CO002863,Cauca,Argelia,2.4646117,-77.2404181,osm,0,,corregimiento/vereda; OSM node/11789418640; destino Coomotoristas del Cauca
+CO002866,Santiago (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.8141175,-76.7818448,osm,0,,corregimiento/vereda; OSM node/703234254; destino Coomotoristas del Cauca
+CO002867,Valencia (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.8966070,-76.6723661,osm,0,,corregimiento/vereda; OSM node/703234266; destino Coomotoristas del Cauca
+CO002868,Guachicono,stop,CO002852,Cauca,La Vega,2.0291228,-76.6732782,osm,0,,corregimiento/vereda; OSM node/10800264622; destino Coomotoristas del Cauca
+CO002869,Barbillas,stop,CO002852,Cauca,La Vega,2.0102289,-76.6808951,osm,0,,corregimiento/vereda; OSM node/703234320; destino Coomotoristas del Cauca
+CO002870,Pancitará,stop,CO002852,Cauca,La Vega,1.9799349,-76.7605100,osm,0,,corregimiento/vereda; OSM node/703234321; destino Coomotoristas del Cauca
