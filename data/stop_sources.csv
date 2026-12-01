@@ -527,6 +527,7 @@ osm,node/443818369,Sonsón,CO000043,fuzzy,,2026-10-23,2026-10-23
 osm,node/443824106,Samana,CO002782,manual,0.9,,
 osm,node/4519609338,Autoboy,CO002232,fuzzy,,2026-10-23,2026-10-23
 osm,node/4551697155,Campamento,CO000068,fuzzy,,2026-10-23,2026-10-23
+osm,node/4559197170,Vallecitos (Santa Rosa de Osos),CO002828,manual,,2026-12-01,2026-12-01
 osm,node/4576039605,Cootransdipaz,CO001981,fuzzy,,2026-10-23,2026-10-23
 osm,node/457741813,Los Córdobas,CO000847,fuzzy,,2026-10-23,2026-10-23
 osm,node/457744381,Cotorra,CO000846,fuzzy,,2026-10-23,2026-10-23
@@ -567,8 +568,10 @@ osm,node/5486314090,Chinavita,CO000493,fuzzy,,2026-10-23,2026-10-23
 osm,node/5502607363,Siachoque,CO000526,fuzzy,,2026-10-23,2026-10-23
 osm,node/552021825,Betéitiva,CO000372,fuzzy,,2026-10-23,2026-10-23
 osm,node/5520668524,Agencia Rionegra,CO001610,fuzzy,,2026-10-23,2026-10-23
+osm,node/5546707063,El Chaquiro,CO002829,manual,,2026-12-01,2026-12-01
 osm,node/5576151941,Sativanorte,CO000413,fuzzy,,2026-10-23,2026-10-23
 osm,node/5577381577,Molagavita,CO001191,fuzzy,,2026-10-23,2026-10-23
+osm,node/5614002637,Llanos de Cuivá,CO002831,manual,,2026-12-01,2026-12-01
 osm,node/565473185,Villanueva,CO000754,fuzzy,,2026-10-23,2026-10-23
 osm,node/568950399,La Felisa,CO000327,fuzzy,,2026-10-23,2026-10-23
 osm,node/568950950,Irra,CO000777,fuzzy,,2026-10-23,2026-10-23
@@ -589,6 +592,7 @@ osm,node/590217622,Convención,CO000918,fuzzy,,2026-10-23,2026-10-23
 osm,node/590217626,El Tarra,CO000639,fuzzy,,2026-10-23,2026-10-23
 osm,node/5936694285,Puerto Nuevo,CO001215,fuzzy,,2026-10-23,2026-10-23
 osm,node/599032510,Campo 23,CO002628,manual,0.9,,
+osm,node/6014214883,La Teresita (Yarumal),CO002832,manual,,2026-12-01,2026-12-01
 osm,node/602778803,Cicuco,CO000475,fuzzy,,2026-10-23,2026-10-23
 osm,node/603107047,San José de la Montaña,CO000257,fuzzy,,2026-10-23,2026-10-23
 osm,node/603110586,Yalí,CO000030,fuzzy,,2026-10-23,2026-10-23
@@ -603,6 +607,7 @@ osm,node/611180447,Risaralda,CO000782,fuzzy,,2026-10-23,2026-10-23
 osm,node/6115578027,,CO001354,fuzzy,,2026-10-23,2026-10-23
 osm,node/6141180690,Santa Rosa de Cabal,CO000814,fuzzy,,2026-10-23,2026-10-23
 osm,node/6150377924,Amagá,CO000002,fuzzy,,2026-10-23,2026-10-23
+osm,node/6184836336,Matasano,CO002824,manual,,2026-12-01,2026-12-01
 osm,node/6210251608,Paletara,CO000759,fuzzy,,2026-10-23,2026-10-23
 osm,node/6211168461,Barranca de Upía,CO000363,fuzzy,,2026-10-23,2026-10-23
 osm,node/6261900743,Elías,CO000634,fuzzy,,2026-10-23,2026-10-23
@@ -904,15 +909,19 @@ osm,node/703179452,Horizontes,CO002627,manual,0.9,,
 osm,node/703179470,Belmira,CO000064,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179488,Copacabana,CO000072,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179520,Girardota,CO000048,fuzzy,,2026-10-23,2026-10-23
+osm,node/703179592,El Hatillo,CO002823,manual,,2026-12-01,2026-12-01
 osm,node/703179603,Concepción,CO000071,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179605,Barbosa,CO000157,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179651,Entrerríos,CO000073,fuzzy,,2026-10-23,2026-10-23
+osm,node/703179714,Hoyorrico,CO002826,manual,,2026-12-01,2026-12-01
+osm,node/703179732,Riogrande-Santa Rosa,CO000094,manual,,2026-12-01,2026-12-01
 osm,node/703179875,Tabacal,CO002439,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179888,La Honda,CO000198,fuzzy,,2026-10-23,2026-10-23
 osm,node/703180152,Peque,CO002459,fuzzy,,2026-10-23,2026-10-23
 osm,node/703180333,San Andrés de Cuerquia,CO000021,fuzzy,,2026-10-23,2026-10-23
 osm,node/703180587,Toledo,CO000027,fuzzy,,2026-10-23,2026-10-23
 osm,node/703181752,Guadalupe,CO000049,fuzzy,,2026-10-23,2026-10-23
+osm,node/703182275,El Manicomio,CO002833,manual,,2026-12-01,2026-12-01
 osm,node/703182508,Albania,CO000006,fuzzy,,2026-10-23,2026-10-23
 osm,node/703182529,Yarumal,CO002436,fuzzy,,2026-10-23,2026-10-23
 osm,node/703183353,Alejandría,CO000005,fuzzy,,2026-10-23,2026-10-23
@@ -1169,6 +1178,9 @@ osm,node/9005473731,Las Palmas,CO001106,fuzzy,,2026-10-23,2026-10-23
 osm,node/9012784970,Hispania,CO002458,fuzzy,,2026-10-23,2026-10-23
 osm,node/902285921,Cubará,CO000503,fuzzy,,2026-10-23,2026-10-23
 osm,node/904748996,Durania,CO000945,fuzzy,,2026-10-23,2026-10-23
+osm,node/9221347143,El Roble (Santa Rosa de Osos),CO002827,manual,,2026-12-01,2026-12-01
+osm,node/9221415030,La Piedra (Angostura),CO002830,manual,,2026-12-01,2026-12-01
+osm,node/9222341537,La Cabaña (Santa Rosa de Osos),CO002825,manual,,2026-12-01,2026-12-01
 osm,node/9362487848,Terminal de Transporte,CO002173,fuzzy,,2026-10-23,2026-10-23
 osm,node/9537680517,Terminal de transporte,CO002401,fuzzy,,2026-10-23,2026-10-23
 osm,node/9740046531,Bus a Villavicencio y Bogotá,CO002130,fuzzy,,2026-10-23,2026-10-23
