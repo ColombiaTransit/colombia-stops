@@ -552,7 +552,7 @@ osm,node/468756001,Pueblo Bello,CO000377,fuzzy,,2026-10-23,2026-10-23
 osm,node/469521262,Yarumo,CO001225,fuzzy,,2026-10-23,2026-10-23
 osm,node/469544099,Bolívar,CO000496,fuzzy,,2026-10-23,2026-10-23
 osm,node/4698428391,Terminal de trasporte,CO001329,fuzzy,,2026-10-23,2026-10-23
-osm,node/4710966990,Berlinastur Marbella (Cartagena),CO002850,manual,,2026-12-01,2026-12-01
+osm,node/4710966990,Berlinastur Marbella (Cartagena),CO002871,manual,,2026-12-01,2026-12-01
 osm,node/4741736122,La Pintada - Medellín - Manizales - Pereira - Armenia - Cali,CO001510,fuzzy,,2026-10-23,2026-10-23
 osm,node/4799146767,Terminal de bus,CO001694,fuzzy,,2026-10-23,2026-10-23
 osm,node/4814006939,Cangrejo,CO002840,manual,,2026-12-01,2026-12-01
@@ -571,7 +571,7 @@ osm,node/533700778,Salamina,CO000764,fuzzy,,2026-10-23,2026-10-23
 osm,node/536971730,Puerto Colombia,CO000305,fuzzy,,2026-10-23,2026-10-23
 osm,node/5371407678,Icononzo,CO002781,manual,0.9,,
 osm,node/5399542329,Barranquilla,CO001600,fuzzy,,2026-10-23,2026-10-23
-osm,node/5410533562,Berlinastur El Rodadero (Santa Marta),CO002852,manual,,2026-12-01,2026-12-01
+osm,node/5410533562,Berlinastur El Rodadero (Santa Marta),CO002873,manual,,2026-12-01,2026-12-01
 osm,node/544362085,Berbeo,CO000371,fuzzy,,2026-10-23,2026-10-23
 osm,node/5443718803,Terminal de Transportes de Tadó,CO001813,fuzzy,,2026-10-23,2026-10-23
 osm,node/5455370121,,CO001444,fuzzy,,2026-10-23,2026-10-23
@@ -627,7 +627,7 @@ osm,node/6333409533,Maripí,CO000398,fuzzy,,2026-10-23,2026-10-23
 osm,node/6372506300,Valle de San José,CO001005,fuzzy,,2026-10-23,2026-10-23
 osm,node/6388478099,Confines,CO000873,fuzzy,,2026-10-23,2026-10-23
 osm,node/6435604765,Sibundoy,CO001148,fuzzy,,2026-10-23,2026-10-23
-osm,node/6448570985,Berlinastur Mamatoco (Santa Marta),CO002854,manual,,2026-12-01,2026-12-01
+osm,node/6448570985,Berlinastur Mamatoco (Santa Marta),CO002875,manual,,2026-12-01,2026-12-01
 osm,node/6481315093,Puerto Rico,CO001151,fuzzy,,2026-10-23,2026-10-23
 osm,node/6496369332,Puerto Lleras,CO000936,fuzzy,,2026-10-23,2026-10-23
 osm,node/6504788885,Terminal de Transportes La Dorada,CO001925,fuzzy,,2026-10-23,2026-10-23
@@ -1231,8 +1231,8 @@ osm,way/440529677,Terminal de La Loma Cruce,CO002531,manual,0.9,,
 osm,way/546124166,,CO001355,fuzzy,,2026-10-23,2026-10-23
 osm,way/620519379,,CO002051,fuzzy,,2026-10-23,2026-10-23
 osm,way/668526430,Terminal Salento,CO002467,fuzzy,,2026-10-23,2026-10-23
-osm,way/674857770,Berlinas La 18 (Santa Marta),CO002853,manual,,2026-12-01,2026-12-01
-osm,way/701229168,Berlinas La 93 (Barranquilla),CO002851,manual,,2026-12-01,2026-12-01
+osm,way/674857770,Berlinas La 18 (Santa Marta),CO002874,manual,,2026-12-01,2026-12-01
+osm,way/701229168,Berlinas La 93 (Barranquilla),CO002872,manual,,2026-12-01,2026-12-01
 osm,way/798953439,Terminal de Transporte,CO001665,fuzzy,,2026-10-23,2026-10-23
 osm,way/933105007,Nevada - Cootragal,CO001564,fuzzy,,2026-10-23,2026-10-23
 osm,way/963223579,Terminal de Madrid,CO002812,manual,0.9,,
