@@ -1813,7 +1813,7 @@ CO001835,Luruaco - Vía La Cordialidad,stop,CO000288,Atlántico,Luruaco,10.61039
 CO001836,Terminal de Magangue,terminal,CO000519,Bolívar,Magangue,9.2598642,-74.7779135,legacy,0,,
 CO001837,Terminal de Maicao,terminal,CO001081,La Guajira,Maicao,11.3809489,-72.237926,legacy,0,,
 CO001838,Facatativá,stop,CO000325,Cundinamarca,Facatativa,4.8087592,-74.3550986,manual,1,,"handmatig: halte langs de weg (Brasilia, Rápido Ochoa, Auto Faca, Flota Magdalena), geen terminal"
-CO001839,Terminal de Ipiales,terminal,CO000691,Nariño,Ipiales,0.8270108,-77.6316094,legacy,0,http://www.terminalipiales.gov.co/,
+CO001839,Terminal de Ipiales,terminal,CO000691,Nariño,Ipiales,0.8270108,-77.6316094,legacy,0,https://www.terminalipiales.gov.co/,
 CO001840,Terminal de Popayan,terminal,CO000773,Cauca,Popayan,2.4495398,-76.6107318,legacy,0,https://terminalpopayan.com/,
 CO001841,Terminal de Tulua,terminal,CO001230,Valle del Cauca,Tulua,4.0966754,-76.1804419,legacy,0,https://terminaltulua.com/,
 CO001842,Terminal de Doncello,terminal,CO000331,Caquetá,Doncello,1.6817463,-75.2853322,legacy,0,,
@@ -2202,7 +2202,7 @@ CO002233,Terminal de Montelibano,terminal,CO000897,Córdoba,Montelibano,,,,0,,
 CO002234,Terminal De Mompox,terminal,CO000504,Bolívar,Mompox,9.237537,-74.4277242,legacy,0,,
 CO002235,Terminal de Mongui,terminal,CO000482,Boyacá,Monguí,,,,0,,
 CO002236,Terminal de Monteria,terminal,CO000887,Córdoba,Monteria,8.7483364,-75.8676178,legacy,0,https://www.terminaldemonteria.com/,
-CO002237,Terminal de Sogamoso,terminal,CO000506,Boyacá,Sogamoso,5.7182479,-72.9336721,legacy,0,https://www.terminalsogamoso.com.co/,
+CO002237,Terminal de Sogamoso,terminal,CO000506,Boyacá,Sogamoso,5.7182479,-72.9336721,legacy,0,https://www.terminaldesogamoso-boyaca.gov.co/,
 CO002238,Terminal de Lorica,terminal,CO000906,Córdoba,Lorica,9.2330477,-75.8144885,legacy,0,,
 CO002239,Terminal Sotaquira,terminal,CO000414,Boyacá,Sotaquira,5.7654872,-73.2478258,photon,0,,photon: poi
 CO002240,Terminal De Cordoba,terminal,CO000476,Bolívar,Cordoba,,,,0,,
