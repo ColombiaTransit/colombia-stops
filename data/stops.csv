@@ -2523,7 +2523,7 @@ CO002581,Rionegro - Marinilla,stop,CO000080,Antioquia,Rionegro,6.1551527,-75.370
 CO002582,APULO,stop,CO000263,Cundinamarca,Apulo,4.5205450,-74.5938265,osm,0,,
 CO002583,El Porvenir Rubiales,stop,CO002784,Meta,Puerto Gaitán,4.7360556,-71.4000123,manual,0,,"eindpunt Flota La Macarena (redBus/Pinbus 'EL PORVENIR RUBIALES'); op het punt van de plaats; El Porvenir (Puerto Gaitán, Meta), caserío aan de rivier de Meta, aan het eind van de weg Puerto Gaitán - Campo Rubiales - El Porvenir; Flota La Macarena 'El Porvenir (Rubiales)', ~12 u vanaf Bogotá"
 CO002584,RICAURTE - CUNDINAMARCA,stop,CO000868,Cundinamarca,Ricaurte,4.2785510,-74.7712860,manual,1,,handmatig
-CO002585,AGUA DE DIOS - CUNDINAMARCA,stop,CO000242,Cundinamarca,Agua De Dios,4.3766399,-74.6694552,legacy,0,,
+CO002585,Agua de Dios,stop,CO000242,Cundinamarca,Agua De Dios,4.3766399,-74.6694552,legacy,0,,
 CO002586,Terminal Riosucio,terminal,CO000738,Caldas,Riosucio,5.4230954,-75.7049666,osm,0,,
 CO002587,Terminal de Soata,terminal,CO000435,Boyacá,Soata,6.33525,-72.68094,legacy,0,,
 CO002588,LA GRAN VIA,stop,CO001000,Cundinamarca,La Gran Via,4.6508922,-74.4144584,osm,0,,
