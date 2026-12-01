@@ -2778,3 +2778,12 @@ CO002882,El Tambo (San Pedro de los Milagros),stop,CO002877,Antioquia,San Pedro 
 CO002883,Labores,stop,CO000064,Antioquia,Belmira,6.7093736,-75.6123341,osm,0,,plaats op de routes van Expreso Belmira; OSM node/703179936
 CO002884,Versalles (Santa Bárbara),stop,CO000190,Antioquia,Santa Barbara,5.9657989,-75.5900153,osm,0,,corregimiento; puesto de control Sotrasabar diagonal a la estación de servicio (El Kiosco del Primo); OSM node/703176793
 CO002885,Santa Elena (Medellín),stop,CO000151,Antioquia,Medellin,6.2105174,-75.4980407,osm,0,,"corregimiento, parque; ruta Medellín - Santa Elena - Rionegro (Flota Rionegro, Chachafruto); OSM node/703177557"
+CO002886,Candelaria,city,,Valle del Cauca,Candelaria,3.4090481,-76.3473790,osm,0,,cabecera municipal; OSM node/323307684; destino Sultana del Valle
+CO002887,El Cerrito,city,,Valle del Cauca,El Cerrito,3.6829185,-76.3071487,osm,0,,cabecera municipal; OSM node/703168239; destino Sultana del Valle
+CO002888,Florida,city,,Valle del Cauca,Florida,3.3256006,-76.2370118,osm,0,,cabecera municipal; OSM node/703168207; destino Sultana del Valle
+CO002889,La Cumbre,city,,Valle del Cauca,La Cumbre,3.6505888,-76.5698970,osm,0,,cabecera municipal; OSM node/703168238; destino Sultana del Valle
+CO002890,Rozo,stop,CO001272,Valle del Cauca,Palmira,3.6147713,-76.3859720,osm,0,,corregimiento de Palmira; OSM node/703512975; destino Sultana del Valle
+CO002891,El Tiple,stop,CO002886,Valle del Cauca,Candelaria,3.3504512,-76.4258733,osm,0,,corregimiento de Candelaria; OSM node/703512768; destino Sultana del Valle
+CO002892,El Ortigal,stop,CO002858,Cauca,Miranda,3.2800880,-76.3449185,osm,0,,vereda de Miranda (Cauca); OSM node/703238745; destino Sultana del Valle
+CO002893,Villa Colombia,stop,CO001118,Valle del Cauca,Jamundí,3.1859945,-76.6745632,osm,0,,corregimiento de Jamundí; OSM node/703512686; destino Sultana del Valle
+CO002894,Dapa,stop,,Valle del Cauca,Yumbo,3.5665885,-76.5711763,osm,0,,corregimiento de Yumbo; OSM node/703512947; destino Sultana del Valle
