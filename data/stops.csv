@@ -2769,3 +2769,10 @@ CO002873,Berlinastur El Rodadero (Santa Marta),office,CO001208,Magdalena,Santa M
 CO002874,Berlinas La 18 (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2361524,-74.1970146,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/674857770; NAKIJKEN: aangenomen dat dit de oficina ""La 18"" is"
 CO002875,Berlinastur Mamatoco (Santa Marta),office,CO001247,Magdalena,Mamatoco,11.2238484,-74.1645523,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/6448570985"
 CO002876,La Susana,stop,CO000055,Antioquia,Maceo,6.6018127,-74.6593430,osm,0,,corregimiento de Maceo; OSM node/4955662543; destino Transportes Cisneros Entrerríos
+CO002877,San Pedro de los Milagros,city,,Antioquia,San Pedro de los Milagros,6.4618141,-75.5560645,osm,0,,cabecera municipal; OSM node/703179568
+CO002878,Terminal de San Pedro de los Milagros,terminal,CO002877,Antioquia,San Pedro de los Milagros,6.4591366,-75.5589490,osm,0,,"OSM bus_stop ""Terminal De Transporte""; OSM node/4867676774"
+CO002879,San Cristóbal (Medellín),stop,CO000151,Antioquia,Medellin,6.2782896,-75.6374854,osm,0,,plaats op de routes van Expreso Belmira; OSM node/577989496
+CO002880,San Félix (Bello),stop,CO000158,Antioquia,Bello,6.3396526,-75.6079131,osm,0,,plaats op de routes van Expreso Belmira; OSM node/703178888
+CO002881,La Unión (Bello),stop,CO000158,Antioquia,Bello,6.3817753,-75.6214573,osm,0,,plaats op de routes van Expreso Belmira; OSM node/4802550973
+CO002882,El Tambo (San Pedro de los Milagros),stop,CO002877,Antioquia,San Pedro de los Milagros,6.4340635,-75.5980857,osm,0,,plaats op de routes van Expreso Belmira; OSM node/703179083
+CO002883,Labores,stop,CO000064,Antioquia,Belmira,6.7093736,-75.6123341,osm,0,,plaats op de routes van Expreso Belmira; OSM node/703179936

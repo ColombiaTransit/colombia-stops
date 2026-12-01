@@ -562,9 +562,11 @@ osm,node/4698428391,Terminal de trasporte,CO001329,fuzzy,,2026-10-23,2026-10-23
 osm,node/4710966990,Berlinastur Marbella (Cartagena),CO002871,manual,,2026-12-01,2026-12-01
 osm,node/4741736122,La Pintada - Medellín - Manizales - Pereira - Armenia - Cali,CO001510,fuzzy,,2026-10-23,2026-10-23
 osm,node/4799146767,Terminal de bus,CO001694,fuzzy,,2026-10-23,2026-10-23
+osm,node/4802550973,La Unión (Bello),CO002881,manual,,2026-12-01,2026-12-01
 osm,node/4814006939,Cangrejo,CO002840,manual,,2026-12-01,2026-12-01
 osm,node/4814006944,El Golpe,CO002839,manual,,2026-12-01,2026-12-01
 osm,node/4831378376,Terminal de transporte,CO001710,fuzzy,,2026-10-23,2026-10-23
+osm,node/4867676774,Terminal de San Pedro de los Milagros,CO002878,manual,,2026-12-01,2026-12-01
 osm,node/4876263224,,CO001712,fuzzy,,2026-10-23,2026-10-23
 osm,node/4934216120,Guaranda,CO001040,fuzzy,,2026-10-23,2026-10-23
 osm,node/4951840509,Pantanillo,CO002848,manual,,2026-12-01,2026-12-01
@@ -600,6 +602,7 @@ osm,node/577411265,Santiago,CO000955,fuzzy,,2026-10-23,2026-10-23
 osm,node/577415449,Salazar,CO000954,fuzzy,,2026-10-23,2026-10-23
 osm,node/577450588,Ragonvalia,CO000953,fuzzy,,2026-10-23,2026-10-23
 osm,node/577450589,Herrán,CO000948,fuzzy,,2026-10-23,2026-10-23
+osm,node/577989496,San Cristóbal (Medellín),CO002879,manual,,2026-12-01,2026-12-01
 osm,node/583272218,Nueva Granada,CO001004,fuzzy,,2026-10-23,2026-10-23
 osm,node/583279928,Yondó,CO000112,fuzzy,,2026-10-23,2026-10-23
 osm,node/583636821,Ameses,CO000098,fuzzy,,2026-10-23,2026-10-23
@@ -935,7 +938,9 @@ osm,node/703178128,Puerto Triunfo,CO000213,fuzzy,,2026-10-23,2026-10-23
 osm,node/703178467,Estación Cocorná,CO000184,fuzzy,,2026-10-23,2026-10-23
 osm,node/703178587,Puerto Nare,CO000172,fuzzy,,2026-10-23,2026-10-23
 osm,node/703178630,Casanova,CO000118,fuzzy,,2026-10-23,2026-10-23
+osm,node/703178888,San Félix (Bello),CO002880,manual,,2026-12-01,2026-12-01
 osm,node/703178994,San Jerónimo,CO002454,fuzzy,,2026-10-23,2026-10-23
+osm,node/703179083,El Tambo (San Pedro de los Milagros),CO002882,manual,,2026-12-01,2026-12-01
 osm,node/703179313,Córdoba,CO000078,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179360,Pinguro,CO000127,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179366,Cativo,CO000119,fuzzy,,2026-10-23,2026-10-23
@@ -946,6 +951,7 @@ osm,node/703179452,Horizontes,CO002627,manual,0.9,,
 osm,node/703179470,Belmira,CO000064,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179488,Copacabana,CO000072,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179520,Girardota,CO000048,fuzzy,,2026-10-23,2026-10-23
+osm,node/703179568,San Pedro de los Milagros,CO002877,manual,,2026-12-01,2026-12-01
 osm,node/703179592,El Hatillo,CO002823,manual,,2026-12-01,2026-12-01
 osm,node/703179603,Concepción,CO000071,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179605,Barbosa,CO000157,fuzzy,,2026-10-23,2026-10-23
@@ -954,6 +960,7 @@ osm,node/703179714,Hoyorrico,CO002826,manual,,2026-12-01,2026-12-01
 osm,node/703179732,Riogrande-Santa Rosa,CO000094,manual,,2026-12-01,2026-12-01
 osm,node/703179875,Tabacal,CO002439,fuzzy,,2026-10-23,2026-10-23
 osm,node/703179888,La Honda,CO000198,fuzzy,,2026-10-23,2026-10-23
+osm,node/703179936,Labores,CO002883,manual,,2026-12-01,2026-12-01
 osm,node/703180152,Peque,CO002459,fuzzy,,2026-10-23,2026-10-23
 osm,node/703180333,San Andrés de Cuerquia,CO000021,fuzzy,,2026-10-23,2026-10-23
 osm,node/703180587,Toledo,CO000027,fuzzy,,2026-10-23,2026-10-23
