@@ -2414,7 +2414,7 @@ CO002453,Primavera,stop,CO000061,Antioquia,Primavera,6.0689730,-75.6348400,manua
 CO002454,San Jerónimo,stop,CO000227,Antioquia,San Jeronimo,6.4427228,-75.7279370,osm,0,,
 CO002455,El Paso,stop,CO002741,Antioquia,El Paso,6.5115060,-75.8178730,manual,1,,"handmatig gecontroleerd (kruispunt Ruta 62 bij Puente El Paso over de Cauca, aansluiting naar Bolombolo; Rápido Ochoa Santa Fe de Antioquia 20 min - El Paso - San Jerónimo 20 min); stad gecorrigeerd (redbus-correctie)"
 CO002456,Andes,stop,CO000019,Antioquia,Andes,5.6556134,-75.8776753,osm,0,,
-CO002457,El Barroso,stop,CO000219,Antioquia,El Barroso,5.8975578,-75.9160381,osm,0,,
+CO002457,El Barroso,stop,CO000219,Antioquia,El Barroso,5.9023000,-75.9082500,osm,0,,"halte verplaatst naar de weg (punt op de GraphHopper-route, OSM-wegennet); de OSM-plaats lag 1010 m van de weg"
 CO002458,Hispania,stop,CO000124,Antioquia,Hispania,5.7995350,-75.9073763,osm,0,,
 CO002459,PEQUE,stop,CO000133,Antioquia,Peque,7.0216424,-75.9095164,osm,0,,
 CO002460,MEDELLIN,stop,CO000151,Antioquia,Medellin,6.2443382,-75.5735530,osm,0,,
@@ -2725,7 +2725,7 @@ CO002829,El Chaquiro,stop,CO000254,Antioquia,Santa Rosa De Osos,6.7542832,-75.48
 CO002830,La Piedra (Angostura),stop,CO000018,Antioquia,Angostura,6.7724302,-75.4882490,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/9221415030, municipio via org-Overpass"
 CO002831,Llanos de Cuivá,stop,CO000117,Antioquia,Yarumal,6.8150245,-75.4855263,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/5614002637, municipio via org-Overpass"
 CO002832,La Teresita (Yarumal),stop,CO000117,Antioquia,Yarumal,6.8451628,-75.4707932,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/6014214883, municipio via org-Overpass"
-CO002833,El Manicomio,stop,CO000018,Antioquia,Angostura,6.8774981,-75.4383427,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703182275, municipio via org-Overpass"
+CO002833,El Manicomio,stop,CO000018,Antioquia,Angostura,6.8753300,-75.4395900,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703182275, municipio via org-Overpass; halte verplaatst naar de weg (punt op de GraphHopper-route, OSM-wegennet); de OSM-plaats lag 278 m van de weg"
 CO002834,Herveo,city,,Tolima,Herveo,5.0801043,-75.1762108,osm,0,,cabecera municipal; OSM node/363914044 (place=town)
 CO002835,Cootransnorte (Fresno),office,CO000941,Tolima,Fresno,5.1548707,-75.0349946,osm,0,https://cootransnorte.com/,"vertrekpunt/oficina Cootransnorte in Fresno; OSM node/1684864587 (highway=bus_stop, name=Cootransnorte)"
 CO002836,El Carmen de Atrato,city,,Chocó,El Carmen de Atrato,5.8992661,-76.1424569,osm,0,,cabecera municipal; OSM node/703169006
