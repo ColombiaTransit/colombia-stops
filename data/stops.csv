@@ -2726,3 +2726,5 @@ CO002830,La Piedra (Angostura),stop,CO000018,Antioquia,Angostura,6.7724302,-75.4
 CO002831,Llanos de Cuivá,stop,CO000117,Antioquia,Yarumal,6.8150245,-75.4855263,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/5614002637, municipio via org-Overpass"
 CO002832,La Teresita (Yarumal),stop,CO000117,Antioquia,Yarumal,6.8451628,-75.4707932,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/6014214883, municipio via org-Overpass"
 CO002833,El Manicomio,stop,CO000018,Antioquia,Angostura,6.8774981,-75.4383427,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703182275, municipio via org-Overpass"
+CO002834,Herveo,city,,Tolima,Herveo,5.0801043,-75.1762108,osm,0,,cabecera municipal; OSM node/363914044 (place=town)
+CO002835,Cootransnorte (Fresno),office,CO000941,Tolima,Fresno,5.1548707,-75.0349946,osm,0,https://cootransnorte.com/,"vertrekpunt/oficina Cootransnorte in Fresno; OSM node/1684864587 (highway=bus_stop, name=Cootransnorte)"
