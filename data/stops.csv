@@ -1408,7 +1408,7 @@ CO001417,Terminal de Urrao,terminal,CO000139,Antioquia,Urrao,6.3175233,-76.13455
 CO001418,Terminal de Valparaiso,terminal,CO000140,Antioquia,Valparaiso,,,,0,,
 CO001419,Terminal de Caramanta,terminal,CO000141,Antioquia,Caramanta,,,,0,,
 CO001420,Terminal de Carepa,terminal,CO000142,Antioquia,Carepa,7.7534662,-76.6598706,legacy,0,,
-CO001421,Terminal de Caucasia,terminal,CO000143,Antioquia,Caucasia,7.9746317,-75.2045629,legacy,0,https://www.tetracauca.co/,
+CO001421,Terminal de Caucasia,terminal,CO000143,Antioquia,Caucasia,7.9746317,-75.2045629,legacy,0,,
 CO001422,Terminal de Cestillal,terminal,CO000144,Antioquia,Cestillal,6.85238,-76.07308,legacy,0,,
 CO001423,Terminal de Chigorodo,terminal,CO000145,Antioquia,Chigorodo,7.6668847,-76.6782668,legacy,0,,
 CO001424,Chigorodó (Bodega),stop,CO000145,Antioquia,Chigorodo,7.6661504,-76.6766703,osm,0,,
@@ -1474,7 +1474,7 @@ CO001486,Terminal de Esmeralda Alta,terminal,CO000203,Tolima,Esmeralda Alta,,,,0
 CO001487,Terminal de Alto Roblar,terminal,CO000204,Huila,Alto Roblar,,,,0,,
 CO001488,Terminal De La Quiebra,terminal,CO000205,Antioquia,La Quiebra,,,,0,,
 CO001489,Terminal de San Ambrosio,terminal,CO000207,Huila,San Ambrosio,,,,0,,
-CO001490,Terminal de La Ceja,terminal,CO000210,Antioquia,La Ceja,6.0294294,-75.4289648,legacy,0,https://www.citlaceja.com.co/,
+CO001490,Terminal de La Ceja,terminal,CO000210,Antioquia,La Ceja,6.0294294,-75.4289648,legacy,0,https://www.transunidossa.com/portal/inicio,
 CO001491,Terminal de Rio Claro,terminal,CO000211,Antioquia,Rio Claro,5.9009681,-74.8569370,manual,1,,"handmatig gecontroleerd (Río Claro, Autopista Medellín-Bogotá km 154)"
 CO001492,Terminal de El Santuario,terminal,CO000212,Antioquia,El Santuario,6.1351602,-75.2641258,legacy,0,,
 CO001493,Terminal De Puerto Triunfo,terminal,CO000213,Antioquia,Puerto Triunfo,,,,0,,
