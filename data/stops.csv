@@ -1421,7 +1421,7 @@ CO001430,Aeropuerto Internacional José María Córdova (Medellín),stop,CO00015
 CO001432,Terminal del Sur,terminal,CO000151,Antioquia,Medellin,6.2162470,-75.5865280,manual,1,https://terminalesmedellin.com/,handmatig gecontroleerd: Terminal de Transportes del Sur (Carrera 65 # 8B-91)
 CO001433,Terminal del Norte,terminal,CO000151,Antioquia,Medellin,6.2794430,-75.5714110,manual,1,https://terminalesmedellin.com/,handmatig gecontroleerd: Terminal de Transportes del Norte (Cra 64C # 78-580)
 CO001435,Paradero de buses Nutibara (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
-CO001436,Paradero de buses Exposiciones (Medellín),stop,CO000151,Antioquia,Medellin,,,,0,,
+CO001436,Paradero de buses Exposiciones (Medellín),stop,CO000151,Antioquia,Medellin,6.2386852,-75.5734645,osm,0,,OSM node/3715062228 Estación Exposiciones (bushalte)
 CO001437,Oficina de Combuses S.A. San Diego (Medellín),office,CO000151,Antioquia,Medellin,,,,0,,
 CO001438,Terminal de Mutata,terminal,CO000152,Antioquia,Mutata,7.2445144,-76.4370583,legacy,0,,
 CO001439,Terminal de Necocli,terminal,CO000153,Antioquia,Necocli,8.4244390,-76.7824330,manual,1,,"handmatig gecontroleerd (Necoclí, Antioquia, Calle 50 # 45-33; Cootransuroccidente, Gómez Hernández); photon: poi"
@@ -1474,7 +1474,7 @@ CO001486,Terminal de Esmeralda Alta,terminal,CO000203,Tolima,Esmeralda Alta,,,,0
 CO001487,Terminal de Alto Roblar,terminal,CO000204,Huila,Alto Roblar,,,,0,,
 CO001488,Terminal De La Quiebra,terminal,CO000205,Antioquia,La Quiebra,,,,0,,
 CO001489,Terminal de San Ambrosio,terminal,CO000207,Huila,San Ambrosio,,,,0,,
-CO001490,Terminal de La Ceja,terminal,CO000210,Antioquia,La Ceja,6.0294294,-75.4289648,legacy,0,https://www.transunidossa.com/portal/inicio,
+CO001490,Terminal de La Ceja,terminal,CO000210,Antioquia,La Ceja,6.0313385,-75.4279393,osm,0,https://www.transunidossa.com/portal/inicio,OSM way/392189555 Terminal de Transporte (La Ceja)
 CO001491,Terminal de Rio Claro,terminal,CO000211,Antioquia,Rio Claro,5.9009681,-74.8569370,manual,1,,"handmatig gecontroleerd (Río Claro, Autopista Medellín-Bogotá km 154)"
 CO001492,Terminal de El Santuario,terminal,CO000212,Antioquia,El Santuario,6.1351602,-75.2641258,legacy,0,,
 CO001493,Terminal De Puerto Triunfo,terminal,CO000213,Antioquia,Puerto Triunfo,,,,0,,
@@ -2735,3 +2735,9 @@ CO002839,El Golpe,stop,CO000122,Antioquia,Concordia,6.0066854,-75.8408194,osm,0,
 CO002840,Cangrejo,stop,CO000129,Antioquia,Betulia,6.2080320,-75.8462375,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006939, municipio via org-Overpass"
 CO002841,Altamira (Betulia),stop,CO000129,Antioquia,Betulia,6.2189888,-75.9487635,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173730, municipio via org-Overpass"
 CO002842,Güintar,stop,CO000020,Antioquia,Anza,6.3021676,-75.9570792,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173744, municipio via org-Overpass"
+CO002843,Llanogrande,stop,CO000080,Antioquia,Rionegro,6.1265341,-75.4175196,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/13107971615, municipio via org-Overpass"
+CO002844,San Antonio de Pereira,stop,CO000080,Antioquia,Rionegro,6.1300470,-75.3802489,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/344118666, municipio via org-Overpass"
+CO002845,Pontezuela,stop,CO000080,Antioquia,Rionegro,6.0765445,-75.4227675,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/1468798535, municipio via org-Overpass"
+CO002846,Colmenas,stop,CO000210,Antioquia,La Ceja,5.9328854,-75.4303999,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703176996, municipio via org-Overpass"
+CO002847,Mesopotamia,stop,CO000179,Antioquia,La Union,5.8844933,-75.3157983,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703177014, municipio via org-Overpass"
+CO002848,Pantanillo,stop,CO000004,Antioquia,Abejorral,5.7309509,-75.4922618,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/4951840509, municipio via org-Overpass"

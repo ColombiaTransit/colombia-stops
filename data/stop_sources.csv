@@ -402,8 +402,10 @@ osm,node/12184590497,Timbío,CO000726,fuzzy,,2026-10-23,2026-10-23
 osm,node/12431490061,Ráquira,CO002579,fuzzy,,2026-10-23,2026-10-23
 osm,node/12476490065,Chinauta,CO000598,fuzzy,,2026-10-23,2026-10-23
 osm,node/1248407546,Mesones,CO001196,fuzzy,,2026-10-23,2026-10-23
+osm,node/13107971615,Llanogrande,CO002843,manual,,2026-12-01,2026-12-01
 osm,node/13283974021,Cajicá,CO000733,fuzzy,,2026-10-23,2026-10-23
 osm,node/1333025106,Piamonte,CO000747,fuzzy,,2026-10-23,2026-10-23
+osm,node/1468798535,Pontezuela,CO002845,manual,,2026-12-01,2026-12-01
 osm,node/1522099091,,CO001695,fuzzy,,2026-10-23,2026-10-23
 osm,node/1584143606,Lebrija,CO001246,fuzzy,,2026-10-23,2026-10-23
 osm,node/1626385239,Aranzazu,CO000303,fuzzy,,2026-10-23,2026-10-23
@@ -473,6 +475,7 @@ osm,node/338267742,Puerto Concordia,CO002769,manual,0.9,,
 osm,node/338607680,Villa del Rosario,CO000972,fuzzy,,2026-10-23,2026-10-23
 osm,node/339990106,Corozal,CO002445,fuzzy,,2026-10-23,2026-10-23
 osm,node/3425115310,El Palo,CO000682,fuzzy,,2026-10-23,2026-10-23
+osm,node/344118666,San Antonio de Pereira,CO002844,manual,,2026-12-01,2026-12-01
 osm,node/344799743,Medellín,CO002460,fuzzy,,2026-10-23,2026-10-23
 osm,node/352660265,Sabanagrande,CO000283,fuzzy,,2026-10-23,2026-10-23
 osm,node/353194198,Vista Hermosa,CO001009,fuzzy,,2026-10-23,2026-10-23
@@ -496,6 +499,7 @@ osm,node/361404368,Túquerres,CO001219,fuzzy,,2026-10-23,2026-10-23
 osm,node/363914044,Herveo,CO002834,manual,,2026-12-01,2026-12-01
 osm,node/368218201,Samaniego,CO001264,fuzzy,,2026-10-23,2026-10-23
 osm,node/368595508,Necoclí,CO000153,fuzzy,,2026-10-23,2026-10-23
+osm,node/3715062228,Estación Exposiciones,CO001436,manual,,2026-12-01,2026-12-01
 osm,node/372319140,Puerto Santander,CO000971,fuzzy,,2026-10-23,2026-10-23
 osm,node/3729883240,Gaitania,CO001115,fuzzy,,2026-10-23,2026-10-23
 osm,node/3801349598,Transportes Apía S.A.,CO001874,fuzzy,,2026-10-23,2026-10-23
@@ -555,6 +559,7 @@ osm,node/4814006944,El Golpe,CO002839,manual,,2026-12-01,2026-12-01
 osm,node/4831378376,Terminal de transporte,CO001710,fuzzy,,2026-10-23,2026-10-23
 osm,node/4876263224,,CO001712,fuzzy,,2026-10-23,2026-10-23
 osm,node/4934216120,Guaranda,CO001040,fuzzy,,2026-10-23,2026-10-23
+osm,node/4951840509,Pantanillo,CO002848,manual,,2026-12-01,2026-12-01
 osm,node/4951842665,El Guaico,CO000194,fuzzy,,2026-10-23,2026-10-23
 osm,node/4993679320,Almeida,CO000100,fuzzy,,2026-10-23,2026-10-23
 osm,node/5082184624,,CO001980,fuzzy,,2026-10-23,2026-10-23
@@ -885,6 +890,8 @@ osm,node/703176673,Peñalisa,CO000126,fuzzy,,2026-10-23,2026-10-23
 osm,node/703176674,La Metida,CO002838,manual,,2026-12-01,2026-12-01
 osm,node/703176778,Fredonia,CO000047,fuzzy,,2026-10-23,2026-10-23
 osm,node/703176979,Montebello,CO000056,fuzzy,,2026-10-23,2026-10-23
+osm,node/703176996,Colmenas,CO002846,manual,,2026-12-01,2026-12-01
+osm,node/703177014,Mesopotamia,CO002847,manual,,2026-12-01,2026-12-01
 osm,node/703177034,La Unión,CO000179,fuzzy,,2026-10-23,2026-10-23
 osm,node/703177053,Concordia,CO002505,fuzzy,,2026-10-23,2026-10-23
 osm,node/703177069,Camilocé,CO000132,fuzzy,,2026-10-23,2026-10-23
@@ -1213,6 +1220,7 @@ osm,way/1435728239,,CO001581,fuzzy,,2026-10-23,2026-10-23
 osm,way/1479974199,Terminal Terrestre - Paz de Ariporo,CO001543,fuzzy,,2026-10-23,2026-10-23
 osm,way/1539240554,Terminal de Transporte La Unión,CO001469,fuzzy,,2026-10-23,2026-10-23
 osm,way/258340209,Terminal de Transportes de Garzón,CO002549,fuzzy,,2026-10-23,2026-10-23
+osm,way/392189555,Terminal de Transporte,CO001490,manual,,2026-12-01,2026-12-01
 osm,way/404996039,Portal de Soledad,CO001737,fuzzy,,2026-10-23,2026-10-23
 osm,way/42744277,Terminal,CO002258,fuzzy,,2026-10-23,2026-10-23
 osm,way/440529677,Terminal de La Loma Cruce,CO002531,manual,0.9,,
