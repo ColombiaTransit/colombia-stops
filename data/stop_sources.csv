@@ -550,6 +550,8 @@ osm,node/469544099,Bolívar,CO000496,fuzzy,,2026-10-23,2026-10-23
 osm,node/4698428391,Terminal de trasporte,CO001329,fuzzy,,2026-10-23,2026-10-23
 osm,node/4741736122,La Pintada - Medellín - Manizales - Pereira - Armenia - Cali,CO001510,fuzzy,,2026-10-23,2026-10-23
 osm,node/4799146767,Terminal de bus,CO001694,fuzzy,,2026-10-23,2026-10-23
+osm,node/4814006939,Cangrejo,CO002840,manual,,2026-12-01,2026-12-01
+osm,node/4814006944,El Golpe,CO002839,manual,,2026-12-01,2026-12-01
 osm,node/4831378376,Terminal de transporte,CO001710,fuzzy,,2026-10-23,2026-10-23
 osm,node/4876263224,,CO001712,fuzzy,,2026-10-23,2026-10-23
 osm,node/4934216120,Guaranda,CO001040,fuzzy,,2026-10-23,2026-10-23
@@ -762,6 +764,7 @@ osm,node/703168989,Pesca,CO000438,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168993,Trinidad,CO002777,manual,0.9,,
 osm,node/703168998,Cumaribo,CO000877,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169002,Murindó,CO000057,fuzzy,,2026-10-23,2026-10-23
+osm,node/703169006,El Carmen de Atrato,CO002836,manual,,2026-12-01,2026-12-01
 osm,node/703169028,Pauna,CO000409,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169030,San Pablo de Borbur,CO000392,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169032,Albania,CO000114,fuzzy,,2026-10-23,2026-10-23
@@ -853,8 +856,11 @@ osm,node/703173379,Caramanta,CO000141,fuzzy,,2026-10-23,2026-10-23
 osm,node/703173384,Valparaíso,CO000140,fuzzy,,2026-10-23,2026-10-23
 osm,node/703173586,Betania,CO000159,fuzzy,,2026-10-23,2026-10-23
 osm,node/703173597,Ciudad Bolívar,CO000230,fuzzy,,2026-10-23,2026-10-23
+osm,node/703173605,La Mansa (El Carmen de Atrato),CO002837,manual,,2026-12-01,2026-12-01
 osm,node/703173606,Salgar,CO000134,fuzzy,,2026-10-23,2026-10-23
 osm,node/703173695,Urrao,CO002504,fuzzy,,2026-10-23,2026-10-23
+osm,node/703173730,Altamira (Betulia),CO002841,manual,,2026-12-01,2026-12-01
+osm,node/703173744,Güintar,CO002842,manual,,2026-12-01,2026-12-01
 osm,node/703173746,Vigía del Fuerte,CO000239,fuzzy,,2026-10-23,2026-10-23
 osm,node/703173882,La Mansa,CO000222,fuzzy,,2026-10-23,2026-10-23
 osm,node/703173969,Caicedo,CO000131,fuzzy,,2026-10-23,2026-10-23
@@ -876,6 +882,7 @@ osm,node/703176567,Andes,CO002456,fuzzy,,2026-10-23,2026-10-23
 osm,node/703176651,La Pintada,CO000231,fuzzy,,2026-10-23,2026-10-23
 osm,node/703176670,El Barroso,CO000219,fuzzy,,2026-10-23,2026-10-23
 osm,node/703176673,Peñalisa,CO000126,fuzzy,,2026-10-23,2026-10-23
+osm,node/703176674,La Metida,CO002838,manual,,2026-12-01,2026-12-01
 osm,node/703176778,Fredonia,CO000047,fuzzy,,2026-10-23,2026-10-23
 osm,node/703176979,Montebello,CO000056,fuzzy,,2026-10-23,2026-10-23
 osm,node/703177034,La Unión,CO000179,fuzzy,,2026-10-23,2026-10-23

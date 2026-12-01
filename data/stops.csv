@@ -2728,3 +2728,10 @@ CO002832,La Teresita (Yarumal),stop,CO000117,Antioquia,Yarumal,6.8451628,-75.470
 CO002833,El Manicomio,stop,CO000018,Antioquia,Angostura,6.8774981,-75.4383427,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703182275, municipio via org-Overpass"
 CO002834,Herveo,city,,Tolima,Herveo,5.0801043,-75.1762108,osm,0,,cabecera municipal; OSM node/363914044 (place=town)
 CO002835,Cootransnorte (Fresno),office,CO000941,Tolima,Fresno,5.1548707,-75.0349946,osm,0,https://cootransnorte.com/,"vertrekpunt/oficina Cootransnorte in Fresno; OSM node/1684864587 (highway=bus_stop, name=Cootransnorte)"
+CO002836,El Carmen de Atrato,city,,Chocó,El Carmen de Atrato,5.8992661,-76.1424569,osm,0,,cabecera municipal; OSM node/703169006
+CO002837,La Mansa (El Carmen de Atrato),stop,CO002836,Chocó,El Carmen de Atrato,5.8817141,-76.0853442,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173605, municipio via org-Overpass"
+CO002838,La Metida,stop,CO000122,Antioquia,Concordia,5.9573961,-75.8537784,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703176674, municipio via org-Overpass"
+CO002839,El Golpe,stop,CO000122,Antioquia,Concordia,6.0066854,-75.8408194,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006944, municipio via org-Overpass"
+CO002840,Cangrejo,stop,CO000129,Antioquia,Betulia,6.2080320,-75.8462375,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006939, municipio via org-Overpass"
+CO002841,Altamira (Betulia),stop,CO000129,Antioquia,Betulia,6.2189888,-75.9487635,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173730, municipio via org-Overpass"
+CO002842,Güintar,stop,CO000020,Antioquia,Anza,6.3021676,-75.9570792,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173744, municipio via org-Overpass"
