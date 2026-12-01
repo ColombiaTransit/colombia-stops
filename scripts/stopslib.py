@@ -83,7 +83,13 @@ def norm(s: str) -> str:
 
 def next_id(stops: list[dict]) -> callable:
     """Geeft een functie die nieuwe stop_id's uitdeelt: CO000001, CO000002, ..."""
-    n = max((int(s["stop_id"][2:]) for s in stops if re.fullmatch(r"CO\d{6}", s["stop_id"])), default=0)
+    ids = [s["stop_id"] for s in stops]
+    # Merged (removed) stop_ids are never reused.
+    merged = os.path.join(DATA, "merged_stops.csv")
+    if os.path.exists(merged):
+        with open(merged, newline="", encoding="utf-8") as f:
+            ids += [r["old_stop_id"] for r in csv.DictReader(f)]
+    n = max((int(i[2:]) for i in ids if re.fullmatch(r"CO\d{6}", i)), default=0)
 
     def nxt() -> str:
         nonlocal n

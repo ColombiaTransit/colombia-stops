@@ -92,7 +92,7 @@ CO000090,Anolaima,city,,Cundinamarca,Anolaima,4.7635784,-74.4629777,legacy,0,,
 CO000091,Liborina,city,,Antioquia,Liborina,6.6792049,-75.8121487,legacy,0,,
 CO000092,Palmitas,city,,Antioquia,Palmitas,7.0290920,-75.2340400,osm,0,,
 CO000093,Pinones,city,,Antioquia,Pinones,,,,0,,
-CO000094,Riogrande,city,,Antioquia,Riogrande,,,,0,,
+CO000094,Riogrande,city,,Antioquia,Riogrande,6.5362145,-75.3984411,osm,0,,Riogrande is een corregimiento van Santa Rosa de Osos (aan de overkant: Riogrande-Donmatías); coördinaat = OSM node/703179732 Riogrande-Santa Rosa
 CO000095,Caucheras,city,,Antioquia,Caucheras,7.3335699,-76.4862861,osm,0,,
 CO000096,Alpujarra,city,,Tolima,Alpujarra,3.3910327,-74.9326005,osm,0,,
 CO000097,Porce,city,,Antioquia,Porce,6.5476523,-75.2057997,osm,0,,
@@ -2715,3 +2715,14 @@ CO002814,Terminal de Samana,terminal,CO002782,Caldas,Samana,5.4131497,-74.992325
 CO002817,Terminal de Viani,terminal,CO002785,Cundinamarca,Viani,4.874624,-74.562484,manual,0,,nieuw uit Pinbus; centrale plein van Vianí aan de doorgaande weg (geen terminal); Flota Águila; punt gekozen door gebruiker
 CO002818,Terminal de San Juan de Rioseco,terminal,CO002786,Cundinamarca,San Juan de Rioseco,4.845458,-74.622204,manual,1,,nieuw uit Pinbus; vertrekpunt Flota Águila aan de Cra. 6 bij het centrum (Street View jan 2025: bus van Flota Águila staat er); punt gekozen door gebruiker
 CO002819,Kilómetro 23 (Campo 23),stop,CO002628,Santander,Barrancabermeja,6.86306,-73.76356,manual,1,,"halte langs de Ruta del Sol bij Campo 23, gebruikt door meerdere vervoerders (Expreso Brasilia; Street View jul 2025 toont ook Coochoferes); Google Maps: 'Barrancabermeja Kilometro Veintitres Expreso Brasilia Agency' (V67P+6H); bevestigd door gebruiker"
+CO002823,El Hatillo,stop,CO000157,Antioquia,Barbosa,6.4114121,-75.3935143,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703179592, municipio via org-Overpass"
+CO002824,Matasano,stop,CO000157,Antioquia,Barbosa,6.4647062,-75.3673806,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/6184836336, municipio via org-Overpass"
+CO002825,La Cabaña (Santa Rosa de Osos),stop,CO000254,Antioquia,Santa Rosa De Osos,6.5972894,-75.4116467,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/9222341537, municipio via org-Overpass"
+CO002826,Hoyorrico,stop,CO000254,Antioquia,Santa Rosa De Osos,6.6045497,-75.4251857,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703179714, municipio via org-Overpass"
+CO002827,El Roble (Santa Rosa de Osos),stop,CO000254,Antioquia,Santa Rosa De Osos,6.6985987,-75.4653440,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/9221347143, municipio via org-Overpass"
+CO002828,Vallecitos (Santa Rosa de Osos),stop,CO000254,Antioquia,Santa Rosa De Osos,6.7150729,-75.4945037,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/4559197170, municipio via org-Overpass"
+CO002829,El Chaquiro,stop,CO000254,Antioquia,Santa Rosa De Osos,6.7542832,-75.4893277,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/5546707063, municipio via org-Overpass"
+CO002830,La Piedra (Angostura),stop,CO000018,Antioquia,Angostura,6.7724302,-75.4882490,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/9221415030, municipio via org-Overpass"
+CO002831,Llanos de Cuivá,stop,CO000117,Antioquia,Yarumal,6.8150245,-75.4855263,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/5614002637, municipio via org-Overpass"
+CO002832,La Teresita (Yarumal),stop,CO000117,Antioquia,Yarumal,6.8451628,-75.4707932,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/6014214883, municipio via org-Overpass"
+CO002833,El Manicomio,stop,CO000018,Antioquia,Angostura,6.8774981,-75.4383427,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703182275, municipio via org-Overpass"
