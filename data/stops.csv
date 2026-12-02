@@ -1391,7 +1391,7 @@ CO001403,Terminal De Peñalisa,terminal,CO000126,Antioquia,Peñalisa,,,,0,,
 CO001404,Terminal de Pinguro,terminal,CO000127,Antioquia,Pinguro,,,,0,,
 CO001405,Oficina Aguachica,office,CO000128,Cesar,Aguachica,8.3097630,-73.6123260,redbus,0,,
 CO001406,Terminal de Aguachica,terminal,CO000128,Cesar,Aguachica,8.3061032,-73.6239962,legacy,0,,
-CO001407,Terminal de Betulia,terminal,CO000129,Antioquia,Betulia,6.113737,-75.984758,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.1134294,-75.9845433"
+CO001407,Betulia,stop,CO000129,Antioquia,Betulia,6.113737,-75.984758,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.1134294,-75.9845433 (Betulia heeft geen terminal; was ""Terminal de Betulia"", kind terminal)"
 CO001408,Terminal de Bolombolo,terminal,CO000130,Antioquia,Bolombolo,5.9691160,-75.8374739,osm,0,,
 CO001409,Terminal de Caicedo,terminal,CO000131,Antioquia,Caicedo,6.4061442,-75.9818696,osm,0,,
 CO001410,Terminal de Camiloce,terminal,CO000132,Antioquia,Camiloce,,,,0,,
