@@ -794,7 +794,7 @@ CO000795,Torres Carraspozo,city,,Huila,Torres Carraspozo,,,,0,,
 CO000796,Sierra de La Cañada,city,,Huila,Sierra de La Cañada,3.0155450,-75.0784490,manual,1,,handmatig: centro poblado Sierra de La Cañada (Tello); OSM-koppeling naar een andere La Cañada verwijderd
 CO000797,Cachira,city,,Norte de Santander,Cachira,7.7419001,-73.0485225,osm,0,,
 CO000798,La Dorada,city,,Caldas,La Dorada,5.4526588,-74.6645887,legacy,0,,
-CO000799,La Manuela,city,,Caldas,La Manuela,,,,0,,
+CO000799,La Manuela,stop,CO000770,Caldas,Manizales,5.0588629,-75.6077668,manual,1,,2026-12-02 handmatig nagekeken op de OSM-kaart: eerder een poi aan de weg Manizales - Tres Puertas (corregimiento El Remanso) dan een plaats; halte Cootransrío; was kind city zonder coördinaat
 CO000800,La Melisa,city,,Caldas,La Melisa,,,,0,,
 CO000801,La Rioja,city,,Caldas,La Rioja,5.3608481,-75.1153101,osm,0,,
 CO000802,La Siria,city,,Caldas,La Siria,5.0113986,-75.5549871,osm,0,,
