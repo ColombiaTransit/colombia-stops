@@ -1822,7 +1822,7 @@ CO001850,Terminal de Carreto,terminal,CO000510,Bolívar,Carreto,10.0692796,-75.0
 CO001851,Terminal de Castañal,terminal,CO000757,Tolima,Castañal,,,,0,,
 CO001852,Terminal de Arcabuco,terminal,CO000294,Boyacá,Arcabuco,5.7543107,-73.4369557,legacy,0,,
 CO001853,Terminal de Arizona,terminal,CO000281,Huila,Arizona,,,,0,,NIET EXPORTEREN: plek niet te vinden; Coomotor pendel Neiva ↔ Arizona 130 min
-CO001855,Terminal de Armenia,terminal,CO000298,Quindío,Armenia,4.5275769,-75.6837263,legacy,0,,
+CO001855,Terminal de Armenia,terminal,CO000298,Quindío,Armenia,4.5275769,-75.6837263,manual,1,,2026-12-02 positie bevestigd (Terminal de Transportes de Armenia)
 CO001856,Terminal de Astrea,terminal,CO000293,Cesar,Astrea,,,,0,,
 CO001857,Bucaramanga Centro,stop,CO000517,Santander,Bucaramanga,7.0928329,-73.1241561,photon,0,,photon: poi
 CO001858,Terminal De Sotomayor,terminal,CO001173,Nariño,Sotomayor,,,,0,,
@@ -2370,8 +2370,6 @@ CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,10.923635
 CO002414,Barranquilla - Simon Bolivar,stop,CO000300,Atlántico,Barranquilla,10.9441793,-74.7768802,photon,0,,photon: poi
 CO002415,Terminal Terrestre,terminal,CO001147,Sucre,Sincelejo,9.2945753,-75.3838742,osm,0,,
 CO002417,CALI VIA POPAYAN,stop,CO000787,Valle del Cauca,Cali,,,,0,,
-CO002418,"ARMENIA, QUI",stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
-CO002420,ARMENIA,stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
 CO002421,Term. VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4443578,-73.2430164,photon,0,,photon: poi
 CO002422,VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4651733,-73.2529512,osm,0,,
 CO002423,Taquilla Puerto LLeras,office,CO000936,Meta,Puerto Lleras,3.2701913,-73.3777439,photon,0,,photon: house

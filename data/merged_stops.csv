@@ -17,7 +17,9 @@ CO002138,CO002531,Terminal Loma-Potrerillo,2026-11-23,halte langs de weg bij La 
 CO002151,CO002148,Terminal de San Jose del Guaviare,2026-11-23,Terminal van San José del Guaviare dubbel (twee redBus-ID's)
 CO002252,CO002899,Variante Cotorra,2026-12-02,Variante Cotorra ligt op dezelfde plek als El Carito aan Ruta 21 (gebruiker)
 CO002416,CO001578,Barranquilla,2026-12-02,redBus 'Barranquilla' (316277) = Terminal de Barranquilla; stond foutief op het OSM-stadspunt (gebruiker)
+CO002418,CO001855,"ARMENIA, QUI",2026-12-02,"redBus-afzetpunten 'ARMENIA' (Bolivariano, Cootranshuila) = Terminal de Armenia; stonden foutief op het OSM-stadspunt (gebruiker)"
 CO002419,CO002033,Terminal Bogota Sur,2026-12-02,zelfde terminal (Terminal del Sur); stond foutief op het punt van de Terminal del Norte (gebruiker)
+CO002420,CO001855,ARMENIA,2026-12-02,"redBus-afzetpunten 'ARMENIA' (Bolivariano, Cootranshuila) = Terminal de Armenia; stonden foutief op het OSM-stadspunt (gebruiker)"
 CO002444,CO000311,La Apartada,2026-12-02,La Apartada heeft geen terminal; één halte naast de weg (gebruiker)
 CO002469,CO001407,Betulia,2026-12-02,zelfde vertrekpunt in Betulia (gebruiker)
 CO002498,CO001925,La Dorada - Putumayo,2026-12-02,zelfde terminal La Dorada (Putumayo) (gebruiker)
