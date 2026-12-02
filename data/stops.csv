@@ -1814,7 +1814,7 @@ CO001836,Terminal de Magangue,terminal,CO000519,Bolívar,Magangue,9.2598642,-74.
 CO001837,Terminal de Maicao,terminal,CO001081,La Guajira,Maicao,11.3809489,-72.237926,legacy,0,,
 CO001838,Facatativá,stop,CO000325,Cundinamarca,Facatativa,4.8087592,-74.3550986,manual,1,,"handmatig: halte langs de weg (Brasilia, Rápido Ochoa, Auto Faca, Flota Magdalena), geen terminal"
 CO001839,Terminal de Ipiales,terminal,CO000691,Nariño,Ipiales,0.8270108,-77.6316094,legacy,0,https://www.terminalipiales.gov.co/,
-CO001840,Terminal de Popayan,terminal,CO000773,Cauca,Popayan,2.4495398,-76.6107318,legacy,0,https://terminalpopayan.com/,
+CO001840,Terminal de Popayan,terminal,CO000773,Cauca,Popayan,2.4509333,-76.6078887,manual,1,https://terminalpopayan.com/,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 2.4495398,-76.6107318"
 CO001841,Terminal de Tulua,terminal,CO001230,Valle del Cauca,Tulua,4.0966754,-76.1804419,legacy,0,https://terminaltulua.com/,
 CO001842,Terminal de Doncello,terminal,CO000331,Caquetá,Doncello,1.6817463,-75.2853322,legacy,0,,
 CO001843,Terminal de Chinchina,terminal,CO000617,Caldas,Chinchina,4.98485,-75.60716,legacy,0,,
