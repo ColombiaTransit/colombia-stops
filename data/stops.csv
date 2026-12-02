@@ -1277,7 +1277,7 @@ CO001284,Vetas,city,,Santander,Vetas,7.3092643,-72.8718075,osm,0,,
 CO001285,Velez,city,,Santander,Velez,6.0125121,-73.6754117,legacy,0,,
 CO001286,Teruel,city,,Huila,Teruel,2.7416333,-75.5683448,osm,0,,
 CO001287,Terminal De Amalfi,terminal,CO000001,Antioquia,Amalfi,,,,0,,
-CO001288,Terminal de Amaga,terminal,CO000002,Antioquia,Amaga,,,,0,,
+CO001288,Amagá,stop,CO000002,Antioquia,Amaga,6.036176,-75.704995,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was , (Amagá heeft geen terminal; gewone halte naast de weg, oude Ruta 60 door het centrum; was ""Terminal de Amaga"", kind terminal)"
 CO001289,Terminal De Abejorral,terminal,CO000004,Antioquia,Abejorral,,,,0,,
 CO001290,Terminal De Alejandria,terminal,CO000005,Antioquia,Alejandria,,,,0,,
 CO001291,Terminal De Albania,terminal,CO000006,Antioquia,Albania,,,,0,,
