@@ -2759,7 +2759,7 @@ CO002863,Argelia (Cauca),city,,Cauca,Argelia,2.2568076,-77.2494094,osm,0,,cabece
 CO002864,San Sebastián (Cauca),city,,Cauca,San Sebastián,1.8386665,-76.7697662,osm,0,,cabecera municipal; OSM node/459566338; destino Coomotoristas del Cauca
 CO002865,El Plateado,stop,CO002863,Cauca,Argelia,2.4646117,-77.2404181,osm,0,,corregimiento/vereda; OSM node/11789418640; destino Coomotoristas del Cauca
 CO002866,Santiago (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.8141175,-76.7818448,osm,0,,corregimiento/vereda; OSM node/703234254; destino Coomotoristas del Cauca
-CO002867,Valencia (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.8966070,-76.6723661,osm,0,,corregimiento/vereda; OSM node/703234266; destino Coomotoristas del Cauca
+CO002867,Valencia (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.897085,-76.678680,manual,1,,"corregimiento/vereda; OSM node/703234266; destino Coomotoristas del Cauca; 2026-12-02 handmatig nagekeken op de OSM-kaart, was 1.8966070,-76.6723661"
 CO002868,Guachicono,stop,CO002852,Cauca,La Vega,2.0291228,-76.6732782,osm,0,,corregimiento/vereda; OSM node/10800264622; destino Coomotoristas del Cauca
 CO002869,Barbillas,stop,CO002852,Cauca,La Vega,2.0102289,-76.6808951,osm,0,,corregimiento/vereda; OSM node/703234320; destino Coomotoristas del Cauca
 CO002870,Pancitará,stop,CO002852,Cauca,La Vega,1.9799349,-76.7605100,osm,0,,corregimiento/vereda; OSM node/703234321; destino Coomotoristas del Cauca
