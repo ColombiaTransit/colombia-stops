@@ -203,7 +203,7 @@ CO000201,Cruce Aipe,city,,Huila,Cruce Aipe,,,,0,,
 CO000202,Alto Cocal,city,,Huila,Alto Cocal,3.1418690,-75.5162041,manual,1,,vereda Alto Cocal aan de weg San Luis - Aipecito (Neiva)
 CO000203,Esmeralda Alta,city,,Tolima,Esmeralda Alta,,,,0,,
 CO000204,Alto Roblar,city,,Huila,Alto Roblar,,,,0,,
-CO000205,La Quiebra,city,,Antioquia,La Quiebra,6.5352088,-75.1350391,osm,0,,OSM node/703183952 (place=locality)
+CO000205,La Quiebra,city,,Antioquia,La Quiebra,6.535745,-75.139232,manual,1,,"OSM node/703183952 (place=locality); 2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.5352088,-75.1350391"
 CO000206,Aguas Blancas,city,,Cesar,Aguas Blancas,10.2244789,-73.4914105,osm,0,,
 CO000207,San Ambrosio,city,,Huila,San Ambrosio,3.2740095,-74.8520219,osm,0,,
 CO000208,San Andres,city,,Huila,San Andres,,,,0,,
@@ -923,7 +923,7 @@ CO000926,Pueblo Nuevo,city,,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,osm,0,,
 CO000927,San Pelayo,city,,Córdoba,San Pelayo,8.9572178,-75.8374769,osm,0,,
 CO000928,San Pedro De Jagua,city,,Cundinamarca,San Pedro De Jagua,4.6457216,-73.3232173,osm,0,,
 CO000929,Delicias,city,,Santander,Delicias,,,,0,,
-CO000930,Delgaditas,city,,Tolima,Delgaditas,5.0987430,-75.2362233,osm,0,,
+CO000930,Delgaditas,city,,Tolima,Delgaditas,5.098849,-75.235845,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: punt naast de weg (Ruta 50), was 5.0987430,-75.2362233"
 CO000931,Delicias,city,,Huila,Delicias,3.2800695,-74.9733971,manual,1,,
 CO000932,Desquite,city,,Huila,Desquite,3.1950000,-75.0310000,manual,1,,El Desquite: caserío/vereda in de gemeente Baraya (Huila)
 CO000933,Iles,city,,Nariño,Iles,0.9698295,-77.5201636,osm,0,,
@@ -1162,7 +1162,7 @@ CO001168,Solita,city,,Caquetá,Solita,0.8767264,-75.6190438,osm,0,,
 CO001169,Mondomo,city,,Cauca,Mondomo,2.8904060,-76.5510082,osm,0,,
 CO001170,Totumo,city,,Bolívar,Totumo,,,,0,,
 CO001171,Rosario,city,,Nariño,Rosario,1.6738196,-78.6455368,osm,0,,
-CO001172,Letras,city,,Tolima,Letras,5.0500730,-75.3281781,osm,0,,
+CO001172,Letras,city,,Tolima,Letras,5.050100,-75.328200,manual,1,,"2026-12-02 handmatig nagekeken (Street View okt 2025): op Ruta 50 bij de politie-subestación Alto de Letras, was 5.0500730,-75.3281781"
 CO001173,Sotomayor,city,,Nariño,Sotomayor,,,,0,,
 CO001174,Montecarlo,city,,Meta,Montecarlo,,,,0,,
 CO001175,Purificación,city,,Tolima,Purificación,3.8533794,-74.9325739,legacy,0,,
@@ -1178,14 +1178,14 @@ CO001185,Paujil,city,,Tolima,Paujil,1.5715791,-75.326586,legacy,0,,
 CO001186,Saldaña,city,,Tolima,Saldaña,3.9299783,-75.0175088,legacy,0,,
 CO001187,Tambo,city,,Tolima,Tambo,,,,0,,"redbus-stad Tambo (Tol); coördinaat bij Natagaima gewist (de Coomotor-halte ligt in Aipe, Huila: CO002753)"
 CO001188,Leticia,city,,Tolima,Leticia,4.0414253,-75.3313124,osm,0,,
-CO001189,Padua,city,,Tolima,Padua,5.1327754,-75.1436171,osm,0,,
+CO001189,Padua,city,,Tolima,Padua,5.132799,-75.143834,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: halte aan de weg bij het parque central, geen terminal, was 5.1327754,-75.1436171"
 CO001190,Melgar,city,,Tolima,Melgar,4.228114,-74.620895,legacy,0,,
 CO001191,Molagavita,city,,Santander,Molagavita,6.6737293,-72.8091136,osm,0,,
 CO001192,Mocoa,city,,Putumayo,Mocoa,1.1470309,-76.6483843,legacy,0,,
 CO001193,Mariquita,city,,Tolima,Mariquita,5.1974195,-74.8939527,osm,0,,
 CO001194,Socorro,city,,Santander,Socorro,6.4696814,-73.2636107,legacy,0,,
 CO001195,Loboguerrero,city,,Valle del Cauca,Loboguerrero,3.7622001,-76.6652027,osm,0,,
-CO001196,Mesones,city,,Tolima,Mesones,5.1332216,-75.1948360,osm,0,,
+CO001196,Mesones,city,,Tolima,Mesones,5.133667,-75.193707,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: op Ruta 50 tussen Padua en Delgaditas, bij de school (OSM Mesones is eigenlijk een poi), was 5.1332216,-75.1948360"
 CO001197,Murillo,city,,Tolima,Murillo,4.8746064,-75.1711340,osm,0,,
 CO001198,Pony Parque,city,,Santander,Pony Parque,,,,0,,
 CO001199,Santa Rosa,city,,Nariño,Santa Rosa,,,,0,,
@@ -1381,7 +1381,7 @@ CO001390,Terminal de Aguazul,terminal,CO000113,Casanare,Aguazul,5.1689846,-72.55
 CO001391,Terminal de Albania,terminal,CO000114,Santander,Albania,,,,0,,
 CO001392,Terminal de Taraza,terminal,CO000115,Antioquia,Taraza,7.58400751,-75.40024281,legacy,0,,
 CO001393,Terminal de Valdivia,terminal,CO000116,Antioquia,Valdivia,,,,0,,
-CO001394,Terminal de Yarumal,terminal,CO000117,Antioquia,Yarumal,6.9620182,-75.418975,legacy,0,,
+CO001394,Terminal de Yarumal,terminal,CO000117,Antioquia,Yarumal,6.962249,-75.419120,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart (terminal ligt in het centrum), was 6.9620182,-75.418975"
 CO001395,Terminal De Casanova,terminal,CO000118,Antioquia,Casanova,,,,0,,
 CO001396,Terminal de Cativo,terminal,CO000119,Antioquia,Cativo,,,,0,,
 CO001397,Terminal de Cisneros,terminal,CO000120,Antioquia,Cisneros,6.5383538,-75.0878953,legacy,0,,
@@ -1479,7 +1479,7 @@ CO001491,Terminal de Rio Claro,terminal,CO000211,Antioquia,Rio Claro,5.9009681,-
 CO001492,Terminal de El Santuario,terminal,CO000212,Antioquia,El Santuario,6.1351602,-75.2641258,legacy,0,,
 CO001493,Terminal De Puerto Triunfo,terminal,CO000213,Antioquia,Puerto Triunfo,,,,0,,
 CO001494,Terminal de San Luis,terminal,CO000214,Antioquia,San Luis,6.0429769,-74.9941738,legacy,0,,
-CO001495,Terminal de Don Matias,terminal,CO000215,Antioquia,Don Matias,6.4861697,-75.3943904,legacy,0,,
+CO001495,Donmatías,stop,CO000215,Antioquia,Don Matias,6.486063,-75.394516,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.4861697,-75.3943904 (Donmatías heeft geen terminal; vertrek in het centrum; was ""Terminal de Don Matias"", kind terminal)"
 CO001496,Terminal de San Antero,terminal,CO000217,Córdoba,San Antero,9.3705705,-75.7606242,legacy,0,,
 CO001497,Terminal de Puerto Valdivia,terminal,CO000218,Antioquia,Puerto Valdivia,7.2907568,-75.3925688,legacy,0,,
 CO001498,Terminal de El Barroso,terminal,CO000219,Antioquia,El Barroso,,,,0,,
@@ -1568,7 +1568,7 @@ CO001583,Terminal de Tamalameque,terminal,CO001254,Magdalena,Tamalameque,,,,0,,
 CO001584,Terminal de Paletara,terminal,CO000759,Cauca,Paletara,,,,0,,
 CO001585,Terminal de Palmira,terminal,CO001272,Valle del Cauca,Palmira,3.5276171,-76.3044177,legacy,0,https://www.laterminal.com.co/,
 CO001586,Malvinas,stop,CO001060,Huila,Tello,3.0065109,-75.0547851,manual,1,,handmatig (bij benadering): vereda tussen Sierra del Gramal en Cedral (Tello); Coomotor Mixtos Norte; redbus zet hem onder Malvinas (Atl)
-CO001587,Terminal de Manizales,terminal,CO000770,Caldas,Manizales,5.0491627,-75.506198,legacy,0,https://www.terminaldemanizales.com.co/,
+CO001587,Terminal de Manizales,terminal,CO000770,Caldas,Manizales,5.0492917,-75.5068288,manual,1,https://www.terminaldemanizales.com.co/,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.0491627,-75.506198"
 CO001588,Terminal de Manzanares,terminal,CO000771,Caldas,Manzanares,5.2533458,-75.1548074,legacy,0,,
 CO001589,Terminal de Jamundi,terminal,CO001118,Valle del Cauca,Jamundi,,,,0,,
 CO001590,Terminal de Dagota,terminal,CO000975,Santander,Dagota,7.12882,-73.56916,legacy,0,,
@@ -1738,7 +1738,6 @@ CO001758,Terminal de Pradera,terminal,CO001212,Valle del Cauca,Pradera,,,,0,,
 CO001759,Terminal de Piendamo,terminal,CO000746,Cauca,Piendamo,2.6394052,-76.5304991,osm,0,,
 CO001760,Piamonte,stop,CO001060,Huila,Tello,3.0344302,-75.0930431,manual,1,,handmatig: halte langs de weg Tello - Sierra de La Cañada; Coomotor Mixtos Norte; redbus zet hem onder Piamonte (Cauca)
 CO001761,Terminal De Cajamarca,terminal,CO000748,Tolima,Cajamarca,4.4412605,-75.4299009,legacy,0,,
-CO001762,Terminal de Padua,terminal,CO001189,Tolima,Padua,,,,0,,
 CO001763,Glorieta Cartagenita,stop,CO000325,Cundinamarca,Facatativa,4.7848110,-74.3322570,manual,1,,handmatig: op de glorieta Facatativá - Zipacón (Cartagenita)
 CO001764,Terminal de Garagoa,terminal,CO000486,Boyacá,Garagoa,5.0825788,-73.3676537,legacy,0,,
 CO001765,Terminal de Monterrey,terminal,CO000750,Casanare,Monterrey,4.8840622,-72.8934286,legacy,0,,
@@ -1814,7 +1813,7 @@ CO001836,Terminal de Magangue,terminal,CO000519,Bolívar,Magangue,9.2598642,-74.
 CO001837,Terminal de Maicao,terminal,CO001081,La Guajira,Maicao,11.3809489,-72.237926,legacy,0,,
 CO001838,Facatativá,stop,CO000325,Cundinamarca,Facatativa,4.8087592,-74.3550986,manual,1,,"handmatig: halte langs de weg (Brasilia, Rápido Ochoa, Auto Faca, Flota Magdalena), geen terminal"
 CO001839,Terminal de Ipiales,terminal,CO000691,Nariño,Ipiales,0.8270108,-77.6316094,legacy,0,https://www.terminalipiales.gov.co/,
-CO001840,Terminal de Popayan,terminal,CO000773,Cauca,Popayan,2.4495398,-76.6107318,legacy,0,https://terminalpopayan.com/,
+CO001840,Terminal de Popayan,terminal,CO000773,Cauca,Popayan,2.4509333,-76.6078887,manual,1,https://terminalpopayan.com/,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 2.4495398,-76.6107318"
 CO001841,Terminal de Tulua,terminal,CO001230,Valle del Cauca,Tulua,4.0966754,-76.1804419,legacy,0,https://terminaltulua.com/,
 CO001842,Terminal de Doncello,terminal,CO000331,Caquetá,Doncello,1.6817463,-75.2853322,legacy,0,,
 CO001843,Terminal de Chinchina,terminal,CO000617,Caldas,Chinchina,4.98485,-75.60716,legacy,0,,
@@ -2737,11 +2736,11 @@ CO002841,Altamira (Betulia),stop,CO000129,Antioquia,Betulia,6.2189888,-75.948763
 CO002842,Güintar,stop,CO000020,Antioquia,Anza,6.3021676,-75.9570792,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173744, municipio via org-Overpass"
 CO002843,Llanogrande,stop,CO000080,Antioquia,Rionegro,6.1265341,-75.4175196,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/13107971615, municipio via org-Overpass"
 CO002844,San Antonio de Pereira,stop,CO000080,Antioquia,Rionegro,6.1300470,-75.3802489,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/344118666, municipio via org-Overpass"
-CO002845,Pontezuela,stop,CO000080,Antioquia,Rionegro,6.0765445,-75.4227675,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/1468798535, municipio via org-Overpass"
+CO002845,Pontezuela,stop,CO000080,Antioquia,Rionegro,6.078425,-75.424860,manual,1,,"plaats op een route van Transunidos (transunidossa.com); OSM node/1468798535, municipio via org-Overpass; 2026-12-02 handmatig op de weg gezet (OSM-kaart), was OSM vereda-punt 6.0765445,-75.4227675"
 CO002846,Colmenas,stop,CO000210,Antioquia,La Ceja,5.9328854,-75.4303999,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703176996, municipio via org-Overpass"
 CO002847,Mesopotamia,stop,CO000179,Antioquia,La Union,5.8844933,-75.3157983,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703177014, municipio via org-Overpass"
 CO002848,Pantanillo,stop,CO000004,Antioquia,Abejorral,5.7309509,-75.4922618,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/4951840509, municipio via org-Overpass"
-CO002849,Nilo,city,,Cundinamarca,Nilo,4.3065906,-74.6197608,osm,0,,cabecera municipal; OSM node/703168478 (place=town); vertrekpunt Autos Nilo
+CO002849,Nilo,city,,Cundinamarca,Nilo,4.307205,-74.620506,manual,1,,"cabecera municipal; OSM node/703168478 (place=town); vertrekpunt Autos Nilo; 2026-12-02 handmatig nagekeken op de OSM-kaart: parque principal, geen terminal, was 4.3065906,-74.6197608"
 CO002850,Almaguer,city,,Cauca,Almaguer,1.9142744,-76.8548514,osm,0,,cabecera municipal; OSM node/459561078; destino Coomotoristas del Cauca
 CO002851,Santa Rosa (Cauca),city,,Cauca,Santa Rosa,1.7018257,-76.5725868,osm,0,,cabecera municipal; OSM node/703168119; destino Coomotoristas del Cauca
 CO002852,La Vega (Cauca),city,,Cauca,La Vega,2.0013635,-76.7772716,osm,0,,cabecera municipal; OSM node/703168115; destino Coomotoristas del Cauca
@@ -2758,15 +2757,15 @@ CO002862,Buenos Aires (Cauca),city,,Cauca,Buenos Aires,3.0165467,-76.6406849,osm
 CO002863,Argelia (Cauca),city,,Cauca,Argelia,2.2568076,-77.2494094,osm,0,,cabecera municipal; OSM node/8109615260; destino Coomotoristas del Cauca
 CO002864,San Sebastián (Cauca),city,,Cauca,San Sebastián,1.8386665,-76.7697662,osm,0,,cabecera municipal; OSM node/459566338; destino Coomotoristas del Cauca
 CO002865,El Plateado,stop,CO002863,Cauca,Argelia,2.4646117,-77.2404181,osm,0,,corregimiento/vereda; OSM node/11789418640; destino Coomotoristas del Cauca
-CO002866,Santiago (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.8141175,-76.7818448,osm,0,,corregimiento/vereda; OSM node/703234254; destino Coomotoristas del Cauca
-CO002867,Valencia (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.8966070,-76.6723661,osm,0,,corregimiento/vereda; OSM node/703234266; destino Coomotoristas del Cauca
+CO002866,Santiago (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.8138709,-76.7835936,manual,1,,"corregimiento/vereda; OSM node/703234254; destino Coomotoristas del Cauca; 2026-12-02 handmatig nagekeken op de OSM-kaart, was 1.8141175,-76.7818448"
+CO002867,Valencia (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.897085,-76.678680,manual,1,,"corregimiento/vereda; OSM node/703234266; destino Coomotoristas del Cauca; 2026-12-02 handmatig nagekeken op de OSM-kaart, was 1.8966070,-76.6723661"
 CO002868,Guachicono,stop,CO002852,Cauca,La Vega,2.0291228,-76.6732782,osm,0,,corregimiento/vereda; OSM node/10800264622; destino Coomotoristas del Cauca
 CO002869,Barbillas,stop,CO002852,Cauca,La Vega,2.0102289,-76.6808951,osm,0,,corregimiento/vereda; OSM node/703234320; destino Coomotoristas del Cauca
 CO002870,Pancitará,stop,CO002852,Cauca,La Vega,1.9799349,-76.7605100,osm,0,,corregimiento/vereda; OSM node/703234321; destino Coomotoristas del Cauca
 CO002871,Berlinastur Marbella (Cartagena),office,CO000518,Bolívar,Cartagena,10.4346595,-75.5361599,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/4710966990"
 CO002872,Berlinas La 93 (Barranquilla),office,CO000300,Atlántico,Barranquilla,11.0058375,-74.8261798,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/701229168"
 CO002873,Berlinastur El Rodadero (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2023799,-74.2258828,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/5410533562"
-CO002874,Berlinas La 18 (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2361524,-74.1970146,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/674857770; NAKIJKEN: aangenomen dat dit de oficina ""La 18"" is"
+CO002874,Berlinas La 18 (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2361524,-74.1970146,osm,1,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/674857770; positie 2026-12-02 op de OSM-kaart bevestigd als oficina ""La 18"""
 CO002875,Berlinastur Mamatoco (Santa Marta),office,CO001247,Magdalena,Mamatoco,11.2238484,-74.1645523,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/6448570985"
 CO002876,La Susana,stop,CO000055,Antioquia,Maceo,6.6018127,-74.6593430,osm,0,,corregimiento de Maceo; OSM node/4955662543; destino Transportes Cisneros Entrerríos
 CO002877,San Pedro de los Milagros,city,,Antioquia,San Pedro de los Milagros,6.4618141,-75.5560645,osm,0,,cabecera municipal; OSM node/703179568
@@ -2777,7 +2776,7 @@ CO002881,La Unión (Bello),stop,CO000158,Antioquia,Bello,6.3817753,-75.6214573,o
 CO002882,El Tambo (San Pedro de los Milagros),stop,CO002877,Antioquia,San Pedro de los Milagros,6.4340635,-75.5980857,osm,0,,plaats op de routes van Expreso Belmira; OSM node/703179083
 CO002883,Labores,stop,CO000064,Antioquia,Belmira,6.7093736,-75.6123341,osm,0,,plaats op de routes van Expreso Belmira; OSM node/703179936
 CO002884,Versalles (Santa Bárbara),stop,CO000190,Antioquia,Santa Barbara,5.9657989,-75.5900153,osm,0,,corregimiento; puesto de control Sotrasabar diagonal a la estación de servicio (El Kiosco del Primo); OSM node/703176793
-CO002885,Santa Elena (Medellín),stop,CO000151,Antioquia,Medellin,6.2105174,-75.4980407,osm,0,,"corregimiento, parque; ruta Medellín - Santa Elena - Rionegro (Flota Rionegro, Chachafruto); OSM node/703177557"
+CO002885,Santa Elena (Medellín),stop,CO000151,Antioquia,Medellin,6.209466,-75.498232,manual,1,,"corregimiento, parque; ruta Medellín - Santa Elena - Rionegro (Flota Rionegro, Chachafruto); OSM node/703177557; 2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.2105174,-75.4980407"
 CO002886,Candelaria,city,,Valle del Cauca,Candelaria,3.4090481,-76.3473790,osm,0,,cabecera municipal; OSM node/323307684; destino Sultana del Valle
 CO002887,El Cerrito,city,,Valle del Cauca,El Cerrito,3.6829185,-76.3071487,osm,0,,cabecera municipal; OSM node/703168239; destino Sultana del Valle
 CO002888,Florida,city,,Valle del Cauca,Florida,3.3256006,-76.2370118,osm,0,,cabecera municipal; OSM node/703168207; destino Sultana del Valle
