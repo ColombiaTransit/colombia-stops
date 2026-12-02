@@ -22,6 +22,7 @@ CO001362,Terminal de Transporte
 CO001370,Terminal de Transporte
 CO001385,Terminal de Transporte
 CO001406,Terminal de Transporte
+CO001407,Betulia
 CO001420,Terminal de Transporte
 CO001433,Terminal de Transport Norte
 CO001439,Variante Necocli
@@ -34,12 +35,14 @@ CO001517,Terminal de Transporte
 CO001552,Terminal de Transporte
 CO001554,Terminal de Transporte
 CO001571,Terminal de Transporte
+CO001578,Barranquilla
 CO001578,Terminal de Transporte
 CO001585,Terminal de Transporte
 CO001587,Terminal de Transporte
 CO001591,Terminal de Transporte
 CO001637,Terminal de Transporte
 CO001646,Terminal de Transporte
+CO001647,Terminal La Union - Pasto
 CO001693,Santander
 CO001739,Terminal de Transporte
 CO001766,Terminal de Transporte
@@ -55,7 +58,10 @@ CO001832,Terminal de Transporte
 CO001839,Terminal de Transporte
 CO001840,Terminal de Transporte
 CO001841,Central de Transportes
+CO001855,ARMENIA
+CO001855,"ARMENIA, QUI"
 CO001855,Terminal de Transporte
+CO001925,La Dorada - Putumayo
 CO001976,Central de Transportes
 CO001983,Terminal de Transporte
 CO001990,Terminal de Transporte
@@ -154,8 +160,10 @@ CO002866,Santiago
 CO002867,Valencia
 CO002870,Pancitara
 CO002871,OF. MARBELLA CTG
+CO002872,Barranquilla (La 93)
 CO002872,Berlinas de la 93
 CO002872,OF. LA 93 BAQ
+CO002872,Oficina de Barranquilla
 CO002873,OF. RODADERO SMR
 CO002874,OF. SMR LA 18 SMR
 CO002875,OF. MAMATOCO SMR

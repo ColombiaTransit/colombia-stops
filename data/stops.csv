@@ -1391,7 +1391,7 @@ CO001403,Terminal De Peñalisa,terminal,CO000126,Antioquia,Peñalisa,,,,0,,
 CO001404,Terminal de Pinguro,terminal,CO000127,Antioquia,Pinguro,,,,0,,
 CO001405,Oficina Aguachica,office,CO000128,Cesar,Aguachica,8.3097630,-73.6123260,redbus,0,,
 CO001406,Terminal de Aguachica,terminal,CO000128,Cesar,Aguachica,8.3061032,-73.6239962,legacy,0,,
-CO001407,Terminal de Betulia,terminal,CO000129,Antioquia,Betulia,6.1134294,-75.9845433,legacy,0,,
+CO001407,Betulia,stop,CO000129,Antioquia,Betulia,6.113737,-75.984758,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.1134294,-75.9845433 (Betulia heeft geen terminal; was ""Terminal de Betulia"", kind terminal)"
 CO001408,Terminal de Bolombolo,terminal,CO000130,Antioquia,Bolombolo,5.9691160,-75.8374739,osm,0,,
 CO001409,Terminal de Caicedo,terminal,CO000131,Antioquia,Caicedo,6.4061442,-75.9818696,osm,0,,
 CO001410,Terminal de Camiloce,terminal,CO000132,Antioquia,Camiloce,,,,0,,
@@ -1557,7 +1557,7 @@ CO001574,Terminal de Landazuri,terminal,CO001243,Santander,Landazuri,6.220139,-7
 CO001575,Terminal de Malaga,terminal,CO001255,Santander,Malaga,6.7017839,-72.7320852,legacy,0,,
 CO001576,Terminal de Gambita,terminal,CO001116,Santander,Gambita,5.94646,-73.34562,legacy,0,,
 CO001577,Terminal de Galan,terminal,CO001113,Santander,Galan,,,,0,,
-CO001578,Terminal de Barranquilla,terminal,CO000300,Atlántico,Barranquilla,10.909346,-74.793773,legacy,0,https://www.ttbaq.com.co/,
+CO001578,Terminal de Barranquilla,terminal,CO000300,Atlántico,Barranquilla,10.909346,-74.793773,manual,1,https://www.ttbaq.com.co/,2026-12-02 positie bevestigd (Terminal Metropolitano)
 CO001580,Terminal de Ayapel,terminal,CO000320,Córdoba,Ayapel,8.3148153,-75.1355410,photon,0,,photon: poi
 CO001581,Terminal de Baranoa,terminal,CO000296,Atlántico,Baranoa,10.8052583,-74.9131033,osm,0,,
 CO001582,Terminal de Barrancabermeja,terminal,CO000354,Santander,Barrancabermeja,7.0609593,-73.8710468,legacy,0,,
@@ -1574,11 +1574,9 @@ CO001592,Terminal de Cartago,terminal,CO000769,Valle del Cauca,Cartago,4.7491913
 CO001593,Terminal de Ataco,terminal,CO000282,Tolima,Ataco,,,,0,,
 CO001594,Terminal De Samaniego,terminal,CO001264,Nariño,Samaniego,1.3357849,-77.5935821,osm,0,,
 CO001595,Terminal De Cachiri,terminal,CO000739,Santander,Cachiri,,,,0,,
-CO001596,Oficina de Barranquilla,office,CO000300,Atlántico,Barranquilla,11.0059730,-74.8264380,manual,1,,"handmatig gecontroleerd (Calle 93 # 47-13, local D, Barranquilla; Transportes Marsol)"
 CO001597,Madrigal,stop,CO001249,Nariño,Madrigal,1.7491327,-77.5088517,osm,0,,
 CO001598,Terminal De Matanza,terminal,CO001251,Santander,Matanza,,,,0,,
 CO001599,Terminal De Barbacoas,terminal,CO000348,Nariño,Barbacoas,1.6702606,-78.1397417,legacy,0,,
-CO001600,Barranquilla (La 93),stop,CO000300,Atlántico,Barranquilla,10.9938599,-74.7926118,osm,0,,
 CO001601,Patía,stop,CO000731,Cauca,Patia,2.0682687,-77.0544094,manual,1,,handmatig: halte langs de Panamericana in het dorp Patía
 CO001602,Terminal de Sanchez,terminal,CO001282,Nariño,Sanchez,,,,0,,
 CO001603,Parque Principal de Paispamba,stop,CO000729,Cauca,Paispamba,2.2540924,-76.6149553,manual,1,,handmatig: parque principal (OSM-punt van de plaats bevestigd)
@@ -1621,7 +1619,7 @@ CO001642,Terminal de La Mata,terminal,CO000834,Cesar,La Mata,8.6120335,-73.63561
 CO001643,Terminal de las Palmas,terminal,CO001106,Huila,Las Palmas,,,,0,,
 CO001644,Sierra de La Cañada,stop,CO000796,Huila,Sierra de La Cañada,3.0155450,-75.0784490,manual,1,,handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO001646,Terminal de El Banco,terminal,CO000360,Magdalena,El Banco,9.0103488,-73.974046,legacy,0,,
-CO001647,Terminal La Union,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,osm,0,,
+CO001647,Terminal La Union,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,osm,1,,2026-12-02 positie bevestigd (Terminal de Transportes La Unión)
 CO001648,Terminal De San Lorenzo,terminal,CO001200,Nariño,San Lorenzo,,,,0,,
 CO001649,Terminal De La Uribe,terminal,CO001213,Valle del Cauca,La Uribe,,,,0,,
 CO001650,Santa Cruz,stop,CO000694,Nariño,Santa Cruz,1.5191435,-77.2796582,osm,0,,
@@ -1824,7 +1822,7 @@ CO001850,Terminal de Carreto,terminal,CO000510,Bolívar,Carreto,10.0692796,-75.0
 CO001851,Terminal de Castañal,terminal,CO000757,Tolima,Castañal,,,,0,,
 CO001852,Terminal de Arcabuco,terminal,CO000294,Boyacá,Arcabuco,5.7543107,-73.4369557,legacy,0,,
 CO001853,Terminal de Arizona,terminal,CO000281,Huila,Arizona,,,,0,,NIET EXPORTEREN: plek niet te vinden; Coomotor pendel Neiva ↔ Arizona 130 min
-CO001855,Terminal de Armenia,terminal,CO000298,Quindío,Armenia,4.5275769,-75.6837263,legacy,0,,
+CO001855,Terminal de Armenia,terminal,CO000298,Quindío,Armenia,4.5275769,-75.6837263,manual,1,,2026-12-02 positie bevestigd (Terminal de Transportes de Armenia)
 CO001856,Terminal de Astrea,terminal,CO000293,Cesar,Astrea,,,,0,,
 CO001857,Bucaramanga Centro,stop,CO000517,Santander,Bucaramanga,7.0928329,-73.1241561,photon,0,,photon: poi
 CO001858,Terminal De Sotomayor,terminal,CO001173,Nariño,Sotomayor,,,,0,,
@@ -1894,7 +1892,7 @@ CO001921,Terminal De San Cristobal,terminal,CO000559,Bolívar,San Cristobal,,,,0
 CO001922,Terminal De San Estanislao,terminal,CO000560,Bolívar,San Estanislao,,,,0,,
 CO001923,Terminal De San Fernando,terminal,CO000561,Bolívar,San Fernando,,,,0,,
 CO001924,Terminal De San Miguel,terminal,CO001149,Meta,San Miguel,,,,0,,
-CO001925,Terminal De La Dorada,terminal,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,osm,0,,
+CO001925,Terminal De La Dorada,terminal,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,osm,1,,2026-12-02 positie bevestigd (Terminal de Transportes La Dorada)
 CO001926,Terminal De Tibu,terminal,CO000963,Norte de Santander,Tibu,8.6365905,-72.7346691,osm,0,,
 CO001927,Terminal De Toledo,terminal,CO000959,Norte de Santander,Toledo,,,,0,,
 CO001928,Terminal De Puerto Carreño,terminal,CO000792,Vichada,Puerto Carreño,,,,0,,
@@ -2044,8 +2042,8 @@ CO002075,Terminal De Murujui,terminal,CO001226,Meta,Murujui,,,,0,,
 CO002076,Terminal De Chorillano,terminal,CO000604,Meta,Chorillano,,,,0,,
 CO002077,Terminal De Pompeya,terminal,CO001183,Meta,Pompeya,,,,0,,
 CO002078,Terminal De Pipiral,terminal,CO001139,Meta,Pipiral,4.2015543,-73.7261978,manual,1,,"handmatig gecontroleerd (doorgaande weg in Pipiral, Bogotá - Villavicencio; Cotranscolor)"
-CO002079,Terminal de Maracos,terminal,CO001145,Meta,Villavicencio,4.1322520,-73.6035986,osm,0,,
-CO002080,Terminal de Montecarlo,terminal,CO001145,Meta,Villavicencio,4.1322520,-73.6035986,osm,0,,
+CO002079,Terminal de Maracos,terminal,CO001145,Meta,Villavicencio,,,,0,,"2026-12-02 coördinaat verwijderd: stond foutief op de Terminal de Transportes de Villavicencio (4.1322520,-73.6035986); alleen bekend uit de zoeklijst van redBus, geen ritten of adres"
+CO002080,Terminal de Montecarlo,terminal,CO001145,Meta,Villavicencio,,,,0,,"2026-12-02 coördinaat verwijderd: stond foutief op de Terminal de Transportes de Villavicencio (4.1322520,-73.6035986); alleen bekend uit de zoeklijst van redBus, geen ritten of adres"
 CO002081,Terminal de Urumita,terminal,CO000818,Cesar,Urumita,10.5654,-73.0169559,legacy,0,,
 CO002082,Terminal De Mesitas,terminal,CO001050,Huila,Mesitas,3.3127410,-75.5224340,manual,1,,"handmatig gecontroleerd (dorp La Ceja - Mesitas, Aipe, aan de weg Santa Rita - Praga; Coomotor Planadas - Primavera - Mesitas - Escaño - Praga); de plaats CO001050 (OSM bij 2.75,-75.24) is een andere Mesitas"
 CO002083,Terminal De Tobasias,terminal,CO001182,Meta,Tobasias,,,,0,,
@@ -2371,10 +2369,7 @@ CO002410,Terminal De Puli,terminal,CO001218,Cundinamarca,Puli,4.68073,-74.71366,
 CO002413,Punto Puente de Murillo,stop,CO000300,Atlántico,Barranquilla,10.9236352,-74.7989009,manual,1,,"handmatig gecontroleerd (halte onder de brug Av. Murillo / Av. Circunvalar, Barranquilla; Exalpa); photon: poi"
 CO002414,Barranquilla - Simon Bolivar,stop,CO000300,Atlántico,Barranquilla,10.9441793,-74.7768802,photon,0,,photon: poi
 CO002415,Terminal Terrestre,terminal,CO001147,Sucre,Sincelejo,9.2945753,-75.3838742,osm,0,,
-CO002416,Barranquilla,stop,CO000300,Atlántico,Barranquilla,10.9938599,-74.7926118,osm,0,,
 CO002417,CALI VIA POPAYAN,stop,CO000787,Valle del Cauca,Cali,,,,0,,
-CO002418,"ARMENIA, QUI",stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
-CO002420,ARMENIA,stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
 CO002421,Term. VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4443578,-73.2430164,photon,0,,photon: poi
 CO002422,VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4651733,-73.2529512,osm,0,,
 CO002423,Taquilla Puerto LLeras,office,CO000936,Meta,Puerto Lleras,3.2701913,-73.3777439,photon,0,,photon: house
@@ -2414,7 +2409,6 @@ CO002461,"LA DORADA, CAL",stop,CO000798,Caldas,La Dorada,5.4457655,-74.6618458,o
 CO002462,Chinchiná,stop,CO000617,Caldas,Chinchina,4.9830232,-75.6054129,osm,0,,
 CO002467,Terminal Pereira,terminal,CO001231,Quindío,Salento,4.6410408,-75.5718492,osm,0,,
 CO002468,El Bongo,stop,CO000583,Sucre,El Bongo,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Rápido Ochoa Ovejas 10 min → El Bongo → 20 min San Jacinto, maar echte rijtijd Ovejas–San Jacinto is ~48 min"
-CO002469,Betulia,stop,CO000129,Antioquia,Betulia,6.1134294,-75.9845433,osm,0,,
 CO002470,Camiloce,stop,CO000132,Antioquia,Camiloce,6.0262195,-75.6988204,osm,0,,
 CO002471,Doradal,stop,CO000123,Antioquia,Doradal,5.8994679,-74.7340584,osm,0,,
 CO002472,El Plan,stop,CO000220,Antioquia,El Plan,6.4246965,-75.9311286,manual,1,,"handmatig gecontroleerd (El Plan, punt langs de weg bij Caicedo)"
@@ -2440,7 +2434,6 @@ CO002494,El Junco,stop,CO000193,Antioquia,El Junco,6.8069766,-75.8241194,legacy,
 CO002495,Llanadas,stop,CO000088,Antioquia,Llanadas,6.6126587,-75.7645675,osm,0,,
 CO002496,Ovejas,stop,CO000716,Sucre,Ovejas,9.5267021,-75.2293968,osm,0,,
 CO002497,San Diego,stop,CO000186,Antioquia,San Diego,6.7196602,-75.7754451,manual,1,,"handmatig gecontroleerd (San Diego, op de route Medellín - Peque)"
-CO002498,La Dorada - Putumayo,terminal,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,manual,1,,"handmatig gecontroleerd (terminal de transportes La Dorada, San Miguel, Putumayo; Coomotor)"
 CO002499,Anserma,stop,CO000025,Caldas,Anserma,5.2295674,-75.7878384,osm,0,,
 CO002501,EL REPOSO,stop,CO000640,Antioquia,El Reposo,7.8010677,-76.6534469,osm,0,,
 CO002502,Nutibara,stop,CO000154,Antioquia,Nutibara,6.8050190,-76.2470206,osm,0,,
@@ -2638,7 +2631,6 @@ CO002720,SAN PABLO,stop,CO000573,Bolívar,San Pablo,7.4916156,-73.9378331,photon
 CO002721,Caqueza.,stop,CO000329,Cundinamarca,Caqueza,4.4221379,-73.9470204,photon,0,,photon: street
 CO002722,BELEN,stop,CO000245,Antioquia,Belen De Bajira,7.3707153,-76.7069007,photon,0,,photon: street
 CO002723,Av. Bolognesi,stop,,,,,,,0,,
-CO002724,Terminal La Union - Pasto,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,photon,0,,photon: poi
 CO002725,SAMANIEGO,stop,CO001264,Nariño,Samaniego,,,,0,,
 CO002726,Parque Principal,stop,CO000775,Nariño,Carlosama,0.8635021,-77.7270001,manual,1,,handmatig gecontroleerd (parque principal Carlosama)
 CO002727,FONTIBON,stop,CO001022,Bogotá D.C.,Fontibon,4.6798670,-74.1547780,manual,1,,"handmatig gecontroleerd (Fontibón, Bogotá; Expreso Brasilia)"
@@ -2755,7 +2747,7 @@ CO002868,Guachicono,stop,CO002852,Cauca,La Vega,2.0291228,-76.6732782,osm,0,,cor
 CO002869,Barbillas,stop,CO002852,Cauca,La Vega,2.0102289,-76.6808951,osm,0,,corregimiento/vereda; OSM node/703234320; destino Coomotoristas del Cauca
 CO002870,Pancitará,stop,CO002852,Cauca,La Vega,1.9799349,-76.7605100,osm,0,,corregimiento/vereda; OSM node/703234321; destino Coomotoristas del Cauca
 CO002871,Berlinastur Marbella (Cartagena),office,CO000518,Bolívar,Cartagena,10.4346595,-75.5361599,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/4710966990"
-CO002872,Berlinas La 93 (Barranquilla),office,CO000300,Atlántico,Barranquilla,11.0058375,-74.8261798,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/701229168"
+CO002872,Oficina Berlitur (La 93),office,CO000300,Atlántico,Barranquilla,11.0058375,-74.8261798,osm,1,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/701229168; Calle 93 No. 46-136/152 (redBus); 2026-12-02 positie bevestigd"
 CO002873,Berlinastur El Rodadero (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2023799,-74.2258828,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/5410533562"
 CO002874,Berlinas La 18 (Santa Marta),office,CO001208,Magdalena,Santa Marta,11.2361524,-74.1970146,osm,1,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM way/674857770; positie 2026-12-02 op de OSM-kaart bevestigd als oficina ""La 18"""
 CO002875,Berlinastur Mamatoco (Santa Marta),office,CO001247,Magdalena,Mamatoco,11.2238484,-74.1645523,osm,0,https://www.berlinasdelfonce.com/berlinastur/,"oficina Grupo Berlinas (Berlinastur-vans, boekingssysteem viaje.berlinasdelfonce.com); OSM node/6448570985"
