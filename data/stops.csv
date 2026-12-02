@@ -1381,7 +1381,7 @@ CO001390,Terminal de Aguazul,terminal,CO000113,Casanare,Aguazul,5.1689846,-72.55
 CO001391,Terminal de Albania,terminal,CO000114,Santander,Albania,,,,0,,
 CO001392,Terminal de Taraza,terminal,CO000115,Antioquia,Taraza,7.58400751,-75.40024281,legacy,0,,
 CO001393,Terminal de Valdivia,terminal,CO000116,Antioquia,Valdivia,,,,0,,
-CO001394,Terminal de Yarumal,terminal,CO000117,Antioquia,Yarumal,6.9620182,-75.418975,legacy,0,,
+CO001394,Terminal de Yarumal,terminal,CO000117,Antioquia,Yarumal,6.962249,-75.419120,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart (terminal ligt in het centrum), was 6.9620182,-75.418975"
 CO001395,Terminal De Casanova,terminal,CO000118,Antioquia,Casanova,,,,0,,
 CO001396,Terminal de Cativo,terminal,CO000119,Antioquia,Cativo,,,,0,,
 CO001397,Terminal de Cisneros,terminal,CO000120,Antioquia,Cisneros,6.5383538,-75.0878953,legacy,0,,
