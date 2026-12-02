@@ -203,7 +203,7 @@ CO000201,Cruce Aipe,city,,Huila,Cruce Aipe,,,,0,,
 CO000202,Alto Cocal,city,,Huila,Alto Cocal,3.1418690,-75.5162041,manual,1,,vereda Alto Cocal aan de weg San Luis - Aipecito (Neiva)
 CO000203,Esmeralda Alta,city,,Tolima,Esmeralda Alta,,,,0,,
 CO000204,Alto Roblar,city,,Huila,Alto Roblar,,,,0,,
-CO000205,La Quiebra,city,,Antioquia,La Quiebra,6.5352088,-75.1350391,osm,0,,OSM node/703183952 (place=locality)
+CO000205,La Quiebra,city,,Antioquia,La Quiebra,6.535745,-75.139232,manual,1,,"OSM node/703183952 (place=locality); 2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.5352088,-75.1350391"
 CO000206,Aguas Blancas,city,,Cesar,Aguas Blancas,10.2244789,-73.4914105,osm,0,,
 CO000207,San Ambrosio,city,,Huila,San Ambrosio,3.2740095,-74.8520219,osm,0,,
 CO000208,San Andres,city,,Huila,San Andres,,,,0,,
