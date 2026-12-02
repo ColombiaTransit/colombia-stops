@@ -7,6 +7,8 @@ CO001304,CO000311,Terminal de La Apartada,2026-12-02,La Apartada heeft geen term
 CO001328,CO000046,Terminal De Titiribi,2026-12-02,Titiribí heeft geen terminal (gebruiker)
 CO001380,CO000103,Terminal De Remolinos,2026-12-02,Remolinos heeft geen terminal; poi aan Ruta 60 (gebruiker)
 CO001567,CO002414,Oficina Simon Bolivar,2026-11-23,Simón Bolívar Barranquilla: oficina (oude coördinaat = stadspunt) en stop (Photon) zijn dezelfde plek
+CO001596,CO002872,Oficina de Barranquilla,2026-12-02,"zelfde kantoor La 93, Calle 93 No. 46-136/152 (Berlinas/Berlitur) (gebruiker)"
+CO001600,CO002872,Barranquilla (La 93),2026-12-02,"zelfde kantoor La 93, Calle 93 No. 46-136/152 (Berlinas/Berlitur) (gebruiker)"
 CO001633,CO002663,Terminal de La Lizama,2026-11-23,Terminal de La Lizama (Sotramagdalena) = halte La Lizama (gebruiker)
 CO001762,CO001189,Terminal de Padua,2026-12-02,Padua heeft geen terminal; bussen stoppen aan de weg bij het parque central (gebruiker)
 CO002018,CO000927,Variante San Pelayo,2026-12-02,één halte naast de weg (Ruta 21) in San Pelayo (gebruiker)
@@ -14,6 +16,7 @@ CO002065,CO002583,Terminal De Porvenir,2026-11-23,redBus Terminal De Porvenir (M
 CO002138,CO002531,Terminal Loma-Potrerillo,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
 CO002151,CO002148,Terminal de San Jose del Guaviare,2026-11-23,Terminal van San José del Guaviare dubbel (twee redBus-ID's)
 CO002252,CO002899,Variante Cotorra,2026-12-02,Variante Cotorra ligt op dezelfde plek als El Carito aan Ruta 21 (gebruiker)
+CO002416,CO001578,Barranquilla,2026-12-02,redBus 'Barranquilla' (316277) = Terminal de Barranquilla; stond foutief op het OSM-stadspunt (gebruiker)
 CO002419,CO002033,Terminal Bogota Sur,2026-12-02,zelfde terminal (Terminal del Sur); stond foutief op het punt van de Terminal del Norte (gebruiker)
 CO002444,CO000311,La Apartada,2026-12-02,La Apartada heeft geen terminal; één halte naast de weg (gebruiker)
 CO002469,CO001407,Betulia,2026-12-02,zelfde vertrekpunt in Betulia (gebruiker)

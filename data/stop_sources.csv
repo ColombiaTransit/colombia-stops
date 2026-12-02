@@ -583,7 +583,7 @@ osm,node/528520110,Samacá,CO000444,fuzzy,,2026-10-23,2026-10-23
 osm,node/533700778,Salamina,CO000764,fuzzy,,2026-10-23,2026-10-23
 osm,node/536971730,Puerto Colombia,CO000305,fuzzy,,2026-10-23,2026-10-23
 osm,node/5371407678,Icononzo,CO002781,manual,0.9,,
-osm,node/5399542329,Barranquilla,CO001600,fuzzy,,2026-10-23,2026-10-23
+osm,node/5399542329,Barranquilla,CO002872,fuzzy,,2026-10-23,2026-10-23
 osm,node/5410533562,Berlinastur El Rodadero (Santa Marta),CO002873,manual,,2026-12-01,2026-12-01
 osm,node/544362085,Berbeo,CO000371,fuzzy,,2026-10-23,2026-10-23
 osm,node/5443718803,Terminal de Transportes de Tadó,CO001813,fuzzy,,2026-10-23,2026-10-23
@@ -4651,7 +4651,7 @@ redbus,307063,San Jose(pas),CO001036,new,,2026-10-23,2026-10-23
 redbus,307153,Fuentedeoro,CO001044,new,,2026-10-23,2026-10-23
 redbus,307489,Oficina de Santa Marta,CO001556,new,,2026-10-23,2026-10-23
 redbus,307490,Oficina de Cartagena,CO001867,new,,2026-10-23,2026-10-23
-redbus,307491,Oficina de Barranquilla,CO001596,new,,2026-10-23,2026-10-23
+redbus,307491,Oficina de Barranquilla,CO002872,new,,2026-10-23,2026-10-23
 redbus,307495,Oficina de Pereira,CO002108,new,,2026-10-23,2026-10-23
 redbus,307496,Oficina de Apia,CO001868,new,,2026-10-23,2026-10-23
 redbus,307497,La Virginia Parque Principal ,CO002008,new,,2026-10-23,2026-10-23
@@ -4745,7 +4745,7 @@ redbus,311668,Tuquerres,CO001884,new,,2026-10-23,2026-10-23
 redbus,311669,Cumbal,CO001885,new,,2026-10-23,2026-10-23
 redbus,311670,Aldana,CO001310,new,,2026-10-23,2026-10-23
 redbus,311671,Guachucal,CO001886,new,,2026-10-23,2026-10-23
-redbus,311806,Barranquilla (La 93),CO001600,new,,2026-10-23,2026-10-23
+redbus,311806,Barranquilla (La 93),CO002872,new,,2026-10-23,2026-10-23
 redbus,311932,Pubenza,CO001220,new,,2026-10-23,2026-10-23
 redbus,311933,Piñal,CO001129,new,,2026-10-23,2026-10-23
 redbus,311934,Orqueta,CO001209,new,,2026-10-23,2026-10-23
@@ -4827,7 +4827,7 @@ redbus,316107,Terminal de Santa Rosalía,CO001661,new,,2026-10-23,2026-10-23
 redbus,316108,Río Frío,CO000942,new,,2026-10-23,2026-10-23
 redbus,316109,Terminal Río Frío,CO002014,new,,2026-10-23,2026-10-23
 redbus,316276,Terminal La Pintada,CO001510,new,,2026-10-23,2026-10-23
-redbus,316277,Barranquilla,CO002416,new,,2026-10-23,2026-10-23
+redbus,316277,Barranquilla,CO001578,new,,2026-10-23,2026-10-23
 redbus,316280,SINCERIN,CO002541,manual,,2026-10-23,2026-10-23
 redbus,316281,Arjona,CO002528,manual,,2026-10-23,2026-10-23
 redbus,316282,PUENTE TURBACO,CO002533,new,,2026-10-23,2026-10-23
