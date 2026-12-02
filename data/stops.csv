@@ -2271,7 +2271,7 @@ CO002308,Terminal de Montañita,terminal,CO000334,Caquetá,La Montañita,1.48094
 CO002309,Terminal de Fonseca,terminal,CO001028,La Guajira,Fonseca,10.8881974,-72.8539719,legacy,0,,
 CO002310,Terminal de Fortalecillas,terminal,CO001025,Huila,Fortalecillas,,,,0,,
 CO002311,Terminal de Hobo,terminal,CO001026,Huila,Hobo,2.5839849,-75.4514935,legacy,0,,
-CO002312,Terminal de Honda,terminal,CO001029,Tolima,Honda,5.2136213,-74.7377979,legacy,0,https://terminalhonda.com/,
+CO002312,Terminal de Honda,terminal,CO001029,Tolima,Honda,5.2136213,-74.7377979,manual,1,https://terminalhonda.com/,2026-12-02 positie bevestigd: Terminal de Transporte
 CO002313,Terminal de Jordan,terminal,CO001027,Huila,Jordan,,,,0,,
 CO002314,Terminal de Coveñas,terminal,CO000905,Sucre,Coveñas,9.400635,-75.6797187,legacy,0,,
 CO002315,Terminal de Coyaima,terminal,CO000880,Tolima,Coyaima,,,,0,,
