@@ -923,7 +923,7 @@ CO000926,Pueblo Nuevo,city,,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,osm,0,,
 CO000927,San Pelayo,city,,Córdoba,San Pelayo,8.9572178,-75.8374769,osm,0,,
 CO000928,San Pedro De Jagua,city,,Cundinamarca,San Pedro De Jagua,4.6457216,-73.3232173,osm,0,,
 CO000929,Delicias,city,,Santander,Delicias,,,,0,,
-CO000930,Delgaditas,city,,Tolima,Delgaditas,5.0987430,-75.2362233,osm,0,,
+CO000930,Delgaditas,city,,Tolima,Delgaditas,5.098849,-75.235845,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: punt naast de weg (Ruta 50), was 5.0987430,-75.2362233"
 CO000931,Delicias,city,,Huila,Delicias,3.2800695,-74.9733971,manual,1,,
 CO000932,Desquite,city,,Huila,Desquite,3.1950000,-75.0310000,manual,1,,El Desquite: caserío/vereda in de gemeente Baraya (Huila)
 CO000933,Iles,city,,Nariño,Iles,0.9698295,-77.5201636,osm,0,,
