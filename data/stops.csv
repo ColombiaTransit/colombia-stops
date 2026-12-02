@@ -101,7 +101,7 @@ CO000099,Rubicon,city,,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
 CO000100,Almeida,city,,Boyacá,Almeida,4.9711640,-73.3788228,osm,0,,
 CO000101,Alban,city,,Cundinamarca,Alban,4.8816704,-74.4399181,legacy,0,,
 CO000102,Porroso,city,,Antioquia,Porroso,7.4238050,-76.5308970,osm,0,,
-CO000103,Remolinos,city,,Antioquia,Remolinos,,,,0,,
+CO000103,Remolinos,stop,CO000230,Antioquia,Ciudad Bolívar,5.847926,-75.915557,manual,1,,"2026-12-02 handmatig nagekeken: poi (Tienda y Frutas Remolino) aan Ruta 60 tussen El Barroso en Ciudad Bolívar, vereda Remolino (Ciudad Bolívar); halte Surandina R01; was kind city zonder coördinaat"
 CO000104,Ebejico,city,,Antioquia,Ebejico,6.3265312,-75.7685045,osm,0,,
 CO000105,Algeciras,city,,Huila,Algeciras,2.5247054,-75.3161275,legacy,0,,
 CO000106,Aipecito,city,,Huila,Aipecito,3.1258067,-75.5581107,osm,0,,
@@ -1277,7 +1277,7 @@ CO001284,Vetas,city,,Santander,Vetas,7.3092643,-72.8718075,osm,0,,
 CO001285,Velez,city,,Santander,Velez,6.0125121,-73.6754117,legacy,0,,
 CO001286,Teruel,city,,Huila,Teruel,2.7416333,-75.5683448,osm,0,,
 CO001287,Terminal De Amalfi,terminal,CO000001,Antioquia,Amalfi,,,,0,,
-CO001288,Terminal de Amaga,terminal,CO000002,Antioquia,Amaga,,,,0,,
+CO001288,Amagá,stop,CO000002,Antioquia,Amaga,6.036176,-75.704995,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart (Amagá heeft geen terminal; gewone halte naast de weg, oude Ruta 60 door het centrum; was ""Terminal de Amaga"", kind terminal)"
 CO001289,Terminal De Abejorral,terminal,CO000004,Antioquia,Abejorral,,,,0,,
 CO001290,Terminal De Alejandria,terminal,CO000005,Antioquia,Alejandria,,,,0,,
 CO001291,Terminal De Albania,terminal,CO000006,Antioquia,Albania,,,,0,,
@@ -1315,7 +1315,6 @@ CO001324,Terminal De Segovia (ant),terminal,CO000042,Antioquia,Segovia,,,,0,,
 CO001325,Terminal De Sonson,terminal,CO000043,Antioquia,Sonson,,,,0,,
 CO001326,Terminal De Tamesis,terminal,CO000044,Antioquia,Tamesis,5.6631508,-75.7136256,legacy,0,,
 CO001327,Terminal De Tarso,terminal,CO000045,Antioquia,Tarso,5.8651343,-75.8217541,legacy,0,,
-CO001328,Terminal De Titiribi,terminal,CO000046,Antioquia,Titiribi,,,,0,,
 CO001329,Terminal De Fredonia,terminal,CO000047,Antioquia,Fredonia,5.9277334,-75.6702598,osm,0,,
 CO001330,Terminal De Girardota,terminal,CO000048,Antioquia,Girardota,6.3784526,-75.4465652,osm,0,,
 CO001331,Terminal De Guadalupe,terminal,CO000049,Antioquia,Guadalupe,,,,0,,
@@ -1367,7 +1366,6 @@ CO001376,Terminal de Ameses,terminal,CO000098,Tolima,Ameses,3.4917782,-74.873344
 CO001377,Terminal de Rubicon,terminal,CO000099,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
 CO001378,Terminal De Almeida,terminal,CO000100,Boyacá,Almeida,,,,0,,
 CO001379,Terminal de Alban,terminal,CO000101,Cundinamarca,Alban,4.8816704,-74.4399181,legacy,0,,
-CO001380,Terminal De Remolinos,terminal,CO000103,Antioquia,Remolinos,,,,0,,
 CO001381,Terminal De Ebejico,terminal,CO000104,Antioquia,Ebejico,,,,0,,
 CO001382,Terminal de Algeciras,terminal,CO000105,Huila,Algeciras,2.5247054,-75.3161275,legacy,0,,
 CO001383,Terminal de Aipecito,terminal,CO000106,Huila,Aipecito,3.1253680,-75.5580850,manual,1,,"handmatig gecontroleerd (corregimiento Aipecito, Neiva; Coomotor San Luis - El Cocal - Alto Cocal - Cruce Florida - Aipecito - El Triunfo - Pradera)"
@@ -2727,7 +2725,7 @@ CO002836,El Carmen de Atrato,city,,Chocó,El Carmen de Atrato,5.8992661,-76.1424
 CO002837,La Mansa (El Carmen de Atrato),stop,CO002836,Chocó,El Carmen de Atrato,5.8817141,-76.0853442,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173605, municipio via org-Overpass"
 CO002838,La Metida,stop,CO000122,Antioquia,Concordia,5.9573961,-75.8537784,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703176674, municipio via org-Overpass"
 CO002839,El Golpe,stop,CO000122,Antioquia,Concordia,6.0066854,-75.8408194,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006944, municipio via org-Overpass"
-CO002840,Cangrejo,stop,CO000129,Antioquia,Betulia,6.2080320,-75.8462375,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006939, municipio via org-Overpass"
+CO002840,Cangrejo,stop,CO000129,Antioquia,Betulia,6.2177848,-75.8466629,manual,1,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006939, municipio via org-Overpass; 2026-12-02 positie van de Surandina-halte in Google Maps, was 6.2080320,-75.8462375"
 CO002841,Altamira (Betulia),stop,CO000129,Antioquia,Betulia,6.2189888,-75.9487635,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173730, municipio via org-Overpass"
 CO002842,Güintar,stop,CO000020,Antioquia,Anza,6.3021676,-75.9570792,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173744, municipio via org-Overpass"
 CO002843,Llanogrande,stop,CO000080,Antioquia,Rionegro,6.1265341,-75.4175196,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/13107971615, municipio via org-Overpass"
@@ -2804,3 +2802,20 @@ CO002913,Venecia,city,,Cundinamarca,Venecia,4.089101,-74.478711,manual,1,,cabece
 CO002914,Pandi,city,,Cundinamarca,Pandi,4.191173,-74.486763,manual,1,,cabecera municipal; naast het parque principal; bestemming Autofusa (Bogotá); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703168351
 CO002915,Km 41,stop,CO000778,Caldas,Neira,5.204564,-75.639372,manual,1,,"kruising Ruta 29 (Troncal de Occidente) en Ruta 50 (naar Manizales) bij La Estrella; kilometerpunt, halte Cootransrío Riosucio - Manizales; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
 CO002916,Marmato (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.90087,-76.7425,manual,0,,"vereda van San Sebastián (Cauca); halte Coomotoristas del Cauca (Popayán - Marmato - Santiago); positie van de Facebook-pagina Marmato, Cauca (niet in OSM)"
+CO002917,Entrada Titiribí,stop,CO000046,Antioquia,Titiribí,6.058064,-75.754407,manual,1,,"halte aan de weg bij de entrada naar Titiribí (weg Titiribí - Bolombolo, Street View nov 2025); Surandina tussen Amagá en La Siria; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002918,La Siria,stop,CO000046,Antioquia,Titiribí,6.018006,-75.767480,manual,1,,poi (Parcelación La Siria) aan de weg Titiribí - Bolombolo; Surandina tussen Entrada Titiribí en Puerto Escondido; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002919,Puerto Escondido (Titiribí),stop,CO000046,Antioquia,Titiribí,6.0144311,-75.7676974,manual,1,,paar huizen aan de weg Titiribí - Bolombolo; Surandina tussen La Siria en La Sinifaná; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002920,La Sinifaná,stop,CO000046,Antioquia,Titiribí,5.99841,-75.81167,manual,1,,halte naast de weg Titiribí - Bolombolo bij de Quebrada Sinifaná (Street View apr 2026); Surandina tussen Puerto Escondido en Bolombolo; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002921,La Habita,stop,CO002836,Chocó,El Carmen de Atrato,5.8816441,-76.1062081,manual,1,,halte aan Ruta 60 tussen La Mansa en El Siete; Surandina R01; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002922,La Selva (Concordia),stop,CO000122,Antioquia,Concordia,5.9946884,-75.8890387,manual,1,,"kruising aan de weg Bolombolo - Concordia (vereda La Costa volgens OSM); Surandina R02 07:26, 13 min na La Metida; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002923,La Selvita (Concordia),stop,CO000122,Antioquia,Concordia,5.996485,-75.894864,manual,1,,"kruising aan de weg Bolombolo - Concordia (vereda Pueblo Rico volgens OSM); Surandina R02 07:33, 7 min na La Selva; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002924,La Comiá,stop,CO000122,Antioquia,Concordia,6.0126245,-75.8436206,manual,1,,"halte aan Ruta 25B (Bolombolo - Santa Fe de Antioquia), 3 min na El Golpe; Surandina R03/R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002925,Arbolitos,stop,CO000129,Antioquia,Betulia,6.1786746,-75.8478677,manual,1,,"halte aan Ruta 25B (Bolombolo - Santa Fe de Antioquia), corregimiento Cangrejo; Surandina R03/R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002926,Sabaleticas,stop,CO000129,Antioquia,Betulia,6.2044883,-75.8467915,manual,1,,halte aan Ruta 25B vlak voor Cangrejo; Surandina R03/R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002927,Moritos,stop,CO000129,Antioquia,Betulia,6.2188211,-75.8533496,manual,1,,"halte aan de weg Cangrejo - Anza, corregimiento Cangrejo; Surandina R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002928,Toritos,stop,CO000129,Antioquia,Betulia,6.2239744,-75.8631728,manual,1,,Surandina-halte (Google Maps) aan de weg Cangrejo - Anza; Surandina R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002929,La Herradura (Anza),stop,CO000020,Antioquia,Anza,6.3029456,-75.84832,manual,1,,Surandina-halte (Google Maps) vlak voor Anza; Surandina R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002930,El Pedrero,stop,CO000020,Antioquia,Anza,6.3040376,-75.9498728,manual,1,,"Surandina-halte (Google Maps) tussen Anza en Güintar, corregimiento Güintar; Surandina R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002931,La Hondura,stop,CO000129,Antioquia,Betulia,6.2173873,-75.9010554,manual,1,,Surandina-halte (Google Maps) aan de weg Cangrejo - Altamira; Surandina R03; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002932,Purco,stop,CO000129,Antioquia,Betulia,6.2222681,-75.9171221,manual,1,,Surandina-halte (Google Maps) aan de weg Cangrejo - Altamira; Surandina R03; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002933,La Barca de Los Pobres,stop,CO000122,Antioquia,Concordia,6.088847,-75.8587553,manual,1,,Surandina-halte (Google Maps) aan Ruta 25B tussen La Comiá en Arbolitos; Surandina R03/R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
