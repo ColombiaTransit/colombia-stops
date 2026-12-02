@@ -143,7 +143,7 @@ legacy,Kilometro23,Kilometro 23 (Santander),CO002819,new,,,
 legacy,LACRUZ,La Cruz (Nariño),CO002605,exact,,,
 legacy,LANDAZURI,Landázuri (Santander),CO001574,exact,,,
 legacy,LAUNION,La Unión (Nariño),CO001961,exact,,,
-legacy,LaApartada,La Apartada (Cordoba),CO001304,exact,,,
+legacy,LaApartada,La Apartada (Cordoba),CO000311,exact,,,
 legacy,LaArgentina,La Argentina (Huíla),CO002629,new,,,
 legacy,LaCabuya,La Cabuya (Arauca),CO002630,new,,,
 legacy,LaCeja,La Ceja (Central de Transporte),CO001490,exact,,,
@@ -818,7 +818,7 @@ osm,node/703169230,Chima,CO000600,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169252,Ayapel,CO000320,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169253,Montelíbano,CO000897,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169255,Planeta Rica,CO002437,fuzzy,,2026-10-23,2026-10-23
-osm,node/703169258,La Apartada,CO002444,fuzzy,,2026-10-23,2026-10-23
+osm,node/703169258,La Apartada,CO000311,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169260,San Jacinto del Cauca,CO000592,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169270,El Playón,CO000671,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169271,Rionegro,CO001142,fuzzy,,2026-10-23,2026-10-23
@@ -1375,7 +1375,7 @@ pinbus,140:Terminal de Don Matias,Terminal de Don Matias,CO001495,exact,1.0,2026
 pinbus,141,EL VISO,CO000581,exact,1.0,2026-11-23,2026-11-23
 pinbus,141:Terminal de El Viso,Terminal de El Viso,CO002213,exact,1.0,2026-11-23,2026-11-23
 pinbus,142,LA APARTADA,CO000311,exact,1.0,2026-11-23,2026-11-23
-pinbus,142:Terminal de La Apartada,Terminal de La Apartada,CO001304,exact,1.0,2026-11-23,2026-11-23
+pinbus,142:Terminal de La Apartada,Terminal de La Apartada,CO000311,exact,1.0,2026-11-23,2026-11-23
 pinbus,143,LORICA,CO000906,exact,1.0,2026-11-23,2026-11-23
 pinbus,143:Terminal de Lorica,Terminal de Lorica,CO002238,exact,1.0,2026-11-23,2026-11-23
 pinbus,146,MENDIHUACA,CO001258,exact,1.0,2026-11-23,2026-11-23
@@ -2333,7 +2333,7 @@ pinbus,JARDIN,Terminal de Jardin,CO001429,legacy,,,
 pinbus,JERICO,Terminal de Jerico,CO002057,legacy,,,
 pinbus,JUNTAS DE URAMITA,Terminal de Juntas De Uramita,CO002025,legacy,,,
 pinbus,KILOMETRO 23,Terminal de Kilometro 23,CO002819,legacy,,,
-pinbus,LA APARTADA,Terminal de La Apartada,CO001304,legacy,,,
+pinbus,LA APARTADA,Terminal de La Apartada,CO000311,legacy,,,
 pinbus,LA ARGENTINA,Terminal de La Argentina,CO002629,legacy,,,
 pinbus,LA CABUYA,Terminal de La Cabuya,CO002630,legacy,,,
 pinbus,LA CEJA,Terminal de La Ceja,CO001490,legacy,,,
@@ -3115,7 +3115,7 @@ redbus,196261,Terminal de Jardin,CO001429,new,,2026-10-23,2026-10-23
 redbus,196262,Terminal de Jordan,CO002313,new,,2026-10-23,2026-10-23
 redbus,196263,Terminal de Juan Arias,CO002001,new,,2026-10-23,2026-10-23
 redbus,196264,Terminal de Juntas,CO002356,new,,2026-10-23,2026-10-23
-redbus,196265,Terminal de La Apartada,CO001304,new,,2026-10-23,2026-10-23
+redbus,196265,Terminal de La Apartada,CO000311,new,,2026-10-23,2026-10-23
 redbus,196266,Terminal de La Arada,CO001305,new,,2026-10-23,2026-10-23
 redbus,196267,Terminal de La Argentina,CO001537,new,,2026-10-23,2026-10-23
 redbus,196268,Terminal de La Cañada,CO001644,new,,2026-10-23,2026-10-23
@@ -4895,7 +4895,7 @@ redbus,316592,CARTAGO ALMENDROS,CO002677,new,,2026-10-24,2026-10-24
 redbus,316593,PACORA,CO002550,new,,2026-10-23,2026-10-23
 redbus,316594,BUENAVENTURA,CO002557,new,,2026-10-23,2026-10-23
 redbus,316597,Yarumal,CO002436,new,,2026-10-23,2026-10-23
-redbus,316598,La Apartada,CO002444,new,,2026-10-23,2026-10-23
+redbus,316598,La Apartada,CO000311,new,,2026-10-23,2026-10-23
 redbus,316599,Planeta Rica,CO002437,new,,2026-10-23,2026-10-23
 redbus,316600,Taraza,CO002435,new,,2026-10-23,2026-10-23
 redbus,316601,Ciudad Bolívar,CO002448,new,,2026-10-23,2026-10-23
