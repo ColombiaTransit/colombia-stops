@@ -920,7 +920,7 @@ CO000923,Colorados,city,,Norte de Santander,Colorados,,,,0,,
 CO000924,La Ye,city,,Córdoba,La Ye,8.82091,-75.50051,legacy,0,,
 CO000925,Planeta Rica,city,,Córdoba,Planeta Rica,8.4124468,-75.5796921,legacy,0,,
 CO000926,Pueblo Nuevo,city,,Córdoba,Pueblo Nuevo,8.5009416,-75.5080331,osm,0,,
-CO000927,San Pelayo,city,,Córdoba,San Pelayo,8.9572178,-75.8374769,osm,0,,
+CO000927,San Pelayo,city,,Córdoba,San Pelayo,8.956032,-75.834852,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: halte naast de weg (Ruta 21), was 8.9572178,-75.8374769"
 CO000928,San Pedro De Jagua,city,,Cundinamarca,San Pedro De Jagua,4.6457216,-73.3232173,osm,0,,
 CO000929,Delicias,city,,Santander,Delicias,,,,0,,
 CO000930,Delgaditas,city,,Tolima,Delgaditas,5.098849,-75.235845,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: punt naast de weg (Ruta 50), was 5.0987430,-75.2362233"
@@ -1987,7 +1987,6 @@ CO002014,Terminal Río Frío,terminal,CO000942,Magdalena,Río Frío,10.9057319,-
 CO002015,Terminal San Pedro,terminal,CO001241,Putumayo,San Pedro,0.6332348,-76.5822875,legacy,0,,
 CO002016,Puente Internacional de San Miguel,stop,CO001150,Putumayo,San Miguel,,,,0,,
 CO002017,La Palmera - parque,stop,CO001008,Meta,Vda. Palmeras,3.9169214,-73.2374061,manual,0,,"centrale park van La Palmera; redBus 'Oficina Palmeras' (Taxmeta, 120 min van Villavicencio); te klein dorp voor een echt kantoor, dus het park (gebruiker)"
-CO002018,Variante San Pelayo,stop,CO000927,Córdoba,San Pelayo,8.9560200,-75.8348300,manual,1,,handmatig
 CO002019,Terminal de Piedra Sentada,terminal,CO000789,Cauca,Piedra Sentada,2.1707243,-76.8978588,manual,1,,"handmatig gecontroleerd (Piedra Sentada, 0,3 km van redbus-coördinaat)"
 CO002020,Terminal El Estrecho,terminal,CO000645,Cauca,El Estrecho,1.9620990,-77.1217474,photon,0,,photon: poi
 CO002021,Terminal San Luis (Tol),terminal,CO001207,Tolima,San Luis,,,,0,,
@@ -2215,7 +2214,6 @@ CO002248,Terminal De Nuevo Colon,terminal,CO000532,Boyacá,Nuevo Colon,5.3544930
 CO002249,Terminal De Boavita,terminal,CO000388,Boyacá,Boavita,6.3291974,-72.5857787,legacy,0,,
 CO002250,Terminal de Boyaca,terminal,CO000389,Boyacá,Boyaca,,,,0,,
 CO002251,Terminal De Bosavita,terminal,CO000387,Boyacá,Bosavita,,,,0,,
-CO002252,Variante Cotorra,stop,CO000846,Córdoba,Cotorra,,,,0,,
 CO002253,Terminal De Puente Boyaca,terminal,CO000390,Boyacá,Puente Boyaca,,,,0,,
 CO002254,Terminal de Puerto Boyacá,terminal,CO000391,Boyacá,Puerto Boyaca,5.9769928,-74.5913003,legacy,0,,
 CO002255,Terminal Solita,terminal,CO001168,Caquetá,Solita,,,,0,,
@@ -2788,7 +2786,7 @@ CO002895,Puerto Libertador,city,,Córdoba,Puerto Libertador,7.8900299,-75.669548
 CO002896,San Bernardo del Viento,city,,Córdoba,San Bernardo del Viento,9.352365,-75.953231,manual,1,,"cabecera municipal; bestemming Terminal de Montería (Tucurá, Sotracor, Expreviensa via Lorica); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703169340"
 CO002897,Chimá,city,,Córdoba,Chimá,9.1503151,-75.6202505,manual,1,,"cabecera municipal; parque principal, geen terminal; bestemming Terminal de Montería (Tucurá via Ciénaga de Oro); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703169503"
 CO002898,Arache,stop,CO002897,Córdoba,Chimá,9.065059,-75.622630,manual,1,,corregimiento van Chimá; halte naast de weg; bestemming Terminal de Montería (Tucurá via Ciénaga de Oro); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703318753
-CO002899,El Carito,stop,CO000906,Córdoba,Lorica,9.056800,-75.805787,manual,1,,"corregimiento van Lorica aan de weg Montería - Lorica; halte naast de weg; bestemming Terminal de Montería (Tucurá, Sotracor elke 7 min); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703318691"
+CO002899,El Carito,stop,CO000906,Córdoba,Lorica,9.042788,-75.826703,manual,1,,"corregimiento van Lorica aan de weg Montería - Lorica; halte naast de weg; bestemming Terminal de Montería (Tucurá, Sotracor elke 7 min); 2026-12-02 positie handmatig nagekeken op de OSM-kaart: halte aan Ruta 21 bij de afslag naar Cotorra; OSM node/703318691; 2026-12-02 handmatig nagekeken op de OSM-kaart, was 9.056800,-75.805787"
 CO002900,Mata de Caña,stop,CO000906,Córdoba,Lorica,9.070266,-75.823619,manual,1,,"corregimiento van Lorica aan de weg Montería - Lorica; halte naast de weg; bestemming Terminal de Montería (Tucurá, Sotracor elke 7 min); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703318687"
 CO002901,Palo de Agua,stop,CO000906,Córdoba,Lorica,9.157161,-75.834002,manual,1,,"corregimiento van Lorica aan de weg Montería - Lorica; halte naast de weg; bestemming Terminal de Montería (Tucurá, Sotracor elke 7 min); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/8322504044"
 CO002902,Puerto Escondido,city,,Córdoba,Puerto Escondido,9.015822,-76.262938,manual,1,,"cabecera municipal; naast het parque principal; bestemming Terminal de Montería (Tucurá, Sotracor via Canalete, elk uur); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703169322"
@@ -2800,3 +2798,4 @@ CO002907,Santa Fe de Ralito,stop,CO000086,Córdoba,Tierralta,8.1611721,-75.87799
 CO002908,Villanueva,stop,,Córdoba,Valencia,8.342325,-76.120040,manual,0,,"corregimiento van Valencia (Córdoba); bestemming Terminal de Montería (Tucurá 09:00 en 13:00 via Valencia, Guasimal); 2026-12-02 dorp op de OSM-kaart; precieze halte onbekend (NAKIJKEN); OSM node/703308746"
 CO002909,Las Palomas,stop,CO000887,Córdoba,Montería,8.447572,-75.996476,manual,1,,"corregimiento van Montería (richting Valencia); bestemming Terminal de Montería (Tucurá 12:00 via Nuevo Horizonte, 1 h 30); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703311358"
 CO002910,San José de Uré,city,,Córdoba,San José de Uré,7.788437,-75.534729,manual,1,,cabecera municipal; bestemming Terminal de Montería (zonder details); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/321628330
+CO002911,Carrillo,stop,CO000927,Córdoba,San Pelayo,8.980831,-75.833591,manual,1,,corregimiento van San Pelayo; halte naast Ruta 21 (Montería - Lorica); op de Lorica-tarievenlijst van Tucurá; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
