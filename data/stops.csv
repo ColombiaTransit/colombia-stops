@@ -2725,7 +2725,7 @@ CO002836,El Carmen de Atrato,city,,Chocó,El Carmen de Atrato,5.8992661,-76.1424
 CO002837,La Mansa (El Carmen de Atrato),stop,CO002836,Chocó,El Carmen de Atrato,5.8817141,-76.0853442,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173605, municipio via org-Overpass"
 CO002838,La Metida,stop,CO000122,Antioquia,Concordia,5.9573961,-75.8537784,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703176674, municipio via org-Overpass"
 CO002839,El Golpe,stop,CO000122,Antioquia,Concordia,6.0066854,-75.8408194,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006944, municipio via org-Overpass"
-CO002840,Cangrejo,stop,CO000129,Antioquia,Betulia,6.2080320,-75.8462375,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006939, municipio via org-Overpass"
+CO002840,Cangrejo,stop,CO000129,Antioquia,Betulia,6.2177848,-75.8466629,manual,1,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/4814006939, municipio via org-Overpass; 2026-12-02 positie van de Surandina-halte in Google Maps, was 6.2080320,-75.8462375"
 CO002841,Altamira (Betulia),stop,CO000129,Antioquia,Betulia,6.2189888,-75.9487635,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173730, municipio via org-Overpass"
 CO002842,Güintar,stop,CO000020,Antioquia,Anza,6.3021676,-75.9570792,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173744, municipio via org-Overpass"
 CO002843,Llanogrande,stop,CO000080,Antioquia,Rionegro,6.1265341,-75.4175196,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/13107971615, municipio via org-Overpass"
