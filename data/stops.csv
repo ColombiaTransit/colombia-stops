@@ -1892,7 +1892,7 @@ CO001921,Terminal De San Cristobal,terminal,CO000559,Bolívar,San Cristobal,,,,0
 CO001922,Terminal De San Estanislao,terminal,CO000560,Bolívar,San Estanislao,,,,0,,
 CO001923,Terminal De San Fernando,terminal,CO000561,Bolívar,San Fernando,,,,0,,
 CO001924,Terminal De San Miguel,terminal,CO001149,Meta,San Miguel,,,,0,,
-CO001925,Terminal De La Dorada,terminal,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,osm,0,,
+CO001925,Terminal De La Dorada,terminal,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,osm,1,,2026-12-02 positie bevestigd (Terminal de Transportes La Dorada)
 CO001926,Terminal De Tibu,terminal,CO000963,Norte de Santander,Tibu,8.6365905,-72.7346691,osm,0,,
 CO001927,Terminal De Toledo,terminal,CO000959,Norte de Santander,Toledo,,,,0,,
 CO001928,Terminal De Puerto Carreño,terminal,CO000792,Vichada,Puerto Carreño,,,,0,,
@@ -2436,7 +2436,6 @@ CO002494,El Junco,stop,CO000193,Antioquia,El Junco,6.8069766,-75.8241194,legacy,
 CO002495,Llanadas,stop,CO000088,Antioquia,Llanadas,6.6126587,-75.7645675,osm,0,,
 CO002496,Ovejas,stop,CO000716,Sucre,Ovejas,9.5267021,-75.2293968,osm,0,,
 CO002497,San Diego,stop,CO000186,Antioquia,San Diego,6.7196602,-75.7754451,manual,1,,"handmatig gecontroleerd (San Diego, op de route Medellín - Peque)"
-CO002498,La Dorada - Putumayo,terminal,CO000982,Putumayo,La Dorada,0.3436648,-76.9149389,manual,1,,"handmatig gecontroleerd (terminal de transportes La Dorada, San Miguel, Putumayo; Coomotor)"
 CO002499,Anserma,stop,CO000025,Caldas,Anserma,5.2295674,-75.7878384,osm,0,,
 CO002501,EL REPOSO,stop,CO000640,Antioquia,El Reposo,7.8010677,-76.6534469,osm,0,,
 CO002502,Nutibara,stop,CO000154,Antioquia,Nutibara,6.8050190,-76.2470206,osm,0,,
