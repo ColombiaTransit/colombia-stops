@@ -1365,7 +1365,7 @@ CO001375,Terminal De Porce,terminal,CO000097,Antioquia,Porce,,,,0,,
 CO001376,Terminal de Ameses,terminal,CO000098,Tolima,Ameses,3.4917782,-74.8733446,manual,1,,"handmatig gecontroleerd (Ameses, Tolima; Neiva 235 min past)"
 CO001377,Terminal de Rubicon,terminal,CO000099,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
 CO001378,Terminal De Almeida,terminal,CO000100,Boyacá,Almeida,,,,0,,
-CO001379,Terminal de Alban,terminal,CO000101,Cundinamarca,Alban,4.8816704,-74.4399181,manual,1,,2026-12-02 positie bevestigd op de kaart
+CO001379,Albán,stop,CO000101,Cundinamarca,Alban,4.8816704,-74.4399181,manual,1,,"2026-12-02 positie bevestigd op de kaart (halte naast de weg, geen terminal; was ""Terminal de Alban"", kind terminal)"
 CO001381,Terminal De Ebejico,terminal,CO000104,Antioquia,Ebejico,,,,0,,
 CO001382,Terminal de Algeciras,terminal,CO000105,Huila,Algeciras,2.5247054,-75.3161275,legacy,0,,
 CO001383,Terminal de Aipecito,terminal,CO000106,Huila,Aipecito,3.1253680,-75.5580850,manual,1,,"handmatig gecontroleerd (corregimiento Aipecito, Neiva; Coomotor San Luis - El Cocal - Alto Cocal - Cruce Florida - Aipecito - El Triunfo - Pradera)"
