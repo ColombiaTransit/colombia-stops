@@ -2737,7 +2737,7 @@ CO002841,Altamira (Betulia),stop,CO000129,Antioquia,Betulia,6.2189888,-75.948763
 CO002842,Güintar,stop,CO000020,Antioquia,Anza,6.3021676,-75.9570792,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173744, municipio via org-Overpass"
 CO002843,Llanogrande,stop,CO000080,Antioquia,Rionegro,6.1265341,-75.4175196,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/13107971615, municipio via org-Overpass"
 CO002844,San Antonio de Pereira,stop,CO000080,Antioquia,Rionegro,6.1300470,-75.3802489,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/344118666, municipio via org-Overpass"
-CO002845,Pontezuela,stop,CO000080,Antioquia,Rionegro,6.0765445,-75.4227675,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/1468798535, municipio via org-Overpass"
+CO002845,Pontezuela,stop,CO000080,Antioquia,Rionegro,6.078425,-75.424860,manual,1,,"plaats op een route van Transunidos (transunidossa.com); OSM node/1468798535, municipio via org-Overpass; 2026-12-02 handmatig op de weg gezet (OSM-kaart), was OSM vereda-punt 6.0765445,-75.4227675"
 CO002846,Colmenas,stop,CO000210,Antioquia,La Ceja,5.9328854,-75.4303999,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703176996, municipio via org-Overpass"
 CO002847,Mesopotamia,stop,CO000179,Antioquia,La Union,5.8844933,-75.3157983,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703177014, municipio via org-Overpass"
 CO002848,Pantanillo,stop,CO000004,Antioquia,Abejorral,5.7309509,-75.4922618,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/4951840509, municipio via org-Overpass"
