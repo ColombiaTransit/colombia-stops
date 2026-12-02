@@ -1619,7 +1619,7 @@ CO001642,Terminal de La Mata,terminal,CO000834,Cesar,La Mata,8.6120335,-73.63561
 CO001643,Terminal de las Palmas,terminal,CO001106,Huila,Las Palmas,,,,0,,
 CO001644,Sierra de La Cañada,stop,CO000796,Huila,Sierra de La Cañada,3.0155450,-75.0784490,manual,1,,handmatig: Coomotor Mixtos Norte Neiva - Tello - Sierra de La Cañada - Sierra del Gramal - Malvinas - Cedral
 CO001646,Terminal de El Banco,terminal,CO000360,Magdalena,El Banco,9.0103488,-73.974046,legacy,0,,
-CO001647,Terminal La Union,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,osm,0,,
+CO001647,Terminal La Union,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,osm,1,,2026-12-02 positie bevestigd (Terminal de Transportes La Unión)
 CO001648,Terminal De San Lorenzo,terminal,CO001200,Nariño,San Lorenzo,,,,0,,
 CO001649,Terminal De La Uribe,terminal,CO001213,Valle del Cauca,La Uribe,,,,0,,
 CO001650,Santa Cruz,stop,CO000694,Nariño,Santa Cruz,1.5191435,-77.2796582,osm,0,,
@@ -2634,7 +2634,6 @@ CO002720,SAN PABLO,stop,CO000573,Bolívar,San Pablo,7.4916156,-73.9378331,photon
 CO002721,Caqueza.,stop,CO000329,Cundinamarca,Caqueza,4.4221379,-73.9470204,photon,0,,photon: street
 CO002722,BELEN,stop,CO000245,Antioquia,Belen De Bajira,7.3707153,-76.7069007,photon,0,,photon: street
 CO002723,Av. Bolognesi,stop,,,,,,,0,,
-CO002724,Terminal La Union - Pasto,terminal,CO001160,Nariño,La Union,1.5883312,-77.1321986,photon,0,,photon: poi
 CO002725,SAMANIEGO,stop,CO001264,Nariño,Samaniego,,,,0,,
 CO002726,Parque Principal,stop,CO000775,Nariño,Carlosama,0.8635021,-77.7270001,manual,1,,handmatig gecontroleerd (parque principal Carlosama)
 CO002727,FONTIBON,stop,CO001022,Bogotá D.C.,Fontibon,4.6798670,-74.1547780,manual,1,,"handmatig gecontroleerd (Fontibón, Bogotá; Expreso Brasilia)"
