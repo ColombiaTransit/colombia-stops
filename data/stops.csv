@@ -1185,7 +1185,7 @@ CO001192,Mocoa,city,,Putumayo,Mocoa,1.1470309,-76.6483843,legacy,0,,
 CO001193,Mariquita,city,,Tolima,Mariquita,5.1974195,-74.8939527,osm,0,,
 CO001194,Socorro,city,,Santander,Socorro,6.4696814,-73.2636107,legacy,0,,
 CO001195,Loboguerrero,city,,Valle del Cauca,Loboguerrero,3.7622001,-76.6652027,osm,0,,
-CO001196,Mesones,city,,Tolima,Mesones,5.1332216,-75.1948360,osm,0,,
+CO001196,Mesones,city,,Tolima,Mesones,5.133667,-75.193707,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: op Ruta 50 tussen Padua en Delgaditas, bij de school (OSM Mesones is eigenlijk een poi), was 5.1332216,-75.1948360"
 CO001197,Murillo,city,,Tolima,Murillo,4.8746064,-75.1711340,osm,0,,
 CO001198,Pony Parque,city,,Santander,Pony Parque,,,,0,,
 CO001199,Santa Rosa,city,,Nariño,Santa Rosa,,,,0,,
