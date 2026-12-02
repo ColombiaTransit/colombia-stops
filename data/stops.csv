@@ -2313,7 +2313,7 @@ CO002351,Terminal De Cuestesita,terminal,CO000874,La Guajira,Cuestesita,,,,0,,
 CO002352,Terminal De Guadalupe,terminal,CO001037,Huila,Guadalupe,2.0255078,-75.7557359,legacy,0,,
 CO002353,Terminal de Gutierrez,terminal,CO000879,Cundinamarca,Gutierrez,,,,0,,
 CO002354,Terminal de Fusagasuga,terminal,CO000901,Cundinamarca,Fusagasuga,4.3456424,-74.3781568,legacy,0,https://eice-terminal-de-transportes-de-fusagasuga.micolombiadigital.gov.co/,
-CO002355,Terminal de Guaduas,terminal,CO000903,Cundinamarca,Guaduas,5.065488,-74.596739,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.069042,-74.5996873"
+CO002355,Guaduas,stop,CO000903,Cundinamarca,Guaduas,5.065488,-74.596739,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.069042,-74.5996873 (Guaduas heeft geen terminal; was ""Terminal de Guaduas"", kind terminal)"
 CO002356,Terminal de Juntas,terminal,CO001038,Huila,Juntas,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Juntas: Coomotor Mixtos Norte bus 182 Neiva - El Jordán (180 min) - Las Juntas (200); vereda van Tello (Huila), een paar huizen langs een weg"
 CO002357,Termianl de Cuestecita,stop,CO000895,La Guajira,Cuestecita,,,,0,,
 CO002358,Cruce fusagasuga,stop,CO000901,Cundinamarca,Fusagasuga,,,,0,,
