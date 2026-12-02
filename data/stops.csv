@@ -1568,7 +1568,7 @@ CO001583,Terminal de Tamalameque,terminal,CO001254,Magdalena,Tamalameque,,,,0,,
 CO001584,Terminal de Paletara,terminal,CO000759,Cauca,Paletara,,,,0,,
 CO001585,Terminal de Palmira,terminal,CO001272,Valle del Cauca,Palmira,3.5276171,-76.3044177,legacy,0,https://www.laterminal.com.co/,
 CO001586,Malvinas,stop,CO001060,Huila,Tello,3.0065109,-75.0547851,manual,1,,handmatig (bij benadering): vereda tussen Sierra del Gramal en Cedral (Tello); Coomotor Mixtos Norte; redbus zet hem onder Malvinas (Atl)
-CO001587,Terminal de Manizales,terminal,CO000770,Caldas,Manizales,5.0491627,-75.506198,legacy,0,https://www.terminaldemanizales.com.co/,
+CO001587,Terminal de Manizales,terminal,CO000770,Caldas,Manizales,5.0492917,-75.5068288,manual,1,https://www.terminaldemanizales.com.co/,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.0491627,-75.506198"
 CO001588,Terminal de Manzanares,terminal,CO000771,Caldas,Manzanares,5.2533458,-75.1548074,legacy,0,,
 CO001589,Terminal de Jamundi,terminal,CO001118,Valle del Cauca,Jamundi,,,,0,,
 CO001590,Terminal de Dagota,terminal,CO000975,Santander,Dagota,7.12882,-73.56916,legacy,0,,
