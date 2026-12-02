@@ -92,7 +92,7 @@ CO000090,Anolaima,city,,Cundinamarca,Anolaima,4.7635784,-74.4629777,legacy,0,,
 CO000091,Liborina,city,,Antioquia,Liborina,6.6792049,-75.8121487,legacy,0,,
 CO000092,Palmitas,city,,Antioquia,Palmitas,7.0290920,-75.2340400,osm,0,,
 CO000093,Pinones,city,,Antioquia,Pinones,,,,0,,
-CO000094,Riogrande,city,,Antioquia,Riogrande,6.5362145,-75.3984411,osm,0,,Riogrande is een corregimiento van Santa Rosa de Osos (aan de overkant: Riogrande-Donmatías); coördinaat = OSM node/703179732 Riogrande-Santa Rosa
+CO000094,Riogrande,city,,Antioquia,Riogrande,6.536534,-75.401895,manual,1,,"Riogrande is een corregimiento van Santa Rosa de Osos (aan de overkant: Riogrande-Donmatías); coördinaat = OSM node/703179732 Riogrande-Santa Rosa; 2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.5362145,-75.3984411"
 CO000095,Caucheras,city,,Antioquia,Caucheras,7.3335699,-76.4862861,osm,0,,
 CO000096,Alpujarra,city,,Tolima,Alpujarra,3.3910327,-74.9326005,osm,0,,
 CO000097,Porce,city,,Antioquia,Porce,6.5476523,-75.2057997,osm,0,,
@@ -794,7 +794,7 @@ CO000795,Torres Carraspozo,city,,Huila,Torres Carraspozo,,,,0,,
 CO000796,Sierra de La Cañada,city,,Huila,Sierra de La Cañada,3.0155450,-75.0784490,manual,1,,handmatig: centro poblado Sierra de La Cañada (Tello); OSM-koppeling naar een andere La Cañada verwijderd
 CO000797,Cachira,city,,Norte de Santander,Cachira,7.7419001,-73.0485225,osm,0,,
 CO000798,La Dorada,city,,Caldas,La Dorada,5.4526588,-74.6645887,legacy,0,,
-CO000799,La Manuela,city,,Caldas,La Manuela,,,,0,,
+CO000799,La Manuela,stop,CO000770,Caldas,Manizales,5.0588629,-75.6077668,manual,1,,2026-12-02 handmatig nagekeken op de OSM-kaart: eerder een poi aan de weg Manizales - Tres Puertas (corregimiento El Remanso) dan een plaats; halte Cootransrío; was kind city zonder coördinaat
 CO000800,La Melisa,city,,Caldas,La Melisa,,,,0,,
 CO000801,La Rioja,city,,Caldas,La Rioja,5.3608481,-75.1153101,osm,0,,
 CO000802,La Siria,city,,Caldas,La Siria,5.0113986,-75.5549871,osm,0,,
@@ -2799,3 +2799,8 @@ CO002908,Villanueva,stop,,Córdoba,Valencia,8.342325,-76.120040,manual,0,,"corre
 CO002909,Las Palomas,stop,CO000887,Córdoba,Montería,8.447572,-75.996476,manual,1,,"corregimiento van Montería (richting Valencia); bestemming Terminal de Montería (Tucurá 12:00 via Nuevo Horizonte, 1 h 30); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703311358"
 CO002910,San José de Uré,city,,Córdoba,San José de Uré,7.788437,-75.534729,manual,1,,cabecera municipal; bestemming Terminal de Montería (zonder details); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/321628330
 CO002911,Carrillo,stop,CO000927,Córdoba,San Pelayo,8.980831,-75.833591,manual,1,,corregimiento van San Pelayo; halte naast Ruta 21 (Montería - Lorica); op de Lorica-tarievenlijst van Tucurá; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002912,Cabrera,city,,Cundinamarca,Cabrera,3.9851272,-74.4845757,manual,1,,cabecera municipal; naast het parque principal; bestemming Autofusa (Bogotá); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703168359
+CO002913,Venecia,city,,Cundinamarca,Venecia,4.089101,-74.478711,manual,1,,cabecera municipal; naast het parque principal; bestemming Autofusa (Bogotá); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703168356
+CO002914,Pandi,city,,Cundinamarca,Pandi,4.191173,-74.486763,manual,1,,cabecera municipal; naast het parque principal; bestemming Autofusa (Bogotá); 2026-12-02 positie handmatig nagekeken op de OSM-kaart; OSM node/703168351
+CO002915,Km 41,stop,CO000778,Caldas,Neira,5.204564,-75.639372,manual,1,,"kruising Ruta 29 (Troncal de Occidente) en Ruta 50 (naar Manizales) bij La Estrella; kilometerpunt, halte Cootransrío Riosucio - Manizales; 2026-12-02 positie handmatig nagekeken op de OSM-kaart"
+CO002916,Marmato (San Sebastián),stop,CO002864,Cauca,San Sebastián,1.90087,-76.7425,manual,0,,"vereda van San Sebastián (Cauca); halte Coomotoristas del Cauca (Popayán - Marmato - Santiago); positie van de Facebook-pagina Marmato, Cauca (niet in OSM)"
