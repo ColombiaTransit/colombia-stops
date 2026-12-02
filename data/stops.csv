@@ -1479,7 +1479,7 @@ CO001491,Terminal de Rio Claro,terminal,CO000211,Antioquia,Rio Claro,5.9009681,-
 CO001492,Terminal de El Santuario,terminal,CO000212,Antioquia,El Santuario,6.1351602,-75.2641258,legacy,0,,
 CO001493,Terminal De Puerto Triunfo,terminal,CO000213,Antioquia,Puerto Triunfo,,,,0,,
 CO001494,Terminal de San Luis,terminal,CO000214,Antioquia,San Luis,6.0429769,-74.9941738,legacy,0,,
-CO001495,Terminal de Don Matias,terminal,CO000215,Antioquia,Don Matias,6.4861697,-75.3943904,legacy,0,,
+CO001495,Donmatías,stop,CO000215,Antioquia,Don Matias,6.486063,-75.394516,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.4861697,-75.3943904 (Donmatías heeft geen terminal; vertrek in het centrum; was ""Terminal de Don Matias"", kind terminal)"
 CO001496,Terminal de San Antero,terminal,CO000217,Córdoba,San Antero,9.3705705,-75.7606242,legacy,0,,
 CO001497,Terminal de Puerto Valdivia,terminal,CO000218,Antioquia,Puerto Valdivia,7.2907568,-75.3925688,legacy,0,,
 CO001498,Terminal de El Barroso,terminal,CO000219,Antioquia,El Barroso,,,,0,,
