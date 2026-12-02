@@ -14,8 +14,10 @@ CO002065,CO002583,Terminal De Porvenir,2026-11-23,redBus Terminal De Porvenir (M
 CO002138,CO002531,Terminal Loma-Potrerillo,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
 CO002151,CO002148,Terminal de San Jose del Guaviare,2026-11-23,Terminal van San José del Guaviare dubbel (twee redBus-ID's)
 CO002252,CO002899,Variante Cotorra,2026-12-02,Variante Cotorra ligt op dezelfde plek als El Carito aan Ruta 21 (gebruiker)
+CO002419,CO002033,Terminal Bogota Sur,2026-12-02,zelfde terminal (Terminal del Sur); stond foutief op het punt van de Terminal del Norte (gebruiker)
 CO002444,CO000311,La Apartada,2026-12-02,La Apartada heeft geen terminal; één halte naast de weg (gebruiker)
 CO002520,CO002531,Terminal de La Loma,2026-11-23,halte langs de weg bij La Loma (Ruta 45); alle haltes rond het kruispunt op één punt (gebruiker)
+CO002546,CO002035,Terminal de Bogota Salitre,2026-12-02,redBus-record van de Terminal Salitre; stond foutief op het punt van de Terminal del Norte (gebruiker)
 CO002625,CO002807,Cruce Restrepo,2026-11-23,legacy 'Cruce Restrepo' is geen plaats maar het kruispunt (gebruiker)
 CO002632,CO000836,Loma De Potrerillo,2026-11-23,"zelfde plaats als La Loma (El Paso, Cesar) aan de Ruta 45 (gebruiker)"
 CO002633,CO002760,Loma Del Balsamo,2026-11-23,Loma del Bálsamo dubbel (oude stopdatabase en handmatig)
