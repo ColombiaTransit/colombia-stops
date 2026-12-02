@@ -2339,7 +2339,7 @@ CO002378,Terminal de Tibirita,terminal,CO000885,Cundinamarca,Tibirita,,,,0,,
 CO002379,Terminal de Zipaquira,terminal,CO000872,Cundinamarca,Zipaquira,5.02822,-74.00156,legacy,0,,
 CO002380,Terminal de Praga,terminal,CO001066,Huila,Praga,3.2702800,-75.4920200,manual,1,,"handmatig gecontroleerd (dorpskern Praga, Aipe); redbus-punt lag 1 km westelijk"
 CO002381,Terminal de Versalles,terminal,CO001064,Huila,Versalles,,,,0,,
-CO002382,Terminal de Villeta,terminal,CO000889,Cundinamarca,Villeta,5.007963,-74.474060,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.0079124,-74.4731031"
+CO002382,Villeta,stop,CO000889,Cundinamarca,Villeta,5.007963,-74.474060,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.0079124,-74.4731031 (Villeta heeft geen terminal; was ""Terminal de Villeta"", kind terminal)"
 CO002383,Terminal de Riohacha,terminal,CO001080,La Guajira,Riohacha,11.5413861,-72.9113083,manual,1,,handmatig gecontroleerd: legacy-punt ligt op de terminal
 CO002384,Terminal de Silvania,terminal,CO000893,Cundinamarca,Silvania,4.4028503,-74.3876569,legacy,0,,
 CO002385,Terminal de Suaza,terminal,CO001058,Huila,Suaza,1.9777602,-75.7974901,legacy,0,,
