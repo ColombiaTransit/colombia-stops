@@ -2215,7 +2215,7 @@ CO002248,Terminal De Nuevo Colon,terminal,CO000532,Boyacá,Nuevo Colon,5.3544930
 CO002249,Terminal De Boavita,terminal,CO000388,Boyacá,Boavita,6.3291974,-72.5857787,legacy,0,,
 CO002250,Terminal de Boyaca,terminal,CO000389,Boyacá,Boyaca,,,,0,,
 CO002251,Terminal De Bosavita,terminal,CO000387,Boyacá,Bosavita,,,,0,,
-CO002252,Variante Cotorra,stop,CO000846,Córdoba,Cotorra,,,,0,,
+CO002252,Variante Cotorra,stop,CO000846,Córdoba,Cotorra,9.0427923,-75.8266343,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: afslag naar Cotorra aan Ruta 21, was ,"
 CO002253,Terminal De Puente Boyaca,terminal,CO000390,Boyacá,Puente Boyaca,,,,0,,
 CO002254,Terminal de Puerto Boyacá,terminal,CO000391,Boyacá,Puerto Boyaca,5.9769928,-74.5913003,legacy,0,,
 CO002255,Terminal Solita,terminal,CO001168,Caquetá,Solita,,,,0,,
