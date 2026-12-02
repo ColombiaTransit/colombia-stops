@@ -466,6 +466,7 @@ osm,node/317976418,Supía,CO000784,fuzzy,,2026-10-23,2026-10-23
 osm,node/3188617105,Tibasosa,CO000420,fuzzy,,2026-10-23,2026-10-23
 osm,node/3195634454,,CO001408,fuzzy,,2026-10-23,2026-10-23
 osm,node/321626047,Puerto Libertador,CO002895,manual,,2026-12-01,2026-12-01
+osm,node/321628330,San José de Uré,CO002910,manual,,2026-12-02,2026-12-02
 osm,node/321633105,Ciénaga de Oro,CO002596,fuzzy,,2026-10-23,2026-10-23
 osm,node/323307684,Candelaria,CO002886,manual,,2026-12-01,2026-12-01
 osm,node/3297689961,Chinú,CO002442,fuzzy,,2026-10-23,2026-10-23
@@ -828,12 +829,15 @@ osm,node/703169290,Ocaña,CO002508,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169292,Santa Rosa del Sur,CO000594,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169309,Morales,CO000470,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169316,San Calixto,CO000809,fuzzy,,2026-10-23,2026-10-23
+osm,node/703169322,Puerto Escondido,CO002902,manual,,2026-12-02,2026-12-02
+osm,node/703169340,San Bernardo del Viento,CO002896,manual,,2026-12-02,2026-12-02
 osm,node/703169389,Moñitos,CO000910,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169409,Cereté,CO002534,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169425,San Marcos,CO002446,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169437,Pueblo Nuevo,CO000926,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169441,San Pelayo,CO000927,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169476,Sampués,CO002483,fuzzy,,2026-10-23,2026-10-23
+osm,node/703169503,Chimá,CO002897,manual,,2026-12-02,2026-12-02
 osm,node/703169538,Magangué,CO002441,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169585,San Jacinto,CO002473,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169593,Altos del Rosario,CO000243,fuzzy,,2026-10-23,2026-10-23
@@ -1100,9 +1104,19 @@ osm,node/703272028,El Cruce de la Loma,CO000836,manual,0.9,,
 osm,node/703272059,Cuatro Vientos,CO002525,fuzzy,,2026-10-23,2026-10-23
 osm,node/703272869,Aguas Blancas,CO000206,fuzzy,,2026-10-23,2026-10-23
 osm,node/703273173,La Paz,CO000344,fuzzy,,2026-10-23,2026-10-23
+osm,node/703308746,Villanueva,CO002908,manual,,2026-12-02,2026-12-02
 osm,node/703309083,El Once,CO000673,fuzzy,,2026-10-23,2026-10-23
+osm,node/703309227,Santa Fe de Ralito,CO002907,manual,,2026-12-02,2026-12-02
+osm,node/703309398,Caramelo,CO002906,manual,,2026-12-02,2026-12-02
+osm,node/703309615,Nueva Lucía,CO002904,manual,,2026-12-02,2026-12-02
+osm,node/703309702,La Manta,CO002905,manual,,2026-12-02,2026-12-02
+osm,node/703311358,Las Palomas,CO002909,manual,,2026-12-02,2026-12-02
 osm,node/703312451,El Ébano,CO000584,fuzzy,,2026-10-23,2026-10-23
+osm,node/703312593,Morindó,CO002903,manual,,2026-12-02,2026-12-02
 osm,node/703314897,El Dieciocho,CO002555,fuzzy,,2026-10-23,2026-10-23
+osm,node/703318687,Mata de Caña,CO002900,manual,,2026-12-02,2026-12-02
+osm,node/703318691,El Carito,CO002899,manual,,2026-12-02,2026-12-02
+osm,node/703318753,Arache,CO002898,manual,,2026-12-02,2026-12-02
 osm,node/703338814,Tolemaida,CO000898,fuzzy,,2026-10-23,2026-10-23
 osm,node/703338984,Pubenza,CO001220,fuzzy,,2026-10-23,2026-10-23
 osm,node/703339239,Cambao,CO000721,fuzzy,,2026-10-23,2026-10-23
@@ -1236,6 +1250,7 @@ osm,node/8113307467,San José de Pare,CO000589,fuzzy,,2026-10-23,2026-10-23
 osm,node/8119748347,Gramalote,CO000946,fuzzy,,2026-10-23,2026-10-23
 osm,node/8120116589,Providencia,CO001211,fuzzy,,2026-10-23,2026-10-23
 osm,node/8204648620,La Vega,CO000966,fuzzy,,2026-10-23,2026-10-23
+osm,node/8322504044,Palo de Agua,CO002901,manual,,2026-12-02,2026-12-02
 osm,node/8524457805,Planas,CO000992,fuzzy,,2026-10-23,2026-10-23
 osm,node/8869094572,Bolombolo,CO000130,fuzzy,,2026-10-23,2026-10-23
 osm,node/9005473731,Las Palmas,CO001106,fuzzy,,2026-10-23,2026-10-23
