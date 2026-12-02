@@ -92,7 +92,7 @@ CO000090,Anolaima,city,,Cundinamarca,Anolaima,4.7635784,-74.4629777,legacy,0,,
 CO000091,Liborina,city,,Antioquia,Liborina,6.6792049,-75.8121487,legacy,0,,
 CO000092,Palmitas,city,,Antioquia,Palmitas,7.0290920,-75.2340400,osm,0,,
 CO000093,Pinones,city,,Antioquia,Pinones,,,,0,,
-CO000094,Riogrande,city,,Antioquia,Riogrande,6.5362145,-75.3984411,osm,0,,Riogrande is een corregimiento van Santa Rosa de Osos (aan de overkant: Riogrande-Donmatías); coördinaat = OSM node/703179732 Riogrande-Santa Rosa
+CO000094,Riogrande,city,,Antioquia,Riogrande,6.536534,-75.401895,manual,1,,"Riogrande is een corregimiento van Santa Rosa de Osos (aan de overkant: Riogrande-Donmatías); coördinaat = OSM node/703179732 Riogrande-Santa Rosa; 2026-12-02 handmatig nagekeken op de OSM-kaart, was 6.5362145,-75.3984411"
 CO000095,Caucheras,city,,Antioquia,Caucheras,7.3335699,-76.4862861,osm,0,,
 CO000096,Alpujarra,city,,Tolima,Alpujarra,3.3910327,-74.9326005,osm,0,,
 CO000097,Porce,city,,Antioquia,Porce,6.5476523,-75.2057997,osm,0,,
