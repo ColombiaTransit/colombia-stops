@@ -2741,7 +2741,7 @@ CO002845,Pontezuela,stop,CO000080,Antioquia,Rionegro,6.078425,-75.424860,manual,
 CO002846,Colmenas,stop,CO000210,Antioquia,La Ceja,5.9328854,-75.4303999,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703176996, municipio via org-Overpass"
 CO002847,Mesopotamia,stop,CO000179,Antioquia,La Union,5.8844933,-75.3157983,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/703177014, municipio via org-Overpass"
 CO002848,Pantanillo,stop,CO000004,Antioquia,Abejorral,5.7309509,-75.4922618,osm,0,,"plaats op een route van Transunidos (transunidossa.com); OSM node/4951840509, municipio via org-Overpass"
-CO002849,Nilo,city,,Cundinamarca,Nilo,4.3065906,-74.6197608,osm,0,,cabecera municipal; OSM node/703168478 (place=town); vertrekpunt Autos Nilo
+CO002849,Nilo,city,,Cundinamarca,Nilo,4.307205,-74.620506,manual,1,,"cabecera municipal; OSM node/703168478 (place=town); vertrekpunt Autos Nilo; 2026-12-02 handmatig nagekeken op de OSM-kaart: parque principal, geen terminal, was 4.3065906,-74.6197608"
 CO002850,Almaguer,city,,Cauca,Almaguer,1.9142744,-76.8548514,osm,0,,cabecera municipal; OSM node/459561078; destino Coomotoristas del Cauca
 CO002851,Santa Rosa (Cauca),city,,Cauca,Santa Rosa,1.7018257,-76.5725868,osm,0,,cabecera municipal; OSM node/703168119; destino Coomotoristas del Cauca
 CO002852,La Vega (Cauca),city,,Cauca,La Vega,2.0013635,-76.7772716,osm,0,,cabecera municipal; OSM node/703168115; destino Coomotoristas del Cauca
