@@ -847,7 +847,7 @@ CO000850,Curillo,city,,Caquetá,Curillo,1.0326931,-75.9193814,osm,0,,
 CO000851,Consaca,city,,Nariño,Consaca,1.2082795,-77.4656149,osm,0,,
 CO000852,Concordia,city,,Meta,Concordia,,,,0,,
 CO000853,Guasca,city,,Cundinamarca,Guasca,4.8664391,-73.8776944,osm,0,,
-CO000854,Sasaima,city,,Cundinamarca,Sasaima,4.9645773,-74.4331151,osm,0,,
+CO000854,Sasaima,city,,Cundinamarca,Sasaima,4.964024,-74.436372,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart: halte naast de weg, was 4.9645773,-74.4331151"
 CO000855,Cumbitara,city,,Nariño,Cumbitara,1.6473621,-77.5780940,osm,0,,
 CO000856,Sopo,city,,Cundinamarca,Sopo,4.9079158,-73.9402326,osm,0,,
 CO000857,Tocancipa,city,,Cundinamarca,Tocancipa,4.9657181,-73.9136601,osm,0,,
@@ -1365,7 +1365,7 @@ CO001375,Terminal De Porce,terminal,CO000097,Antioquia,Porce,,,,0,,
 CO001376,Terminal de Ameses,terminal,CO000098,Tolima,Ameses,3.4917782,-74.8733446,manual,1,,"handmatig gecontroleerd (Ameses, Tolima; Neiva 235 min past)"
 CO001377,Terminal de Rubicon,terminal,CO000099,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
 CO001378,Terminal De Almeida,terminal,CO000100,Boyacá,Almeida,,,,0,,
-CO001379,Terminal de Alban,terminal,CO000101,Cundinamarca,Alban,4.8816704,-74.4399181,legacy,0,,
+CO001379,Albán,stop,CO000101,Cundinamarca,Alban,4.8816704,-74.4399181,manual,1,,"2026-12-02 positie bevestigd op de kaart (halte naast de weg, geen terminal; was ""Terminal de Alban"", kind terminal)"
 CO001381,Terminal De Ebejico,terminal,CO000104,Antioquia,Ebejico,,,,0,,
 CO001382,Terminal de Algeciras,terminal,CO000105,Huila,Algeciras,2.5247054,-75.3161275,legacy,0,,
 CO001383,Terminal de Aipecito,terminal,CO000106,Huila,Aipecito,3.1253680,-75.5580850,manual,1,,"handmatig gecontroleerd (corregimiento Aipecito, Neiva; Coomotor San Luis - El Cocal - Alto Cocal - Cruce Florida - Aipecito - El Triunfo - Pradera)"
@@ -2001,8 +2001,8 @@ CO002031,Terminal De Barranco De Loba,terminal,CO000365,Bolívar,Barranco De Lob
 CO002032,Terminal de El 22,terminal,CO000659,Huila,El 22,,,,0,,
 CO002033,Terminal del Sur,terminal,CO000574,Bogotá D.C.,Bogota,4.5965297,-74.1764209,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-sur,
 CO002034,Terminal Satelite Norte,terminal,CO000574,Bogotá D.C.,Bogota,4.7706348,-74.0430029,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-del-norte,
-CO002035,Terminal Salitre,terminal,CO000574,Bogotá D.C.,Bogota,4.6531459,-74.1154237,legacy,0,https://www.terminaldetransporte.gov.co/terminales/terminal-salitre,
-CO002036,Terminal Transoriente,terminal,CO000574,Bogotá D.C.,Bogota,4.7687949,-74.0434640,osm,0,,
+CO002035,Terminal Salitre,terminal,CO000574,Bogotá D.C.,Bogota,4.6531459,-74.1154237,manual,1,https://www.terminaldetransporte.gov.co/terminales/terminal-salitre,2026-12-02 positie bevestigd (Calle 26 / Av. Boyacá)
+CO002036,Terminal Transoriente,terminal,CO000574,Bogotá D.C.,Bogota,4.5977691,-74.085567,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart (was foutief gekoppeld aan het punt van de Terminal del Norte, 4.7687949,-74.0434640)"
 CO002037,Terminal De Cruce Del Venado,terminal,CO000701,Casanare,Cruce Del Venado,,,,0,,
 CO002038,Terminal De El Carmen,terminal,CO000687,Huila,El Carmen De Oporapa,,,,0,,
 CO002039,Terminal de El Carmen de Bolivar,terminal,CO000393,Bolívar,El Carmen De Bolivar,9.7105384,-75.1119681,legacy,0,,
@@ -2271,7 +2271,7 @@ CO002308,Terminal de Montañita,terminal,CO000334,Caquetá,La Montañita,1.48094
 CO002309,Terminal de Fonseca,terminal,CO001028,La Guajira,Fonseca,10.8881974,-72.8539719,legacy,0,,
 CO002310,Terminal de Fortalecillas,terminal,CO001025,Huila,Fortalecillas,,,,0,,
 CO002311,Terminal de Hobo,terminal,CO001026,Huila,Hobo,2.5839849,-75.4514935,legacy,0,,
-CO002312,Terminal de Honda,terminal,CO001029,Tolima,Honda,5.2136213,-74.7377979,legacy,0,https://terminalhonda.com/,
+CO002312,Terminal de Honda,terminal,CO001029,Tolima,Honda,5.2136213,-74.7377979,manual,1,https://terminalhonda.com/,2026-12-02 positie bevestigd: Terminal de Transporte
 CO002313,Terminal de Jordan,terminal,CO001027,Huila,Jordan,,,,0,,
 CO002314,Terminal de Coveñas,terminal,CO000905,Sucre,Coveñas,9.400635,-75.6797187,legacy,0,,
 CO002315,Terminal de Coyaima,terminal,CO000880,Tolima,Coyaima,,,,0,,
@@ -2313,7 +2313,7 @@ CO002351,Terminal De Cuestesita,terminal,CO000874,La Guajira,Cuestesita,,,,0,,
 CO002352,Terminal De Guadalupe,terminal,CO001037,Huila,Guadalupe,2.0255078,-75.7557359,legacy,0,,
 CO002353,Terminal de Gutierrez,terminal,CO000879,Cundinamarca,Gutierrez,,,,0,,
 CO002354,Terminal de Fusagasuga,terminal,CO000901,Cundinamarca,Fusagasuga,4.3456424,-74.3781568,legacy,0,https://eice-terminal-de-transportes-de-fusagasuga.micolombiadigital.gov.co/,
-CO002355,Terminal de Guaduas,terminal,CO000903,Cundinamarca,Guaduas,5.069042,-74.5996873,legacy,0,,
+CO002355,Guaduas,stop,CO000903,Cundinamarca,Guaduas,5.065488,-74.596739,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.069042,-74.5996873 (Guaduas heeft geen terminal; was ""Terminal de Guaduas"", kind terminal)"
 CO002356,Terminal de Juntas,terminal,CO001038,Huila,Juntas,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Juntas: Coomotor Mixtos Norte bus 182 Neiva - El Jordán (180 min) - Las Juntas (200); vereda van Tello (Huila), een paar huizen langs een weg"
 CO002357,Termianl de Cuestecita,stop,CO000895,La Guajira,Cuestecita,,,,0,,
 CO002358,Cruce fusagasuga,stop,CO000901,Cundinamarca,Fusagasuga,,,,0,,
@@ -2339,7 +2339,7 @@ CO002378,Terminal de Tibirita,terminal,CO000885,Cundinamarca,Tibirita,,,,0,,
 CO002379,Terminal de Zipaquira,terminal,CO000872,Cundinamarca,Zipaquira,5.02822,-74.00156,legacy,0,,
 CO002380,Terminal de Praga,terminal,CO001066,Huila,Praga,3.2702800,-75.4920200,manual,1,,"handmatig gecontroleerd (dorpskern Praga, Aipe); redbus-punt lag 1 km westelijk"
 CO002381,Terminal de Versalles,terminal,CO001064,Huila,Versalles,,,,0,,
-CO002382,Terminal de Villeta,terminal,CO000889,Cundinamarca,Villeta,5.0079124,-74.4731031,legacy,0,,
+CO002382,Villeta,stop,CO000889,Cundinamarca,Villeta,5.007963,-74.474060,manual,1,,"2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.0079124,-74.4731031 (Villeta heeft geen terminal; was ""Terminal de Villeta"", kind terminal)"
 CO002383,Terminal de Riohacha,terminal,CO001080,La Guajira,Riohacha,11.5413861,-72.9113083,manual,1,,handmatig gecontroleerd: legacy-punt ligt op de terminal
 CO002384,Terminal de Silvania,terminal,CO000893,Cundinamarca,Silvania,4.4028503,-74.3876569,legacy,0,,
 CO002385,Terminal de Suaza,terminal,CO001058,Huila,Suaza,1.9777602,-75.7974901,legacy,0,,
@@ -2374,7 +2374,6 @@ CO002415,Terminal Terrestre,terminal,CO001147,Sucre,Sincelejo,9.2945753,-75.3838
 CO002416,Barranquilla,stop,CO000300,Atlántico,Barranquilla,10.9938599,-74.7926118,osm,0,,
 CO002417,CALI VIA POPAYAN,stop,CO000787,Valle del Cauca,Cali,,,,0,,
 CO002418,"ARMENIA, QUI",stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
-CO002419,Terminal Bogota Sur,terminal,CO000574,Bogotá D.C.,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002420,ARMENIA,stop,CO000298,Quindío,Armenia,4.5363070,-75.6723751,osm,0,,
 CO002421,Term. VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4443578,-73.2430164,photon,0,,photon: poi
 CO002422,VALLEDUPAR,stop,CO000827,Cesar,Valledupar,10.4651733,-73.2529512,osm,0,,
@@ -2479,7 +2478,6 @@ CO002540,SAN CAYETANO,stop,CO002729,Bolívar,San Cayetano,10.0824842,-75.1378644
 CO002541,SINCERIN,stop,CO002728,Bolívar,Sincerín,10.1432200,-75.2773870,manual,1,,"handmatig gecontroleerd (Sincerín, Arjona, Bolívar, aan de Troncal; Rápido El Carmen); stad gecorrigeerd (redbus-correctie); photon: street"
 CO002542,"PUERTO BOYACA, BOY",stop,CO000391,Boyacá,Puerto Boyaca,5.9756376,-74.5882837,osm,0,,
 CO002544,Terminal de Ramiriqui,terminal,CO000491,Boyacá,Ramiriqui,5.4011493,-73.3347983,legacy,0,,
-CO002546,Terminal de Bogota Salitre,terminal,CO000574,Bogotá D.C.,Bogota,4.7687949,-74.0434640,osm,0,,
 CO002547,PAZ DE ARIPORO,stop,CO000316,Casanare,Paz De Ariporo,5.8815393,-71.8929380,osm,0,,
 CO002548,CARTAGO CENTRO,stop,CO000769,Valle del Cauca,Cartago,4.7479072,-75.9095997,photon,0,,photon: poi
 CO002549,Terminal de Garzan,terminal,CO001083,Huila,Garzon,2.1956397,-75.6419752,osm,0,,
@@ -2719,8 +2717,8 @@ CO002830,La Piedra (Angostura),stop,CO000018,Antioquia,Angostura,6.7724302,-75.4
 CO002831,Llanos de Cuivá,stop,CO000117,Antioquia,Yarumal,6.8150245,-75.4855263,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/5614002637, municipio via org-Overpass"
 CO002832,La Teresita (Yarumal),stop,CO000117,Antioquia,Yarumal,6.8451628,-75.4707932,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/6014214883, municipio via org-Overpass"
 CO002833,El Manicomio,stop,CO000018,Antioquia,Angostura,6.8753300,-75.4395900,osm,0,,"plaats langs Ruta 25 (Medellín - Yarumal); tariefhalte van Yameya (yameya.co/?page_id=692); coördinaat = OSM-plaats node/703182275, municipio via org-Overpass; halte verplaatst naar de weg (punt op de GraphHopper-route, OSM-wegennet); de OSM-plaats lag 278 m van de weg"
-CO002834,Herveo,city,,Tolima,Herveo,5.0801043,-75.1762108,osm,0,,cabecera municipal; OSM node/363914044 (place=town)
-CO002835,Cootransnorte (Fresno),office,CO000941,Tolima,Fresno,5.1548707,-75.0349946,osm,0,https://cootransnorte.com/,"vertrekpunt/oficina Cootransnorte in Fresno; OSM node/1684864587 (highway=bus_stop, name=Cootransnorte)"
+CO002834,Herveo,city,,Tolima,Herveo,5.080370,-75.176241,manual,1,,"cabecera municipal; OSM node/363914044 (place=town); 2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.0801043,-75.1762108"
+CO002835,Cootransnorte (Fresno),office,CO000941,Tolima,Fresno,5.150412,-75.036766,manual,1,https://cootransnorte.com/,"vertrekpunt/oficina Cootransnorte in Fresno; OSM node/1684864587 (highway=bus_stop, name=Cootransnorte); 2026-12-02 handmatig nagekeken op de OSM-kaart, was 5.1548707,-75.0349946"
 CO002836,El Carmen de Atrato,city,,Chocó,El Carmen de Atrato,5.8992661,-76.1424569,osm,0,,cabecera municipal; OSM node/703169006
 CO002837,La Mansa (El Carmen de Atrato),stop,CO002836,Chocó,El Carmen de Atrato,5.8817141,-76.0853442,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703173605, municipio via org-Overpass"
 CO002838,La Metida,stop,CO000122,Antioquia,Concordia,5.9573961,-75.8537784,osm,0,,"stop langs de route van Surandina (surandina.com.co itinerarios); OSM node/703176674, municipio via org-Overpass"
