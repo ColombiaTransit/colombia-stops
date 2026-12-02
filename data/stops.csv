@@ -101,7 +101,7 @@ CO000099,Rubicon,city,,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
 CO000100,Almeida,city,,Boyacá,Almeida,4.9711640,-73.3788228,osm,0,,
 CO000101,Alban,city,,Cundinamarca,Alban,4.8816704,-74.4399181,legacy,0,,
 CO000102,Porroso,city,,Antioquia,Porroso,7.4238050,-76.5308970,osm,0,,
-CO000103,Remolinos,city,,Antioquia,Remolinos,,,,0,,
+CO000103,Remolinos,stop,CO000230,Antioquia,Ciudad Bolívar,5.847926,-75.915557,manual,1,,"2026-12-02 handmatig nagekeken: poi (Tienda y Frutas Remolino) aan Ruta 60 tussen El Barroso en Ciudad Bolívar, vereda Remolino (Ciudad Bolívar); halte Surandina R01; was kind city zonder coördinaat"
 CO000104,Ebejico,city,,Antioquia,Ebejico,6.3265312,-75.7685045,osm,0,,
 CO000105,Algeciras,city,,Huila,Algeciras,2.5247054,-75.3161275,legacy,0,,
 CO000106,Aipecito,city,,Huila,Aipecito,3.1258067,-75.5581107,osm,0,,
@@ -1366,7 +1366,6 @@ CO001376,Terminal de Ameses,terminal,CO000098,Tolima,Ameses,3.4917782,-74.873344
 CO001377,Terminal de Rubicon,terminal,CO000099,Antioquia,Rubicon,6.8134664,-76.0938257,legacy,0,,
 CO001378,Terminal De Almeida,terminal,CO000100,Boyacá,Almeida,,,,0,,
 CO001379,Terminal de Alban,terminal,CO000101,Cundinamarca,Alban,4.8816704,-74.4399181,legacy,0,,
-CO001380,Terminal De Remolinos,terminal,CO000103,Antioquia,Remolinos,,,,0,,
 CO001381,Terminal De Ebejico,terminal,CO000104,Antioquia,Ebejico,,,,0,,
 CO001382,Terminal de Algeciras,terminal,CO000105,Huila,Algeciras,2.5247054,-75.3161275,legacy,0,,
 CO001383,Terminal de Aipecito,terminal,CO000106,Huila,Aipecito,3.1253680,-75.5580850,manual,1,,"handmatig gecontroleerd (corregimiento Aipecito, Neiva; Coomotor San Luis - El Cocal - Alto Cocal - Cruce Florida - Aipecito - El Triunfo - Pradera)"
