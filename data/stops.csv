@@ -2252,7 +2252,7 @@ CO002293,Guayatá,stop,CO000488,Boyacá,Guayata,4.9651325,-73.4907971,manual,1,,
 CO002294,Terminal de Bolivia,terminal,CO000497,Huila,Bolivia,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Bolivia: Coomotor Mixtos Norte bus 174 Neiva - Romero (155 min) - Bolivia (180); vereda van Tello (Huila), een paar huizen langs een weg"
 CO002295,Terminal de Mosquera,terminal,CO000894,Cundinamarca,Mosquera,4.7057650,-74.2304890,manual,1,,handmatig: straatpunt Carrera 21 # 2-79 (geen echte terminal)
 CO002296,Terminal de Guateque,terminal,CO000487,Boyacá,Guateque,5.0076267,-73.4743612,legacy,0,,
-CO002297,Terminal de Tunja,terminal,CO000520,Boyacá,Tunja,5.528721,-73.3598113,legacy,0,,
+CO002297,Terminal de Tunja,terminal,CO000520,Boyacá,Tunja,5.5286316,-73.3599117,manual,1,,"2026-12-03 handmatig nagekeken op de OSM-kaart: Terminal de Transporte de Tunja, was 5.528721,-73.3598113"
 CO002298,Terminal de Horizonte,terminal,CO001023,Huila,Horizonte,,,,0,,
 CO002299,Terminal de Hotel,terminal,CO001024,Huila,Hotel,,,,0,,
 CO002300,Terminal de Mollitas,terminal,CO001052,Huila,Mollitas,,,,0,,
