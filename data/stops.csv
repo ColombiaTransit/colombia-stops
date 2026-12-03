@@ -452,7 +452,7 @@ CO000451,Cuitiva,city,,Boyacá,Cuitiva,5.5802753,-72.9661605,osm,0,,
 CO000452,Chiquiza,city,,Boyacá,Chiquiza,5.6053336,-73.4849171,osm,0,,
 CO000453,Firavitoba,city,,Boyacá,Firavitoba,5.6691880,-72.9933907,osm,0,,
 CO000454,Floresta,city,,Boyacá,Floresta,5.8598286,-72.9188214,osm,0,,
-CO000455,Gachantiva,city,,Boyacá,Gachantiva,5.7521949,-73.5490485,legacy,0,,
+CO000455,Gachantivá,city,,Boyacá,Gachantiva,5.7521949,-73.5490485,manual,1,,"2026-12-03 positie bevestigd: parque central, geen terminal"
 CO000456,Gameza,city,,Boyacá,Gameza,5.8019513,-72.8049747,osm,0,,
 CO000457,Guacamayas,city,,Boyacá,Guacamayas,6.4596684,-72.5011786,legacy,0,,
 CO000458,Jenesano,city,,Boyacá,Jenesano,5.3854342,-73.3644324,osm,0,,
@@ -1695,7 +1695,6 @@ CO001720,Terminal De Paya,terminal,CO000437,Boyacá,Paya,,,,0,,
 CO001721,Terminal De Saboya,terminal,CO000442,Boyacá,Saboya,,,,0,,
 CO001722,Terminal De Sachica,terminal,CO000443,Boyacá,Sachica,5.5879392,-73.5323512,photon,0,,photon: street
 CO001723,Terminal De Samaca,terminal,CO000444,Boyacá,Samaca,5.4917705,-73.4853225,photon,0,,photon: poi
-CO001724,Terminal De Gachantiva,terminal,CO000455,Boyacá,Gachantiva,5.7521949,-73.5490485,legacy,0,,
 CO001725,Terminal De Gameza,terminal,CO000456,Boyacá,Gameza,,,,0,,
 CO001726,Terminal De Labranzagrande,terminal,CO000397,Boyacá,Labranzagrande,,,,0,,
 CO001727,Terminal De Maripi,terminal,CO000398,Boyacá,Maripi,,,,0,,
