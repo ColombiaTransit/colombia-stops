@@ -1552,7 +1552,7 @@ CO001569,Terminal De Carpintero,terminal,CO000751,Santander,Carpintero,,,,0,,
 CO001570,Terminal de Tauramena,terminal,CO000753,Casanare,Tauramena,5.0188996,-72.7506349,photon,0,,photon: house
 CO001571,Terminal de Pasto,terminal,CO001266,Nariño,Pasto,1.1982307,-77.2693383,legacy,0,https://terminalpasto.gov.co/,
 CO001572,Terminal de Papayal,terminal,CO001269,Santander,Papayal,,,,0,,
-CO001573,Terminal de Barbosa,terminal,CO000353,Santander,Barbosa,5.9305838,-73.6192053,legacy,0,,
+CO001573,Barbosa,stop,CO000353,Santander,Barbosa,5.930208,-73.619543,manual,1,,"2026-12-03 handmatig nagekeken op de OSM-kaart, was 5.9305838,-73.6192053 (Barbosa heeft geen terminal; halte langs de weg waar verschillende bedrijven een kantoor hebben; was ""Terminal de Barbosa"", kind terminal)"
 CO001574,Terminal de Landazuri,terminal,CO001243,Santander,Landazuri,6.220139,-73.8113787,legacy,0,,
 CO001575,Terminal de Malaga,terminal,CO001255,Santander,Malaga,6.7017839,-72.7320852,legacy,0,,
 CO001576,Terminal de Gambita,terminal,CO001116,Santander,Gambita,5.94646,-73.34562,legacy,0,,
