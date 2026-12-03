@@ -2190,7 +2190,7 @@ CO002228,Terminal De Montecristo,terminal,CO000479,Bolívar,Montecristo,,,,0,,
 CO002229,Terminal De Norosi,terminal,CO000469,Bolívar,Norosi,,,,0,,
 CO002230,Terminal De Morales,terminal,CO000470,Bolívar,Morales,8.2779060,-73.8680680,manual,1,,"handmatig gecontroleerd (Morales, Bolívar, bij de rivier tegenover Gamarra)"
 CO002231,Terminal De Soplaviento,terminal,CO000474,Bolívar,Soplaviento,,,,0,,
-CO002232,Terminal de Moniquira,terminal,CO000500,Boyacá,Moniquirá,5.8785671,-73.5704699,osm,0,,
+CO002232,Moniquirá,stop,CO000500,Boyacá,Moniquirá,5.878607,-73.570426,manual,1,,"2026-12-03 handmatig nagekeken op de OSM-kaart, was 5.8785671,-73.5704699 (Moniquirá heeft geen terminal; was ""Terminal de Moniquira"", kind terminal)"
 CO002233,Terminal de Montelibano,terminal,CO000897,Córdoba,Montelibano,,,,0,,
 CO002234,Terminal De Mompox,terminal,CO000504,Bolívar,Mompox,9.237537,-74.4277242,legacy,0,,
 CO002235,Terminal de Mongui,terminal,CO000482,Boyacá,Monguí,,,,0,,
