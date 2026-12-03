@@ -1813,7 +1813,7 @@ CO001841,Terminal de Tulua,terminal,CO001230,Valle del Cauca,Tulua,4.0966754,-76
 CO001842,Terminal de Doncello,terminal,CO000331,Caquetá,Doncello,1.6817463,-75.2853322,legacy,0,,
 CO001843,Terminal de Chinchina,terminal,CO000617,Caldas,Chinchina,4.98485,-75.60716,legacy,0,,
 CO001844,Terminal de Cienaga,terminal,CO000823,Magdalena,Cienaga,11.0054309,-74.249177,legacy,0,,
-CO001845,Terminal de Cimitarra,terminal,CO000828,Santander,Cimitarra,6.3137303,-73.947695,legacy,0,,
+CO001845,Cimitarra,stop,CO000828,Santander,Cimitarra,6.3137303,-73.947695,manual,1,,"2026-12-03 positie bevestigd op de kaart (Cimitarra heeft geen terminal; was ""Terminal de Cimitarra"", kind terminal)"
 CO001846,Terminal de Coconuco,terminal,CO000761,Cauca,Coconuco,,,,0,,
 CO001847,Terminal de Calarca,terminal,CO000767,Quindío,Calarca,4.5236864,-75.6414423,legacy,0,,
 CO001848,Terminal de Camarones,terminal,CO000768,La Guajira,Camarones,11.4232388,-73.0634446,legacy,0,,
