@@ -554,7 +554,7 @@ CO000553,R Grande,city,,Boyacá,R Grande,,,,0,,
 CO000554,Rancho Grande,city,,Boyacá,Rancho Grande,5.3261373,-73.2179670,osm,0,,
 CO000555,San Eduardo,city,,Boyacá,San Eduardo,5.2235541,-73.0768314,legacy,0,,
 CO000556,San Mateo,city,,Boyacá,San Mateo,6.40178,-72.55557,legacy,0,,
-CO000557,Santa Sofia,city,,Boyacá,Santa Sofia,5.7137582,-73.6021125,legacy,0,,
+CO000557,Santa Sofía,city,,Boyacá,Santa Sofia,5.7137582,-73.6021125,manual,1,,"2026-12-03 positie bevestigd: parque central, geen terminal"
 CO000558,Rio Viejo,city,,Bolívar,Rio Viejo,8.5869742,-73.8388939,osm,0,,
 CO000559,San Cristobal,city,,Bolívar,San Cristobal,10.3940196,-75.0651165,osm,0,,
 CO000560,San Estanislao,city,,Bolívar,San Estanislao,10.3992064,-75.1506023,osm,0,,
@@ -1974,7 +1974,6 @@ CO002005,Terminal de EL Bordo,terminal,CO000579,Cauca,El Bordo,2.1158680,-76.984
 CO002006,Terminal de El Dificil,terminal,CO000672,Magdalena,El Dificil,9.8472946,-74.240816,legacy,0,,
 CO002007,Campo Dos,stop,,,,8.4907953,-72.6394797,osm,0,,
 CO002008,La Virginia Parque Principal ,stop,CO001126,Risaralda,La Virginia,4.9014151,-75.8841820,photon,0,,photon: poi
-CO002009,Terminal De Santa Sofia,terminal,CO000557,Boyacá,Santa Sofia,5.7137582,-73.6021125,legacy,0,,
 CO002010,Terminal De Cilos,terminal,CO000831,Norte de Santander,Cilos,,,,0,,
 CO002011,Terminal De La Virginia,terminal,CO001126,Risaralda,La Virginia,4.8934145,-75.8830128,osm,0,,
 CO002012,El Ejido Parque principal,stop,CO000632,Nariño,El Ejido,,,,0,,
