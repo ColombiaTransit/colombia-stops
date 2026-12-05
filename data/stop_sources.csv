@@ -461,6 +461,8 @@ osm,node/316614268,La Palma,CO000913,fuzzy,,2026-10-23,2026-10-23
 osm,node/316615997,Sasaima,CO000854,fuzzy,,2026-10-23,2026-10-23
 osm,node/317348776,Riosucio,CO000738,fuzzy,,2026-10-23,2026-10-23
 osm,node/317966332,Santuario,CO001144,fuzzy,,2026-10-23,2026-10-23
+osm,node/317969464,Mistrató,CO002967,manual,,2026-12-05,2026-12-05
+osm,node/317969650,Guática,CO002968,manual,,2026-12-05,2026-12-05
 osm,node/317973127,Anserma,CO000025,fuzzy,,2026-10-23,2026-10-23
 osm,node/317976418,Supía,CO000784,fuzzy,,2026-10-23,2026-10-23
 osm,node/3188617105,Tibasosa,CO000420,fuzzy,,2026-10-23,2026-10-23
@@ -508,6 +510,8 @@ osm,node/368595508,Necoclí,CO000153,fuzzy,,2026-10-23,2026-10-23
 osm,node/3715062228,Estación Exposiciones,CO001436,manual,,2026-12-01,2026-12-01
 osm,node/372319140,Puerto Santander,CO000971,fuzzy,,2026-10-23,2026-10-23
 osm,node/3729883240,Gaitania,CO001115,fuzzy,,2026-10-23,2026-10-23
+osm,node/3790565845,La Isla,CO002970,manual,,2026-12-05,2026-12-05
+osm,node/3797242544,Remolinos,CO002971,manual,,2026-12-05,2026-12-05
 osm,node/3801349598,Transportes Apía S.A.,CO001874,fuzzy,,2026-10-23,2026-10-23
 osm,node/3874796905,San Joaquín,CO001663,fuzzy,,2026-10-23,2026-10-23
 osm,node/3931812358,Liborina,CO001371,fuzzy,,2026-10-23,2026-10-23
@@ -746,6 +750,7 @@ osm,node/703168475,Ricaurte,CO000868,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168478,Nilo,CO002849,manual,,2026-12-01,2026-12-01
 osm,node/703168485,Viani,CO002785,manual,0.9,,
 osm,node/703168496,San Juan de Rioseco,CO002786,manual,0.9,,
+osm,node/703168500,Belén de Umbría,CO002966,manual,,2026-12-05,2026-12-05
 osm,node/703168530,Quinchía,CO002965,manual,,2026-12-05,2026-12-05
 osm,node/703168558,Puerto Salgar,CO000922,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168562,Arbeláez,CO000258,fuzzy,,2026-10-23,2026-10-23
@@ -1225,6 +1230,7 @@ osm,node/703490438,Petrólea,CO001274,fuzzy,,2026-10-23,2026-10-23
 osm,node/703490831,La Dorada,CO000982,fuzzy,,2026-10-23,2026-10-23
 osm,node/703490927,La Hormiga,CO002571,fuzzy,,2026-10-23,2026-10-23
 osm,node/703491518,Puerto Umbria,CO002572,fuzzy,,2026-10-23,2026-10-23
+osm,node/703495077,Santa Ana,CO002969,manual,,2026-12-05,2026-12-05
 osm,node/703512686,Villa Colombia,CO002893,manual,,2026-12-01,2026-12-01
 osm,node/703512768,El Tiple,CO002891,manual,,2026-12-01,2026-12-01
 osm,node/703512921,Loboguerrero,CO001195,fuzzy,,2026-10-23,2026-10-23
