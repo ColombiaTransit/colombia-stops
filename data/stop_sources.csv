@@ -650,6 +650,7 @@ osm,node/6481315093,Puerto Rico,CO001151,fuzzy,,2026-10-23,2026-10-23
 osm,node/6496369332,Puerto Lleras,CO000936,fuzzy,,2026-10-23,2026-10-23
 osm,node/6504788885,Terminal de Transportes La Dorada,CO001925,fuzzy,,2026-10-23,2026-10-23
 osm,node/6506331785,Terminal de trasporte intermunicipal,CO001759,fuzzy,,2026-10-23,2026-10-23
+osm,node/6563290280,Marsella,CO002957,manual,,2026-12-05,2026-12-05
 osm,node/6589534592,Terminal de Transportes La Unión,CO001647,fuzzy,,2026-10-23,2026-10-23
 osm,node/6606631543,Terminal de Siachoque,CO002328,fuzzy,,2026-10-23,2026-10-23
 osm,node/667522210,Coyaima,CO000880,fuzzy,,2026-10-23,2026-10-23
@@ -1301,6 +1302,7 @@ osm,way/1435728239,,CO001581,fuzzy,,2026-10-23,2026-10-23
 osm,way/1479974199,Terminal Terrestre - Paz de Ariporo,CO001543,fuzzy,,2026-10-23,2026-10-23
 osm,way/1539240554,Terminal de Transporte La Unión,CO001469,fuzzy,,2026-10-23,2026-10-23
 osm,way/258340209,Terminal de Transportes de Garzón,CO002549,fuzzy,,2026-10-23,2026-10-23
+osm,way/357490970,Terminal de transporte,CO002958,manual,,2026-12-05,2026-12-05
 osm,way/392189555,Terminal de Transporte,CO001490,manual,,2026-12-01,2026-12-01
 osm,way/404996039,Portal de Soledad,CO001737,fuzzy,,2026-10-23,2026-10-23
 osm,way/42744277,Terminal,CO002258,fuzzy,,2026-10-23,2026-10-23
