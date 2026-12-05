@@ -452,7 +452,7 @@ CO000451,Cuitiva,city,,Boyacá,Cuitiva,5.5802753,-72.9661605,osm,0,,
 CO000452,Chiquiza,city,,Boyacá,Chiquiza,5.6053336,-73.4849171,osm,0,,
 CO000453,Firavitoba,city,,Boyacá,Firavitoba,5.6691880,-72.9933907,osm,0,,
 CO000454,Floresta,city,,Boyacá,Floresta,5.8598286,-72.9188214,osm,0,,
-CO000455,Gachantiva,city,,Boyacá,Gachantiva,5.7521949,-73.5490485,legacy,0,,
+CO000455,Gachantivá,city,,Boyacá,Gachantiva,5.7521949,-73.5490485,manual,1,,"2026-12-03 positie bevestigd: parque central, geen terminal"
 CO000456,Gameza,city,,Boyacá,Gameza,5.8019513,-72.8049747,osm,0,,
 CO000457,Guacamayas,city,,Boyacá,Guacamayas,6.4596684,-72.5011786,legacy,0,,
 CO000458,Jenesano,city,,Boyacá,Jenesano,5.3854342,-73.3644324,osm,0,,
@@ -464,7 +464,7 @@ CO000463,Zambrano,city,,Bolívar,Zambrano,9.7414779,-74.8177731,osm,0,,
 CO000464,Caldas,city,,Boyacá,Caldas,5.5545940,-73.8654589,osm,0,,
 CO000465,Cerinza,city,,Boyacá,Cerinza,5.9542675,-72.9542065,legacy,0,,
 CO000466,Chita,city,,Boyacá,Chita,6.1871931,-72.4727005,legacy,0,,
-CO000467,Chitaraque,city,,Boyacá,Chitaraque,6.0279763,-73.4469335,osm,0,,
+CO000467,Chitaraque,city,,Boyacá,Chitaraque,6.027838,-73.446543,manual,1,,"2026-12-03 handmatig nagekeken op de OSM-kaart: parque central, geen terminal, was 6.0279763,-73.4469335"
 CO000468,Chivata,city,,Boyacá,Chivata,5.5573419,-73.2830433,osm,0,,
 CO000469,Norosi,city,,Bolívar,Norosi,8.5286329,-74.0384079,osm,0,,
 CO000470,Morales,city,,Bolívar,Morales,8.2763913,-73.8680272,osm,0,,
@@ -554,7 +554,7 @@ CO000553,R Grande,city,,Boyacá,R Grande,,,,0,,
 CO000554,Rancho Grande,city,,Boyacá,Rancho Grande,5.3261373,-73.2179670,osm,0,,
 CO000555,San Eduardo,city,,Boyacá,San Eduardo,5.2235541,-73.0768314,legacy,0,,
 CO000556,San Mateo,city,,Boyacá,San Mateo,6.40178,-72.55557,legacy,0,,
-CO000557,Santa Sofia,city,,Boyacá,Santa Sofia,5.7137582,-73.6021125,legacy,0,,
+CO000557,Santa Sofía,city,,Boyacá,Santa Sofia,5.7137582,-73.6021125,manual,1,,"2026-12-03 positie bevestigd: parque central, geen terminal"
 CO000558,Rio Viejo,city,,Bolívar,Rio Viejo,8.5869742,-73.8388939,osm,0,,
 CO000559,San Cristobal,city,,Bolívar,San Cristobal,10.3940196,-75.0651165,osm,0,,
 CO000560,San Estanislao,city,,Bolívar,San Estanislao,10.3992064,-75.1506023,osm,0,,
@@ -1552,7 +1552,7 @@ CO001569,Terminal De Carpintero,terminal,CO000751,Santander,Carpintero,,,,0,,
 CO001570,Terminal de Tauramena,terminal,CO000753,Casanare,Tauramena,5.0188996,-72.7506349,photon,0,,photon: house
 CO001571,Terminal de Pasto,terminal,CO001266,Nariño,Pasto,1.1982307,-77.2693383,legacy,0,https://terminalpasto.gov.co/,
 CO001572,Terminal de Papayal,terminal,CO001269,Santander,Papayal,,,,0,,
-CO001573,Terminal de Barbosa,terminal,CO000353,Santander,Barbosa,5.9305838,-73.6192053,legacy,0,,
+CO001573,Barbosa,stop,CO000353,Santander,Barbosa,5.930208,-73.619543,manual,1,,"2026-12-03 handmatig nagekeken op de OSM-kaart, was 5.9305838,-73.6192053 (Barbosa heeft geen terminal; halte langs de weg waar verschillende bedrijven een kantoor hebben; was ""Terminal de Barbosa"", kind terminal)"
 CO001574,Terminal de Landazuri,terminal,CO001243,Santander,Landazuri,6.220139,-73.8113787,legacy,0,,
 CO001575,Terminal de Malaga,terminal,CO001255,Santander,Malaga,6.7017839,-72.7320852,legacy,0,,
 CO001576,Terminal de Gambita,terminal,CO001116,Santander,Gambita,5.94646,-73.34562,legacy,0,,
@@ -1695,7 +1695,6 @@ CO001720,Terminal De Paya,terminal,CO000437,Boyacá,Paya,,,,0,,
 CO001721,Terminal De Saboya,terminal,CO000442,Boyacá,Saboya,,,,0,,
 CO001722,Terminal De Sachica,terminal,CO000443,Boyacá,Sachica,5.5879392,-73.5323512,photon,0,,photon: street
 CO001723,Terminal De Samaca,terminal,CO000444,Boyacá,Samaca,5.4917705,-73.4853225,photon,0,,photon: poi
-CO001724,Terminal De Gachantiva,terminal,CO000455,Boyacá,Gachantiva,5.7521949,-73.5490485,legacy,0,,
 CO001725,Terminal De Gameza,terminal,CO000456,Boyacá,Gameza,,,,0,,
 CO001726,Terminal De Labranzagrande,terminal,CO000397,Boyacá,Labranzagrande,,,,0,,
 CO001727,Terminal De Maripi,terminal,CO000398,Boyacá,Maripi,,,,0,,
@@ -1813,7 +1812,7 @@ CO001841,Terminal de Tulua,terminal,CO001230,Valle del Cauca,Tulua,4.0966754,-76
 CO001842,Terminal de Doncello,terminal,CO000331,Caquetá,Doncello,1.6817463,-75.2853322,legacy,0,,
 CO001843,Terminal de Chinchina,terminal,CO000617,Caldas,Chinchina,4.98485,-75.60716,legacy,0,,
 CO001844,Terminal de Cienaga,terminal,CO000823,Magdalena,Cienaga,11.0054309,-74.249177,legacy,0,,
-CO001845,Terminal de Cimitarra,terminal,CO000828,Santander,Cimitarra,6.3137303,-73.947695,legacy,0,,
+CO001845,Cimitarra,stop,CO000828,Santander,Cimitarra,6.3137303,-73.947695,manual,1,,"2026-12-03 positie bevestigd op de kaart (Cimitarra heeft geen terminal; was ""Terminal de Cimitarra"", kind terminal)"
 CO001846,Terminal de Coconuco,terminal,CO000761,Cauca,Coconuco,,,,0,,
 CO001847,Terminal de Calarca,terminal,CO000767,Quindío,Calarca,4.5236864,-75.6414423,legacy,0,,
 CO001848,Terminal de Camarones,terminal,CO000768,La Guajira,Camarones,11.4232388,-73.0634446,legacy,0,,
@@ -1974,7 +1973,6 @@ CO002005,Terminal de EL Bordo,terminal,CO000579,Cauca,El Bordo,2.1158680,-76.984
 CO002006,Terminal de El Dificil,terminal,CO000672,Magdalena,El Dificil,9.8472946,-74.240816,legacy,0,,
 CO002007,Campo Dos,stop,,,,8.4907953,-72.6394797,osm,0,,
 CO002008,La Virginia Parque Principal ,stop,CO001126,Risaralda,La Virginia,4.9014151,-75.8841820,photon,0,,photon: poi
-CO002009,Terminal De Santa Sofia,terminal,CO000557,Boyacá,Santa Sofia,5.7137582,-73.6021125,legacy,0,,
 CO002010,Terminal De Cilos,terminal,CO000831,Norte de Santander,Cilos,,,,0,,
 CO002011,Terminal De La Virginia,terminal,CO001126,Risaralda,La Virginia,4.8934145,-75.8830128,osm,0,,
 CO002012,El Ejido Parque principal,stop,CO000632,Nariño,El Ejido,,,,0,,
@@ -2116,7 +2114,6 @@ CO002152,Terminal De Chasques,terminal,CO000427,Boyacá,Chasques,,,,0,,
 CO002153,Terminal De Chivata,terminal,CO000468,Boyacá,Chivata,,,,0,,
 CO002154,Terminal De Chiquiza,terminal,CO000452,Boyacá,Chiquiza,,,,0,,
 CO002155,Terminal De Chita,terminal,CO000466,Boyacá,Chita,6.1871931,-72.4727005,legacy,0,,
-CO002156,Terminal De Chitaraque,terminal,CO000467,Boyacá,Chitaraque,,,,0,,
 CO002157,Terminal De Chinauta,terminal,CO000598,Cundinamarca,Chinauta,,,,0,,
 CO002158,Terminal De Chinavita,terminal,CO000493,Boyacá,Chinavita,,,,0,,
 CO002159,Terminal De Chiquinquira,terminal,CO000502,Boyacá,Chiquinquira,5.6097372,-73.8238036,legacy,0,https://www.terminaldechiquinquira.com/,
@@ -2190,7 +2187,7 @@ CO002228,Terminal De Montecristo,terminal,CO000479,Bolívar,Montecristo,,,,0,,
 CO002229,Terminal De Norosi,terminal,CO000469,Bolívar,Norosi,,,,0,,
 CO002230,Terminal De Morales,terminal,CO000470,Bolívar,Morales,8.2779060,-73.8680680,manual,1,,"handmatig gecontroleerd (Morales, Bolívar, bij de rivier tegenover Gamarra)"
 CO002231,Terminal De Soplaviento,terminal,CO000474,Bolívar,Soplaviento,,,,0,,
-CO002232,Terminal de Moniquira,terminal,CO000500,Boyacá,Moniquirá,5.8785671,-73.5704699,osm,0,,
+CO002232,Moniquirá,stop,CO000500,Boyacá,Moniquirá,5.878607,-73.570426,manual,1,,"2026-12-03 handmatig nagekeken op de OSM-kaart, was 5.8785671,-73.5704699 (Moniquirá heeft geen terminal; was ""Terminal de Moniquira"", kind terminal)"
 CO002233,Terminal de Montelibano,terminal,CO000897,Córdoba,Montelibano,,,,0,,
 CO002234,Terminal De Mompox,terminal,CO000504,Bolívar,Mompox,9.237537,-74.4277242,legacy,0,,
 CO002235,Terminal de Mongui,terminal,CO000482,Boyacá,Monguí,,,,0,,
@@ -2254,7 +2251,7 @@ CO002293,Guayatá,stop,CO000488,Boyacá,Guayata,4.9651325,-73.4907971,manual,1,,
 CO002294,Terminal de Bolivia,terminal,CO000497,Huila,Bolivia,,,,0,,"NIET EXPORTEREN: plek niet te vinden; Bolivia: Coomotor Mixtos Norte bus 174 Neiva - Romero (155 min) - Bolivia (180); vereda van Tello (Huila), een paar huizen langs een weg"
 CO002295,Terminal de Mosquera,terminal,CO000894,Cundinamarca,Mosquera,4.7057650,-74.2304890,manual,1,,handmatig: straatpunt Carrera 21 # 2-79 (geen echte terminal)
 CO002296,Terminal de Guateque,terminal,CO000487,Boyacá,Guateque,5.0076267,-73.4743612,legacy,0,,
-CO002297,Terminal de Tunja,terminal,CO000520,Boyacá,Tunja,5.528721,-73.3598113,legacy,0,,
+CO002297,Terminal de Tunja,terminal,CO000520,Boyacá,Tunja,5.5286316,-73.3599117,manual,1,,"2026-12-03 handmatig nagekeken op de OSM-kaart: Terminal de Transporte de Tunja, was 5.528721,-73.3598113"
 CO002298,Terminal de Horizonte,terminal,CO001023,Huila,Horizonte,,,,0,,
 CO002299,Terminal de Hotel,terminal,CO001024,Huila,Hotel,,,,0,,
 CO002300,Terminal de Mollitas,terminal,CO001052,Huila,Mollitas,,,,0,,
@@ -2810,3 +2807,21 @@ CO002931,La Hondura,stop,CO000129,Antioquia,Betulia,6.21843,-75.89218,manual,1,,
 CO002932,Purco,stop,CO000129,Antioquia,Betulia,6.22189,-75.92012,manual,1,,"Surandina-halte (Google Maps) aan de weg Cangrejo - Altamira; Surandina R03; 2026-12-02 positie handmatig nagekeken op de OSM-kaart; 2026-12-02 op de weg gezet (route-lijn GraphHopper), was 6.2222681,-75.9171221"
 CO002933,La Barca de Los Pobres,stop,CO000122,Antioquia,Concordia,6.08798,-75.85598,manual,1,,"Surandina-halte (Google Maps) aan Ruta 25B tussen La Comiá en Arbolitos; Surandina R03/R04; 2026-12-02 positie handmatig nagekeken op de OSM-kaart; 2026-12-02 op de weg gezet (route-lijn GraphHopper), was 6.088847,-75.8587553"
 CO002934,Valencia,city,,Córdoba,Valencia,8.25855,-76.14828,manual,1,,cabecera municipal; naast de weg bij het parque principal; Tucurá Villanueva-route via Valencia; 2026-12-02 positie handmatig nagekeken op de OSM-kaart
+CO002935,Terminal de Toca,terminal,CO000522,Boyacá,Toca,5.566259,-73.185854,manual,1,,kleine terminal met enkele stands; Cotransricaurte Toca - Tunja; 2026-12-03 positie handmatig nagekeken op de OSM-kaart
+CO002936,Guavatá,city,,Santander,Guavatá,5.956363,-73.700066,manual,1,,cabecera municipal; halte naast de weg; Cotransricaurte Barbosa - Guavatá; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/360214627
+CO002937,Sucre (Santander),city,,Santander,Sucre,5.917819,-73.791760,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Barbosa - Sucre; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM way/681754011"
+CO002938,El Peñón (Santander),city,,Santander,El Peñón,6.053940,-73.816817,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Barbosa - Peñón; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/703169167"
+CO002939,La Belleza,city,,Santander,La Belleza,5.858679,-73.965572,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Barbosa - La Belleza; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/703169034"
+CO002940,Florián,city,,Santander,Florián,5.802430,-73.971055,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Barbosa - Florián; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM way/512360963"
+CO002941,San Benito,city,,Santander,San Benito,6.125418,-73.509527,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Barbosa - San Benito; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM way/1413970745"
+CO002942,Togüí,city,,Boyacá,Togüí,5.937972,-73.513279,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Moniquirá - Togüí; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/6388478425"
+CO002943,Santa Helena del Opón,city,,Santander,Santa Helena del Opón,6.338876,-73.617231,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Barbosa - Santa Helena; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/703169223"
+CO002944,La Quitaz,stop,CO002939,Santander,La Belleza,5.934255,-74.010944,manual,1,,"corregimiento van La Belleza; parque central, geen terminal; Cotransricaurte Barbosa - La Quitaz; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM way/512361097"
+CO002945,Los Valles,stop,CO002939,Santander,La Belleza,5.903284,-74.076184,manual,1,,"vereda van La Belleza; halte naast de weg, geen terminal; Cotransricaurte Barbosa - Los Valles; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/703520352"
+CO002946,La Granja (Sucre),stop,CO002937,Santander,Sucre,5.926996,-73.919948,manual,1,,vereda van Sucre (Santander); halte naast de weg; Cotransricaurte Barbosa - La Granja; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/703520455
+CO002947,San Martín (San Pablo de Borbur),stop,,Boyacá,San Pablo de Borbur,5.66281,-74.12579,manual,1,,vereda van San Pablo de Borbur (Boyacá); halte naast de weg; Cotransricaurte Barbosa - San Martín; 2026-12-03 positie handmatig nagekeken op de OSM-kaart; OSM node/703228925
+CO002948,San Ignacio (Saboyá),stop,CO000442,Boyacá,Saboyá,5.6512258,-73.7234787,manual,1,,vereda van Saboyá (Boyacá); OSM-punt (locality); Cotransricaurte Barbosa - San Ignacio; 2026-12-05 positie handmatig nagekeken op de OSM-kaart; OSM node/703229534
+CO002949,La Sabana (Pauna),stop,CO000409,Boyacá,Pauna,5.733329,-74.042616,manual,1,,vereda van Pauna (Boyacá); halte naast de weg; Cotransricaurte Barbosa - La Sabana; 2026-12-05 positie handmatig nagekeken op de OSM-kaart; OSM node/703229186
+CO002950,La Aguada,city,,Santander,La Aguada,6.162337,-73.522450,manual,1,,"cabecera municipal; parque central, geen terminal; Cotransricaurte Barbosa - La Aguada; 2026-12-05 positie handmatig nagekeken op de OSM-kaart"
+CO002951,Guacamayo,city,,Santander,El Guacamayo,6.246017,-73.496802,manual,1,,"cabecera municipal (El Guacamayo); naast het parque, geen terminal; Cotransricaurte Barbosa - Guacamayo; 2026-12-05 positie handmatig nagekeken op de OSM-kaart"
+CO002952,La Aragua,stop,CO002943,Santander,Santa Helena del Opón,6.4671,-73.64739,manual,1,,centro poblado van Santa Helena del Opón; naast het parque central; Cotransricaurte schrijft 'La Arugua' (Barbosa - La Arugua); 2026-12-05 positie handmatig nagekeken op de OSM-kaart

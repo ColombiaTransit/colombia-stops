@@ -115,7 +115,7 @@ legacy,Fortul,Fortul (Terminal de Fortul),CO001562,exact,,,
 legacy,Frontino,Frontino (Antioquia),CO001427,exact,,,
 legacy,Fundacion,Fundacion (Magdalena),CO001828,exact,,,
 legacy,GAMBITA,Gámbita (Santander),CO001576,exact,,,
-legacy,Gachantiva,Gachantivá (Boyacá),CO001724,exact,,,
+legacy,Gachantiva,Gachantivá (Boyacá),CO000455,exact,,,
 legacy,Gallego,Gallego (Huíla),CO001830,exact,,,
 legacy,Gamarra,Gamarra (Cesar),CO001831,exact,,,
 legacy,Garagoa,Garagoa (Boyacá),CO001764,exact,,,
@@ -275,7 +275,7 @@ legacy,SantaFeDeAntioquia,Santa Fe De Antioquia,CO001308,exact,,,
 legacy,SantaRosa,Santa Rosa,CO000594,new,,,
 legacy,SantaRosaDeOsos,Santa Rosa De Osos (Antioquia),CO001531,exact,,,
 legacy,SantaRosaDeViterbo,Santa Rosa De Viterbo (Boyacá),CO002144,exact,,,
-legacy,SantaSofía,Santa Sofía (Boyacá),CO002009,exact,,,
+legacy,SantaSofía,Santa Sofía (Boyacá),CO000557,exact,,,
 legacy,Santana,Santana (Putumayo),CO002589,exact,,,
 legacy,SantanaBOY,Santana (Boyacá),CO001809,exact,,,
 legacy,Silvania,Silvania (Cundinamarca),CO002384,exact,,,
@@ -498,6 +498,7 @@ osm,node/357918142,Bochalema,CO000566,fuzzy,,2026-10-23,2026-10-23
 osm,node/358363397,Chiriguaná,CO000615,fuzzy,,2026-10-23,2026-10-23
 osm,node/359102548,El Zulia,CO000685,fuzzy,,2026-10-23,2026-10-23
 osm,node/359238122,La Gabarra,CO000969,fuzzy,,2026-10-23,2026-10-23
+osm,node/360214627,Guavatá,CO002936,manual,,2026-12-03,2026-12-03
 osm,node/360217157,La Gloria,CO000655,fuzzy,,2026-10-23,2026-10-23
 osm,node/360218150,Hatillo de Loba,CO000586,fuzzy,,2026-10-23,2026-10-23
 osm,node/361404368,Túquerres,CO001219,fuzzy,,2026-10-23,2026-10-23
@@ -641,6 +642,7 @@ osm,node/629686336,Saboyá,CO000442,fuzzy,,2026-10-23,2026-10-23
 osm,node/6333409533,Maripí,CO000398,fuzzy,,2026-10-23,2026-10-23
 osm,node/6372506300,Valle de San José,CO001005,fuzzy,,2026-10-23,2026-10-23
 osm,node/6388478099,Confines,CO000873,fuzzy,,2026-10-23,2026-10-23
+osm,node/6388478425,Togüí,CO002942,manual,,2026-12-03,2026-12-03
 osm,node/6435604765,Sibundoy,CO001148,fuzzy,,2026-10-23,2026-10-23
 osm,node/6448570985,Berlinastur Mamatoco (Santa Marta),CO002875,manual,,2026-12-01,2026-12-01
 osm,node/6481315093,Puerto Rico,CO001151,fuzzy,,2026-10-23,2026-10-23
@@ -808,15 +810,18 @@ osm,node/703169028,Pauna,CO000409,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169030,San Pablo de Borbur,CO000392,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169032,Albania,CO000114,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169033,Otanche,CO000405,fuzzy,,2026-10-23,2026-10-23
+osm,node/703169034,La Belleza,CO002939,manual,,2026-12-03,2026-12-03
 osm,node/703169038,Cómbita,CO000446,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169041,Arcabuco,CO002513,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169042,Tuta,CO000410,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169150,Sotaquirá,CO000414,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169163,Chipatá,CO000599,fuzzy,,2026-10-23,2026-10-23
+osm,node/703169167,El Peñón (Santander),CO002938,manual,,2026-12-03,2026-12-03
 osm,node/703169179,Suaita,CO001223,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169180,Chitaraque,CO000467,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169182,Charalá,CO000611,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169209,Galán,CO001113,fuzzy,,2026-10-23,2026-10-23
+osm,node/703169223,Santa Helena del Opón,CO002943,manual,,2026-12-03,2026-12-03
 osm,node/703169230,Chima,CO000600,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169252,Ayapel,CO000320,fuzzy,,2026-10-23,2026-10-23
 osm,node/703169253,Montelíbano,CO000897,fuzzy,,2026-10-23,2026-10-23
@@ -1081,7 +1086,10 @@ osm,node/703227324,Rancho Grande,CO000554,fuzzy,,2026-10-23,2026-10-23
 osm,node/703227339,Juracambita,CO000428,fuzzy,,2026-10-23,2026-10-23
 osm,node/703228429,Puerto Serviez,CO000577,fuzzy,,2026-10-23,2026-10-23
 osm,node/703228530,Buenos Aires,CO000167,fuzzy,,2026-10-23,2026-10-23
+osm,node/703228925,San Martín (San Pablo de Borbur),CO002947,manual,,2026-12-03,2026-12-03
+osm,node/703229186,La Sabana (Pauna),CO002949,manual,,2026-12-05,2026-12-05
 osm,node/703229515,El Molino,CO000542,fuzzy,,2026-10-23,2026-10-23
+osm,node/703229534,San Ignacio (Saboyá),CO002948,manual,,2026-12-05,2026-12-05
 osm,node/703229912,El Barne,CO000355,fuzzy,,2026-10-23,2026-10-23
 osm,node/703231101,Cruz Colorada,CO000541,fuzzy,,2026-10-23,2026-10-23
 osm,node/703234148,Mojarras,CO000730,fuzzy,,2026-10-23,2026-10-23
@@ -1216,6 +1224,8 @@ osm,node/703512947,Dapa,CO002894,manual,,2026-12-01,2026-12-01
 osm,node/703512975,Rozo,CO002890,manual,,2026-12-01,2026-12-01
 osm,node/703513253,La Paila,CO001244,fuzzy,,2026-10-23,2026-10-23
 osm,node/703517933,Palmarito,CO001137,fuzzy,,2026-10-23,2026-10-23
+osm,node/703520352,Los Valles,CO002945,manual,,2026-12-03,2026-12-03
+osm,node/703520455,La Granja (Sucre),CO002946,manual,,2026-12-03,2026-12-03
 osm,node/703521318,Olival,CO002565,fuzzy,,2026-10-23,2026-10-23
 osm,node/703521418,Guamera,CO001051,fuzzy,,2026-10-23,2026-10-23
 osm,node/703521452,El Cerro,CO000658,fuzzy,,2026-10-23,2026-10-23
@@ -1281,6 +1291,7 @@ osm,way/1275153718,Terminal de buses sabaneta,CO001323,fuzzy,,2026-10-23,2026-10
 osm,way/1319885176,Terminal de Transportes de Bucaramanga,CO001870,fuzzy,,2026-10-23,2026-10-23
 osm,way/1390819250,Terminal de Transporte,CO001594,fuzzy,,2026-10-23,2026-10-23
 osm,way/1413158750,,CO002415,fuzzy,,2026-10-23,2026-10-23
+osm,way/1413970745,San Benito,CO002941,manual,,2026-12-03,2026-12-03
 osm,way/142912717,Terminal de Transportes de Villavicencio,CO002091,fuzzy,,2026-10-23,2026-10-23
 osm,way/1435728239,,CO001581,fuzzy,,2026-10-23,2026-10-23
 osm,way/1479974199,Terminal Terrestre - Paz de Ariporo,CO001543,fuzzy,,2026-10-23,2026-10-23
@@ -1290,10 +1301,13 @@ osm,way/392189555,Terminal de Transporte,CO001490,manual,,2026-12-01,2026-12-01
 osm,way/404996039,Portal de Soledad,CO001737,fuzzy,,2026-10-23,2026-10-23
 osm,way/42744277,Terminal,CO002258,fuzzy,,2026-10-23,2026-10-23
 osm,way/440529677,Terminal de La Loma Cruce,CO002531,manual,0.9,,
+osm,way/512360963,Florián,CO002940,manual,,2026-12-03,2026-12-03
+osm,way/512361097,La Quitaz,CO002944,manual,,2026-12-03,2026-12-03
 osm,way/546124166,,CO001355,fuzzy,,2026-10-23,2026-10-23
 osm,way/620519379,,CO002051,fuzzy,,2026-10-23,2026-10-23
 osm,way/668526430,Terminal Salento,CO002467,fuzzy,,2026-10-23,2026-10-23
 osm,way/674857770,Berlinas La 18 (Santa Marta),CO002874,manual,,2026-12-01,2026-12-01
+osm,way/681754011,Sucre (Santander),CO002937,manual,,2026-12-03,2026-12-03
 osm,way/701229168,Berlinas La 93 (Barranquilla),CO002872,manual,,2026-12-01,2026-12-01
 osm,way/798953439,Terminal de Transporte,CO001665,fuzzy,,2026-10-23,2026-10-23
 osm,way/933105007,Nevada - Cootragal,CO001564,fuzzy,,2026-10-23,2026-10-23
@@ -4196,7 +4210,7 @@ redbus,205287,Terminal De Cerinza,CO002061,new,,2026-10-23,2026-10-23
 redbus,205288,Chita,CO000466,new,,2026-10-23,2026-10-23
 redbus,205289,Terminal De Chita,CO002155,new,,2026-10-23,2026-10-23
 redbus,205290,Chitaraque,CO000467,new,,2026-10-23,2026-10-23
-redbus,205291,Terminal De Chitaraque,CO002156,new,,2026-10-23,2026-10-23
+redbus,205291,Terminal De Chitaraque,CO000467,new,,2026-10-23,2026-10-23
 redbus,205292,Chivata,CO000468,new,,2026-10-23,2026-10-23
 redbus,205293,Terminal De Chivata,CO002153,new,,2026-10-23,2026-10-23
 redbus,205294,Cienaga,CO000445,new,,2026-10-23,2026-10-23
@@ -4220,7 +4234,7 @@ redbus,205311,Terminal De Firavitoba,CO002176,new,,2026-10-23,2026-10-23
 redbus,205312,Floresta,CO000454,new,,2026-10-23,2026-10-23
 redbus,205313,Terminal De Floresta,CO002188,new,,2026-10-23,2026-10-23
 redbus,205314,Gachantiva,CO000455,new,,2026-10-23,2026-10-23
-redbus,205315,Terminal De Gachantiva,CO001724,new,,2026-10-23,2026-10-23
+redbus,205315,Terminal De Gachantiva,CO000455,new,,2026-10-23,2026-10-23
 redbus,205316,Gameza,CO000456,new,,2026-10-23,2026-10-23
 redbus,205317,Terminal De Gameza,CO001725,new,,2026-10-23,2026-10-23
 redbus,205318,Guacamayas,CO000457,new,,2026-10-23,2026-10-23
@@ -4294,7 +4308,7 @@ redbus,205474,Terminal De San Pablo,CO001678,new,,2026-10-23,2026-10-23
 redbus,205475,Santa Rosa De Viterbo,CO000591,new,,2026-10-23,2026-10-23
 redbus,205476,Terminal De Santa Rosa,CO002144,new,,2026-10-23,2026-10-23
 redbus,205539,Santa Sofia,CO000557,new,,2026-10-23,2026-10-23
-redbus,205540,Terminal De Santa Sofia,CO002009,new,,2026-10-23,2026-10-23
+redbus,205540,Terminal De Santa Sofia,CO000557,new,,2026-10-23,2026-10-23
 redbus,205634,LA UNION,CO002678,new,,2026-10-24,2026-10-24
 redbus,205781,Viota,CO000870,new,,2026-10-23,2026-10-23
 redbus,206003,Panachi,CO001268,new,,2026-10-23,2026-10-23
