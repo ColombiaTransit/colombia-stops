@@ -2829,3 +2829,5 @@ CO002953,Puente Nacional,city,,Santander,Puente Nacional,5.8770962,-73.6791063,o
 CO002954,Simijaca,city,,Cundinamarca,Simijaca,5.5024001,-73.8522181,osm,0,,cabecera municipal; OSM node/703168836 (place); bestemming Nueva Flota Boyacá (nuevaflotaboyaca.com.co/nuestras-rutas)
 CO002955,Tununguá,city,,Boyacá,Tununguá,5.7300168,-73.9329862,osm,0,,cabecera municipal; OSM node/703169031 (place); bestemming Nueva Flota Boyacá (nuevaflotaboyaca.com.co/nuestras-rutas)
 CO002956,Buenavista (Boyacá),city,,Boyacá,Buenavista,5.5116548,-73.9431070,osm,0,,cabecera municipal; OSM node/3937891178 (place); bestemming Nueva Flota Boyacá (nuevaflotaboyaca.com.co/nuestras-rutas)
+CO002957,Marsella,city,,Risaralda,Marsella,4.9367579,-75.7390439,osm,0,,cabecera municipal; OSM node/6563290280 (place=town); Cootransmar
+CO002958,Terminal de Marsella,terminal,CO002957,Risaralda,Marsella,4.9383498,-75.7357885,osm,0,,"OSM way/357490970 (amenity=bus_station ""Terminal de transporte""); Cootransmar Marsella - Pereira / Manizales"
