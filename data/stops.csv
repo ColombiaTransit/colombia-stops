@@ -2860,3 +2860,5 @@ CO002984,Viterbo,city,,Caldas,Viterbo,5.0618565,-75.8734996,osm,0,,cabecera muni
 CO002985,Asia (Viterbo),stop,,Caldas,Viterbo,5.0667822,-75.8504496,osm,0,,locality; parada Pereira - Viterbo (Transportes Viterbo / Zapata); OSM node/12235840577
 CO002986,La Marina (Santuario),stop,CO001144,Risaralda,Santuario,5.0558861,-75.9514106,osm,0,,locality; Tatamá Pueblo Rico - La Marina; OSM node/703494530
 CO002987,Playa Rica (Santuario),stop,CO001144,Risaralda,Santuario,4.9969616,-75.9074375,osm,0,,locality; Tatamá Pereira - Playa Rica; OSM node/3991321804
+CO002988,La Parada (Villa del Rosario),stop,CO000972,Norte de Santander,Villa Del Rosario,7.8175,-72.4565,manual,0,,NAKIJKEN: positie geschat; La Parada bij Puente Internacional Simón Bolívar; Corta Distancia Cúcuta - San Antonio
+CO002989,San Antonio del Táchira (Venezuela),city,,,San Antonio del Táchira,7.8147,-72.4436,manual,0,,"NAKIJKEN: positie geschat (centrum); Venezuela, estado Táchira - buiten Colombia, daarom zonder departement; Corta Distancia Cúcuta - San Antonio (binationaal)"
