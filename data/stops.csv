@@ -2855,3 +2855,8 @@ CO002979,Cootranscaguán (San Vicente del Caguán),office,CO000338,Caquetá,San 
 CO002980,La Victoria (Valle),city,,Valle del Cauca,La Victoria,4.5232502,-76.0357835,osm,0,,cabecera municipal (place=town); Coovictoria; OSM node/703168267
 CO002981,Coovictoria (La Victoria),office,CO002980,Valle del Cauca,La Victoria,4.5237544,-76.0356169,osm,0,,"OSM amenity=bus_station ""Coovictoria""; salida Coovictoria La Victoria - Cali / Tuluá / Cartago; OSM node/6338444904"
 CO002982,Coovictoria (Cartago),office,CO000769,Valle del Cauca,Cartago,4.7471126,-75.9117158,osm,0,,"OSM amenity=bus_station ""Coovictoria Ltda.""; despacho Cartago; OSM node/5125068579"
+CO002983,Pueblo Rico,city,,Risaralda,Pueblo Rico,5.2215789,-76.0302156,osm,0,,cabecera municipal (place=town); Transportes Tatamá; OSM node/6597947027
+CO002984,Viterbo,city,,Caldas,Viterbo,5.0618565,-75.8734996,osm,0,,cabecera municipal (place=town); Transportes Viterbo / Zapata; OSM node/317969119
+CO002985,Asia (Viterbo),stop,,Caldas,Viterbo,5.0667822,-75.8504496,osm,0,,locality; parada Pereira - Viterbo (Transportes Viterbo / Zapata); OSM node/12235840577
+CO002986,La Marina (Santuario),stop,CO001144,Risaralda,Santuario,5.0558861,-75.9514106,osm,0,,locality; Tatamá Pueblo Rico - La Marina; OSM node/703494530
+CO002987,Playa Rica (Santuario),stop,CO001144,Risaralda,Santuario,4.9969616,-75.9074375,osm,0,,locality; Tatamá Pereira - Playa Rica; OSM node/3991321804
