@@ -2849,3 +2849,6 @@ CO002973,Villahermosa,city,,Tolima,Villahermosa,5.0307458,-75.1165394,osm,0,,cab
 CO002974,Convenio (Líbano),stop,CO001013,Tolima,Líbano,4.9490432,-74.9940711,osm,0,,village; parada Cootralíbano Líbano - Ibagué; OSM node/703225306
 CO002975,Padilla (Lérida),stop,CO001178,Tolima,Lérida,4.9540844,-74.9673134,osm,0,,village; parada Cootralíbano Ibagué - Líbano; OSM node/291007896
 CO002976,La Sierra (Lérida),stop,CO001178,Tolima,Lérida,4.8016832,-74.9352233,osm,0,,village; parada Cootralíbano Líbano - Ibagué; OSM node/270730281
+CO002977,La Macarena,city,,Meta,La Macarena,2.1833828,-73.7857879,osm,0,,cabecera municipal (place=town); Cootranscaguán San Vicente del Caguán - La Macarena; OSM node/703168204
+CO002978,Puerto Cachicamo,stop,,Guaviare,San José del Guaviare,2.3241617,-73.3459133,osm,0,,village on the Guayabero; Cootranscaguán La Macarena - Puerto Cachicamo; OSM node/703321400
+CO002979,Cootranscaguán (San Vicente del Caguán),office,CO000338,Caquetá,San Vicente del Caguán,2.1131213,-74.7697347,manual,0,,"NAKIJKEN: taquilla Tv 4 #6-41, Barrio Puerto Redondo; positie = OSM place node San Vicente del Caguán (centrum), bij benadering; OSM node/404732744"
