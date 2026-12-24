@@ -471,6 +471,7 @@ osm,node/317973127,Anserma,CO000025,fuzzy,,2026-10-23,2026-10-23
 osm,node/317976418,Supía,CO000784,fuzzy,,2026-10-23,2026-10-23
 osm,node/3188617105,Tibasosa,CO000420,fuzzy,,2026-10-23,2026-10-23
 osm,node/3195634454,,CO001408,fuzzy,,2026-10-23,2026-10-23
+osm,node/321599774,Amaime,CO002993,manual,,2026-12-24,2026-12-24
 osm,node/321626047,Puerto Libertador,CO002895,manual,,2026-12-01,2026-12-01
 osm,node/321628330,San José de Uré,CO002910,manual,,2026-12-02,2026-12-02
 osm,node/321633105,Ciénaga de Oro,CO002596,fuzzy,,2026-10-23,2026-10-23
@@ -510,6 +511,7 @@ osm,node/360218150,Hatillo de Loba,CO000586,fuzzy,,2026-10-23,2026-10-23
 osm,node/361404368,Túquerres,CO001219,fuzzy,,2026-10-23,2026-10-23
 osm,node/363593895,Villahermosa,CO002973,manual,,2026-12-05,2026-12-05
 osm,node/363914044,Herveo,CO002834,manual,,2026-12-01,2026-12-01
+osm,node/367133985,Ansermanuevo,CO002995,manual,,2026-12-24,2026-12-24
 osm,node/368218201,Samaniego,CO001264,fuzzy,,2026-10-23,2026-10-23
 osm,node/368595508,Necoclí,CO000153,fuzzy,,2026-10-23,2026-10-23
 osm,node/3715062228,Estación Exposiciones,CO001436,manual,,2026-12-01,2026-12-01
@@ -522,6 +524,7 @@ osm,node/3874796905,San Joaquín,CO001663,fuzzy,,2026-10-23,2026-10-23
 osm,node/3931812358,Liborina,CO001371,fuzzy,,2026-10-23,2026-10-23
 osm,node/3937891178,Buenavista,CO002956,manual,,2026-12-05,2026-12-05
 osm,node/3958812204,San Carlos,CO000173,fuzzy,,2026-10-23,2026-10-23
+osm,node/3976258307,El Saladito,CO003001,manual,,2026-12-24,2026-12-24
 osm,node/3991321804,Playa Rica,CO002987,manual,,2026-12-07,2026-12-07
 osm,node/4073537150,Yacopí,CO000865,fuzzy,,2026-10-23,2026-10-23
 osm,node/4083719789,Sociedad de Transportadores de La Virginia S.A.,CO002011,fuzzy,,2026-10-23,2026-10-23
@@ -734,10 +737,14 @@ osm,node/703168212,Miranda,CO002858,manual,,2026-12-01,2026-12-01
 osm,node/703168213,Buenos Aires (Cauca),CO002862,manual,,2026-12-01,2026-12-01
 osm,node/703168216,Pradera,CO001212,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168217,Corinto,CO002857,manual,,2026-12-01,2026-12-01
+osm,node/703168220,Dagua,CO002998,manual,,2026-12-24,2026-12-24
 osm,node/703168221,Buenaventura,CO002557,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168238,La Cumbre,CO002889,manual,,2026-12-01,2026-12-01
 osm,node/703168239,El Cerrito,CO002887,manual,,2026-12-01,2026-12-01
+osm,node/703168242,Ginebra,CO002990,manual,,2026-12-24,2026-12-24
+osm,node/703168245,Guacarí,CO002992,manual,,2026-12-24,2026-12-24
 osm,node/703168247,Calima,CO002780,manual,0.9,,
+osm,node/703168250,Andalucía,CO002994,manual,,2026-12-24,2026-12-24
 osm,node/703168261,Obando,CO000523,fuzzy,,2026-10-23,2026-10-23
 osm,node/703168267,La Victoria,CO002980,manual,,2026-12-07,2026-12-07
 osm,node/703168278,Yutó,CO000624,fuzzy,,2026-10-23,2026-10-23
@@ -1131,6 +1138,7 @@ osm,node/703236126,San Andrés de Pisimbalà,CO000248,fuzzy,,2026-10-23,2026-10-
 osm,node/703236201,Mosoco,CO000736,fuzzy,,2026-10-23,2026-10-23
 osm,node/703236242,Vitonco,CO000740,fuzzy,,2026-10-23,2026-10-23
 osm,node/703237361,Mondomo,CO001169,fuzzy,,2026-10-23,2026-10-23
+osm,node/703238088,Timba,CO003003,manual,,2026-12-24,2026-12-24
 osm,node/703238168,Guachené,CO002859,manual,,2026-12-01,2026-12-01
 osm,node/703238745,El Ortigal,CO002892,manual,,2026-12-01,2026-12-01
 osm,node/703258604,Animas,CO000036,fuzzy,,2026-10-23,2026-10-23
@@ -1247,10 +1255,15 @@ osm,node/703491518,Puerto Umbria,CO002572,fuzzy,,2026-10-23,2026-10-23
 osm,node/703494530,La Marina,CO002986,manual,,2026-12-07,2026-12-07
 osm,node/703495077,Santa Ana,CO002969,manual,,2026-12-05,2026-12-05
 osm,node/703512686,Villa Colombia,CO002893,manual,,2026-12-01,2026-12-01
+osm,node/703512693,Robles,CO003002,manual,,2026-12-24,2026-12-24
 osm,node/703512768,El Tiple,CO002891,manual,,2026-12-01,2026-12-01
+osm,node/703512775,Villagorgona,CO002996,manual,,2026-12-24,2026-12-24
+osm,node/703512791,El Lauro,CO002997,manual,,2026-12-24,2026-12-24
+osm,node/703512886,Borrero Ayerbe,CO002999,manual,,2026-12-24,2026-12-24
 osm,node/703512921,Loboguerrero,CO001195,fuzzy,,2026-10-23,2026-10-23
 osm,node/703512947,Dapa,CO002894,manual,,2026-12-01,2026-12-01
 osm,node/703512975,Rozo,CO002890,manual,,2026-12-01,2026-12-01
+osm,node/703513089,Costa Rica,CO002991,manual,,2026-12-24,2026-12-24
 osm,node/703513253,La Paila,CO001244,fuzzy,,2026-10-23,2026-10-23
 osm,node/703517933,Palmarito,CO001137,fuzzy,,2026-10-23,2026-10-23
 osm,node/703520352,Los Valles,CO002945,manual,,2026-12-03,2026-12-03
@@ -1293,6 +1306,7 @@ osm,node/8113307467,San José de Pare,CO000589,fuzzy,,2026-10-23,2026-10-23
 osm,node/8119748347,Gramalote,CO000946,fuzzy,,2026-10-23,2026-10-23
 osm,node/8120116589,Providencia,CO001211,fuzzy,,2026-10-23,2026-10-23
 osm,node/8204648620,La Vega,CO000966,fuzzy,,2026-10-23,2026-10-23
+osm,node/8222330625,El Queremal,CO003000,manual,,2026-12-24,2026-12-24
 osm,node/8322504044,Palo de Agua,CO002901,manual,,2026-12-02,2026-12-02
 osm,node/8524457805,Planas,CO000992,fuzzy,,2026-10-23,2026-10-23
 osm,node/8869094572,Bolombolo,CO000130,fuzzy,,2026-10-23,2026-10-23
