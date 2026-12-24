@@ -2862,3 +2862,17 @@ CO002986,La Marina (Santuario),stop,CO001144,Risaralda,Santuario,5.0558861,-75.9
 CO002987,Playa Rica (Santuario),stop,CO001144,Risaralda,Santuario,4.9969616,-75.9074375,osm,0,,locality; Tatamá Pereira - Playa Rica; OSM node/3991321804
 CO002988,La Parada (Villa del Rosario),stop,CO000972,Norte de Santander,Villa Del Rosario,7.8175,-72.4565,manual,0,,NAKIJKEN: positie geschat; La Parada bij Puente Internacional Simón Bolívar; Corta Distancia Cúcuta - San Antonio
 CO002989,San Antonio del Táchira (Venezuela),city,,,San Antonio del Táchira,7.8147,-72.4436,manual,0,,"NAKIJKEN: positie geschat (centrum); Venezuela, estado Táchira - buiten Colombia, daarom zonder departement; Corta Distancia Cúcuta - San Antonio (binationaal)"
+CO002990,Ginebra,city,,Valle del Cauca,Ginebra,3.7237049,-76.2687988,osm,0,,cabecera municipal (place=town); Coodetrans Palmira; OSM node/703168242
+CO002991,Costa Rica (Ginebra),stop,CO002990,Valle del Cauca,Ginebra,3.7512755,-76.2339870,osm,0,,village; Coodetrans Cali - Costa Rica; OSM node/703513089
+CO002992,Guacarí,city,,Valle del Cauca,Guacarí,3.7630235,-76.3344854,osm,0,,cabecera municipal (place=town); Coodetrans Palmira; OSM node/703168245
+CO002993,Amaime,stop,CO001272,Valle del Cauca,Palmira,3.6071804,-76.2732494,osm,0,,village; Coodetrans Palmira; OSM node/321599774
+CO002994,Andalucía,city,,Valle del Cauca,Andalucía,4.1694199,-76.1670623,osm,0,,"cabecera municipal (place=town); Coodetrans, De Occidente; OSM node/703168250"
+CO002995,Ansermanuevo,city,,Valle del Cauca,Ansermanuevo,4.7957054,-75.9937832,osm,0,,cabecera municipal (place=town); De Occidente; OSM node/367133985
+CO002996,Villagorgona,stop,CO002886,Valle del Cauca,Candelaria,3.3961439,-76.3851783,osm,0,,OSM Villa Gorgona (village); Coodetrans Cali - Candelaria - Palmira; OSM node/703512775
+CO002997,El Lauro,stop,CO002886,Valle del Cauca,Candelaria,3.4464215,-76.3422454,osm,0,,village; Coodetrans Cali - Candelaria - Palmira; OSM node/703512791
+CO002998,Dagua,city,,Valle del Cauca,Dagua,3.6581610,-76.6893973,osm,0,,cabecera municipal (place=town); Transur; OSM node/703168220
+CO002999,Borrero Ayerbe,stop,CO002998,Valle del Cauca,Dagua,3.5721652,-76.6462217,osm,0,,"hamlet, vía al mar; Transur Cali - Dagua; OSM node/703512886"
+CO003000,El Queremal,stop,CO002998,Valle del Cauca,Dagua,3.5279419,-76.7135596,osm,0,,village; Transur Cali - Queremal; OSM node/8222330625
+CO003001,El Saladito,stop,CO000787,Valle del Cauca,Cali,3.4826397,-76.6040566,osm,0,,"village, vía al mar; Transur; OSM node/3976258307"
+CO003002,Robles (Jamundí),stop,CO001118,Valle del Cauca,Jamundí,3.1292140,-76.5943299,osm,0,,village; Transur Cali - Robles; OSM node/703512693
+CO003003,Timba (Cauca),stop,CO002862,Cauca,Buenos Aires,3.1150884,-76.6265186,osm,0,,town; Transur Cali - Suárez; OSM node/703238088
