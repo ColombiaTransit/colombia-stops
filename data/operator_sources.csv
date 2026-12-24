@@ -1,0 +1,173 @@
+source,source_operator_id,source_name,operator_id,first_seen,last_seen
+pinbus,1,Expreso Brasilia,brasilia,2026-12-24,2026-12-24
+pinbus,10,Rápido Ochoa,rapidoochoa,2026-12-24,2026-12-24
+pinbus,101,Expreso Gaitana,gaitana,2026-12-24,2026-12-24
+pinbus,102,Cootranstol,cootranstol,2026-12-24,2026-12-24
+pinbus,11,Copetran,copetran,2026-12-24,2026-12-24
+pinbus,114,Berlitur,berlitur,2026-12-24,2026-12-24
+pinbus,115,Libertadores,libertadores,2026-12-24,2026-12-24
+pinbus,119,Tax Central S.A.,taxcentral,2026-12-24,2026-12-24
+pinbus,125,Lineas del Valle,lineasvalle,2026-12-24,2026-12-24
+pinbus,126,Expreso del Sol,sol,2026-12-24,2026-12-24
+pinbus,127,Torcoroma,torcoroma,2026-12-24,2026-12-24
+pinbus,128,Flota Magdalena,magdalena,2026-12-24,2026-12-24
+pinbus,13,Unitransco,unitransco,2026-12-24,2026-12-24
+pinbus,130,Transpurificación,transpurificacion,2026-12-24,2026-12-24
+pinbus,133,Cootranshuila,cootranshuila,2026-12-24,2026-12-24
+pinbus,134,Expreso Cundinamarca,cundinamarca,2026-12-24,2026-12-24
+pinbus,135,Trejos Premium,trejospremium,2026-12-24,2026-12-24
+pinbus,144,Rápido Duitama,rapidoduitama,2026-12-24,2026-12-24
+pinbus,145,Taxis Verdes,taxisverdes,2026-12-24,2026-12-24
+pinbus,146,Arauca,arauca,2026-12-24,2026-12-24
+pinbus,153,Cootransuroccidente,cootransuroccidente,2026-12-24,2026-12-24
+pinbus,166,Sotraur,sotraur,2026-12-24,2026-12-24
+pinbus,168,Combuses,combuses,2026-12-24,2026-12-24
+pinbus,169,Expreso Bolivariano,bolivariano,2026-12-24,2026-12-24
+pinbus,17,Flota Occidental,occidental,2026-12-24,2026-12-24
+pinbus,170,Continental,continental,2026-12-24,2026-12-24
+pinbus,177,Cotaxi,cotaxi,2026-12-24,2026-12-24
+pinbus,182,Cootrasaravita,cootrasaravita,2026-12-24,2026-12-24
+pinbus,183,Lineas Pereiranas,lineaspereiranas,2026-12-24,2026-12-24
+pinbus,190,Velotax,velotax,2026-12-24,2026-12-24
+pinbus,192,Transportes Luz S.A.S,luz,2026-12-24,2026-12-24
+pinbus,193,Cotracegua S.A.S,cotracegua,2026-12-24,2026-12-24
+pinbus,194,Transportes La Costeña Veloz S.A.S,costenaveloz,2026-12-24,2026-12-24
+pinbus,196,Transoriente,transoriente,2026-12-24,2026-12-24
+pinbus,198,Expreso Super Star,superstar,2026-12-24,2026-12-24
+pinbus,201,Expreso Cafetero S.A.S,cafetero,2026-12-24,2026-12-24
+pinbus,25,Concorde,concorde,2026-12-24,2026-12-24
+pinbus,26,Sotrauraba,sotrauraba,2026-12-24,2026-12-24
+pinbus,27,Berlinas del Fonce,berlinasfonce,2026-12-24,2026-12-24
+pinbus,29,Omega,omega,2026-12-24,2026-12-24
+pinbus,30,Expreso Palmira,palmira,2026-12-24,2026-12-24
+pinbus,36,Flota La Macarena,macarena,2026-12-24,2026-12-24
+pinbus,37,AutoBoy,autoboy,2026-12-24,2026-12-24
+pinbus,38,Coonorte,coonorte,2026-12-24,2026-12-24
+pinbus,62,Sotracor S.A.,sotracor,2026-12-24,2026-12-24
+pinbus,64,Transipiales,transipiales,2026-12-24,2026-12-24
+pinbus,65,Transegovia,transegovia,2026-12-24,2026-12-24
+pinbus,7,Coomotor,coomotor,2026-12-24,2026-12-24
+pinbus,73,Sotracauca,sotracauca,2026-12-24,2026-12-24
+pinbus,77,Rápido Tolima,rapidotolima,2026-12-24,2026-12-24
+pinbus,78,Cootransfusa,cootransfusa,2026-12-24,2026-12-24
+pinbus,79,Transportes Morichal,morichal,2026-12-24,2026-12-24
+pinbus,81,Sotramagdalena,sotramagdalena,2026-12-24,2026-12-24
+pinbus,83,Sotrasanvicente,sotrasanvicente,2026-12-24,2026-12-24
+pinbus,84,Almirante Padilla S.A.,almirantepadilla,2026-12-24,2026-12-24
+pinbus,85,Sotraretiro S.C.A.,sotraretiro,2026-12-24,2026-12-24
+pinbus,86,Cootrayal,cootrayal,2026-12-24,2026-12-24
+pinbus,88,Flota Aguila,aguila,2026-12-24,2026-12-24
+pinbus,91,Transportes Gomez Hernandez,gomezhernandez,2026-12-24,2026-12-24
+pinbus,93,Cooveracruz,cooveracruz,2026-12-24,2026-12-24
+redbus,15958,Copetran,copetran,2026-12-24,2026-12-24
+redbus,16024,Flota La Macarena,macarena,2026-12-24,2026-12-24
+redbus,16097,Sotraretiro,sotraretiro,2026-12-24,2026-12-24
+redbus,16098,Transsander,transsander,2026-12-24,2026-12-24
+redbus,16349,Taxcentral,taxcentral,2026-12-24,2026-12-24
+redbus,16376,Expreso Cundinamarca,cundinamarca,2026-12-24,2026-12-24
+redbus,16416,Expreso Sideral,sideral,2026-12-24,2026-12-24
+redbus,16614,Sotrasanvicente,sotrasanvicente,2026-12-24,2026-12-24
+redbus,16730,Berlinas del Fonce,berlinasfonce,2026-12-24,2026-12-24
+redbus,16735,Rapido Tolima,rapidotolima,2026-12-24,2026-12-24
+redbus,16837,Omega,omega,2026-12-24,2026-12-24
+redbus,16904,Transportes Luz,luz,2026-12-24,2026-12-24
+redbus,17068,Flota Huila,huila,2026-12-24,2026-12-24
+redbus,17192,Taxmeta,taxmeta,2026-12-24,2026-12-24
+redbus,17381,Flota Aguila,aguila,2026-12-24,2026-12-24
+redbus,18361,Las Acacias,lasacacias,2026-12-24,2026-12-24
+redbus,18571,Sotracor,sotracor,2026-12-24,2026-12-24
+redbus,19419,Cotrans,cotrans,2026-12-24,2026-12-24
+redbus,19481,Peralonso,peralonso,2026-12-24,2026-12-24
+redbus,19978,Superstar,superstar,2026-12-24,2026-12-24
+redbus,20192,Cooveracruz,cooveracruz,2026-12-24,2026-12-24
+redbus,20198,Sotracauca,sotracauca,2026-12-24,2026-12-24
+redbus,20290,Expreso Gaviota,gaviota,2026-12-24,2026-12-24
+redbus,20312,Tax Belalcazar,taxbelalcazar,2026-12-24,2026-12-24
+redbus,20367,Morichal,morichal,2026-12-24,2026-12-24
+redbus,20489,Gomez Hernandez,gomezhernandez,2026-12-24,2026-12-24
+redbus,20677,Cootracar,cootracar,2026-12-24,2026-12-24
+redbus,20823,Muiscas,muiscas,2026-12-24,2026-12-24
+redbus,20865,Concorde,concorde,2026-12-24,2026-12-24
+redbus,20981,Rapido El Carmen,rapidocarmen,2026-12-24,2026-12-24
+redbus,21499,Exalpa,exalpa,2026-12-24,2026-12-24
+redbus,21599,Cootransgar,cootransgar,2026-12-24,2026-12-24
+redbus,21929,Cootrayal,cootrayal,2026-12-24,2026-12-24
+redbus,22025,Transportes Marsol,marsol,2026-12-24,2026-12-24
+redbus,22077,Expreso de Transporte Colectivo del Oriente S.A.,colectivooriente,2026-12-24,2026-12-24
+redbus,22197,Coointransmar,coointransmar,2026-12-24,2026-12-24
+redbus,22338,Cotracegua,cotracegua,2026-12-24,2026-12-24
+redbus,22356,Cootranstame,cootranstame,2026-12-24,2026-12-24
+redbus,22464,Lineas del Valle,lineasvalle,2026-12-24,2026-12-24
+redbus,22521,Transportes Gonzalez,gonzalez,2026-12-24,2026-12-24
+redbus,22536,Coflonorte,coflonorte,2026-12-24,2026-12-24
+redbus,22570,Cootranar,cootranar,2026-12-24,2026-12-24
+redbus,22590,Autoboy,autoboy,2026-12-24,2026-12-24
+redbus,22603,Cootransnevada,cootransnevada,2026-12-24,2026-12-24
+redbus,22700,Valle de Tenza,valletenza,2026-12-24,2026-12-24
+redbus,22901,Coointracur,coointracur,2026-12-24,2026-12-24
+redbus,23150,Cootrasaravita,cootrasaravita,2026-12-24,2026-12-24
+redbus,23259,Transportes Puerto Tejada,puertotejada,2026-12-24,2026-12-24
+redbus,23366,Cootranstequendama,cootranstequendama,2026-12-24,2026-12-24
+redbus,23509,Torcoroma,torcoroma,2026-12-24,2026-12-24
+redbus,23739,Auto Faca,autofaca,2026-12-24,2026-12-24
+redbus,23772,Cotranscolor,cotranscolor,2026-12-24,2026-12-24
+redbus,23952,Flota Granada,granada,2026-12-24,2026-12-24
+redbus,24090,Expreso Brasilia,brasilia,2026-12-24,2026-12-24
+redbus,24091,Unitransco,unitransco,2026-12-24,2026-12-24
+redbus,24157,Expreso San Juan de Pasto,sanjuanpasto,2026-12-24,2026-12-24
+redbus,24201,Cootransgualmatan,cootransgualmatan,2026-12-24,2026-12-24
+redbus,24530,Transcalima,transcalima,2026-12-24,2026-12-24
+redbus,24624,Coointransoceanica,coointransoceanica,2026-12-24,2026-12-24
+redbus,25090,Coomotor,coomotor,2026-12-24,2026-12-24
+redbus,25122,Juanambu,juanambu,2026-12-24,2026-12-24
+redbus,25249,Expreso Palmira,palmira,2026-12-24,2026-12-24
+redbus,25428,Flota Magdalena,magdalena,2026-12-24,2026-12-24
+redbus,25445,Transportes Apia,apia,2026-12-24,2026-12-24
+redbus,25487,Transportes Purificacion,purificacion,2026-12-24,2026-12-24
+redbus,25488,Cootranstimbio,cootranstimbio,2026-12-24,2026-12-24
+redbus,25576,Cootrasan,cootrasan,2026-12-24,2026-12-24
+redbus,25647,Expreso Sol,sol,2026-12-24,2026-12-24
+redbus,25664,Cootransaraucana,cootransaraucana,2026-12-24,2026-12-24
+redbus,25969,Cootranscarlosama,cootranscarlosama,2026-12-24,2026-12-24
+redbus,26570,Cootrachica,cootrachica,2026-12-24,2026-12-24
+redbus,26846,Cootranscol,cootranscol,2026-12-24,2026-12-24
+redbus,26884,Cootransfuente de Oro,cootransfuenteoro,2026-12-24,2026-12-24
+redbus,27476,Cootaxtambo,cootaxtambo,2026-12-24,2026-12-24
+redbus,27528,Empresa de Transporte Rapido El Carmen S.A.,rapidocarmen,2026-12-24,2026-12-24
+redbus,27975,Transportadora el Triunfo,transportadoratriunfo,2026-12-24,2026-12-24
+redbus,29099,Expreso Cafetero,cafetero,2026-12-24,2026-12-24
+redbus,29204,Transcordillera,transcordillera,2026-12-24,2026-12-24
+redbus,29972,Transipiales,transipiales,2026-12-24,2026-12-24
+redbus,30057,Berlitur,berlitur,2026-12-24,2026-12-24
+redbus,30689,Cooflotax,cooflotax,2026-12-24,2026-12-24
+redbus,31214,Líneas Verdes,lineasverdes,2026-12-24,2026-12-24
+redbus,31232,Flota Cachira,cachira,2026-12-24,2026-12-24
+redbus,31425,El Rapido Duitama,rapidoduitama,2026-12-24,2026-12-24
+redbus,31426,Expreso Paz del Rio,pazrio,2026-12-24,2026-12-24
+redbus,31444,Cootransdipaz,cootransdipaz,2026-12-24,2026-12-24
+redbus,31571,Expreso Bolivariano,bolivariano,2026-12-24,2026-12-24
+redbus,31705,Continental,continental,2026-12-24,2026-12-24
+redbus,31827,Coomofu,coomofu,2026-12-24,2026-12-24
+redbus,31890,Cootraur,cootraur,2026-12-24,2026-12-24
+redbus,31987,Rápido los Centauros,rapidoloscentauros,2026-12-24,2026-12-24
+redbus,33477,Sotrauraba,sotrauraba,2026-12-24,2026-12-24
+redbus,33571,Arauca,arauca,2026-12-24,2026-12-24
+redbus,33592,Transportes Tamesis,tamesis,2026-12-24,2026-12-24
+redbus,33594,Rápido Ochoa,rapidoochoa,2026-12-24,2026-12-24
+redbus,34107,Flota Ospina,ospina,2026-12-24,2026-12-24
+redbus,34323,Cootrasoata,cootrasoata,2026-12-24,2026-12-24
+redbus,34581,Sotraur,sotraur,2026-12-24,2026-12-24
+redbus,34593,Flota Occidental,occidental,2026-12-24,2026-12-24
+redbus,35093,COTAXI,cotaxi,2026-12-24,2026-12-24
+redbus,35174,La Costeña Veloz,costenaveloz,2026-12-24,2026-12-24
+redbus,35690,Sotramagdalena,sotramagdalena,2026-12-24,2026-12-24
+redbus,35750,Cootransmagdalena,cootransmagdalena,2026-12-24,2026-12-24
+redbus,35860,Cootransmayo,cootransmayo,2026-12-24,2026-12-24
+redbus,35900,Cootranshuila,cootranshuila,2026-12-24,2026-12-24
+redbus,36080,Cootransguamo,cootransguamo,2026-12-24,2026-12-24
+redbus,36494,Lineas Pereiranas,lineaspereiranas,2026-12-24,2026-12-24
+redbus,36591,Expreso Patriotas,patriotas,2026-12-24,2026-12-24
+redbus,36797,Velotax,velotax,2026-12-24,2026-12-24
+redbus,36814,Sotrapeñol,sotrapenol,2026-12-24,2026-12-24
+redbus,37702,Cootransuroccidente,cootransuroccidente,2026-12-24,2026-12-24
+redbus,37833,Expreso La Gaitana,gaitana,2026-12-24,2026-12-24

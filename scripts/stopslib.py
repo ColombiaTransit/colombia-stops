@@ -16,7 +16,16 @@ FILES = {
                                           "method", "confidence", "first_seen", "last_seen"],
                      ["source", "source_stop_id"]),
     "aliases": ("aliases.csv", ["stop_id", "alias"], ["stop_id", "alias"]),
+    # Vervoerders (maatschappijen). operator_id = naam-sleutel (zoals compare_sources.key in
+    # gtfs-pinbus), zodat redBus en Pinbus dezelfde maatschappij vinden.
+    "operators": ("operators.csv", ["operator_id", "name", "legal_name", "nit", "url", "phone",
+                                    "phone_source", "booking_platform", "booking_url", "notes"],
+                  ["operator_id"]),
+    "operator_sources": ("operator_sources.csv", ["source", "source_operator_id", "source_name",
+                                                  "operator_id", "first_seen", "last_seen"],
+                         ["source", "source_operator_id"]),
 }
+BOOKING_PLATFORMS = {"", "reserhub", "plm", "own", "other"}
 
 KINDS = {"city", "terminal", "stop", "office", "airport"}   # city = plaats (groepering), geen echte halte
 METHODS = {"exact", "fuzzy", "manual", "import", "new", "legacy"}
