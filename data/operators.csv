@@ -2,10 +2,10 @@ operator_id,name,legal_name,nit,url,phone,phone_source,booking_platform,booking_
 aguila,Flota Aguila,,,,3183121252,redbus,,,
 almirantepadilla,Almirante Padilla S.A.,,,,,,,,
 apia,Transportes Apia,,,,,,,,
-arauca,Arauca,,,,3223992353,redbus,,,
+arauca,Arauca,,,,3223992353,redbus,,,lijnen (arauca-*) ook verkocht via de Reserhub-omgeving van Expreso Brasilia
 autoboy,Autoboy,,,,3138873794,pinbus,,,
 autofaca,Auto Faca,,,,,,,,
-berlinasfonce,Berlinas del Fonce,,,,3218063629,redbus,,,
+berlinasfonce,Berlinas del Fonce,Berlinas del Fonce S.A.,860015624-1,https://www.berlinasdelfonce.com,3167844999,manual,reserhub,https://viaje.berlinasdelfonce.com,WhatsApp 3009165555; redBus gaf 3218063629 (= WhatsApp Rápido Ochoa); routes en horarios op /rutas/
 berlitur,Berlitur,,,,3183728015,pinbus,,,
 bolivariano,Expreso Bolivariano,Expreso Bolivariano S.A.,860005108-1,https://www.bolivariano.com.co,3214560000,manual,plm,https://tiquetes.bolivariano.com.co/carritocompras/,WhatsApp-nummer; vertrektijden per bestemming op /destino/<stad>/
 brasilia,Expreso Brasilia,Expreso Brasilia S.A.,,https://www.expresobrasilia.com,018000518001,manual,reserhub,https://viajes.expresobrasilia.com,mobiel/WhatsApp 3205020000
