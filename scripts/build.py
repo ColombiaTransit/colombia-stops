@@ -29,7 +29,7 @@ CREATE TABLE stop_sources (
 CREATE TABLE aliases (stop_id TEXT REFERENCES stops, alias TEXT, PRIMARY KEY (stop_id, alias));
 CREATE TABLE operators (
     operator_id TEXT PRIMARY KEY, name TEXT NOT NULL, legal_name TEXT, nit TEXT, url TEXT, phone TEXT,
-    phone_source TEXT, booking_platform TEXT, booking_url TEXT, notes TEXT);
+    phone_source TEXT, ticket_system TEXT, booking_platform TEXT, booking_url TEXT, notes TEXT);
 CREATE TABLE operator_sources (
     source TEXT, source_operator_id TEXT, source_name TEXT, operator_id TEXT REFERENCES operators,
     first_seen TEXT, last_seen TEXT, PRIMARY KEY (source, source_operator_id));

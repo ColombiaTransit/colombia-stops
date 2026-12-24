@@ -12,7 +12,7 @@ krijgt zo meteen de coördinaten.
 | `stops.csv` | `stop_id` (eigen, vast: `CO000001`), `name`, `kind` (`city`, `terminal`, `stop`, `office`, `airport`), `parent_id` (de city), `department`, `municipality`, `lat`, `lon`, `coord_source` (`manual`, `osm`, `redbus`, `legacy`, `photon`), `verified` (0/1), `url`, `notes` |
 | `stop_sources.csv` | koppeling per bron: `source`, `source_stop_id`, `source_name`, `stop_id`, `method` (`exact`, `fuzzy`, `manual`, `import`, `new`), `confidence`, `first_seen`, `last_seen` |
 | `aliases.csv` | andere namen voor een stop (helpt bij het koppelen van nieuwe bronnen) |
-| `operators.csv` | vervoerders: `operator_id` (naam-sleutel, bv. `brasilia`), `name`, `legal_name`, `nit`, `url` (eigen site), `phone`, `phone_source` (`manual`, `redbus`, `pinbus`), `booking_platform` (`reserhub`, `plm`, `own`, `other`), `booking_url`, `notes` |
+| `operators.csv` | vervoerders: `operator_id` (naam-sleutel, bv. `brasilia`), `name`, `legal_name`, `nit`, `url` (eigen site), `phone`, `phone_source` (`manual`, `redbus`, `pinbus`), `ticket_system` (systeem waarin de maatschappij haar ritten beheert, uit de `operator_key` van Pinbus: `totalbus`, `sisorg`, `silog`, `fics`, `arcostec`, `tmsolutions`, `golyat`, `milenium`; leeg = onbekend), `booking_platform` (`reserhub`, `plm`, `own`, `other`), `booking_url`, `notes` |
 | `operator_sources.csv` | koppeling per bron: `source` (`redbus`, `pinbus`, `reserhub`), `source_operator_id` (agency_id bij redBus/Pinbus, merknaam bij Reserhub), `source_name`, `operator_id`, `first_seen`, `last_seen` |
 
 Een `city` is een plaats om stops onder te groeperen, geen echte halte. Steden en stops

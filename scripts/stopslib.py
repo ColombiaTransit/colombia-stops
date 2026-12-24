@@ -19,7 +19,7 @@ FILES = {
     # Vervoerders (maatschappijen). operator_id = naam-sleutel (zoals compare_sources.key in
     # gtfs-pinbus), zodat redBus en Pinbus dezelfde maatschappij vinden.
     "operators": ("operators.csv", ["operator_id", "name", "legal_name", "nit", "url", "phone",
-                                    "phone_source", "booking_platform", "booking_url", "notes"],
+                                    "phone_source", "ticket_system", "booking_platform", "booking_url", "notes"],
                   ["operator_id"]),
     "operator_sources": ("operator_sources.csv", ["source", "source_operator_id", "source_name",
                                                   "operator_id", "first_seen", "last_seen"],
