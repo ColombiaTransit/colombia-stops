@@ -12,6 +12,8 @@ krijgt zo meteen de coördinaten.
 | `stops.csv` | `stop_id` (eigen, vast: `CO000001`), `name`, `kind` (`city`, `terminal`, `stop`, `office`, `airport`), `parent_id` (de city), `department`, `municipality`, `lat`, `lon`, `coord_source` (`manual`, `osm`, `redbus`, `legacy`, `photon`), `verified` (0/1), `url`, `notes` |
 | `stop_sources.csv` | koppeling per bron: `source`, `source_stop_id`, `source_name`, `stop_id`, `method` (`exact`, `fuzzy`, `manual`, `import`, `new`), `confidence`, `first_seen`, `last_seen` |
 | `aliases.csv` | andere namen voor een stop (helpt bij het koppelen van nieuwe bronnen) |
+| `operators.csv` | vervoerders: `operator_id` (naam-sleutel, bv. `brasilia`), `name`, `legal_name`, `nit`, `url` (eigen site), `phone`, `phone_source` (`manual`, `redbus`, `pinbus`), `ticket_system` (systeem waarin de maatschappij haar ritten beheert, uit de `operator_key` van Pinbus: `totalbus`, `sisorg`, `silog`, `fics`, `arcostec`, `tmsolutions`, `golyat`, `milenium`; leeg = onbekend), `booking_platform` (`reserhub`, `plm`, `own`, `other`), `booking_url`, `notes` |
+| `operator_sources.csv` | koppeling per bron: `source` (`redbus`, `pinbus`, `reserhub`), `source_operator_id` (agency_id bij redBus/Pinbus, merknaam bij Reserhub), `source_name`, `operator_id`, `first_seen`, `last_seen` |
 
 Een `city` is een plaats om stops onder te groeperen, geen echte halte. Steden en stops
 zonder coördinaat mogen; ze worden later aangevuld.
@@ -38,6 +40,11 @@ Regels:
     python scripts/import_legacy.py Stops.db      # oude stopdatabase (PowerShell-project), eenmalig
     python scripts/import_pinbus.py pinbus.db     # Pinbus-steden en -opstappunten koppelen (herhaalbaar)
     python scripts/merge_stops.py KEEP DROP --note "reden"   # dubbele stops samenvoegen (koppelingen gaan mee)
+    python scripts/import_operators.py --feed redbus=rb.zip --feed pinbus=pb.zip   # vervoerders uit agency.txt (herhaalbaar)
+
+`operator_id` is dezelfde naam-sleutel als in de bronvergelijking en de samengevoegde feed van
+gtfs-pinbus (zonder "Expreso", "Flota", "S.A.S.", "S.C.A." enz.). `import_operators.py` vult
+alleen lege velden aan; handmatige gegevens (eigen site, NIT, telefoon) blijven staan.
 
 Bronnen in `stop_sources`: `redbus` (station-ID), `legacy` (stop_id uit de oude
 database), `teletiquete` (plaatsnaam uit de oude koppeltabel) en `pinbus`:
@@ -128,6 +135,11 @@ release `latest`:
 ```sql
 SELECT stop_id, name, lat, lon, coord_source
 FROM v_source_stops WHERE source = 'redbus' AND source_stop_id = '304867';
+```
+
+```sql
+SELECT operator_id, name, url, phone FROM v_source_operators
+WHERE source = 'pinbus' AND source_operator_id = '1';
 ```
 
 Omdat de repo privé is, heeft een workflow in een andere repo een token met leesrechten

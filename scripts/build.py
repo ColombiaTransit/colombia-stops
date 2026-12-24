@@ -1,5 +1,6 @@
 """Bouwt uit de CSV-bestanden:
-    dist/stops.sqlite   tabellen stops, stop_sources, aliases (+ view v_source_stops)
+    dist/stops.sqlite   tabellen stops, stop_sources, aliases, operators, operator_sources
+                        (+ views v_source_stops, v_source_operators)
     dist/stops.geojson  stops met coördinaat
     dist/map.html       losse kaart (Leaflet + OpenStreetMap), werkt ook als bestand
 
@@ -26,6 +27,15 @@ CREATE TABLE stop_sources (
     method TEXT, confidence REAL, first_seen TEXT, last_seen TEXT,
     PRIMARY KEY (source, source_stop_id));
 CREATE TABLE aliases (stop_id TEXT REFERENCES stops, alias TEXT, PRIMARY KEY (stop_id, alias));
+CREATE TABLE operators (
+    operator_id TEXT PRIMARY KEY, name TEXT NOT NULL, legal_name TEXT, nit TEXT, url TEXT, phone TEXT,
+    phone_source TEXT, ticket_system TEXT, booking_platform TEXT, booking_url TEXT, notes TEXT);
+CREATE TABLE operator_sources (
+    source TEXT, source_operator_id TEXT, source_name TEXT, operator_id TEXT REFERENCES operators,
+    first_seen TEXT, last_seen TEXT, PRIMARY KEY (source, source_operator_id));
+-- Opzoeken vanuit een exporter: bron + agency_id -> vervoerder (voor agency.txt)
+CREATE VIEW v_source_operators AS
+SELECT os.source, os.source_operator_id, o.* FROM operator_sources os JOIN operators o USING (operator_id);
 CREATE INDEX stop_sources_stop ON stop_sources (stop_id);
 CREATE INDEX stops_parent ON stops (parent_id);
 -- Opzoeken vanuit een scraper: bron + bron-ID -> stop met coördinaat (of die van de city)
@@ -46,13 +56,15 @@ def num(v):
 def main() -> None:
     os.makedirs(DIST, exist_ok=True)
     stops, sources, aliases = read("stops"), read("stop_sources"), read("aliases")
+    operators, op_sources = read("operators"), read("operator_sources")
 
     db = os.path.join(DIST, "stops.sqlite")
     if os.path.exists(db):
         os.remove(db)
     con = sqlite3.connect(db)
     con.executescript(SCHEMA)
-    for name, rows in (("stops", stops), ("stop_sources", sources), ("aliases", aliases)):
+    for name, rows in (("stops", stops), ("stop_sources", sources), ("aliases", aliases),
+                       ("operators", operators), ("operator_sources", op_sources)):
         cols = FILES[name][1]
         vals = []
         for r in rows:

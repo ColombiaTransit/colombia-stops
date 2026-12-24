@@ -7,7 +7,7 @@ from __future__ import annotations
 import sys
 from collections import Counter
 
-from stopslib import BBOX, COORD_SOURCES, DEPARTMENTS, KINDS, METHODS, read
+from stopslib import BBOX, BOOKING_PLATFORMS, COORD_SOURCES, DEPARTMENTS, KINDS, METHODS, read
 
 
 def main() -> int:
@@ -73,13 +73,34 @@ def main() -> int:
                 if m["new_stop_id"] not in by_id:
                     errors.append(f"merged_stops: {m['old_stop_id']} -> {m['new_stop_id']}, maar die bestaat niet")
 
+    # Vervoerders
+    ops, op_src = read("operators"), read("operator_sources")
+    op_ids = Counter(o["operator_id"] for o in ops)
+    errors += [f"operators: dubbele operator_id {i}" for i, n in op_ids.items() if n > 1]
+    for o in ops:
+        if not o["operator_id"] or not o["name"]:
+            errors.append(f"operators: lege operator_id of naam ({o['operator_id']!r})")
+        if o["booking_platform"] not in BOOKING_PLATFORMS:
+            errors.append(f"operators: {o['operator_id']}: onbekend booking_platform {o['booking_platform']!r}")
+        if o["phone"] and not o["phone"].replace(" ", "").isdigit():
+            errors.append(f"operators: {o['operator_id']}: telefoon alleen cijfers ({o['phone']!r})")
+        for c in ("url", "booking_url"):
+            if o[c] and not o[c].startswith("https://"):
+                errors.append(f"operators: {o['operator_id']}: {c} moet met https:// beginnen")
+    op_keys = Counter((r["source"], r["source_operator_id"]) for r in op_src)
+    errors += [f"operator_sources: dubbele koppeling {k}" for k, n in op_keys.items() if n > 1]
+    for r in op_src:
+        if r["operator_id"] not in op_ids:
+            errors.append(f"operator_sources: {r['source']}/{r['source_operator_id']} verwijst naar onbekende {r['operator_id']}")
+
     mapped = {r["stop_id"] for r in sources}
     orphans = [s["stop_id"] for s in stops if s["stop_id"] not in mapped and s["kind"] != "city"]
     if orphans:
         warnings.append(f"{len(orphans)} stops zonder koppeling aan een bron")
 
     n_coord = sum(1 for s in stops if s["lat"])
-    print(f"{len(stops)} stops ({n_coord} met coördinaat), {len(sources)} koppelingen, {len(aliases)} aliassen")
+    print(f"{len(stops)} stops ({n_coord} met coördinaat), {len(sources)} koppelingen, {len(aliases)} aliassen, "
+          f"{len(ops)} vervoerders ({len(op_src)} koppelingen)")
     for w in warnings:
         print("waarschuwing:", w)
     for e in errors[:200]:
