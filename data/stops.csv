@@ -2880,3 +2880,9 @@ CO003004,Bolívar (Valle),city,,Valle del Cauca,Bolívar,4.3372359,-76.1847682,o
 CO003005,Ricaurte (Bolívar),stop,CO003004,Valle del Cauca,Bolívar,4.3087297,-76.2095578,osm,0,,village; Trans Andina Cali - Roldanillo; OSM node/703513248
 CO003006,Huasanó,stop,,Valle del Cauca,Trujillo,4.2459500,-76.2446799,osm,0,,village; Trans Andina Cali - Roldanillo (terminal: Guasano); OSM node/703513241
 CO003007,El Tambo (Cauca),city,,Cauca,El Tambo,2.4511923,-76.8117409,osm,0,,cabecera municipal (place=town); Rápido Tambo; OSM node/703168129
+CO003008,Yumbo,city,,Valle del Cauca,Yumbo,3.5834664,-76.4952223,osm,0,,"cabecera municipal (place=town); Trans Yumbo, Trans Industriales; OSM node/589271277"
+CO003009,Mulaló,stop,CO003008,Valle del Cauca,Yumbo,3.6358640,-76.4840996,osm,0,,village; Trans Yumbo Cali - Vijes; OSM node/4032292140
+CO003010,Vijes,city,,Valle del Cauca,Vijes,3.7003997,-76.4428876,osm,0,,cabecera municipal (place=town); Trans Yumbo; OSM node/703168241
+CO003011,Yotoco,city,,Valle del Cauca,Yotoco,3.8610921,-76.3851766,osm,0,,"cabecera municipal; Transportes Trujillo, Líneas del Valle; OSM node/703168237"
+CO003012,Mediacanoa,stop,CO003011,Valle del Cauca,Yotoco,3.8994396,-76.3763483,osm,0,,locality; Transportes Trujillo; OSM node/703513123
+CO003013,Riofrío,city,,Valle del Cauca,Riofrío,4.1558792,-76.2875968,osm,0,,cabecera municipal; Transportes Trujillo; OSM node/703168253
