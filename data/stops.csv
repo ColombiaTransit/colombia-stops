@@ -2876,3 +2876,7 @@ CO003000,El Queremal,stop,CO002998,Valle del Cauca,Dagua,3.5279419,-76.7135596,o
 CO003001,El Saladito,stop,CO000787,Valle del Cauca,Cali,3.4826397,-76.6040566,osm,0,,"village, vía al mar; Transur; OSM node/3976258307"
 CO003002,Robles (Jamundí),stop,CO001118,Valle del Cauca,Jamundí,3.1292140,-76.5943299,osm,0,,village; Transur Cali - Robles; OSM node/703512693
 CO003003,Timba (Cauca),stop,CO002862,Cauca,Buenos Aires,3.1150884,-76.6265186,osm,0,,town; Transur Cali - Suárez; OSM node/703238088
+CO003004,Bolívar (Valle),city,,Valle del Cauca,Bolívar,4.3372359,-76.1847682,osm,0,,cabecera municipal; Trans Andina; OSM node/703168276
+CO003005,Ricaurte (Bolívar),stop,CO003004,Valle del Cauca,Bolívar,4.3087297,-76.2095578,osm,0,,village; Trans Andina Cali - Roldanillo; OSM node/703513248
+CO003006,Huasanó,stop,,Valle del Cauca,Trujillo,4.2459500,-76.2446799,osm,0,,village; Trans Andina Cali - Roldanillo (terminal: Guasano); OSM node/703513241
+CO003007,El Tambo (Cauca),city,,Cauca,El Tambo,2.4511923,-76.8117409,osm,0,,cabecera municipal (place=town); Rápido Tambo; OSM node/703168129
