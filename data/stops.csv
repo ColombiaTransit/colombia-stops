@@ -2886,3 +2886,14 @@ CO003010,Vijes,city,,Valle del Cauca,Vijes,3.7003997,-76.4428876,osm,0,,cabecera
 CO003011,Yotoco,city,,Valle del Cauca,Yotoco,3.8610921,-76.3851766,osm,0,,"cabecera municipal; Transportes Trujillo, Líneas del Valle; OSM node/703168237"
 CO003012,Mediacanoa,stop,CO003011,Valle del Cauca,Yotoco,3.8994396,-76.3763483,osm,0,,locality; Transportes Trujillo; OSM node/703513123
 CO003013,Riofrío,city,,Valle del Cauca,Riofrío,4.1558792,-76.2875968,osm,0,,cabecera municipal; Transportes Trujillo; OSM node/703168253
+CO003014,Ambalema,city,,Tolima,Ambalema,4.7835866,-74.7643927,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/703224889
+CO003015,Bituima,city,,Cundinamarca,Bituima,4.8720675,-74.5392117,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/703168489
+CO003016,Guayabal de Síquima,city,,Cundinamarca,Guayabal de Síquima,4.8782654,-74.4675635,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/703168655
+CO003017,La Peña,city,,Cundinamarca,La Peña,5.1976554,-74.3941494,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/316610302
+CO003018,Nimaima,city,,Cundinamarca,Nimaima,5.1253920,-74.3853502,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/703168792
+CO003019,Nocaima,city,,Cundinamarca,Nocaima,5.0697674,-74.3775222,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/316604395
+CO003020,San Francisco,city,,Cundinamarca,San Francisco,4.9749361,-74.2895684,osm,0,,cabecera municipal (Cundinamarca); Flota Santa Fe; OSM node/703168762
+CO003021,Supatá,city,,Cundinamarca,Supatá,5.0629574,-74.2344280,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/703168775
+CO003022,Útica,city,,Cundinamarca,Útica,5.1879202,-74.4814775,osm,0,,cabecera municipal; Flota Santa Fe; OSM node/316605721
+CO003023,Tobía,stop,CO003018,Cundinamarca,Nimaima,5.1236929,-74.4490715,osm,0,,village; Flota Santa Fe; OSM node/703342467
+CO003024,San Pedro (Caparrapí),stop,CO000719,Cundinamarca,Caparrapí,5.5082719,-74.4714361,osm,0,,"hamlet; San Pablo, same fare, is next to it; Flota Santa Fe; OSM node/703344595"
